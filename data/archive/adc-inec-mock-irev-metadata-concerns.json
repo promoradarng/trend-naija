@@ -1,0 +1,24 @@
+{
+ "id": "adc-inec-mock-irev-metadata-concerns",
+ "c": "elections",
+ "n": 1,
+ "added": "2026-11-29",
+ "h": "ADC raises concerns over missing metadata on INEC mock result uploads",
+ "p": "Atiku's ADC campaign says its analysis found no camera, timestamp or GPS data on 37,712 mock result sheets uploaded to INEC's IReV portal. It admitted this alone does not prove tampering but called for an independent audit.",
+ "body": [
+  "The African Democratic Congress (ADC) Presidential Campaign Council has reportedly raised concerns about INEC's result upload system after Saturday's nationwide mock accreditation and result transmission exercise.",
+  "## What the ADC says",
+  "In a statement on Sunday, 29 November 2026, the council's Director of Strategic Communication, Phrank Shaibu, said its Digital Situation Room analysed 37,712 mock result sheets on INEC's Independent Results Viewing Portal (IReV) and found no camera, timestamp or GPS metadata on any of the images it examined.",
+  "The council acknowledged that the absence of metadata from the publicly available copies does not, on its own, prove that original files were altered or that INEC removed the information. It nonetheless called for an independent technical audit and secure ways for parties to check election records before the 2027 polls.",
+  "## The mock exercise",
+  "INEC held the mock exercise on Saturday across 17,656 polling units in all 36 states and the FCT to test its upgraded BVAS machines and result transmission ahead of the presidential and National Assembly elections in January. INEC had not publicly responded to the ADC's claims at the time of the statement.",
+  "## Background",
+  "Result uploads to IReV were a major point of dispute after the 2023 elections, and opposition parties have pressed INEC for guarantees on transparency ahead of 2027."
+ ],
+ "more": [
+  "The ADC says 37,712 mock sheets had no metadata.",
+  "It admits this does not prove tampering.",
+  "It wants an independent technical audit."
+ ],
+ "at": "2026-11-29T14:41Z"
+}
