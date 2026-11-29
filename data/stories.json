@@ -1,5 +1,5 @@
 {
- "updated": "Updated 09:41 GMT",
+ "updated": "Updated 11:41 GMT",
  "date": "Sunday, 29 November 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,30 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "linc-edochie-denies-celebrity-donations",
+   "c": "celebs",
+   "n": 1,
+   "added": "2026-11-29",
+   "h": "Linc Edochie says no celebrity has given his family money since Pete Edochie's death",
+   "p": "Linc Edochie has reportedly said no celebrity has offered the family financial support since the death of his father, Pete Edochie. He said viral images showing stars handing over large sums are fake and AI-generated.",
+   "body": [
+    "Linc Edochie, son of the late Nollywood legend Pete Edochie, has reportedly spoken out for the first time since his father's death to dismiss claims circulating on social media.",
+    "## What he said",
+    "In a video shared on Sunday, 29 November 2026, Linc said many people had visited the family home to pay their condolences, but no celebrity had given the family any financial support. He said images going round online, which appear to show well-known figures presenting the family with large sums of money, were fabricated and generated with artificial intelligence.",
+    "## Background",
+    "Pete Edochie, best known for playing Okonkwo in the television adaptation of Chinua Achebe's Things Fall Apart, died on 25 November 2026 in Enugu at the age of 79, after a long battle with prostate cancer. His death was announced in a family statement signed by his son Leo.",
+    "## Tributes",
+    "Tributes have poured in from across Nollywood and beyond. Arts and Culture Minister Hannatu Musawa reportedly visited the family's residence in Enugu, while colleagues and family members, including Yul and Uche Edochie and Rita Edochie, have shared emotional messages."
+   ],
+   "more": [
+    "He says no celebrity has given money to the family.",
+    "He says viral donation images are AI-generated.",
+    "Pete Edochie died on 25 November at 79."
+   ],
+   "hot": 4,
+   "at": "2026-11-29T11:41Z"
+  },
   {
    "id": "emeka-ike-joins-adc-atiku-campaign",
    "c": "elections",
@@ -36,11 +60,11 @@
     "He shared his appointment letter on Instagram.",
     "He left Peter Obi's NDC."
    ],
-   "hot": 4,
    "img": "img/emeka-ike-joins-adc-atiku-campaign-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-11-29T09:41Z"
+   "at": "2026-11-29T09:41Z",
+   "hot": 6
   },
   {
    "id": "nicki-minaj-reacts-obi-delta-attack-post",
@@ -64,7 +88,6 @@
     "Obi says several NDC members were killed in Delta.",
     "Police have arrested four suspects."
    ],
-   "hot": 2,
    "imgs": [
     "img/nicki-minaj-reacts-obi-delta-attack-post-tn.jpg",
     "img/nicki-minaj-reacts-obi-delta-attack-post-tn2.jpg"
@@ -75,7 +98,8 @@
    ],
    "alt": "Nicki Minaj taking a selfie and Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-11-29T09:41Z"
+   "at": "2026-11-29T09:41Z",
+   "hot": 3
   },
   {
    "id": "junior-pope-widow-responds-dance-video",
@@ -98,8 +122,8 @@
     "She reshared it with a message to critics.",
     "Junior Pope died in a boat accident in April 2024."
    ],
-   "hot": 6,
-   "at": "2026-11-29T09:41Z"
+   "at": "2026-11-29T09:41Z",
+   "hot": 9
   },
   {
    "id": "chris-oyakhilome-mother-laid-to-rest-ewu",
@@ -149,7 +173,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-11-29T06:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "makinde-aide-not-stepping-down",
@@ -172,8 +196,7 @@
     "He denies plans to fold the APM in Oyo.",
     "No joint candidate has been agreed, he says."
    ],
-   "at": "2026-11-29T06:41Z",
-   "hot": 8
+   "at": "2026-11-29T06:41Z"
   },
   {
    "id": "man-utd-lose-4-0-brentford-pochettino",
@@ -223,7 +246,7 @@
     "Ayima Lott-Jonathan launched a memoir on 19 November."
    ],
    "at": "2026-11-28T20:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "okpebholo-orders-gorilla-mascot-removed",
@@ -1491,7 +1514,7 @@
    ],
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "hot": 7
+   "hot": 8
   },
   {
    "id": "atiku-slams-tinubu-manufacturers-energy-costs",
@@ -1610,31 +1633,6 @@
     "It is working with law enforcement."
    ],
    "at": "2026-11-26T17:42Z"
-  },
-  {
-   "id": "plateau-bassa-attack-16-killed",
-   "c": "naija",
-   "n": 2,
-   "added": "2026-11-26",
-   "h": "At least 16 killed in gunmen attack on Plateau community",
-   "p": "Gunmen have killed at least 16 people, including women and children, in an attack on a community in Bassa Local Government Area of Plateau State, according to a local association. Four others were injured.",
-   "body": [
-    "At least 16 people, including women, young people and children, have reportedly been killed in an attack on a community in Bassa Local Government Area of Plateau State.",
-    "## The attack",
-    "According to the Irigwe Development Association, gunmen armed with assault rifles stormed the Tafi Gana community near Miango at about 11:30pm on Wednesday, 25 November 2026, and opened fire. By dawn on Thursday, 16 people were dead and four others had been taken to hospital with injuries.",
-    "## Background",
-    "The attack is the latest in a series of deadly incidents in Plateau State, including in Bokkos, where gunmen set a secondary school on fire earlier this week.",
-    "## Response",
-    "No statement from the police or the state government on the attack was included in the initial reports.",
-    "## More details",
-    "Residents said the attack on Tafi-Gana in Jebbu Miango continued into the early hours of Thursday. One resident said 16 bodies were recovered at the scene and that three more victims later died. Community leaders urged residents to stay calm as security agencies investigate."
-   ],
-   "more": [
-    "At least 16 people were killed.",
-    "The attack happened late on Wednesday.",
-    "Four others were injured."
-   ],
-   "at": "2026-11-26T14:41Z"
   },
   {
    "id": "dangote-cuts-diesel-price-n125",
@@ -1770,15 +1768,17 @@
     "## Church faults warrant",
     "In a statement on Thursday, the Fountain of Life Church, speaking for Jimmy as senior pastor, challenged the bench warrant, saying due process was not followed. It raised five objections, including how court documents from the 18 November orders were served on him.",
     "## Police 'making enquiries'",
-    "The Lagos State Police Command said it was still checking with its legal department whether it had received the bench warrant."
+    "The Lagos State Police Command said it was still checking with its legal department whether it had received the bench warrant.",
+    "## Back in the pulpit",
+    "On Sunday, 29 November, three days after the warrant was issued, Odukoya led the service at the church's headquarters in Ilupeju, Lagos. Police officers were reportedly stationed at the entrance and church security screened worshippers, though the security presence was lighter than the previous Sunday. In his sermon on affliction and trials, he told the congregation that the church's current challenges would not last."
    ],
    "more": [
-    "A bench warrant has been issued for Jimmy Odukoya.",
-    "He failed to appear in the contempt case.",
-    "The case has been sent for reassignment."
+    "He led Sunday service despite the warrant.",
+    "Police were posted at the church entrance.",
+    "He told members the trials would not last."
    ],
    "at": "2026-11-21T17:42Z",
-   "hot": 9
+   "hot": 2
   }
  ]
 }
