@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Saturday, 28 November 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Sunday, 29 November 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,57 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "tinubu-enugu-rally-gas-pipeline-railway",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-11-29",
+   "h": "Tinubu promises Eastern gas pipeline and railway at Enugu rally",
+   "p": "President Tinubu has reportedly announced approval of an Eastern Gas Pipeline and an Eastern railway line at the APC's South-East rally in Enugu. He urged voters to back APC candidates in every contest and dismissed the opposition parties.",
+   "body": [
+    "President Bola Tinubu reportedly announced the approval of an Eastern Gas Pipeline and an Eastern railway line at the All Progressives Congress (APC) South-East presidential campaign rally in Enugu on Saturday, 28 November 2026.",
+    "## The promises",
+    "Speaking at Michael Okpara Square, Tinubu said his government was committed to boosting industrial growth, power supply and transport links in the South-East. He said he was working closely with Enugu State Governor Peter Mbah on the gas pipeline project, and that the railway line was part of a wider plan to connect the eastern region with the south and north of the country. He also reportedly commissioned two completed projects during the visit.",
+    "## His message to voters",
+    "Tinubu urged residents to collect their Permanent Voter Cards and vote for APC candidates in all contests. He named former Senate Presidents Orji Kalu and Pius Anyim, businessman Arthur Eze and the Deputy Speaker among South-East figures he said were backing the party, and described rival parties as lacking direction.",
+    "## Other voices",
+    "The rally also featured Vice President Kashim Shettima's jabs at Atiku Abubakar and Peter Obi, which drew a sharp response from Atiku's campaign. Abia Governor Alex Otti, elected on the Labour Party platform, was among the governors who received the president in Enugu."
+   ],
+   "more": [
+    "He announced an Eastern gas pipeline and railway.",
+    "He urged voters to back the APC in all contests.",
+    "He named South-East leaders he says back him."
+   ],
+   "hot": 2,
+   "img": "img/tinubu-enugu-rally-gas-pipeline-railway-tn.jpg",
+   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-11-29T06:41Z"
+  },
+  {
+   "id": "makinde-aide-not-stepping-down",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-11-29",
+   "h": "Makinde is still in the 2027 race and has endorsed no one, aide says",
+   "p": "Oyo Governor Seyi Makinde's media adviser has reportedly said the APM presidential candidate remains in the 2027 race and has not endorsed any rival. He also denied claims that Makinde agreed to fold his party's Oyo structure into another party.",
+   "body": [
+    "Oyo State Governor Seyi Makinde remains in the 2027 presidential race and has not endorsed any other candidate, according to his Special Adviser on Media, Sulaimon Olarenwaju.",
+    "## The statement",
+    "In a statement on Saturday, 28 November 2026, the aide reportedly pushed back against reports about the governor's intentions. He also denied claims that Makinde had agreed to merge the Allied Peoples Movement (APM) structure in Oyo State into another party, describing them as baseless.",
+    "## Opposition talks",
+    "Olarenwaju acknowledged that opposition parties were exploring areas of cooperation ahead of the elections, but said no agreement had been reached on a joint presidential candidate, so it was premature and misleading to suggest Makinde was stepping aside.",
+    "## Background",
+    "The clarification came two days before the second summit of opposition parties in Abuja on Monday, 30 November, where Makinde's APM, Atiku Abubakar's ADC and Peter Obi's NDC are expected to sign a pact. Atiku's camp has also insisted that he is not stepping down for anyone."
+   ],
+   "more": [
+    "The aide says Makinde has endorsed no one.",
+    "He denies plans to fold the APM in Oyo.",
+    "No joint candidate has been agreed, he says."
+   ],
+   "hot": 5,
+   "at": "2026-11-29T06:41Z"
+  },
   {
    "id": "man-utd-lose-4-0-brentford-pochettino",
    "c": "sport",
@@ -35,8 +86,8 @@
     "It was Pochettino's second 4-0 loss in a row.",
     "United are now 19th in the table."
    ],
-   "hot": 4,
-   "at": "2026-11-28T20:41Z"
+   "at": "2026-11-28T20:41Z",
+   "hot": 7
   },
   {
    "id": "patience-jonathan-second-wife-reports",
@@ -60,8 +111,8 @@
     "She asked whether a court marriage allows two wives.",
     "Ayima Lott-Jonathan launched a memoir on 19 November."
    ],
-   "hot": 3,
-   "at": "2026-11-28T20:41Z"
+   "at": "2026-11-28T20:41Z",
+   "hot": 4
   },
   {
    "id": "okpebholo-orders-gorilla-mascot-removed",
@@ -84,7 +135,6 @@
     "It is unclear who brought it to the rally.",
     "The clip has been widely shared online."
    ],
-   "hot": 5,
    "at": "2026-11-28T20:41Z"
   },
   {
@@ -122,6 +172,7 @@
     "Senator Idiat Adebule, who represented the Lagos West Senatorial District in the Nigerian Senate, has reportedly died at the age of 56.",
     "## What happened",
     "Adebule was reportedly taken to a private hospital in the GRA area of Ikeja after she fell ill, where she was later pronounced dead. Her death is said to have come less than a day after she marked her 56th birthday. No official cause of death has been announced.",
+    "Fresh reports say she collapsed during campaign activities in her senatorial district and was rushed to Duchess International Hospital in Ikeja, where she was pronounced dead. Another account said she had been quietly managing a health condition for some time, and she was reportedly seen campaigning door to door in FESTAC Town only days earlier.",
     "## Her career",
     "Adebule served as deputy governor of Lagos State before she was elected to the Senate on the platform of the All Progressives Congress (APC). At the time of her death, she was reportedly seeking re-election to a second term in the Senate in the 2027 elections.",
     "## Tinubu mourns",
@@ -171,7 +222,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
    "at": "2026-11-28T17:42Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "nigerian-priest-koledoye-bishop-cardiff",
@@ -255,8 +306,7 @@
    ],
    "alt": "Governor Alex Otti speaking at a podium and President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-11-28T14:43Z",
-   "hot": 7
+   "at": "2026-11-28T14:43Z"
   },
   {
    "id": "nollywood-stars-visit-ngozi-nwosu-surgery",
@@ -423,7 +473,7 @@
     "He leaves a pregnant wife and a daughter."
    ],
    "at": "2026-11-28T09:42Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "inec-mock-accreditation-17656-polling-units",
@@ -1332,7 +1382,7 @@
    ],
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "hot": 8
+   "hot": 6
   },
   {
    "id": "atiku-slams-tinubu-manufacturers-energy-costs",
@@ -1600,50 +1650,6 @@
     "He plans to seek dismissal on immunity grounds."
    ],
    "at": "2026-11-26T14:41Z"
-  },
-  {
-   "id": "brad-pitt-angelina-jolie-settle-miraval",
-   "c": "world",
-   "n": 1,
-   "added": "2026-11-26",
-   "h": "Brad Pitt and Angelina Jolie settle long legal battle over French winery",
-   "p": "Brad Pitt and Angelina Jolie have settled their years-long dispute over Château Miraval out of court. The terms were not disclosed.",
-   "body": [
-    "Brad Pitt and Angelina Jolie have settled their long-running legal battle over the sale of their French winery, Château Miraval.",
-    "## The settlement",
-    "In a joint statement on Wednesday, 25 November 2026, the former couple said they had resolved the case out of court in the best interests of their family and would not comment further. They added that any comments attributed to anonymous sources did not come from either of them or anyone close to them. The terms of the settlement were not disclosed.",
-    "## The dispute",
-    "Pitt, 62, and Jolie, 51, bought the estate in the south of France in 2008 and had been in dispute over it since they split in 2016. In 2022, Pitt sued Jolie, claiming they had agreed that neither would sell their share without the other's consent, and accusing her of selling her stake to a Russian businessman without his permission. Jolie disputed his account in her response."
-   ],
-   "more": [
-    "The case was settled out of court.",
-    "Terms were not disclosed.",
-    "The dispute began after their 2016 split."
-   ],
-   "at": "2026-11-26T11:42Z"
-  },
-  {
-   "id": "guardiola-wants-to-coach-national-team",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-11-26",
-   "h": "Pep Guardiola says coaching a national team is his next step",
-   "p": "Former Manchester City manager Pep Guardiola has said he wants to coach a national team next. He revealed he turned down Italy in the summer because the timing was not right.",
-   "body": [
-    "Pep Guardiola has said that coaching a national team is the next step in his career.",
-    "## What he said",
-    "In an interview with Brazilian legend and former teammate Romario, the 55-year-old was asked whether there was a team he had never coached but would like to. He replied that he wanted to lead a national team, describing it as his next step.",
-    "## Italy offer",
-    "Guardiola revealed that he had talks with Italy over the summer and described the approach as one of the greatest honours of his career, but said the timing was not right.",
-    "## What next",
-    "Guardiola left Manchester City at the end of the 2025-26 season after ten years at the club, ending an 18-year career in club football. Reports earlier this month suggested U.S. Soccer would make him a top target to replace Mauricio Pochettino, who left the US job to manage Manchester United."
-   ],
-   "more": [
-    "Guardiola calls a national team his 'next step'.",
-    "He turned down Italy in the summer.",
-    "The US is reportedly interested."
-   ],
-   "at": "2026-11-26T11:42Z"
   },
   {
    "id": "kwara-jailbreak-three-inmates-died",
