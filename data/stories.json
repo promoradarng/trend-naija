@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Monday, 30 November 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,59 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "opposition-summit-ends-no-consensus-candidate",
+   "c": "elections",
+   "n": 2,
+   "added": "2026-11-30",
+   "h": "Opposition summit ends without joint candidate, parties sign cooperation framework",
+   "p": "Nigeria's main opposition parties ended their Abuja summit without agreeing on a single presidential candidate to face President Tinubu in 2027. Party chairmen instead signed a framework for cooperation, including joint protection of votes.",
+   "body": [
+    "Nigeria's major opposition parties ended their second summit in Abuja on Monday, 30 November 2026, without agreeing on a single presidential candidate to challenge President Bola Tinubu in the 2027 elections.",
+    "## Who attended",
+    "The summit, convened under the Coalition for Democracy, brought together the African Democratic Congress (ADC), Allied Peoples Movement (APM), Nigeria Democratic Congress (NDC), Social Democratic Party (SDP), Peoples Redemption Party (PRP) and the Tanimu Turaki-led faction of the PDP. Presidential contenders Atiku Abubakar (ADC), Peter Obi (NDC), Seyi Makinde (APM), Donald Duke (PRP) and Adewole Adebayo (SDP) were among those present.",
+    "## What was agreed",
+    "Instead of a consensus candidate, the national chairmen of the parties signed a framework document to guide their cooperation ahead of the polls. Coalition documents describe a step-by-step roadmap: the first steps commit the parties to keep talking and to stop attacking one another in public, followed by joint protection of votes, with agents across more than 176,000 polling units, situation rooms in every state and the FCT, and monitoring desks in all 774 local government areas. Higher steps would involve shared campaigns and, eventually, a single candidate.",
+    "## Why it matters",
+    "The outcome falls short of the united front that many opposition supporters had hoped for, reflecting long-standing divisions among party leaders. On the eve of the summit, Atiku, Obi and Makinde met privately, and Atiku said he would step aside only for a candidate with stronger national support.",
+    "## What happens next",
+    "With the presidential election due in January 2027, the parties will have limited time to move up the framework's steps if they are to agree on a single candidate."
+   ],
+   "more": [
+    "No consensus candidate was agreed.",
+    "Party chairmen signed a cooperation framework.",
+    "Joint vote protection is the first operational step."
+   ],
+   "hot": 1,
+   "at": "2026-11-30T17:41Z"
+  },
+  {
+   "id": "odumodu-remi-tinubu-remark-backlash",
+   "c": "music",
+   "n": 2,
+   "added": "2026-11-30",
+   "h": "Odumodublvck faces backlash after praising Remi Tinubu's looks",
+   "p": "Rapper Odumodublvck has sparked online debate after describing First Lady Remi Tinubu as a pretty and beautiful woman. Some critics said the praise was insensitive given Nigerians' economic hardship.",
+   "body": [
+    "Rapper Tochukwu Ojogwu, popularly known as Odumodublvck, has sparked an online debate after publicly complimenting the appearance of First Lady Senator Oluremi Tinubu.",
+    "## What he said",
+    "In a post on X on Monday, 30 November 2026, the rapper described the First Lady as a pretty and beautiful woman despite her age.",
+    "## The backlash",
+    "While many saw it as a simple compliment, some social media users criticised the rapper, questioning why he chose to publicly praise a member of the first family at a time when many Nigerians are struggling with the cost of living, insecurity and other challenges. For some critics, the issue was not whether the First Lady was beautiful but whether the timing of the praise was appropriate.",
+    "## Background",
+    "Odumodublvck is one of the biggest names in Nigerian hip-hop. His comment came as the First Lady has been active on the campaign trail for President Tinubu's re-election, including a recent APC women's rally in Warri."
+   ],
+   "more": [
+    "He called the First Lady pretty and beautiful.",
+    "Critics questioned the timing of his praise.",
+    "The post was shared on X on Monday."
+   ],
+   "hot": 4,
+   "img": "img/odumodu-remi-tinubu-remark-backlash-tn.jpg",
+   "alt": "Odumodublvck in a red knitted bucket hat, oval sunglasses and a leopard-print fur jacket",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-11-30T17:41Z"
+  },
   {
    "id": "ebuka-obi-uchendu-mourns-mother",
    "c": "celebs",
@@ -34,8 +87,8 @@
     "He shared photos of their close bond.",
     "He has not said how she died."
    ],
-   "hot": 1,
-   "at": "2026-11-30T14:41Z"
+   "at": "2026-11-30T14:41Z",
+   "hot": 2
   },
   {
    "id": "jimmy-odukoya-appeals-court-orders",
@@ -59,8 +112,8 @@
     "Solomon Buchi criticised him for preaching on Sunday.",
     "A bench warrant was issued last week."
    ],
-   "hot": 3,
-   "at": "2026-11-30T14:41Z"
+   "at": "2026-11-30T14:41Z",
+   "hot": 5
   },
   {
    "id": "rey-mysterio-announces-retirement-2027",
@@ -84,7 +137,6 @@
     "It will be at Estadio Banorte in Mexico City.",
     "His teammates were not told beforehand."
    ],
-   "hot": 8,
    "at": "2026-11-30T14:41Z"
   },
   {
@@ -114,7 +166,7 @@
   {
    "id": "abdulsalami-abiola-not-poisoned",
    "c": "politics",
-   "n": 1,
+   "n": 2,
    "added": "2026-11-30",
    "h": "Abdulsalami Abubakar again dismisses claims MKO Abiola was poisoned",
    "p": "Former Head of State Abdulsalami Abubakar has again rejected claims that MKO Abiola was poisoned before his death in detention in 1998. He said Abiola collapsed during a meeting with a US delegation and died of a pre-existing condition.",
@@ -134,7 +186,7 @@
     "An international autopsy found natural causes."
    ],
    "at": "2026-11-30T11:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "fccpc-summons-air-peace-united-airfares",
@@ -158,7 +210,7 @@
     "The FCCPC says no wrongdoing has been found yet."
    ],
    "at": "2026-11-30T11:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "portable-claims-apc-paid-him-100m",
@@ -187,7 +239,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-11-30T11:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "wwe-cancels-oba-femi-meet-and-greet",
@@ -211,8 +263,7 @@
     "WWE has not explained the decision.",
     "WWE has not linked Reed's death to Crown Jewel."
    ],
-   "at": "2026-11-30T11:41Z",
-   "hot": 9
+   "at": "2026-11-30T11:41Z"
   },
   {
    "id": "atiku-meets-obi-makinde-before-summit",
@@ -248,7 +299,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
    "at": "2026-11-30T09:41Z",
-   "hot": 4
+   "hot": 6
   },
   {
    "id": "israel-dmw-slams-sheila-courage-book",
@@ -355,7 +406,7 @@
     "The SEC has not commented."
    ],
    "at": "2026-11-30T09:41Z",
-   "hot": 7
+   "hot": 8
   },
   {
    "id": "funke-akindele-the-four-london-premiere",
@@ -1669,53 +1720,6 @@
     "The CBN raised the BDC dollar limit to $1m."
    ],
    "at": "2026-11-27T14:42Z"
-  },
-  {
-   "id": "netflix-removes-tyson-fury-schizophrenia-claim",
-   "c": "world",
-   "n": 2,
-   "added": "2026-11-27",
-   "h": "Netflix removes Tyson Fury schizophrenia claim from documentary",
-   "p": "Netflix has removed references to schizophrenia from its Tyson Fury documentary after it emerged the boxer has not been medically diagnosed with the condition. The claim had come from his wife, Paris.",
-   "body": [
-    "Netflix has removed references to schizophrenia from its upcoming documentary about boxer Tyson Fury, after it emerged that he has not been medically diagnosed with the condition.",
-    "## What changed",
-    "In the original version of the 90-minute film, Fury's wife, Paris, said doctors had regarded him as a mild schizophrenic in the year after he beat Wladimir Klitschko in November 2015. Those references have now been taken out. The documentary premieres on Netflix on Friday, 27 November 2026.",
-    "## Boxing board concerns",
-    "The British Boxing Board of Control, which is sanctioning Fury's fight with Anthony Joshua on 11 December, had raised concerns about his mental health after the original statements. Its rules bar boxers from fighting if they have certain psychological disorders.",
-    "## Background",
-    "Fury struggled with depression, drug and alcohol problems after the Klitschko win and did not return to the ring for nearly three years. He has spoken openly about his mental health, including bipolar disorder. An earlier story on this site said he had been diagnosed with schizophrenia; that report has been corrected.",
-    "## Cleared to fight",
-    "The British Boxing Board of Control has since cleared Fury to face Anthony Joshua, saying he passed all up-to-date medical checks. His wife, Paris, has retracted her claim, saying he was never diagnosed by any doctor."
-   ],
-   "more": [
-    "Fury has not been medically diagnosed with schizophrenia.",
-    "The claim came from his wife in the film.",
-    "He fights Anthony Joshua on 11 December."
-   ],
-   "at": "2026-11-27T11:42Z"
-  },
-  {
-   "id": "fashola-condemns-rig-and-die-slogan",
-   "c": "elections",
-   "n": 2,
-   "added": "2026-11-27",
-   "h": "Fashola says no one should die for rigging elections",
-   "p": "Former Lagos Governor Babatunde Fashola has condemned the 'rig and die' slogan, saying death is not the penalty for electoral offences. He backed tougher prison terms instead.",
-   "body": [
-    "Former Lagos State Governor Babatunde Fashola has condemned the 'rig and die' slogan ahead of the 2027 elections, insisting that nobody should lose their life over electoral offences.",
-    "## What he said",
-    "In a television interview that aired on Friday, 27 November 2026, Fashola, a Senior Advocate of Nigeria, said the punishment for rigging under the Electoral Act is not death. He added that even if it were, which he would not support, there must be a process, including a charge, a trial and a chance to defend oneself, before a life is taken.",
-    "He nevertheless said electoral manipulation should attract serious consequences, suggesting tougher prison sentences without the option of a fine for offences that undermine democracy, and urged politicians to campaign rather than rig.",
-    "## Background",
-    "The slogan has sparked a national debate. INEC has warned it could incite mob attacks at polling units, while singer 2Baba said this week he saw nothing wrong with it and backed severe punishment for riggers. Fashola's comments drew mixed reactions online."
-   ],
-   "more": [
-    "Fashola says death is not the penalty for rigging.",
-    "He backs tougher prison terms instead.",
-    "His comments drew mixed reactions."
-   ],
-   "at": "2026-11-27T11:42Z"
   },
   {
    "id": "vdm-ogoja-water-crisis-lg-chairman",
