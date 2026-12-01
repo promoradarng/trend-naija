@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:42 GMT",
+ "updated": "Updated 14:42 GMT",
  "date": "Tuesday, 1 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,94 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "inec-removes-2-4m-invalid-voter-names",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-01",
+   "h": "INEC to remove 2.4 million invalid names, cutting voter register to about 100 million",
+   "p": "INEC chairman Joash Amupitan has reportedly said about 2.4 million invalid entries found in the voter register are being removed ahead of the 2027 elections. The clean-up will cut the register from about 103 million to 100 million voters.",
+   "body": [
+    "The Independent National Electoral Commission (INEC) says it has identified about 2.4 million invalid entries in Nigeria's voter register and is removing them ahead of the 2027 general elections.",
+    "## What INEC said",
+    "INEC Chairman Professor Joash Amupitan disclosed this on Tuesday, 1 December 2026, at the commission's fourth regular consultative meeting with leaders of political parties in Abuja. He said the affected records were found in the historical register covering registration exercises from 2011 to 2023.",
+    "According to the chairman, the commission completed a verification exercise after discovering duplicate registrations and other invalid entries, and decided at a meeting on 9 November to deal with duplications flagged through complaints. Their removal will reduce the national voter register from about 103 million to about 100 million.",
+    "## Why it matters",
+    "The clean-up comes as opposition parties have raised concerns about the credibility of the electoral process. At the opposition summit on Monday, NDC candidate Peter Obi called for leaders to meet the INEC chairman to demand answers on the commission's readiness, sparking a public row with the commission.",
+    "## What happens next",
+    "The presidential and National Assembly elections are due in January 2027, and parties will be watching closely how the cleaned-up register is published."
+   ],
+   "more": [
+    "About 2.4 million invalid entries were found.",
+    "The register will drop to about 100 million.",
+    "The entries date from 2011 to 2023."
+   ],
+   "hot": 1,
+   "at": "2026-12-01T14:42Z"
+  },
+  {
+   "id": "wike-says-atiku-obi-wont-step-down",
+   "c": "elections",
+   "n": 3,
+   "added": "2026-12-01",
+   "h": "Wike says Atiku and Obi will never step down, Reuben Abati hits back",
+   "p": "FCT Minister Nyesom Wike has predicted that the opposition coalition will collapse because neither Atiku Abubakar nor Peter Obi will give up their ambitions. Broadcaster Reuben Abati said Wike has only one vote like every other Nigerian.",
+   "body": [
+    "FCT Minister Nyesom Wike has dismissed the opposition's coalition talks, predicting that the alliance will fall apart because neither Atiku Abubakar nor Peter Obi is willing to give up his presidential ambition.",
+    "## What Wike said",
+    "Speaking at a media chat in Abuja on Tuesday, 1 December 2026, a day after the opposition summit ended without a consensus candidate, Wike said Atiku would be the last person to step down for anyone and that Obi would never agree either. He said he had never been worried about the coalition.",
+    "Wike also described himself as a political realist and declared that rivals hoping to win Rivers State in 2027 should forget it, saying the state belonged to President Tinubu. He also said Nigerians had been living a fake life before Tinubu took office.",
+    "## Abati responds",
+    "Veteran journalist Reuben Abati criticised the minister on breakfast television, saying Wike had only one vote like every other Nigerian and that the people of Rivers State would decide who wins. He argued that election outcomes are shaped by voters, not the boasts of politicians.",
+    "## Background",
+    "Wike has repeatedly mocked the opposition in recent days, including their plan for joint rallies. Atiku has said he would step down only for a candidate with stronger support, while PRP candidate Donald Duke said he was ready to step aside for a consensus candidate."
+   ],
+   "more": [
+    "Wike says the coalition will scatter.",
+    "He says Rivers belongs to Tinubu.",
+    "Abati says Wike has only one vote."
+   ],
+   "hot": 2,
+   "imgs": [
+    "img/wike-says-atiku-obi-wont-step-down-tn.jpg",
+    "img/wike-says-atiku-obi-wont-step-down-tn2.jpg"
+   ],
+   "alts": [
+    "Nyesom Wike in a dark cap, glasses and black outfit speaking at a desk in front of the Nigerian flag",
+    "Atiku Abubakar in a blue cap and agbada speaking into a microphone"
+   ],
+   "alt": "Nyesom Wike in a dark cap, glasses and black outfit speaking at a desk in front of the Nigerian flag and Atiku Abubakar in a blue cap and agbada speaking into a microphone",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-01T14:42Z"
+  },
+  {
+   "id": "davido-says-bnxn-not-best-friend",
+   "c": "music",
+   "n": 1,
+   "added": "2026-12-01",
+   "h": "Davido says BNXN is not his best friend, reveals tiny circle in music industry",
+   "p": "Davido has reportedly said he and singer BNXN are cordial but not best friends. He added that he has fewer than 10 friends in the music industry.",
+   "body": [
+    "Afrobeats star Davido has spoken about his relationship with fellow singer BNXN, formerly known as Buju, saying the two are cordial but not best friends.",
+    "## What he said",
+    "While discussing his connections in the music industry, Davido reportedly said he likes BNXN's music and respects what he is doing, but that their relationship does not extend to close friendship.",
+    "He also revealed that he has a very small circle of friends in the entertainment industry, saying the number is not more than 10.",
+    "## How people reacted",
+    "His comments have sparked discussion online about the difference between keeping good working relationships with fellow artists and having genuine friendships in a competitive industry.",
+    "## Background",
+    "Davido is one of Africa's biggest music stars and has worked with many Nigerian artists. BNXN rose to fame with a string of hits and has collaborated with several leading Afrobeats acts."
+   ],
+   "more": [
+    "He says they are cordial, not best friends.",
+    "He likes BNXN's music.",
+    "He has fewer than 10 industry friends."
+   ],
+   "hot": 6,
+   "img": "img/davido-says-bnxn-not-best-friend-tn.jpg",
+   "alt": "Davido in a dark beanie and grey jacket",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-01T14:42Z"
+  },
   {
    "id": "osimhen-racist-image-besiktas-fans",
    "c": "sport",
@@ -35,8 +123,8 @@
     "Fans called it racial abuse.",
     "The derby ended 1-1."
    ],
-   "hot": 2,
-   "at": "2026-12-01T11:42Z"
+   "at": "2026-12-01T11:42Z",
+   "hot": 4
   },
   {
    "id": "adc-alleges-plot-attack-atiku-convoy",
@@ -58,11 +146,11 @@
     "It put Tinubu and South-West governors on notice.",
     "The claims have not been independently verified."
    ],
-   "hot": 3,
    "img": "img/adc-alleges-plot-attack-atiku-convoy-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-01T11:42Z"
+   "at": "2026-12-01T11:42Z",
+   "hot": 5
   },
   {
    "id": "wike-mocks-opposition-joint-rallies",
@@ -85,7 +173,6 @@
     "The opposition plans at least two joint rallies.",
     "He said they think Nigerians are fools."
    ],
-   "hot": 4,
    "img": "img/wike-mocks-opposition-joint-rallies-tn.jpg",
    "alt": "Nyesom Wike in a dark cap, glasses and black outfit speaking at a desk in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
@@ -112,8 +199,8 @@
     "The measures start on 1 January 2027.",
     "Food, medicine and cooking gas are covered."
    ],
-   "hot": 5,
-   "at": "2026-12-01T11:42Z"
+   "at": "2026-12-01T11:42Z",
+   "hot": 7
   },
   {
    "id": "chris-shalom-welcomes-twins-19-years",
@@ -136,8 +223,8 @@
     "The couple waited 19 years.",
     "He encouraged other waiting couples."
    ],
-   "hot": 8,
-   "at": "2026-12-01T11:42Z"
+   "at": "2026-12-01T11:42Z",
+   "hot": 9
   },
   {
    "id": "sunkanmi-omobolanle-becomes-father",
@@ -184,7 +271,7 @@
     "Iyabo Ojo celebrated the news."
    ],
    "at": "2026-12-01T09:41Z",
-   "hot": 1
+   "hot": 3
   },
   {
    "id": "vdm-obi-cannot-win-alone-backlash",
@@ -218,8 +305,7 @@
    ],
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-01T09:41Z",
-   "hot": 7
+   "at": "2026-12-01T09:41Z"
   },
   {
    "id": "adc-faction-presents-chris-ubah-candidate",
@@ -245,8 +331,7 @@
    "img": "img/adc-faction-presents-chris-ubah-candidate-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-01T09:41Z",
-   "hot": 9
+   "at": "2026-12-01T09:41Z"
   },
   {
    "id": "asake-apple-music-africa-most-streamed-2026",
@@ -339,8 +424,7 @@
    "img": "img/inec-hits-back-obi-master-rigger-remark-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-11-30T20:41Z",
-   "hot": 6
+   "at": "2026-11-30T20:41Z"
   },
   {
    "id": "judy-austin-tribute-pete-edochie",
@@ -580,7 +664,9 @@
     "## How people reacted",
     "The claim has generated debate online about the alleged payment and the role of entertainers in political campaigns.",
     "## Background",
-    "Portable has been a vocal supporter of Tinubu and has made several headline-grabbing remarks about politicians this campaign season, including a recent comment about meeting Peter Obi on a flight."
+    "Portable has been a vocal supporter of Tinubu and has made several headline-grabbing remarks about politicians this campaign season, including a recent comment about meeting Peter Obi on a flight.",
+    "## Not for sale",
+    "On the same podcast, Portable said no amount of money from Peter Obi would make him switch sides, even when asked about a hypothetical ₦200 million offer, insisting he would stick with President Tinubu."
    ],
    "more": [
     "He made the claim on The Honest Bunch podcast.",
@@ -590,7 +676,8 @@
    "img": "img/portable-claims-apc-paid-him-100m-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-11-30T11:41Z"
+   "at": "2026-11-30T11:41Z",
+   "hot": 8
   },
   {
    "id": "wwe-cancels-oba-femi-meet-and-greet",
@@ -1699,74 +1786,6 @@
     "She told supporters not to fight anyone."
    ],
    "at": "2026-11-28T09:42Z"
-  },
-  {
-   "id": "nigeria-voter-turnout-decline-since-2003",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-11-28",
-   "h": "Presidential election turnout has fallen from 69% to 27% since 2003",
-   "p": "Turnout in Nigeria's presidential elections has dropped from a Fourth Republic high of about 69% in 2003 to under 27% in 2023, according to figures compiled by a statistics platform. The decline has continued for five straight elections.",
-   "body": [
-    "Voter turnout in Nigeria's presidential elections has fallen sharply over the past two decades, according to figures shared by a statistics platform this week.",
-    "## The numbers",
-    "Measured as total votes cast as a share of registered voters, turnout reached a Fourth Republic high of 69.08% in 2003. It then fell to 57.49% in 2007 and 53.68% in 2011, and continued to decline in each election after that, reaching just 26.71% in 2023. That is a drop of more than 42 percentage points in 20 years.",
-    "## Why it matters",
-    "The figures come as parties and INEC step up efforts to get Nigerians to collect their Permanent Voter Cards and vote in the 16 January 2027 elections. INEC is also running a nationwide mock accreditation exercise on Saturday to test its systems.",
-    "## Background",
-    "Concerns about insecurity, logistics and confidence in the electoral process have often been cited as reasons for low turnout. INEC this week named nine states as hotspots for campaign violence."
-   ],
-   "more": [
-    "Turnout was 69.08% in 2003.",
-    "It fell to 26.71% in 2023.",
-    "The 2027 election holds on 16 January."
-   ],
-   "at": "2026-11-28T06:42Z"
-  },
-  {
-   "id": "chelsea-lose-third-straight-nottingham-forest",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-11-28",
-   "h": "Chelsea suffer third straight Premier League defeat with 3-2 loss at Forest",
-   "p": "Chelsea lost 3-2 to Nottingham Forest at the City Ground on Friday, their third Premier League defeat in a row. Emmanuel Emegha scored twice but could not prevent the loss.",
-   "body": [
-    "Chelsea's poor run continued on Friday, 27 November 2026, as they lost 3-2 to Nottingham Forest at the City Ground, their third Premier League defeat in a row.",
-    "## The match",
-    "Igor Jesus gave Forest the lead inside five minutes, and the home side led at half-time. Early in the second half, Morgan Gibbs-White scored from the penalty spot after Wesley Fofana fouled Liam Delap. Emmanuel Emegha pulled a goal back for Chelsea, but Gibbs-White restored the two-goal lead soon after. Emegha scored again late on, but Chelsea ran out of time.",
-    "## Alonso's verdict",
-    "Manager Xabi Alonso said after the game that his side were struggling with confidence.",
-    "## Poor form",
-    "Chelsea have now lost four of their last five league games, with their only win in that run coming against Manchester United. Last weekend they were beaten 4-1 at home by Leeds, after which Cole Palmer and Joao Pedro were seen exchanging words on the touchline."
-   ],
-   "more": [
-    "Forest beat Chelsea 3-2 at the City Ground.",
-    "Emegha scored twice for Chelsea.",
-    "It is Chelsea's third league defeat in a row."
-   ],
-   "at": "2026-11-28T06:42Z"
-  },
-  {
-   "id": "nicole-scherzinger-thom-evans-split",
-   "c": "world",
-   "n": 1,
-   "added": "2026-11-27",
-   "h": "Nicole Scherzinger and fiancé Thom Evans split after seven years",
-   "p": "Former Pussycat Dolls singer Nicole Scherzinger and former rugby player Thom Evans have ended their relationship. Evans said the decision was Scherzinger's and that he respects it.",
-   "body": [
-    "Former Pussycat Dolls singer Nicole Scherzinger and her fiancé, former rugby player Thom Evans, have ended their relationship after seven years together.",
-    "## The announcement",
-    "Evans, 41, announced the split in a statement on his Instagram Stories on Friday, 27 November 2026. He said that after seven years of love and commitment it was an incredibly difficult time, that the decision was made by Scherzinger, 48, and that he respected it and wished her happiness.",
-    "Scherzinger had not publicly commented on the breakup at the time of the reports.",
-    "## How they met",
-    "The couple met in 2019 on The X Factor: Celebrity, where Scherzinger was a judge and Evans competed as part of a singing group. They later became engaged."
-   ],
-   "more": [
-    "Evans announced the split on Instagram.",
-    "He said the decision was Scherzinger's.",
-    "They met on The X Factor in 2019."
-   ],
-   "at": "2026-11-27T20:41Z"
   }
  ]
 }
