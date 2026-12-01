@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Monday, 30 November 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Tuesday, 1 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -15,16 +15,41 @@
  },
  "stories": [
   {
+   "id": "ronaldo-trains-with-son-al-nassr",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-01",
+   "h": "Cristiano Ronaldo trains alongside son Cristiano Jr at Al-Nassr for first time",
+   "p": "Cristiano Ronaldo and his 16-year-old son Cristiano Jr have reportedly trained together with Al-Nassr's first team for the first time. The teenager was invited by head coach Ange Postecoglou after strong youth performances.",
+   "body": [
+    "Cristiano Ronaldo has shared a special moment with his eldest son, Cristiano Ronaldo Jr, after the pair reportedly trained together with Al-Nassr's first team for the first time.",
+    "## The session",
+    "The 16-year-old joined his 41-year-old father and other senior players at Monday's training session on 30 November 2026, following an invitation from head coach Ange Postecoglou. Al-Nassr shared photos from the session on its social media pages, and Ronaldo also posted about the moment.",
+    "## Rising through the ranks",
+    "Ronaldo Jr plays for Al-Nassr's Under-17 team and has been coming through the club's youth system since joining its academy in 2023, shortly after his father moved to Saudi Arabia. His call-up reportedly followed a run of impressive performances, including two goals, one of them a free kick, in a 2-2 draw against Al-Ittihad's Under-17 side.",
+    "## A dream in sight",
+    "The development brings Ronaldo closer to one of his personal wishes: to play alongside his son in a competitive match before he retires."
+   ],
+   "more": [
+    "Ronaldo Jr is 16 and plays for the Under-17s.",
+    "Coach Postecoglou invited him to train.",
+    "Ronaldo wants to play alongside his son before retiring."
+   ],
+   "hot": 4,
+   "at": "2026-12-01T06:41Z"
+  },
+  {
    "id": "inec-hits-back-obi-master-rigger-remark",
    "c": "elections",
-   "n": 1,
+   "n": 2,
    "added": "2026-11-30",
    "h": "INEC hits back at Peter Obi over 'master rigger' remark about its chairman",
-   "p": "INEC has condemned Peter Obi for reportedly calling its chairman, Joash Amupitan, a 'master rigger' at the opposition summit in Abuja. The commission called the remark reckless and unsubstantiated.",
+   "p": "INEC has condemned Peter Obi for calling its chairman, Joash Amupitan, a 'master rigger' at the opposition summit in Abuja. Obi had urged opposition leaders to meet the chairman and demand answers on election readiness.",
    "body": [
     "The Independent National Electoral Commission (INEC) has strongly criticised NDC presidential candidate Peter Obi over remarks he reportedly made about the commission's chairman, Professor Joash Amupitan, at the opposition summit in Abuja on Monday, 30 November 2026.",
     "## What INEC said",
-    "Obi reportedly described Amupitan as a 'master rigger' during the summit. In a statement, INEC's Chief Press Secretary, Adedayo Oketola, described the remark as reckless, unsubstantiated and deeply irresponsible, saying it crossed the line from legitimate political scrutiny into an attack on the institution, with the general election less than two months away.",
+    "Speaking at the summit, Obi urged opposition leaders to meet the INEC chairman together on Tuesday and ask directly whether the commission was ready for the election, including on voter accreditation technology and electronic transmission of results. He said that rather than speculate about rigging, they should meet the 'master rigger' and ask if he was ready.",
+    "In a statement, INEC's Chief Press Secretary, Adedayo Oketola, described the remark as reckless, unsubstantiated and deeply irresponsible, saying it crossed the line from legitimate political scrutiny into an attack on the institution, with the general election less than two months away.",
     "## Defending the chairman",
     "INEC pointed to Amupitan's record since he took office about 13 months ago, saying he had overseen 20 elections, including off-cycle governorship polls in Anambra, Ekiti and Osun, the FCT Area Council elections and 16 legislative bye-elections. The commission said results from all of them were uploaded to its result viewing portal and that winners came from different political parties.",
     "## Background",
@@ -35,11 +60,11 @@
     "INEC called the remark reckless and unsubstantiated.",
     "INEC says the chairman has run 20 elections."
    ],
-   "hot": 2,
    "img": "img/inec-hits-back-obi-master-rigger-remark-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-11-30T20:41Z"
+   "at": "2026-11-30T20:41Z",
+   "hot": 2
   },
   {
    "id": "judy-austin-tribute-pete-edochie",
@@ -61,8 +86,8 @@
     "She says he prayed for her after her sons' births.",
     "Pete Edochie died at 79 in Enugu."
    ],
-   "hot": 7,
-   "at": "2026-11-30T20:41Z"
+   "at": "2026-11-30T20:41Z",
+   "hot": 8
   },
   {
    "id": "opposition-summit-ends-no-consensus-candidate",
@@ -81,6 +106,8 @@
     "The outcome falls short of the united front that many opposition supporters had hoped for, reflecting long-standing divisions among party leaders. On the eve of the summit, Atiku, Obi and Makinde met privately, and Atiku said he would step aside only for a candidate with stronger national support.",
     "## Makinde's warning",
     "At the summit, Oyo Governor Seyi Makinde warned opposition leaders that Nigerians and history would not forgive them if they failed to unite behind one candidate, saying they would have only themselves to blame. He urged them to put personal interests aside.",
+    "## Reactions",
+    "PRP candidate Donald Duke said he was prepared to step down if the coalition agreed on a consensus candidate. The PDP, however, dismissed the summit, with its spokesman saying the gathering was driven by personal ambition rather than concern for ordinary Nigerians.",
     "## What happens next",
     "With the presidential election due in January 2027, the parties will have limited time to move up the framework's steps if they are to agree on a single candidate."
    ],
@@ -117,7 +144,7 @@
    "alt": "Odumodublvck in a red knitted bucket hat, oval sunglasses and a leopard-print fur jacket",
    "credit": "Photo: Trend Naija",
    "at": "2026-11-30T17:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "ebuka-obi-uchendu-mourns-mother",
@@ -140,7 +167,7 @@
     "He has not said how she died."
    ],
    "at": "2026-11-30T14:41Z",
-   "hot": 4
+   "hot": 5
   },
   {
    "id": "jimmy-odukoya-appeals-court-orders",
@@ -240,7 +267,7 @@
     "An international autopsy found natural causes."
    ],
    "at": "2026-11-30T11:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "fccpc-summons-air-peace-united-airfares",
@@ -291,8 +318,7 @@
    "img": "img/portable-claims-apc-paid-him-100m-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-11-30T11:41Z",
-   "hot": 9
+   "at": "2026-11-30T11:41Z"
   },
   {
    "id": "wwe-cancels-oba-femi-meet-and-greet",
@@ -458,7 +484,7 @@
     "The SEC has not commented."
    ],
    "at": "2026-11-30T09:41Z",
-   "hot": 8
+   "hot": 6
   },
   {
    "id": "funke-akindele-the-four-london-premiere",
@@ -1646,30 +1672,6 @@
     "Many Nigerian students use the route."
    ],
    "at": "2026-11-27T17:43Z"
-  },
-  {
-   "id": "adesua-etomi-opens-up-health-battle",
-   "c": "celebs",
-   "n": 2,
-   "added": "2026-11-27",
-   "h": "Adesua Etomi celebrates good news after secretly battling health problems this year",
-   "p": "Actress Adesua Etomi-Wellington has revealed she spent much of 2026 going through medical procedures away from the public eye. She shared a video of her family celebrating test results, and some reports say she has been declared cancer-free.",
-   "body": [
-    "Nollywood actress Adesua Etomi-Wellington has opened up about one of the hardest periods of her life, revealing that she spent much of 2026 dealing with health challenges that she kept largely private.",
-    "## The announcement",
-    "In a video posted on Instagram on Friday, 27 November 2026, the actress, who is married to singer Banky W, was seen on a video call with a group of women, believed to be family members or close friends, as she shared test results from her doctor. The women burst into celebration on hearing the news.",
-    "## Her message",
-    "In her post, Adesua said she had been quieter than usual this year because she was going through some of the most difficult months of her life, describing one procedure after another, tests, scans and hospital visits. She said the year had thrown everything at her but that she was not easily broken, and thanked God for carrying her through. She said there was more to her testimony that she would share later.",
-    "Some reports said she had been declared cancer-free, though she did not give details of her diagnosis in the post.",
-    "## How fans reacted",
-    "Fans and colleagues have flooded her page with congratulatory messages and prayers."
-   ],
-   "more": [
-    "Adesua had months of medical procedures this year.",
-    "Her family celebrated her test results on video.",
-    "She says there is more to her story."
-   ],
-   "at": "2026-11-27T14:42Z"
   },
   {
    "id": "2baba-oldest-young-man-album-annie-reacts",
