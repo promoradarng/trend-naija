@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:42 GMT",
+ "updated": "Updated 20:41 GMT",
  "date": "Tuesday, 1 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,79 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "fisayo-soyombo-remanded-prison",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-01",
+   "h": "Journalist Fisayo Soyombo remanded in prison as court refuses to hear bail",
+   "p": "Investigative journalist Fisayo Soyombo has reportedly been remanded in prison after a Federal High Court in Abuja declined to hear his bail application. He pleaded not guilty to an amended five-count charge linked to his reporting.",
+   "body": [
+    "Investigative journalist Fisayo Soyombo, founder of the Foundation for Investigative Journalism (FIJ), has reportedly been remanded in prison after a Federal High Court in Abuja declined to hear his bail application on Tuesday, 1 December 2026.",
+    "## In court",
+    "Soyombo and a co-defendant were arraigned before Justice Joyce Abdulmalik on an amended five-count charge, reportedly linked to reports about an aide of President Tinubu. Both pleaded not guilty.",
+    "The case had been listed for arraignment, trial and the hearing of the bail application, but no prosecution witnesses appeared. The judge reportedly said the court would only consider bail after witnesses had testified, adjourned the case to 8 December, and ordered that both defendants remain in custody until then.",
+    "Another FIJ journalist, Daniel Ojukwu, who is also in detention, reportedly collapsed during a court hearing this week."
+   ],
+   "more": [
+    "He pleaded not guilty to five counts.",
+    "The court refused to hear bail before witnesses testify.",
+    "The case resumes on 8 December."
+   ],
+   "hot": 1,
+   "at": "2026-12-01T20:41Z"
+  },
+  {
+   "id": "atiku-11-point-cost-of-living-plan",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-01",
+   "h": "Atiku unveils 11-point cost-of-living plan at Ekiti and Ondo rallies",
+   "p": "ADC candidate Atiku Abubakar has reportedly launched an 11-point plan to tackle the cost of living at rallies in Ado-Ekiti and Akure. The plan covers food, energy, taxation and social support.",
+   "body": [
+    "ADC presidential candidate Atiku Abubakar has reportedly launched an 11-point plan to tackle Nigeria's high cost of living, at campaign rallies in Ado-Ekiti and Akure on Tuesday, 1 December 2026.",
+    "## The plan",
+    "According to his campaign, the Cost-of-Living Policy Framework covers food production and distribution, energy costs, taxation and social support. On food, it promises to secure farmlands, supply inputs to verified farmers and reduce losses between farms and markets.",
+    "On energy, the plan proposes repealing a 5% fuel surcharge, restoring support for petroleum products and reducing the cost of diesel. Atiku said the measures would restore the purchasing power of ordinary Nigerians.",
+    "## South-West tour",
+    "Atiku addressed a rally in Ado-Ekiti before travelling by road to Akure, where large crowds reportedly turned out to receive him. He also met a prominent South-West traditional ruler during the tour. His campaign had earlier raised concerns about an alleged plot to attack his convoy in the region.",
+    "## Background",
+    "Atiku's plan comes a day after Seyi Makinde promised a ₦200-per-litre fuel credit, as opposition candidates sharpen their economic messages ahead of the January 2027 election."
+   ],
+   "more": [
+    "The plan has 11 measures on food, energy and tax.",
+    "It proposes scrapping a 5% fuel surcharge.",
+    "He launched it in Ado-Ekiti and Akure."
+   ],
+   "hot": 3,
+   "img": "img/atiku-11-point-cost-of-living-plan-tn.jpg",
+   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-01T20:41Z"
+  },
+  {
+   "id": "migrant-boat-capsizes-mauritania-100-dead",
+   "c": "world",
+   "n": 1,
+   "added": "2026-12-01",
+   "h": "More than 100 dead as migrant boat heading to Spain capsizes off Mauritania",
+   "p": "More than 100 people have reportedly died after a boat carrying about 300 migrants capsized off Mauritania while trying to reach Spain. The vessel had left Bargny in Senegal.",
+   "body": [
+    "More than 100 people have reportedly died after a boat carrying about 300 migrants capsized off the coast of Mauritania while trying to reach Spain.",
+    "## What happened",
+    "The vessel had departed from Bargny, a fishing town in Senegal, before running aground off the Mauritanian coast, according to the town's mayor, Djibril Faye. He said arrangements were being made to transport survivors and recover the bodies of the victims.",
+    "## A deadly route",
+    "The disaster is the latest in a series of deadly shipwrecks involving migrants trying to reach Spain's Canary Islands from West Africa. Many of those making the dangerous journey are young people travelling in overcrowded wooden boats across roughly 800 miles of the Atlantic Ocean in search of better opportunities.",
+    "Migration from Senegal has risen in recent months as the country faces economic difficulties, high unemployment and declining fish stocks that have hurt coastal communities. At least 39 people reportedly died last month when another migrant boat from northern Senegal capsized."
+   ],
+   "more": [
+    "The boat carried about 300 people.",
+    "It left Bargny in Senegal.",
+    "At least 39 died in a similar wreck last month."
+   ],
+   "hot": 7,
+   "at": "2026-12-01T20:41Z"
+  },
   {
    "id": "court-orders-inec-sdp-candidate-hakeem",
    "c": "elections",
@@ -33,8 +106,8 @@
     "Adewole Adebayo's candidacy is affected.",
     "Adebayo attended Monday's opposition summit."
    ],
-   "hot": 1,
-   "at": "2026-12-01T17:42Z"
+   "at": "2026-12-01T17:42Z",
+   "hot": 2
   },
   {
    "id": "makinde-pledges-200-naira-fuel-credit",
@@ -56,8 +129,8 @@
     "It is part of his Reset Agenda.",
     "He also promises to publish crude pricing templates."
    ],
-   "hot": 4,
-   "at": "2026-12-01T17:42Z"
+   "at": "2026-12-01T17:42Z",
+   "hot": 5
   },
   {
    "id": "oxlade-questions-four-more-years",
@@ -79,8 +152,8 @@
     "He wants safety, healthcare and good schools.",
     "He questioned why leaders deserve four more years."
    ],
-   "hot": 6,
-   "at": "2026-12-01T17:42Z"
+   "at": "2026-12-01T17:42Z",
+   "hot": 8
   },
   {
    "id": "remi-tinubu-free-cooking-gas-women",
@@ -104,7 +177,6 @@
     "Each gets a filled cylinder and 90 days of refills.",
     "Farming support is also included."
    ],
-   "hot": 8,
    "at": "2026-12-01T17:42Z"
   },
   {
@@ -128,7 +200,7 @@
     "The entries date from 2011 to 2023."
    ],
    "at": "2026-12-01T14:42Z",
-   "hot": 3
+   "hot": 6
   },
   {
    "id": "wike-says-atiku-obi-wont-step-down",
@@ -163,7 +235,7 @@
    "alt": "Nyesom Wike in a dark cap, glasses and black outfit speaking at a desk in front of the Nigerian flag and Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-01T14:42Z",
-   "hot": 5
+   "hot": 9
   },
   {
    "id": "davido-says-bnxn-not-best-friend",
@@ -213,8 +285,7 @@
     "Fans called it racial abuse.",
     "The derby ended 1-1."
    ],
-   "at": "2026-12-01T11:42Z",
-   "hot": 9
+   "at": "2026-12-01T11:42Z"
   },
   {
    "id": "adc-alleges-plot-attack-atiku-convoy",
@@ -359,8 +430,7 @@
     "The baby is expected in 2027.",
     "Iyabo Ojo celebrated the news."
    ],
-   "at": "2026-12-01T09:41Z",
-   "hot": 7
+   "at": "2026-12-01T09:41Z"
   },
   {
    "id": "vdm-obi-cannot-win-alone-backlash",
@@ -933,7 +1003,7 @@
     "A ₦2.05 trillion interim dividend was announced."
    ],
    "at": "2026-11-30T09:41Z",
-   "hot": 2
+   "hot": 4
   },
   {
    "id": "funke-akindele-the-four-london-premiere",
@@ -1708,77 +1778,6 @@
     "He called the actor proud without arrogance."
    ],
    "at": "2026-11-28T14:43Z"
-  },
-  {
-   "id": "omotola-opens-up-mother-nollywood-blacklist",
-   "c": "celebs",
-   "n": 2,
-   "added": "2026-11-28",
-   "h": "Omotola Jalade opens up on difficult bond with late mother and Nollywood blacklist",
-   "p": "Veteran actress Omotola Jalade-Ekeinde has spoken about her strained relationship with her late mother and her regrets since her death. She also said she was once blacklisted in Nollywood for demanding better standards.",
-   "body": [
-    "Veteran Nollywood actress Omotola Jalade-Ekeinde has spoken openly about her complicated relationship with her late mother and about being blacklisted in the film industry early in her career.",
-    "## A difficult bond",
-    "In an interview released on Friday, 27 November 2026, Omotola said she and her mother did not always get along. Her mother worried that the film industry would expose her daughter to immorality, and the tension grew when Omotola began dating her husband, Captain Matthew Ekeinde. When he visited to formally ask for her hand, her mother reportedly questioned whether her daughter was ready for marriage.",
-    "Omotola said the relationship later improved and the two became much closer. She admitted that she still has regrets about the care and support she never got to show her mother, and said she now finds herself giving that care to other people's mothers. She added that the experience shaped her decision to make her directorial debut.",
-    "## 'Troublesome Eight'",
-    "Turning to her career, the actress said she was blacklisted after pushing for better standards and professionalism in Nollywood. She said she was one of a group of actors labelled the 'Troublesome Eight' because they demanded improvements. She also said she had a manager as far back as the 1990s, when professional management was not widely understood in the industry.",
-    "## Motherhood",
-    "The mother of four also spoke about her approach to parenting and the lessons motherhood has taught her."
-   ],
-   "more": [
-    "She says her mother doubted her readiness to marry.",
-    "She regrets the care she never got to show her.",
-    "She says she was blacklisted for demanding better standards."
-   ],
-   "at": "2026-11-28T11:42Z"
-  },
-  {
-   "id": "obi-makinde-melaye-dunamis-prayer-night",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-11-28",
-   "h": "Obi, Makinde and Melaye join hands at Dunamis prayer night for 2027 polls",
-   "p": "Peter Obi, Seyi Makinde and Dino Melaye reportedly attended an all-night service at Dunamis church in Abuja, where Pastor Paul Enenche led prayers for the 2027 elections. Representatives of the APC and PDP were also called to the altar.",
-   "body": [
-    "NDC presidential candidate Peter Obi, Oyo State governor and APM candidate Seyi Makinde, and ADC chieftain Dino Melaye were reportedly among politicians at an all-night service at the Dunamis International Gospel Centre in Abuja on Friday, 27 November 2026.",
-    "## Prayers at the altar",
-    "The service was part of the church's 30th anniversary celebrations. At about 1am on Saturday, founder Paul Enenche reportedly invited the three politicians to the altar for a prayer session focused on Nigeria and the 2027 general election. They were joined by an aide representing Delta State governor Sheriff Oborevwori, who stood in for the APC, and a church member affiliated with the PDP.",
-    "With representatives of five parties at the altar, Enenche asked them to hold hands as he led the congregation in prayer. The prayers reportedly asked for God's will to prevail in Nigeria and included calls directed at INEC ahead of the polls.",
-    "## Background",
-    "The presidential and National Assembly elections are scheduled for 16 January 2027. The service came as opposition figures prepare for a summit in Abuja on 30 November."
-   ],
-   "more": [
-    "Five parties were represented at the altar.",
-    "Pastor Enenche asked them to hold hands.",
-    "The prayers focused on the 2027 election."
-   ],
-   "img": "img/obi-makinde-melaye-dunamis-prayer-night-tn.jpg",
-   "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-11-28T11:42Z"
-  },
-  {
-   "id": "rita-edochie-tony-grief-pete-death",
-   "c": "celebs",
-   "n": 1,
-   "added": "2026-11-28",
-   "h": "Rita Edochie says husband Tony is struggling after brother Pete's death",
-   "p": "Actress Rita Edochie has reportedly said her husband, Tony Edochie, is finding the death of his elder brother Pete Edochie hard to bear. She said the family had been looking forward to Pete's 80th birthday.",
-   "body": [
-    "Nollywood actress Rita Edochie has reportedly opened up about the toll that veteran actor Pete Edochie's death has taken on her family, especially her husband, Tony Edochie.",
-    "## What she said",
-    "In an Instagram post, Rita thanked fans and well-wishers for their support, but said the period had been very difficult behind closed doors. She said Tony, Pete's younger brother, who was very close to him, is not finding it easy, but has chosen to accept the loss as the will of God.",
-    "She also revealed that the family had been looking forward to celebrating Pete's 80th birthday, a milestone they had hoped to mark in style.",
-    "## Background",
-    "Pete Edochie, one of Nigeria's best-known actors and broadcasters, died on 25 November 2026 at the age of 79 in Enugu. Tributes have poured in from across Nollywood, including from his son Yul Edochie and actress Patience Ozokwo."
-   ],
-   "more": [
-    "She says Tony is taking it as God's will.",
-    "The family had planned Pete's 80th birthday.",
-    "She thanked fans for their support."
-   ],
-   "at": "2026-11-28T11:42Z"
   }
  ]
 }
