@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:42 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Wednesday, 2 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,58 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "vdm-condemns-mockery-zik-nwaikiri-death",
+   "c": "creators",
+   "n": 1,
+   "added": "2026-12-02",
+   "h": "VeryDarkMan condemns Nigerians mocking killing of Rivers APC campaign director",
+   "p": "Activist VeryDarkMan has criticised social media users who mocked the killing of Rivers APC campaign official Zik Nwaikiri. He asked whether basic decency had been abandoned because of politics.",
+   "body": [
+    "Social media activist Martins Vincent Otse, popularly known as VeryDarkMan (VDM), has criticised Nigerians who mocked the death of an APC campaign official in Rivers State.",
+    "## What happened",
+    "Hon. Zik Nwaikiri, who reportedly served as campaign Director-General for an APC-linked figure in Rivers State, was said to have been shot dead by unknown gunmen in Omoku. After news of his death was shared online, some social media users posted mocking comments.",
+    "## VDM's reaction",
+    "In a video posted on his Instagram page on Wednesday, 2 December 2026, VDM reacted to the comments, asking whether people had abandoned basic human decency simply because of political differences. He urged Nigerians not to celebrate anyone's death over politics.",
+    "## Background",
+    "The killing adds to growing concern about violence ahead of the 2027 elections. In recent weeks, NDC supporters were attacked in Delta State, a pro-Tinubu rally venue was attacked in Imo State, and the ADC raised alarm over an alleged plot against Atiku Abubakar's convoy. VDM has also been in the news this week over his comments on Peter Obi's chances."
+   ],
+   "more": [
+    "Zik Nwaikiri was reportedly shot dead in Omoku.",
+    "Some users mocked his death online.",
+    "VDM said politics should not kill decency."
+   ],
+   "hot": 2,
+   "img": "img/vdm-condemns-mockery-zik-nwaikiri-death-tn.jpg",
+   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-02T14:41Z"
+  },
+  {
+   "id": "jorginho-fails-drug-test-ban",
+   "c": "sport",
+   "n": 2,
+   "added": "2026-12-02",
+   "h": "Former Chelsea and Arsenal star Jorginho fails drug test, faces possible four-year ban",
+   "p": "Midfielder Jorginho has reportedly failed a doping test, with both his A and B samples showing a banned diuretic. The Flamengo player could face a ban of up to four years if found guilty.",
+   "body": [
+    "Former Chelsea and Arsenal midfielder Jorginho has reportedly failed a drug test and could face a lengthy ban from football.",
+    "## The test",
+    "The 34-year-old Italy international, who now plays for Brazilian club Flamengo, reportedly tested positive before the club's Copa Libertadores semi-final against Argentine side Estudiantes in October. The test is said to have detected a type of diuretic, a substance banned under World Anti-Doping Agency rules because it can mask other prohibited substances.",
+    "Jorginho reportedly asked for his B sample to be tested, but it also returned an adverse finding.",
+    "## What happens next",
+    "He is expected to appear before the disciplinary tribunal of CONMEBOL, South American football's governing body, next week in Paraguay. If found guilty, he could face a ban of up to four years.",
+    "## Background",
+    "Jorginho won the Champions League and the European Championship in 2021 and later played for Arsenal before moving to Brazil."
+   ],
+   "more": [
+    "Both A and B samples reportedly tested positive.",
+    "The substance was a banned diuretic.",
+    "He faces a CONMEBOL tribunal next week."
+   ],
+   "hot": 7,
+   "at": "2026-12-02T14:41Z"
+  },
   {
    "id": "jose-chameleone-dies-47",
    "c": "music",
@@ -30,15 +82,17 @@
     "## Final moments",
     "His barber shared a video of their last session together, showing the two joking and chatting while the singer got a fresh haircut hours before his death.",
     "## His legacy",
-    "Chameleone was one of East Africa's best-known musicians, and his Unlimited Reloaded concert, scheduled for 4 December, was meant to mark 25 years of his career. Fans across Africa have been mourning his death."
+    "Chameleone was one of East Africa's best-known musicians, and his Unlimited Reloaded concert, scheduled for 4 December, was meant to mark 25 years of his career. Fans across Africa have been mourning his death.",
+    "## His burial wishes",
+    "After his death, an old 2022 television interview resurfaced in which the singer, whose real name was Joseph Mayanja, shared unusual wishes for his funeral, including being buried in a transparent glass casket so mourners could see him."
    ],
    "more": [
     "He died after a medical emergency in Kampala.",
     "His family is awaiting post-mortem results.",
     "His 25th anniversary concert was set for 4 December."
    ],
-   "hot": 1,
-   "at": "2026-12-02T11:42Z"
+   "at": "2026-12-02T11:42Z",
+   "hot": 1
   },
   {
    "id": "caf-awards-lagos-hakimi-drogba-infantino",
@@ -61,8 +115,8 @@
     "Drogba and Infantino are expected.",
     "Bovi and Rayana Assi will host."
    ],
-   "hot": 4,
-   "at": "2026-12-02T11:42Z"
+   "at": "2026-12-02T11:42Z",
+   "hot": 4
   },
   {
    "id": "niger-borgu-bandit-attack-40-killed",
@@ -85,7 +139,7 @@
     "Around 200 structures were destroyed."
    ],
    "at": "2026-12-02T09:41Z",
-   "hot": 3
+   "hot": 8
   },
   {
    "id": "dangote-world-27th-richest",
@@ -108,7 +162,7 @@
     "He climbed 26 places to 27th."
    ],
    "at": "2026-12-02T09:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "don-jazzy-found-woman-zodiac-worry",
@@ -131,7 +185,7 @@
     "He spoke with creator Senior Man D."
    ],
    "at": "2026-12-02T09:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "peller-asks-ochacho-swap-mansion-mclaren",
@@ -157,8 +211,7 @@
    "img": "img/peller-asks-ochacho-swap-mansion-mclaren-tn.jpg",
    "alt": "Peller in a red and white star top",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T09:41Z",
-   "hot": 7
+   "at": "2026-12-02T09:41Z"
   },
   {
    "id": "pete-edochie-brother-recounts-final-hours",
@@ -204,8 +257,7 @@
     "Police attached to unions are being withdrawn.",
     "The crackdown has a 90-day enforcement target."
    ],
-   "at": "2026-12-02T06:42Z",
-   "hot": 8
+   "at": "2026-12-02T06:42Z"
   },
   {
    "id": "efcc-naira-abuse-detty-december-warning",
@@ -242,14 +294,17 @@
     "## In court",
     "Soyombo and a co-defendant were arraigned before Justice Joyce Abdulmalik on an amended five-count charge, reportedly linked to reports about an aide of President Tinubu. Both pleaded not guilty.",
     "The case had been listed for arraignment, trial and the hearing of the bail application, but no prosecution witnesses appeared. The judge reportedly said the court would only consider bail after witnesses had testified, adjourned the case to 8 December, and ordered that both defendants remain in custody until then.",
-    "Another FIJ journalist, Daniel Ojukwu, who is also in detention, reportedly collapsed during a court hearing this week."
+    "Another FIJ journalist, Daniel Ojukwu, who is also in detention, reportedly collapsed during a court hearing this week.",
+    "## Atiku calls for release",
+    "ADC presidential candidate Atiku Abubakar has called on the police to release Soyombo and Ojukwu, describing their detention as a troubling test of Nigeria's commitment to press freedom. He said Ojukwu reportedly collapsed after three weeks in Kuje prison, where Soyombo has now also been taken."
    ],
    "more": [
     "He pleaded not guilty to five counts.",
     "The court refused to hear bail before witnesses testify.",
     "The case resumes on 8 December."
    ],
-   "at": "2026-12-01T20:41Z"
+   "at": "2026-12-01T20:41Z",
+   "hot": 6
   },
   {
    "id": "atiku-11-point-cost-of-living-plan",
@@ -321,8 +376,7 @@
     "Adewole Adebayo's candidacy is affected.",
     "Adebayo attended Monday's opposition summit."
    ],
-   "at": "2026-12-01T17:42Z",
-   "hot": 5
+   "at": "2026-12-01T17:42Z"
   },
   {
    "id": "makinde-pledges-200-naira-fuel-credit",
@@ -366,8 +420,7 @@
     "He wants safety, healthcare and good schools.",
     "He questioned why leaders deserve four more years."
    ],
-   "at": "2026-12-01T17:42Z",
-   "hot": 9
+   "at": "2026-12-01T17:42Z"
   },
   {
    "id": "remi-tinubu-free-cooking-gas-women",
@@ -406,14 +459,17 @@
     "INEC Chairman Professor Joash Amupitan disclosed this on Tuesday, 1 December 2026, at the commission's fourth regular consultative meeting with leaders of political parties in Abuja. He said the affected records were found in the historical register covering registration exercises from 2011 to 2023.",
     "According to the chairman, the commission completed a verification exercise after discovering duplicate registrations and other invalid entries, and decided at a meeting on 9 November to deal with duplications flagged through complaints. Their removal will reduce the national voter register from about 103 million to about 100 million.",
     "## Why it matters",
-    "The clean-up comes as opposition parties have raised concerns about the credibility of the electoral process. At the opposition summit on Monday, NDC candidate Peter Obi called for leaders to meet the INEC chairman to demand answers on the commission's readiness, sparking a public row with the commission."
+    "The clean-up comes as opposition parties have raised concerns about the credibility of the electoral process. At the opposition summit on Monday, NDC candidate Peter Obi called for leaders to meet the INEC chairman to demand answers on the commission's readiness, sparking a public row with the commission.",
+    "## 1.6 million removed so far",
+    "INEC later said it had so far removed 1,608,660 invalid entries from the register, following a review of questionable registrations from the 2025/2026 continuous voter registration and the public display of the preliminary register, and expects the figure to rise as the clean-up continues."
    ],
    "more": [
     "About 2.4 million invalid entries were found.",
     "The register will drop to about 100 million.",
     "The entries date from 2011 to 2023."
    ],
-   "at": "2026-12-01T14:42Z"
+   "at": "2026-12-01T14:42Z",
+   "hot": 5
   },
   {
    "id": "wike-says-atiku-obi-wont-step-down",
@@ -1686,55 +1742,6 @@
     "No joint candidate has been agreed, he says."
    ],
    "at": "2026-11-29T06:41Z"
-  },
-  {
-   "id": "patience-jonathan-second-wife-reports",
-   "c": "politics",
-   "n": 2,
-   "added": "2026-11-28",
-   "h": "Patience Jonathan asks 'can you marry two wives in court?' over second wife reports",
-   "p": "Former First Lady Patience Jonathan has responded to reports that her husband, former President Goodluck Jonathan, has a second wife. She said she did not know what the interviewer meant and asked whether a court marriage can have two wives.",
-   "body": [
-    "Former First Lady Dame Patience Jonathan has responded to long-running reports that her husband, former President Goodluck Jonathan, has a second wife.",
-    "## What she said",
-    "In an interview with the Nigerian Television Authority (NTA), Patience was asked about the former president's other wife. She replied that she did not know what the interviewer was talking about, then asked whether anyone can marry two wives in court. When the interviewer said no, she told him to draw his own conclusion.",
-    "Under Nigeria's Marriage Act, a statutory court marriage is monogamous, meaning a person cannot validly enter another court marriage while the first one is still in force.",
-    "## The memoir",
-    "Her comments came days after Ayima Lott-Jonathan, widely reported to be the former president's second wife, launched her memoir, 'Gold Dust: Treasures of Quiet Years', in Abuja on 19 November. The launch coincided with her 50th birthday and marked her decision to share parts of her life after largely staying out of the public eye.",
-    "## Background",
-    "Patience Jonathan was First Lady of Nigeria from 2010 to 2015, and earlier First Lady of Bayelsa State while Jonathan was governor.",
-    "## Chibok memories",
-    "In the same interview, Patience Jonathan said one of the most painful moments of her time as First Lady was the mockery she faced after she broke down over the abduction of the Chibok schoolgirls in April 2014. She said she saw the girls as her own children and that those who laughed at her lacked empathy. She also dismissed claims that she controlled her husband while he was in office."
-   ],
-   "more": [
-    "She was speaking in an NTA interview.",
-    "She asked whether a court marriage allows two wives.",
-    "Ayima Lott-Jonathan launched a memoir on 19 November."
-   ],
-   "at": "2026-11-28T20:41Z"
-  },
-  {
-   "id": "okpebholo-orders-gorilla-mascot-removed",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-11-28",
-   "h": "Okpebholo orders gorilla mascot off stage at APC rally",
-   "p": "Edo State Governor Monday Okpebholo reportedly ordered a costumed gorilla mascot to be removed from an APC campaign rally on Saturday. It is not clear who brought the mascot to the event.",
-   "body": [
-    "Edo State Governor Monday Okpebholo reportedly lost his temper at an All Progressives Congress (APC) campaign rally on Saturday, 28 November 2026, when a costumed gorilla mascot appeared at the event.",
-    "## What happened",
-    "In a video circulating online, the governor is said to have ordered that the mascot be taken away immediately, calling its appearance nonsense. It was not immediately clear who brought the mascot to the rally or what it was meant to represent.",
-    "## Why it matters",
-    "The incident drew attention online because images of primates are widely regarded as offensive in political settings in Africa, where they carry racist connotations. Many social media users discussed the governor's reaction and questioned how the mascot came to be at the rally.",
-    "## Background",
-    "The APC is holding campaign rallies across the country ahead of the presidential election on 16 January 2027. Okpebholo, who was elected governor of Edo State on the APC platform, is backing President Tinubu's re-election bid."
-   ],
-   "more": [
-    "The governor ordered the mascot removed at once.",
-    "It is unclear who brought it to the rally.",
-    "The clip has been widely shared online."
-   ],
-   "at": "2026-11-28T20:41Z"
   },
   {
    "id": "maria-wophill-world-athletics-woman-of-year",
