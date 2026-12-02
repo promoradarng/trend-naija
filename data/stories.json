@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:42 GMT",
+ "updated": "Updated 20:42 GMT",
  "date": "Wednesday, 2 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,84 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "jonathan-urges-governors-free-campaigns",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-02",
+   "h": "Jonathan urges governors to stop political violence and let opposition campaign freely",
+   "p": "Former President Goodluck Jonathan has reportedly written to the 36 governors urging them to condemn political violence and allow opposition parties to campaign freely ahead of 2027. He cited shootings at campaign events in Delta and Edo states.",
+   "body": [
+    "Former President Goodluck Jonathan has urged Nigeria's 36 state governors to condemn political violence and address reported restrictions on opposition campaigns ahead of the 2027 general elections.",
+    "## The letter",
+    "In a personally signed letter dated 26 November 2026 and addressed to the chairman of the Nigeria Governors' Forum, Kwara State Governor AbdulRahman AbdulRazaq, Jonathan reportedly called on the forum to act urgently against intimidation, attacks and practices that stop political parties from freely engaging voters.",
+    "He described what he called a disturbing escalation of violence and restrictions on political activity, saying reports of attacks at political gatherings, clashes between supporters, shootings and intimidation of opponents were deeply troubling. He said governors across party lines had a duty to protect democracy.",
+    "## Incidents cited",
+    "Jonathan reportedly singled out a fatal shooting at a campaign rally in Delta State and another shooting near an airport in Edo State as especially alarming, saying they should serve as a warning.",
+    "## Background",
+    "His intervention comes amid a run of violent incidents affecting different parties, including an attack on NDC supporters in Delta, attacks on APC campaign offices in Ibadan and a pro-Tinubu rally venue in Imo, and the killing of an APC campaign official in Rivers State."
+   ],
+   "more": [
+    "Jonathan wrote to the Governors' Forum chairman.",
+    "He cited shootings in Delta and Edo.",
+    "He urged governors to protect free campaigning."
+   ],
+   "hot": 2,
+   "at": "2026-12-02T20:42Z"
+  },
+  {
+   "id": "ok-movement-urges-atiku-back-obi-kwankwaso",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-02",
+   "h": "OK Movement urges Atiku to step aside and back Obi-Kwankwaso ticket",
+   "p": "The Obidient/Kwankwasiyya (OK) Movement has reportedly written an open letter asking Atiku Abubakar to drop his presidential bid and support the NDC ticket of Peter Obi and Rabiu Kwankwaso. The group says this would prevent the opposition vote from splitting.",
+   "body": [
+    "The Obidient/Kwankwasiyya (OK) Movement has appealed to Atiku Abubakar to step aside from the 2027 presidential race and support the Nigeria Democratic Congress (NDC) ticket of Peter Obi and Rabiu Musa Kwankwaso.",
+    "## The letter",
+    "In an open letter dated Wednesday, 2 December 2026, signed by its Director-General, Ifeanyi Okorie, and other officials, the group reportedly argued that uniting behind the Obi-Kwankwaso ticket was essential to avoid splitting the opposition vote and to build a strong front against the ruling APC.",
+    "The movement said Obi enjoys considerable support among young people and the urban middle class, while Kwankwaso has strong grassroots structures in the North, arguing that their combined appeal offered the clearest path to victory. It addressed Atiku with respect for his decades of political experience.",
+    "## Atiku's position",
+    "Atiku, the ADC presidential candidate, has said he would step down only for a candidate who can show stronger national support. Opposition parties ended their Abuja summit this week without agreeing on a consensus candidate, though they signed a cooperation framework.",
+    "## Background",
+    "The OK Movement made headlines last week when it was reported to have pulled its support from Obi's NDC campaign."
+   ],
+   "more": [
+    "The group wants Atiku to back Obi-Kwankwaso.",
+    "It says a united ticket avoids vote-splitting.",
+    "Atiku has said any step-down depends on support levels."
+   ],
+   "hot": 4,
+   "img": "img/ok-movement-urges-atiku-back-obi-kwankwaso-tn.jpg",
+   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-02T20:42Z"
+  },
+  {
+   "id": "senate-confirms-inec-nominees-extra-150bn",
+   "c": "elections",
+   "n": 2,
+   "added": "2026-12-02",
+   "h": "Senate confirms six INEC nominees, backs extra ₦150.9bn for 2027 elections",
+   "p": "The Senate has confirmed six of President Tinubu's nominees as INEC commissioners and resident electoral commissioners. Lawmakers also backed an additional ₦150.9 billion for the commission's 2027 election preparations.",
+   "body": [
+    "The Senate has confirmed six of President Bola Tinubu's nominees for appointment as national commissioners and resident electoral commissioners (RECs) of the Independent National Electoral Commission (INEC).",
+    "## The confirmations",
+    "The confirmations followed a screening exercise in the Senate chamber on Wednesday, 2 December 2026. The nominees cover positions across different geopolitical zones and include both national commissioner and resident electoral commissioner roles.",
+    "## Extra funding",
+    "Lawmakers also backed an additional ₦150.9 billion for INEC to support preparations for the 2027 general elections. The recommendation came in the National Assembly Joint Committee on Appropriations' report on the revised 2026 budget, presented by Senator Adeola Olamilekan, chairman of the Senate Committee on Appropriations. The committee said the executive had requested the extra funds for the successful conduct of the elections.",
+    "President Tinubu sent the revised budget bill to lawmakers on 24 November, seeking adjustments to the existing ₦68.32 trillion budget.",
+    "## Background",
+    "INEC is cleaning up the voter register, removing more than 1.6 million invalid entries so far, and recently held a nationwide mock accreditation exercise ahead of the presidential and National Assembly elections in January."
+   ],
+   "more": [
+    "Six INEC nominees were confirmed.",
+    "INEC gets an extra ₦150.9bn.",
+    "The funds are for 2027 election preparations."
+   ],
+   "hot": 6,
+   "at": "2026-12-02T20:42Z"
+  },
   {
    "id": "thugs-attack-apc-offices-ibadan",
    "c": "elections",
@@ -34,13 +112,13 @@
     "Gunshots were fired and billboards destroyed.",
     "The attacks happened between midnight and 1am."
    ],
-   "hot": 2,
-   "at": "2026-12-02T17:42Z"
+   "at": "2026-12-02T17:42Z",
+   "hot": 3
   },
   {
    "id": "tinubu-eligibility-cases-fine-fbi-foia",
    "c": "politics",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-02",
    "h": "Court fines Atiku's lawyer in Tinubu certificate suit as US FOIA case moves to 2027",
    "p": "A Federal High Court in Abuja has reportedly fined the lawyer for Atiku and the ADC ₦250,000 in their suit challenging President Tinubu's eligibility. Separately, a US court set February and March 2027 for further hearings in a records case linked to Tinubu.",
@@ -58,11 +136,11 @@
     "The US records case resumes in early 2027.",
     "Tinubu's lawyer says there is no adverse finding."
    ],
-   "hot": 3,
    "img": "img/tinubu-eligibility-cases-fine-fbi-foia-tn.jpg",
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T17:42Z"
+   "at": "2026-12-02T17:42Z",
+   "hot": 5
   },
   {
    "id": "kanayo-visits-ngozi-nwosu-hospital-song",
@@ -85,7 +163,6 @@
     "Nwosu is preparing for another surgery.",
     "Several colleagues have visited her."
    ],
-   "hot": 6,
    "at": "2026-12-02T17:42Z"
   },
   {
@@ -113,7 +190,7 @@
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-02T14:41Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "jorginho-fails-drug-test-ban",
@@ -137,13 +214,12 @@
     "The substance was a banned diuretic.",
     "He faces a CONMEBOL tribunal next week."
    ],
-   "at": "2026-12-02T14:41Z",
-   "hot": 9
+   "at": "2026-12-02T14:41Z"
   },
   {
    "id": "jose-chameleone-dies-47",
    "c": "music",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-02",
    "h": "Ugandan music star Jose Chameleone dies at 47, days before 25th anniversary concert",
    "p": "Ugandan music star Jose Chameleone has reportedly died aged 47 after a medical emergency in Kampala. He died days before a concert planned to celebrate his 25 years in music.",
@@ -238,7 +314,7 @@
     "He climbed 26 places to 27th."
    ],
    "at": "2026-12-02T09:41Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "don-jazzy-found-woman-zodiac-worry",
@@ -265,7 +341,7 @@
   {
    "id": "peller-asks-ochacho-swap-mansion-mclaren",
    "c": "creators",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-02",
    "h": "Peller asks King Ochacho to sell ₦400m mansion gift and buy him a McLaren instead",
    "p": "Streamer Peller has reportedly asked billionaire King Ochacho to sell the ₦400 million mansion he promised as a wedding gift and buy him a McLaren sports car instead. The house is said to still be under construction.",
@@ -360,7 +436,7 @@
   {
    "id": "fisayo-soyombo-remanded-prison",
    "c": "naija",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-01",
    "h": "Journalist Fisayo Soyombo remanded in prison as court refuses to hear bail",
    "p": "Investigative journalist Fisayo Soyombo has reportedly been remanded in prison after a Federal High Court in Abuja declined to hear his bail application. He pleaded not guilty to an amended five-count charge linked to his reporting.",
@@ -379,7 +455,7 @@
     "The case resumes on 8 December."
    ],
    "at": "2026-12-01T20:41Z",
-   "hot": 8
+   "hot": 9
   },
   {
    "id": "atiku-11-point-cost-of-living-plan",
@@ -396,7 +472,9 @@
     "## South-West tour",
     "Atiku addressed a rally in Ado-Ekiti before travelling by road to Akure, where large crowds reportedly turned out to receive him. He also met a prominent South-West traditional ruler during the tour. His campaign had earlier raised concerns about an alleged plot to attack his convoy in the region.",
     "## Background",
-    "Atiku's plan comes a day after Seyi Makinde promised a ₦200-per-litre fuel credit, as opposition candidates sharpen their economic messages ahead of the January 2027 election."
+    "Atiku's plan comes a day after Seyi Makinde promised a ₦200-per-litre fuel credit, as opposition candidates sharpen their economic messages ahead of the January 2027 election.",
+    "## Osogbo visit",
+    "Continuing his tour, Atiku and his running mate, Rotimi Amaechi, visited the Ataoja of Osogbo, Oba Jimoh Olanipekun Oyetunji, who reportedly described him as the most credible candidate to lead Nigeria."
    ],
    "more": [
     "The plan has 11 measures on food, energy and tax.",
@@ -543,8 +621,7 @@
     "The register will drop to about 100 million.",
     "The entries date from 2011 to 2023."
    ],
-   "at": "2026-12-01T14:42Z",
-   "hot": 7
+   "at": "2026-12-01T14:42Z"
   },
   {
    "id": "wike-says-atiku-obi-wont-step-down",
@@ -1663,90 +1740,6 @@
     "Pete Edochie died on 25 November at 79."
    ],
    "at": "2026-11-29T11:41Z"
-  },
-  {
-   "id": "emeka-ike-joins-adc-atiku-campaign",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-11-29",
-   "h": "Emeka Ike leaves NDC, joins Atiku's ADC campaign in Abuja",
-   "p": "Nollywood actor Emeka Ike has reportedly joined the ADC and been named Deputy State Coordinator of Atiku Abubakar's presidential campaign in the FCT. He announced the move on Instagram.",
-   "body": [
-    "Nollywood actor Emeka Ike has reportedly switched political camps, leaving the Nigeria Democratic Congress (NDC) for the African Democratic Congress (ADC).",
-    "## His new role",
-    "Ike announced on Instagram on Saturday, 28 November 2026, that he had been appointed Deputy State Coordinator of the ADC presidential campaign in the Federal Capital Territory. He shared what he described as an official appointment letter, which reportedly showed that the party's presidential candidate, former Vice President Atiku Abubakar, approved the role.",
-    "He described the move as a time to go with the tide of positivity for greater possibilities.",
-    "## What he will do",
-    "In the role, Ike is expected to work with the FCT State Coordinator, engaging party structures, support groups and mobilisation networks across local governments, wards and polling units ahead of the 2027 elections.",
-    "## Background",
-    "The NDC, whose presidential candidate is Peter Obi, has seen several defections in recent weeks, while parties on all sides are courting celebrities and influencers ahead of the polls."
-   ],
-   "more": [
-    "He is now ADC deputy campaign coordinator in the FCT.",
-    "He shared his appointment letter on Instagram.",
-    "He left Peter Obi's NDC."
-   ],
-   "img": "img/emeka-ike-joins-adc-atiku-campaign-tn.jpg",
-   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-11-29T09:41Z"
-  },
-  {
-   "id": "nicki-minaj-reacts-obi-delta-attack-post",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-11-29",
-   "h": "Nicki Minaj reacts to Peter Obi's post on deadly Delta attack",
-   "p": "US rapper Nicki Minaj has reportedly responded with a prayer emoji to Peter Obi's post about NDC members killed in an attack in Delta State. Her reaction drew wide attention from Nigerians online.",
-   "body": [
-    "Global rap star Nicki Minaj has reportedly reacted to a post by NDC presidential candidate Peter Obi about a deadly attack on party members in Delta State.",
-    "## What happened",
-    "Obi had said that several NDC members were killed and others injured during attacks in Delta State on Monday, 23 November 2026. On Sunday morning, 29 November, Minaj reportedly replied to his post on X with a prayer emoji.",
-    "Her response quickly attracted attention from Nigerians on social media, amid growing concern about political violence ahead of the 2027 elections. Obi has vowed to keep campaigning peacefully and called for those responsible to be held to account.",
-    "## Not the first time",
-    "It is reportedly the second time in about two months that Minaj has engaged with Obi online. She earlier reposted a statement in which he condemned reported killings and abductions in Niger State.",
-    "## Background",
-    "Delta State police say they have arrested four suspects over the attack in Ughelli North and declared others wanted."
-   ],
-   "more": [
-    "She replied to Obi's post with a prayer emoji.",
-    "Obi says several NDC members were killed in Delta.",
-    "Police have arrested four suspects."
-   ],
-   "imgs": [
-    "img/nicki-minaj-reacts-obi-delta-attack-post-tn.jpg",
-    "img/nicki-minaj-reacts-obi-delta-attack-post-tn2.jpg"
-   ],
-   "alts": [
-    "Nicki Minaj taking a selfie",
-    "Peter Obi in glasses and a black top in front of the Nigerian flag"
-   ],
-   "alt": "Nicki Minaj taking a selfie and Peter Obi in glasses and a black top in front of the Nigerian flag",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-11-29T09:41Z"
-  },
-  {
-   "id": "junior-pope-widow-responds-dance-video",
-   "c": "celebs",
-   "n": 1,
-   "added": "2026-11-29",
-   "h": "Junior Pope's widow Jennifer responds to critics of her dance video",
-   "p": "Jennifer Awele, widow of the late actor Junior Pope, has reportedly reshared a viral video of herself dancing at a party with a pointed message to critics. The clip had sparked debate about grief and moving on.",
-   "body": [
-    "Jennifer Awele Odonwodo, the widow of late Nollywood actor Junior Pope, has reportedly hit back at critics after a video of her dancing at a party went viral.",
-    "## The video",
-    "The clip, which began circulating around 24 November 2026, reportedly showed her in a floral dress at a lively outdoor event, smiling and dancing while holding cash and her phone. It divided opinion online, with some questioning whether it was appropriate and others defending her right to enjoy herself.",
-    "## Her response",
-    "On Saturday, 28 November, Jennifer reshared the video on her Instagram page with a caption aimed at those criticising her, choosing to address the debate directly rather than stay silent.",
-    "## Background",
-    "Junior Pope, whose real name was Johnpaul Obumneme Odonwodo, died on 10 April 2024 after a boat capsized on the Anam River in Anambra State while he was returning from a film location. His death shocked Nollywood and fans across the country."
-   ],
-   "more": [
-    "The video began circulating around 24 November.",
-    "She reshared it with a message to critics.",
-    "Junior Pope died in a boat accident in April 2024."
-   ],
-   "at": "2026-11-29T09:41Z"
   },
   {
    "id": "chris-oyakhilome-mother-laid-to-rest-ewu",
