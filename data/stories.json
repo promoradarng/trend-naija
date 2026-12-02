@@ -1,5 +1,5 @@
 {
- "updated": "Updated 09:41 GMT",
+ "updated": "Updated 11:42 GMT",
  "date": "Wednesday, 2 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,56 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "jose-chameleone-dies-47",
+   "c": "music",
+   "n": 1,
+   "added": "2026-12-02",
+   "h": "Ugandan music star Jose Chameleone dies at 47, days before 25th anniversary concert",
+   "p": "Ugandan music star Jose Chameleone has reportedly died aged 47 after a medical emergency in Kampala. He died days before a concert planned to celebrate his 25 years in music.",
+   "body": [
+    "Ugandan music star Jose Chameleone has reportedly died at the age of 47, days before a major concert planned to celebrate his 25 years in music.",
+    "## What happened",
+    "According to his manager, the singer had a haircut on Monday, 1 December 2026, before attending a press conference, taking part in rehearsals and appearing on a television show. After rehearsals ended at about 8pm, he reportedly suffered a medical emergency and was rushed to St. Francis Hospital in Nsambya, Kampala, where he was pronounced dead.",
+    "## His mother's account",
+    "His mother, Prossy Mayanja, said the singer had recently fractured his foot during concert rehearsals and was in pain. She said she was told his condition worsened at the hospital after he received an injection for the pain, and that the family learned of his death by phone while on their way to the hospital. The family is awaiting post-mortem results, which are expected to shed more light on what happened.",
+    "## Final moments",
+    "His barber shared a video of their last session together, showing the two joking and chatting while the singer got a fresh haircut hours before his death.",
+    "## His legacy",
+    "Chameleone was one of East Africa's best-known musicians, and his Unlimited Reloaded concert, scheduled for 4 December, was meant to mark 25 years of his career. Fans across Africa have been mourning his death."
+   ],
+   "more": [
+    "He died after a medical emergency in Kampala.",
+    "His family is awaiting post-mortem results.",
+    "His 25th anniversary concert was set for 4 December."
+   ],
+   "hot": 1,
+   "at": "2026-12-02T11:42Z"
+  },
+  {
+   "id": "caf-awards-lagos-hakimi-drogba-infantino",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-02",
+   "h": "CAF Awards: Hakimi, Drogba and Infantino expected in Lagos tonight",
+   "p": "Football stars including Achraf Hakimi and Didier Drogba, as well as FIFA president Gianni Infantino, are reportedly expected in Lagos for the 2026 CAF Awards on Wednesday. Hakimi is the leading contender for Men's Player of the Year.",
+   "body": [
+    "Lagos is preparing to host some of the biggest names in football as Nigeria stages the 2026 Confederation of African Football (CAF) Awards on Wednesday, 2 December 2026, at the Wole Soyinka Centre for Culture and the Creative Arts, formerly the National Theatre.",
+    "## Who is coming",
+    "Morocco defender Achraf Hakimi, the leading contender for the Men's Player of the Year award, Ivorian legend Didier Drogba and FIFA president Gianni Infantino are among the football figures reportedly expected at the ceremony. Organisers have been finalising arrangements for security, transport, accreditation and guest management.",
+    "## The hosts",
+    "The ceremony will be hosted by Nigerian comedian and actor Bovi Ugboma and Ivorian television presenter Rayana Assi, with awards in 18 categories.",
+    "## Background",
+    "Nigeria last hosted the awards in Abuja in January 2017, when Algeria's Riyad Mahrez and Nigeria's Asisat Oshoala won the men's and women's player of the year titles. The event will be broadcast on several television stations and streaming platforms."
+   ],
+   "more": [
+    "Hakimi leads the Men's Player of the Year race.",
+    "Drogba and Infantino are expected.",
+    "Bovi and Rayana Assi will host."
+   ],
+   "hot": 4,
+   "at": "2026-12-02T11:42Z"
+  },
   {
    "id": "niger-borgu-bandit-attack-40-killed",
    "c": "naija",
@@ -34,8 +84,8 @@
     "Hundreds are missing and thousands fled.",
     "Around 200 structures were destroyed."
    ],
-   "hot": 2,
-   "at": "2026-12-02T09:41Z"
+   "at": "2026-12-02T09:41Z",
+   "hot": 3
   },
   {
    "id": "dangote-world-27th-richest",
@@ -57,8 +107,8 @@
     "He is now worth about $68.3bn.",
     "He climbed 26 places to 27th."
    ],
-   "hot": 1,
-   "at": "2026-12-02T09:41Z"
+   "at": "2026-12-02T09:41Z",
+   "hot": 2
   },
   {
    "id": "don-jazzy-found-woman-zodiac-worry",
@@ -80,8 +130,8 @@
     "Her zodiac sign is his one worry.",
     "He spoke with creator Senior Man D."
    ],
-   "hot": 3,
-   "at": "2026-12-02T09:41Z"
+   "at": "2026-12-02T09:41Z",
+   "hot": 6
   },
   {
    "id": "peller-asks-ochacho-swap-mansion-mclaren",
@@ -104,11 +154,11 @@
     "Peller wants a McLaren instead.",
     "The house is reportedly still under construction."
    ],
-   "hot": 4,
    "img": "img/peller-asks-ochacho-swap-mansion-mclaren-tn.jpg",
    "alt": "Peller in a red and white star top",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T09:41Z"
+   "at": "2026-12-02T09:41Z",
+   "hot": 7
   },
   {
    "id": "pete-edochie-brother-recounts-final-hours",
@@ -130,7 +180,6 @@
     "Pete's health declined after a Ghana trip.",
     "He learned of the death by phone."
    ],
-   "hot": 7,
    "at": "2026-12-02T09:41Z"
   },
   {
@@ -156,7 +205,7 @@
     "The crackdown has a 90-day enforcement target."
    ],
    "at": "2026-12-02T06:42Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "efcc-naira-abuse-detty-december-warning",
@@ -179,8 +228,7 @@
     "The EFCC shared a prison-themed warning graphic.",
     "Spraying money is common at December parties."
    ],
-   "at": "2026-12-02T06:42Z",
-   "hot": 8
+   "at": "2026-12-02T06:42Z"
   },
   {
    "id": "fisayo-soyombo-remanded-prison",
@@ -201,8 +249,7 @@
     "The court refused to hear bail before witnesses testify.",
     "The case resumes on 8 December."
    ],
-   "at": "2026-12-01T20:41Z",
-   "hot": 6
+   "at": "2026-12-01T20:41Z"
   },
   {
    "id": "atiku-11-point-cost-of-living-plan",
@@ -229,8 +276,7 @@
    "img": "img/atiku-11-point-cost-of-living-plan-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-01T20:41Z",
-   "hot": 9
+   "at": "2026-12-01T20:41Z"
   },
   {
    "id": "migrant-boat-capsizes-mauritania-100-dead",
@@ -266,14 +312,17 @@
     "## The judgment",
     "Delivering judgment on Tuesday, 1 December 2026, Justice Salim Ibrahim directed INEC to act on a letter dated 25 May 2026, through which the SDP faction led by Shehu Gabam submitted Hakeem's name as its candidate. The ruling effectively ends the candidacy of Prince Adewole Adebayo, who has been campaigning as the SDP flagbearer.",
     "## Why it matters",
-    "Adebayo attended the opposition summit in Abuja on Monday as the SDP's presidential candidate, alongside Atiku Abubakar, Peter Obi, Seyi Makinde and Donald Duke. The judgment adds to the leadership disputes troubling several opposition parties, including the ADC, where a rival faction has also named a different presidential candidate."
+    "Adebayo attended the opposition summit in Abuja on Monday as the SDP's presidential candidate, alongside Atiku Abubakar, Peter Obi, Seyi Makinde and Donald Duke. The judgment adds to the leadership disputes troubling several opposition parties, including the ADC, where a rival faction has also named a different presidential candidate.",
+    "## Obi reacts",
+    "NDC candidate Peter Obi criticised what he described as a troubling pattern of court rulings against opposition parties. While saying he respected the judiciary, he described the SDP judgment as one judicial intervention too many, coming less than 50 days before the elections."
    ],
    "more": [
     "The court backed the Gabam faction's nominee.",
     "Adewole Adebayo's candidacy is affected.",
     "Adebayo attended Monday's opposition summit."
    ],
-   "at": "2026-12-01T17:42Z"
+   "at": "2026-12-01T17:42Z",
+   "hot": 5
   },
   {
    "id": "makinde-pledges-200-naira-fuel-credit",
@@ -300,7 +349,7 @@
   {
    "id": "oxlade-questions-four-more-years",
    "c": "music",
-   "n": 2,
+   "n": 3,
    "added": "2026-12-01",
    "h": "Oxlade questions politicians seeking re-election: 'Why should I give you another four years?'",
    "p": "Singer Oxlade has said he is not on any political team but wants a functioning country with safety, working hospitals and good schools. He questioned why voters should re-elect leaders who have not delivered.",
@@ -317,7 +366,8 @@
     "He wants safety, healthcare and good schools.",
     "He questioned why leaders deserve four more years."
    ],
-   "at": "2026-12-01T17:42Z"
+   "at": "2026-12-01T17:42Z",
+   "hot": 9
   },
   {
    "id": "remi-tinubu-free-cooking-gas-women",
@@ -642,7 +692,9 @@
     "## Why it matters",
     "Former Vice President Atiku Abubakar is campaigning as the ADC's presidential candidate, backed by the David Mark-led leadership. However, a Federal High Court in Abuja ruled on 5 November that the David Mark-led caretaker committee be removed and voided its decisions, including Atiku's emergence as candidate.",
     "## Background",
-    "The ADC crisis comes as Atiku joins other opposition leaders in talks on a possible joint candidate against President Tinubu. Monday's opposition summit in Abuja ended without a consensus candidate."
+    "The ADC crisis comes as Atiku joins other opposition leaders in talks on a possible joint candidate against President Tinubu. Monday's opposition summit in Abuja ended without a consensus candidate.",
+    "## INEC's position",
+    "INEC has said Atiku's name will remain on its candidates' portal as the ADC presidential candidate until the Court of Appeal rules on the party's appeal against the 5 November High Court judgment."
    ],
    "more": [
     "The Bala faction named Chris Ubah as its candidate.",
@@ -1636,29 +1688,6 @@
    "at": "2026-11-29T06:41Z"
   },
   {
-   "id": "man-utd-lose-4-0-brentford-pochettino",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-11-28",
-   "h": "Man United thrashed 4-0 by Brentford as Pochettino's side sink to 19th",
-   "p": "Manchester United have reportedly lost 4-0 at home to Brentford, Mauricio Pochettino's second 4-0 defeat since taking charge. The result leaves United 19th in the Premier League.",
-   "body": [
-    "Manchester United suffered a heavy 4-0 defeat to Brentford at Old Trafford on Saturday, 28 November 2026, deepening the club's crisis under new manager Mauricio Pochettino.",
-    "## The match",
-    "Dango Ouattara reportedly set up Calum Wilson for two first-half goals to give Brentford a 2-0 lead at the break. Kristoffer Ajer added a third soon after the restart, and substitute Kevin Schade, who replaced Wilson, completed the rout late in the game.",
-    "## A grim start for Pochettino",
-    "It was Pochettino's second straight 4-0 defeat since taking over, after his first match also ended 4-0 against Liverpool. United have now reportedly conceded 10 goals in his first three games, including a draw with Sporting CP in the Champions League in which they gave away a two-goal lead. Pochettino admitted the seriousness of the situation and urged his players to stay focused on turning things around.",
-    "## Relegation fight",
-    "The 20-time English champions are now 19th in the table and could fall to the bottom depending on other results. Their next league match is away to Newcastle United as the busy festive period begins."
-   ],
-   "more": [
-    "Calum Wilson scored twice for Brentford.",
-    "It was Pochettino's second 4-0 loss in a row.",
-    "United are now 19th in the table."
-   ],
-   "at": "2026-11-28T20:41Z"
-  },
-  {
    "id": "patience-jonathan-second-wife-reports",
    "c": "politics",
    "n": 2,
@@ -1730,30 +1759,6 @@
     "She says the award has energised her."
    ],
    "at": "2026-11-28T20:41Z"
-  },
-  {
-   "id": "nkechi-blessing-queen-mercy-atang-row",
-   "c": "celebs",
-   "n": 2,
-   "added": "2026-11-28",
-   "h": "Nkechi Blessing and Queen Mercy Atang clash over a would-be suitor",
-   "p": "Actress Nkechi Blessing has accused BBNaija star Queen Mercy Atang of telling a man who liked her that she was already in a relationship. Queen replied that she respects the actress but should have been contacted privately.",
-   "body": [
-    "Nollywood actress Nkechi Blessing Sunday and Big Brother Naija star Queen Mercy Atang are at odds after the actress publicly accused Queen of discouraging a man who was interested in her.",
-    "## What Nkechi said",
-    "In an Instagram video posted on 27 November 2026, Nkechi said she met a man at an eatery in Lekki Phase 1, Lagos, who told her he had wanted to get her attention but was unsure about messaging her. She said the man explained that he knew Queen and had asked her about the actress, and that Queen told him Nkechi was already in a relationship.",
-    "Nkechi questioned why Queen would say that without checking with her first, and called her a bad person.",
-    "## Queen fires back",
-    "Queen responded that she loves and respects Nkechi, whom she called her big sister, but said bringing her online was off limits and that the actress should have contacted her privately.",
-    "## Background",
-    "The exchange has drawn plenty of attention and mixed reactions from fans, with some backing the actress and others saying the matter should have been settled privately."
-   ],
-   "more": [
-    "Nkechi says Queen told the man she was taken.",
-    "Queen says it should have been settled privately.",
-    "Fans are split over the row."
-   ],
-   "at": "2026-11-28T17:42Z"
   }
  ]
 }
