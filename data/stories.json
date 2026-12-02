@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:42 GMT",
  "date": "Wednesday, 2 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,80 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "thugs-attack-apc-offices-ibadan",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-02",
+   "h": "Gunshots fired as suspected thugs attack APC campaign offices in Ibadan",
+   "p": "Suspected political thugs reportedly attacked three APC campaign offices in Ibadan overnight, firing gunshots and destroying billboards of President Tinubu and governorship candidate Sharafadeen Alli. The party's campaign organisation confirmed the attacks.",
+   "body": [
+    "Suspected political thugs reportedly attacked three All Progressives Congress (APC) campaign offices in Ibadan, the Oyo State capital, firing gunshots and destroying campaign materials.",
+    "## What happened",
+    "According to Bisi Oladele, spokesperson for the Senator Sharafadeen Alli Campaign Organisation, the attacks took place between midnight and 1am. The targets reportedly included the campaign headquarters in Dandaru, an office in Mokola, and the office of Power Minister Joseph Tegbe in the Yemetu area of the city.",
+    "Billboards, posters and banners bearing the images of President Bola Tinubu and Senator Alli, the party's governorship candidate in Oyo State, were said to have been destroyed. A video of the aftermath has been circulating online.",
+    "## Rising tension",
+    "The attack is the latest in a series of incidents of pre-election violence affecting different parties. In recent weeks, NDC supporters were attacked in Delta State, a pro-Tinubu Rainbow Coalition venue was attacked in Imo State, a Rivers APC campaign official was shot dead, and the ADC raised alarm over an alleged plot against Atiku Abubakar's convoy."
+   ],
+   "more": [
+    "Three APC offices in Ibadan were reportedly attacked.",
+    "Gunshots were fired and billboards destroyed.",
+    "The attacks happened between midnight and 1am."
+   ],
+   "hot": 2,
+   "at": "2026-12-02T17:42Z"
+  },
+  {
+   "id": "tinubu-eligibility-cases-fine-fbi-foia",
+   "c": "politics",
+   "n": 1,
+   "added": "2026-12-02",
+   "h": "Court fines Atiku's lawyer in Tinubu certificate suit as US FOIA case moves to 2027",
+   "p": "A Federal High Court in Abuja has reportedly fined the lawyer for Atiku and the ADC ₦250,000 in their suit challenging President Tinubu's eligibility. Separately, a US court set February and March 2027 for further hearings in a records case linked to Tinubu.",
+   "body": [
+    "Two legal cases linked to President Bola Tinubu's eligibility for the 2027 election saw fresh developments on Wednesday, 2 December 2026.",
+    "## Lawyer fined in Abuja",
+    "Justice Inyang Ekwo of the Federal High Court in Abuja reportedly ordered Joseph Onu, the lawyer representing Atiku Abubakar and the African Democratic Congress (ADC), to pay a ₦250,000 fine. The court said his application over subpoenas that had not been issued prevented it from hearing the suit, which challenges Tinubu's eligibility to contest. Onu had told the court that requests to compel the heads of the NYSC and INEC to appear as witnesses had not been granted.",
+    "## US records case",
+    "Meanwhile, a United States federal court has issued a new schedule in a Freedom of Information Act lawsuit involving records linked to the president, setting February and March 2027 for further hearings. Tinubu's US lawyer, Oluwole Afolabi, said in a statement released through the presidency that the order contains no adverse finding against the president and does not address his eligibility for the 2027 election.",
+    "## Background",
+    "Questions over Tinubu's records have been raised by opposition figures since the 2023 election, and the presidency has consistently insisted he is qualified to run."
+   ],
+   "more": [
+    "Atiku's lawyer was fined ₦250,000.",
+    "The US records case resumes in early 2027.",
+    "Tinubu's lawyer says there is no adverse finding."
+   ],
+   "hot": 3,
+   "img": "img/tinubu-eligibility-cases-fine-fbi-foia-tn.jpg",
+   "alt": "Atiku Abubakar and President Bola Tinubu side by side",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-02T17:42Z"
+  },
+  {
+   "id": "kanayo-visits-ngozi-nwosu-hospital-song",
+   "c": "celebs",
+   "n": 1,
+   "added": "2026-12-02",
+   "h": "Kanayo O. Kanayo visits ailing Ngozi Nwosu in hospital, sings their old song",
+   "p": "Veteran actor Kanayo O. Kanayo has reportedly visited Ngozi Nwosu in hospital, where the two sang a song they always shared. Nwosu is preparing for another surgery.",
+   "body": [
+    "Veteran Nollywood actor Kanayo O. Kanayo paid a heartfelt visit to his ailing colleague Ngozi Nwosu in hospital on Wednesday, 2 December 2026.",
+    "## The visit",
+    "In an Instagram post, the actor said he and Nwosu had a song they always sang whenever they met, and that they sang it again during his visit. A video showed him holding her hand and dancing beside her hospital bed, a moment that moved many fans.",
+    "## Her health",
+    "Nwosu has been battling health challenges and is preparing for another surgery. Last week, actresses Sola Sobowale, Ebele Okaro, Chinyere Wilfred and Gloria Young also visited her and appealed to Nigerians to support her financially. In July, she said she had spent three weeks in hospital and needed money for three surgeries.",
+    "## Background",
+    "Nwosu is one of Nollywood's veteran actresses."
+   ],
+   "more": [
+    "They sang their special song together.",
+    "Nwosu is preparing for another surgery.",
+    "Several colleagues have visited her."
+   ],
+   "hot": 6,
+   "at": "2026-12-02T17:42Z"
+  },
   {
    "id": "vdm-condemns-mockery-zik-nwaikiri-death",
    "c": "creators",
@@ -35,11 +109,11 @@
     "Some users mocked his death online.",
     "VDM said politics should not kill decency."
    ],
-   "hot": 2,
    "img": "img/vdm-condemns-mockery-zik-nwaikiri-death-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T14:41Z"
+   "at": "2026-12-02T14:41Z",
+   "hot": 4
   },
   {
    "id": "jorginho-fails-drug-test-ban",
@@ -63,8 +137,8 @@
     "The substance was a banned diuretic.",
     "He faces a CONMEBOL tribunal next week."
    ],
-   "hot": 7,
-   "at": "2026-12-02T14:41Z"
+   "at": "2026-12-02T14:41Z",
+   "hot": 9
   },
   {
    "id": "jose-chameleone-dies-47",
@@ -84,7 +158,11 @@
     "## His legacy",
     "Chameleone was one of East Africa's best-known musicians, and his Unlimited Reloaded concert, scheduled for 4 December, was meant to mark 25 years of his career. Fans across Africa have been mourning his death.",
     "## His burial wishes",
-    "After his death, an old 2022 television interview resurfaced in which the singer, whose real name was Joseph Mayanja, shared unusual wishes for his funeral, including being buried in a transparent glass casket so mourners could see him."
+    "After his death, an old 2022 television interview resurfaced in which the singer, whose real name was Joseph Mayanja, shared unusual wishes for his funeral, including being buried in a transparent glass casket so mourners could see him.",
+    "## Manager's account",
+    "His long-time manager, Robert Nkuuke, said the singer died at about 11:33pm on 1 December at the hospital in Nsambya. He said Chameleone had been given an injection by his personal doctor at his hotel on the night he died, and that the effect reportedly went to his heart. The official cause of death has not yet been confirmed.",
+    "## Burial delayed",
+    "His family has said the burial will be delayed for about two months, with his body preserved in the meantime, because his children are abroad sitting academic exams."
    ],
    "more": [
     "He died after a medical emergency in Kampala.",
@@ -115,8 +193,7 @@
     "Drogba and Infantino are expected.",
     "Bovi and Rayana Assi will host."
    ],
-   "at": "2026-12-02T11:42Z",
-   "hot": 4
+   "at": "2026-12-02T11:42Z"
   },
   {
    "id": "niger-borgu-bandit-attack-40-killed",
@@ -138,8 +215,7 @@
     "Hundreds are missing and thousands fled.",
     "Around 200 structures were destroyed."
    ],
-   "at": "2026-12-02T09:41Z",
-   "hot": 8
+   "at": "2026-12-02T09:41Z"
   },
   {
    "id": "dangote-world-27th-richest",
@@ -162,7 +238,7 @@
     "He climbed 26 places to 27th."
    ],
    "at": "2026-12-02T09:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "don-jazzy-found-woman-zodiac-worry",
@@ -184,8 +260,7 @@
     "Her zodiac sign is his one worry.",
     "He spoke with creator Senior Man D."
    ],
-   "at": "2026-12-02T09:41Z",
-   "hot": 9
+   "at": "2026-12-02T09:41Z"
   },
   {
    "id": "peller-asks-ochacho-swap-mansion-mclaren",
@@ -304,7 +379,7 @@
     "The case resumes on 8 December."
    ],
    "at": "2026-12-01T20:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "atiku-11-point-cost-of-living-plan",
@@ -469,7 +544,7 @@
     "The entries date from 2011 to 2023."
    ],
    "at": "2026-12-01T14:42Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "wike-says-atiku-obi-wont-step-down",
@@ -1126,7 +1201,9 @@
     "## Triple H speaks",
     "WWE Chief Content Officer Triple H has reportedly addressed wrestlers and staff in Houston about Reed's death, as some fans blamed Oba Femi online. He was said to have cautioned against speculation, while AEW wrestler MJF also publicly argued that Oba Femi could not be blamed.",
     "## No Raw tribute",
-    "WWE also faced criticism from fans after the Monday Night Raw following Survivor Series aired without a dedicated tribute to Reed, although the company had honoured him with graphics on its Friday show, the Saturday pre-show and at the start of Survivor Series. Otis, Reed's former tag team partner, was the only wrestler to mention him during Raw."
+    "WWE also faced criticism from fans after the Monday Night Raw following Survivor Series aired without a dedicated tribute to Reed, although the company had honoured him with graphics on its Friday show, the Saturday pre-show and at the start of Survivor Series. Otis, Reed's former tag team partner, was the only wrestler to mention him during Raw.",
+    "## Return date",
+    "WWE has confirmed that Oba Femi will appear on the 7 December edition of Monday Night Raw, his first appearance since Reed's death."
    ],
    "more": [
     "Fans were told on Sunday he would not attend.",
@@ -1693,79 +1770,6 @@
     "She died in September at 88."
    ],
    "at": "2026-11-29T09:41Z"
-  },
-  {
-   "id": "tinubu-enugu-rally-gas-pipeline-railway",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-11-29",
-   "h": "Tinubu promises Eastern gas pipeline and railway at Enugu rally",
-   "p": "President Tinubu has reportedly announced approval of an Eastern Gas Pipeline and an Eastern railway line at the APC's South-East rally in Enugu. He urged voters to back APC candidates in every contest and dismissed the opposition parties.",
-   "body": [
-    "President Bola Tinubu reportedly announced the approval of an Eastern Gas Pipeline and an Eastern railway line at the All Progressives Congress (APC) South-East presidential campaign rally in Enugu on Saturday, 28 November 2026.",
-    "## The promises",
-    "Speaking at Michael Okpara Square, Tinubu said his government was committed to boosting industrial growth, power supply and transport links in the South-East. He said he was working closely with Enugu State Governor Peter Mbah on the gas pipeline project, and that the railway line was part of a wider plan to connect the eastern region with the south and north of the country. He also reportedly commissioned two completed projects during the visit.",
-    "## His message to voters",
-    "Tinubu urged residents to collect their Permanent Voter Cards and vote for APC candidates in all contests. He named former Senate Presidents Orji Kalu and Pius Anyim, businessman Arthur Eze and the Deputy Speaker among South-East figures he said were backing the party, and described rival parties as lacking direction.",
-    "## Other voices",
-    "The rally also featured Vice President Kashim Shettima's jabs at Atiku Abubakar and Peter Obi, which drew a sharp response from Atiku's campaign. Abia Governor Alex Otti, elected on the Labour Party platform, was among the governors who received the president in Enugu."
-   ],
-   "more": [
-    "He announced an Eastern gas pipeline and railway.",
-    "He urged voters to back the APC in all contests.",
-    "He named South-East leaders he says back him."
-   ],
-   "img": "img/tinubu-enugu-rally-gas-pipeline-railway-tn.jpg",
-   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-11-29T06:41Z"
-  },
-  {
-   "id": "makinde-aide-not-stepping-down",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-11-29",
-   "h": "Makinde is still in the 2027 race and has endorsed no one, aide says",
-   "p": "Oyo Governor Seyi Makinde's media adviser has reportedly said the APM presidential candidate remains in the 2027 race and has not endorsed any rival. He also denied claims that Makinde agreed to fold his party's Oyo structure into another party.",
-   "body": [
-    "Oyo State Governor Seyi Makinde remains in the 2027 presidential race and has not endorsed any other candidate, according to his Special Adviser on Media, Sulaimon Olarenwaju.",
-    "## The statement",
-    "In a statement on Saturday, 28 November 2026, the aide reportedly pushed back against reports about the governor's intentions. He also denied claims that Makinde had agreed to merge the Allied Peoples Movement (APM) structure in Oyo State into another party, describing them as baseless.",
-    "## Opposition talks",
-    "Olarenwaju acknowledged that opposition parties were exploring areas of cooperation ahead of the elections, but said no agreement had been reached on a joint presidential candidate, so it was premature and misleading to suggest Makinde was stepping aside.",
-    "## Background",
-    "The clarification came two days before the second summit of opposition parties in Abuja on Monday, 30 November, where Makinde's APM, Atiku Abubakar's ADC and Peter Obi's NDC are expected to sign a pact. Atiku's camp has also insisted that he is not stepping down for anyone."
-   ],
-   "more": [
-    "The aide says Makinde has endorsed no one.",
-    "He denies plans to fold the APM in Oyo.",
-    "No joint candidate has been agreed, he says."
-   ],
-   "at": "2026-11-29T06:41Z"
-  },
-  {
-   "id": "maria-wophill-world-athletics-woman-of-year",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-11-28",
-   "h": "Nigeria's Maria Wophill named World Athletics Woman of the Year",
-   "p": "Veteran Nigerian sports administrator Maria Wophill has reportedly been named World Athletics' Woman of the Year for 2026. The award recognises her work promoting opportunities for women and girls in athletics.",
-   "body": [
-    "Veteran Nigerian sports administrator Maria Wophill has reportedly been named World Athletics' Woman of the Year for 2026.",
-    "## Why she won",
-    "World Athletics is said to have honoured her for decades of advocacy, leadership and mentoring aimed at promoting gender equality and expanding opportunities for women and girls in the sport.",
-    "## Her career",
-    "Wophill served as secretary-general of the Athletics Federation of Nigeria from 2005 to 2013, held senior roles in the Federal Ministry of Youth and Sports Development, and sat on the World Athletics Women's Committee from 2010 to 2018. Her advocacy helped secure more board positions for women across Nigeria's national sports federations.",
-    "At continental level, she championed the creation of the Confederation of African Athletics Gender Leadership Task Force in 2024 and has mentored female coaches and administrators. She also started the Abuja FCT Girls Sprints and Relays for secondary school girls.",
-    "## Her reaction",
-    "Wophill thanked World Athletics and Nigerian sports bodies, describing the year as humbling and saying the award had given her fresh energy to keep serving the sport."
-   ],
-   "more": [
-    "She led Nigeria's athletics federation from 2005 to 2013.",
-    "She championed more board seats for women.",
-    "She says the award has energised her."
-   ],
-   "at": "2026-11-28T20:41Z"
   }
  ]
 }
