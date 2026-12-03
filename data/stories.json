@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:41 GMT",
+ "updated": "Updated 20:42 GMT",
  "date": "Thursday, 3 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,121 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "timaya-loses-mother",
+   "c": "music",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Timaya announces the death of his mother",
+   "p": "Singer Timaya has reportedly announced that his mother has died, calling it a sad day in a short post on X. Fans and colleagues have been sending condolence messages.",
+   "body": [
+    "Nigerian singer Timaya is mourning the death of his mother, according to a short message he reportedly posted on X this week.",
+    "## What he said",
+    "In a brief post, the singer reportedly wrote that he had lost his mother and described it as a sad day. He did not share any details about how or when she died.",
+    "## Who Timaya is",
+    "Timaya rose to fame with his hit 'Dem Mama' and has remained one of the best-known voices in Nigerian music. He is known for keeping his family life largely out of public view, which made the announcement all the more striking for his fans.",
+    "## How people reacted",
+    "The comment section under his post quickly filled with messages of sympathy, with many fans sharing their own experiences of losing a parent."
+   ],
+   "more": [
+    "Timaya shared the news in a short post on X.",
+    "He gave no details about the cause of death.",
+    "Fans flooded his post with condolences."
+   ],
+   "hot": 1,
+   "at": "2026-12-03T20:42Z"
+  },
+  {
+   "id": "fg-n70000-transport-allowance-seven-days",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "FG says N70,000 transport allowance will be paid within seven working days",
+   "p": "The Federal Government has reportedly told federal civil servants to expect the delayed N70,000 monthly transport allowance within seven working days. Workers were urged to stay at their posts.",
+   "body": [
+    "The Federal Government has reportedly assured federal civil servants that the N70,000 monthly transport allowance approved by President Bola Tinubu will be paid within seven working days.",
+    "## What the government said",
+    "The promise came in a statement released on Thursday, 3 December 2026, on behalf of the Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele. He reportedly urged workers not to see the delay as a sign that the government had gone back on its word, and appealed to them to remain at their duty posts while the administrative processes were completed.",
+    "## Background",
+    "President Tinubu approved the allowance after talks between the Federal Government and organised labour on 27 October 2026. It was meant to help workers cope with rising transport costs linked to higher fuel prices, and was designed to run for six months from November 2026.",
+    "Delays in payment had caused growing anxiety among federal workers in recent weeks."
+   ],
+   "more": [
+    "Payment promised within seven working days.",
+    "The allowance runs for six months from November.",
+    "Workers were asked to stay at their posts."
+   ],
+   "hot": 3,
+   "at": "2026-12-03T20:42Z"
+  },
+  {
+   "id": "apc-campaign-convoy-crash-borno",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Three APC supporters reportedly killed as campaign bus crashes in Borno",
+   "p": "At least three people reportedly died when a bus carrying APC supporters back from a zonal campaign rally crashed in Borno State. An eyewitness blamed over-speeding and a tyre burst.",
+   "body": [
+    "At least three people have reportedly died after a bus carrying supporters of the All Progressives Congress (APC) crashed in Borno State on Thursday, 3 December 2026.",
+    "## What happened",
+    "The accident reportedly happened along the Maiduguri road after Benisheikh, in Kaga Local Government Area. The supporters were said to be travelling back to Maiduguri in an 18-seater bus after a zonal campaign rally in the southern part of the state.",
+    "An eyewitness who helped with the rescue blamed the crash on over-speeding and a tyre burst. The injured were taken to hospital.",
+    "## The campaign",
+    "Governor Babagana Zulum and the APC campaign train were in Biu, where the party flagged off its zonal campaign rally."
+   ],
+   "more": [
+    "At least three people reportedly died.",
+    "The bus was returning from a rally in southern Borno.",
+    "A tyre burst and over-speeding were blamed."
+   ],
+   "hot": 5,
+   "at": "2026-12-03T20:42Z"
+  },
+  {
+   "id": "chi-mcbride-dies-65",
+   "c": "world",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Hollywood actor Chi McBride dies at 65",
+   "p": "American actor Chi McBride, known for Boston Public and Hawaii Five-0, has died at 65. His son said he was found dead in Los Angeles and called the death unexpected.",
+   "body": [
+    "American actor Chi McBride, a familiar face on US television for three decades, has died at the age of 65.",
+    "## What we know",
+    "His son, Courtney McBride, reportedly confirmed that the actor was found dead in Los Angeles. He described the death as unexpected but did not say what caused it.",
+    "## His career",
+    "Born Kenneth McBride, he began acting in the 1990s and made an early appearance on The Fresh Prince of Bel-Air. His profile grew when he starred alongside Bruce Willis in the 1998 thriller Mercury Rising, and he later appeared in films with stars such as Tom Hanks, Nicolas Cage and Angelina Jolie.",
+    "Television viewers remember him best as Principal Steven Harper in the school drama Boston Public, and as Captain Lou Grover in Hawaii Five-0, which he joined in 2013."
+   ],
+   "more": [
+    "His son said the death was unexpected.",
+    "He starred in Boston Public and Hawaii Five-0.",
+    "No cause of death has been given."
+   ],
+   "hot": 7,
+   "at": "2026-12-03T20:42Z"
+  },
+  {
+   "id": "onyekuru-takes-genclerbirligi-to-fifa",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Onyekuru reportedly takes former Turkish club to FIFA over unpaid money",
+   "p": "Super Eagles forward Henry Onyekuru has reportedly filed a complaint with FIFA against Genclerbirligi. He says the club failed to pay money agreed when they parted ways.",
+   "body": [
+    "Super Eagles forward Henry Onyekuru has reportedly filed a complaint with FIFA against his former Turkish club Genclerbirligi over money he says he is owed.",
+    "## The dispute",
+    "Onyekuru and the Turkish Super League side agreed to part ways in July after one season in which he made 17 appearances without scoring. The club was reportedly meant to pay what it owed him in instalments over six months, but that arrangement is said to have broken down.",
+    "According to reports, the amount includes about €240,000 in unpaid wages and €700,000 in compensation for the part of his contract that was cut short.",
+    "## What happens next",
+    "By taking the case to FIFA, Onyekuru is seeking to force the club to pay what was agreed. His salary for the 2026/27 season had reportedly been set at €1.6 million before the contract was ended."
+   ],
+   "more": [
+    "He says the club broke its payment agreement.",
+    "About €940,000 is reportedly at stake.",
+    "He left the club in July."
+   ],
+   "at": "2026-12-03T20:42Z"
+  },
   {
    "id": "atiku-jobs-agenda-obi-youngest-pitch",
    "c": "elections",
@@ -36,7 +151,6 @@
     "55% of opportunities are for women and youths.",
     "Obi says his youth sets him apart."
    ],
-   "hot": 1,
    "imgs": [
     "img/atiku-jobs-agenda-obi-youngest-pitch-tn.jpg",
     "img/atiku-jobs-agenda-obi-youngest-pitch-tn2.jpg"
@@ -47,7 +161,8 @@
    ],
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-03T17:41Z"
+   "at": "2026-12-03T17:41Z",
+   "hot": 2
   },
   {
    "id": "lamine-yamal-out-hamstring-injury",
@@ -70,8 +185,8 @@
     "He will miss the Manchester City game.",
     "He is expected back in early January."
    ],
-   "hot": 4,
-   "at": "2026-12-03T17:41Z"
+   "at": "2026-12-03T17:41Z",
+   "hot": 6
   },
   {
    "id": "rosemary-chukwu-onumaegbu-dies-53",
@@ -95,7 +210,7 @@
     "Her hits include 'Ejim Chim Eme Onu'."
    ],
    "at": "2026-12-03T14:41Z",
-   "hot": 2
+   "hot": 4
   },
   {
    "id": "atiku-amaechi-meet-makinde-ibadan",
@@ -128,8 +243,7 @@
    ],
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Rotimi Amaechi speaking into a microphone in a dark jacket and thick-rimmed glasses",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-03T14:41Z",
-   "hot": 5
+   "at": "2026-12-03T14:41Z"
   },
   {
    "id": "cbn-opens-forex-market-fintechs",
@@ -152,8 +266,7 @@
     "They must meet a ₦10bn capital requirement.",
     "OPay and Moniepoint could benefit."
    ],
-   "at": "2026-12-03T14:41Z",
-   "hot": 8
+   "at": "2026-12-03T14:41Z"
   },
   {
    "id": "inec-bvas-850-voters-57000-devices",
@@ -177,8 +290,7 @@
     "INEC bought 57,000 new devices.",
     "Results with arithmetic errors will be blocked."
    ],
-   "at": "2026-12-03T11:41Z",
-   "hot": 6
+   "at": "2026-12-03T11:41Z"
   },
   {
    "id": "femi-adebayo-jagun-jagun-2-premiere",
@@ -202,8 +314,7 @@
     "He thanked KWAM 1 for cooking for 100 crew.",
     "The premiere was held at his Lagos event centre."
    ],
-   "at": "2026-12-03T11:41Z",
-   "hot": 9
+   "at": "2026-12-03T11:41Z"
   },
   {
    "id": "2baba-explains-plantashun-boiz-split",
@@ -312,7 +423,9 @@
     "## A night in Lagos",
     "The ceremony, hosted by Nigerian comedian Bovi and Ivorian presenter Rayana Assi at the Wole Soyinka Centre in Iganmu, marked Nigeria's first time hosting the awards since 2017.",
     "## Award for Mane",
-    "Senegal's Sadio Mane received the CAF President's Excellence Award for his conduct and commitment to his community. Didier Drogba presented it and paid tribute to him, while Senegal's football federation president collected it on his behalf."
+    "Senegal's Sadio Mane received the CAF President's Excellence Award for his conduct and commitment to his community. Didier Drogba presented it and paid tribute to him, while Senegal's football federation president collected it on his behalf.",
+    "## Award for the Flamingos",
+    "Nigeria's only award of the night went to the Flamingos, the U-17 women's team, who were honoured after becoming the first African side to win the FIFA U-17 Women's World Cup. Captain Chidi Harmony collected it."
    ],
    "more": [
     "Hakimi won the award for a second straight year.",
@@ -694,7 +807,7 @@
    "alt": "Peller in a red and white star top",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-02T09:41Z",
-   "hot": 7
+   "hot": 8
   },
   {
    "id": "pete-edochie-brother-recounts-final-hours",
@@ -791,7 +904,7 @@
     "The case resumes on 8 December."
    ],
    "at": "2026-12-01T20:41Z",
-   "hot": 3
+   "hot": 9
   },
   {
    "id": "atiku-11-point-cost-of-living-plan",
@@ -1331,7 +1444,9 @@
     "## Background",
     "The exchange comes as opposition parties raise concerns about election transparency. The ADC questioned missing metadata on mock result uploads at the weekend, while INEC has also disowned a website that published fake mock election results.",
     "## Obi clarifies",
-    "Obi later responded to INEC, saying his 'master rigger' remark was directed at the commission as an institution and at the controversies surrounding the 2023 elections, not at Amupitan personally. He said millions of Nigerians had been left questioning the credibility of that process and the integrity of their votes."
+    "Obi later responded to INEC, saying his 'master rigger' remark was directed at the commission as an institution and at the controversies surrounding the 2023 elections, not at Amupitan personally. He said millions of Nigerians had been left questioning the credibility of that process and the integrity of their votes.",
+    "## Utomi weighs in",
+    "On 3 December, NDC chieftain Pat Utomi urged INEC to focus on restoring public confidence in elections rather than taking offence at the remark, saying respect has to be earned."
    ],
    "more": [
     "Obi called INEC's chairman a 'master rigger'.",
@@ -1626,150 +1741,6 @@
     "WWE has not linked Reed's death to Crown Jewel."
    ],
    "at": "2026-11-30T11:41Z"
-  },
-  {
-   "id": "atiku-meets-obi-makinde-before-summit",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-11-30",
-   "h": "Atiku says he met Obi and Makinde on Sunday night to discuss united opposition",
-   "p": "Atiku Abubakar reportedly said he would meet Peter Obi and Seyi Makinde on Sunday evening to discuss a united front against President Tinubu. The meeting came on the eve of the opposition summit in Abuja.",
-   "body": [
-    "Former Vice President and ADC presidential candidate Atiku Abubakar reportedly confirmed on Sunday, 29 November 2026, that he would meet NDC candidate Peter Obi and Oyo State Governor Seyi Makinde at 7pm that evening to discuss how opposition politicians could form a united front ahead of the 2027 presidential election.",
-    "## Would he step aside?",
-    "Asked whether he would be willing to step down for another candidate if talks required it, Atiku reportedly said any such decision would depend on a careful comparison of each candidate's level of support. He was also asked about reports that some of Obi's allies would not back a joint ticket.",
-    "## The summit",
-    "The meeting came on the eve of the second summit of opposition parties, scheduled for Monday, 30 November, at the NAF Conference Centre in Abuja, where Atiku's ADC, Obi's NDC, Makinde's APM and other parties are expected to sign a cooperation pact on democratic renewal, party unity and electoral integrity.",
-    "## Mixed signals",
-    "Each of the three men is currently a presidential candidate. Atiku's camp has previously insisted he is stepping down for no one, while Makinde's aide said at the weekend that no agreement had been reached on a joint candidate.",
-    "## Open to stepping down",
-    "In a separate interview on Sunday, Atiku reportedly said he could step down for another opposition figure, but only if that candidate could show stronger support across the country."
-   ],
-   "more": [
-    "The three were due to meet at 7pm on Sunday.",
-    "Atiku says any step-down depends on support levels.",
-    "The opposition summit holds in Abuja today."
-   ],
-   "imgs": [
-    "img/atiku-meets-obi-makinde-before-summit-tn.jpg",
-    "img/atiku-meets-obi-makinde-before-summit-tn2.jpg"
-   ],
-   "alts": [
-    "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
-    "Peter Obi in glasses and a black top in front of the Nigerian flag"
-   ],
-   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-11-30T09:41Z"
-  },
-  {
-   "id": "israel-dmw-slams-sheila-courage-book",
-   "c": "celebs",
-   "n": 3,
-   "added": "2026-11-30",
-   "h": "Israel DMW hits out at ex-wife Sheila Courage over book about their marriage",
-   "p": "Davido's logistics manager Israel DMW has criticised his ex-wife Sheila Courage for writing a book about their marriage, which he says lasted under two months. He said there was no infidelity or assault in the marriage.",
-   "body": [
-    "Israel DMW, Davido's logistics manager, has publicly criticised his ex-wife Sheila Courage after she unveiled a book about their failed marriage.",
-    "## What he said",
-    "In Instagram posts on Monday, 30 November 2026, Israel questioned why Sheila would write a book about a marriage that he said lasted less than two months, noting that there had been no infidelity, assault or threat to life involved. In one post, he sarcastically told her to enjoy her new lifestyle.",
-    "He also made several claims about their time together, including that she called the police to their home twice and stopped his siblings and relatives from visiting while her own family members stayed with them. He said he had spent over a million naira trying to help her.",
-    "## The book",
-    "Sheila recently launched her first book, about three years after the couple split, and the launch drew mixed reactions online, with many people commenting on how short the marriage was.",
-    "## Background",
-    "Israel and Sheila's 2023 wedding was widely publicised and attended by Davido, but the marriage ended within weeks, with both sides trading accusations on social media at the time."
-   ],
-   "more": [
-    "He says the marriage lasted under two months.",
-    "He says there was no cheating or assault.",
-    "Sheila launched her first book this week."
-   ],
-   "at": "2026-11-30T09:41Z"
-  },
-  {
-   "id": "wike-mocks-obi-carrying-own-bag",
-   "c": "elections",
-   "n": 2,
-   "added": "2026-11-30",
-   "h": "Wike mocks Peter Obi over carrying his own bag, calls it stinginess",
-   "p": "FCT Minister Nyesom Wike has questioned whether Peter Obi's habit of carrying his own luggage qualifies him to be president, describing it as stinginess rather than humility. Obi spent the weekend at religious events and a town hall in Osun.",
-   "body": [
-    "FCT Minister Nyesom Wike has mocked NDC presidential candidate Peter Obi over his well-known habit of carrying his own bag when travelling.",
-    "## What Wike said",
-    "Speaking at a town hall meeting in Rivers State, Wike criticised Nigerians who praise Obi as humble because he carries his own luggage. He argued that it was a sign of stinginess, saying Obi should instead employ a personal assistant who would be paid a salary. He then asked whether carrying one's own bag was a qualification to be president.",
-    "His comments have sparked reactions on social media.",
-    "## Obi's weekend",
-    "Obi spent Sunday, 29 November, in Osun State, where he worshipped at Winners' Chapel in Osogbo, addressed an NDC town hall and attended a NASFAT prayer gathering. There, he asked members to pray that God would guide politicians to manage public resources honestly.",
-    "## Background",
-    "Wike, a former PDP governor, is now a key figure in President Tinubu's re-election campaign and has frequently traded jabs with opposition candidates. Obi has built his political brand around frugality and modest spending."
-   ],
-   "more": [
-    "Wike called the habit stinginess, not humility.",
-    "Obi visited churches and a mosque gathering in Osun.",
-    "Obi urged prayers for honest leadership."
-   ],
-   "imgs": [
-    "img/wike-mocks-obi-carrying-own-bag-tn.jpg",
-    "img/wike-mocks-obi-carrying-own-bag-tn2.jpg"
-   ],
-   "alts": [
-    "Nyesom Wike in a dark cap, glasses and black outfit speaking at a desk in front of the Nigerian flag",
-    "Peter Obi in glasses and a black top in front of the Nigerian flag"
-   ],
-   "alt": "Nyesom Wike in a dark cap, glasses and black outfit speaking at a desk in front of the Nigerian flag and Peter Obi in glasses and a black top in front of the Nigerian flag",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-11-30T09:41Z"
-  },
-  {
-   "id": "man-city-arsenal-2-2-var-penalty-row",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-11-30",
-   "h": "Man City demand answers after being denied late penalty in 2-2 draw at Arsenal",
-   "p": "Manchester City reportedly plan to write to the referees' body over officiating in their 2-2 draw with Arsenal. VAR declined to award a 97th-minute penalty for a possible handball by Viktor Gyokeres.",
-   "body": [
-    "Manchester City have reportedly said they will formally write to the referees' body to demand an explanation over several officiating decisions in their 2-2 draw with Arsenal at the Emirates Stadium on Sunday, 29 November 2026.",
-    "## The penalty row",
-    "The biggest controversy came in the 97th minute, when a Josko Gvardiol header appeared to strike Arsenal's Viktor Gyokeres on the arm. Referee John Brooks allowed play to continue, and VAR official Darren England backed the decision, reportedly ruling that Gyokeres had his arm tucked in, although television replays appeared to suggest otherwise.",
-    "## Reactions",
-    "City released a strong statement after the match. Arsenal manager Mikel Arteta said he was happy with his side's performance, while Erling Haaland reportedly made a cheeky joke at Gvardiol's expense over the handball claim."
-   ],
-   "more": [
-    "VAR did not give a 97th-minute penalty.",
-    "City will write to the referees' body.",
-    "Arteta said he was happy with the draw."
-   ],
-   "at": "2026-11-30T09:41Z"
-  },
-  {
-   "id": "dangote-refinery-shares-ngx-listing-dec-1",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-11-30",
-   "h": "Dangote Refinery shares jump on first day of trading, ₦2.05tn dividend announced",
-   "p": "Shares of Dangote Petroleum Refinery are reportedly due to be listed on the Nigerian Exchange on Tuesday, 1 December. The listing is going ahead without the usual allotment announcement.",
-   "body": [
-    "Shares of Dangote Petroleum Refinery are set to be listed on the Nigerian Exchange (NGX) on Tuesday, 1 December 2026, the exchange has reportedly confirmed.",
-    "## An unusual listing",
-    "The listing is reportedly going ahead without an allotment announcement. Normally, companies tell investors how many shares each was allocated before trading begins on the exchange. Efforts to get clarification from the Securities and Exchange Commission were said to be unsuccessful.",
-    "## Why it matters",
-    "The refinery, built by Africa's richest man Aliko Dangote, is one of the largest single-train refineries in the world.",
-    "## Background",
-    "The refinery has played a major role in Nigeria's fuel market, recently cutting prices of diesel and cooking gas.",
-    "## Shares credited",
-    "The refinery has reportedly begun crediting successful investors' accounts, raising the final allotment to 5.33 billion shares after demand exceeded the shares on offer.",
-    "## Petrol price cut",
-    "Ahead of the listing, the refinery also reportedly cut its petrol gantry price by ₦21 to ₦1,039 per litre, its second cut in a short period.",
-    "## First day of trading",
-    "The refinery began trading on the Nigerian Exchange on Tuesday, 1 December, under the symbol DANGREF, with a market valuation of about ₦65.87 trillion, placing it among Africa's most valuable listed companies. Its shares reportedly rose by about 30% on the first day, and singer Davido was among those who shared the news. The company also announced an interim dividend of ₦2.05 trillion for shareholders.",
-    "Trading records showed the stock opened at ₦650, about 24% above the ₦525 offer price, reached a high of ₦682.50 and dipped to a low of ₦623 during the session."
-   ],
-   "more": [
-    "Shares reportedly rose about 30% on day one.",
-    "The refinery is valued at about ₦65.87 trillion.",
-    "A ₦2.05 trillion interim dividend was announced."
-   ],
-   "at": "2026-11-30T09:41Z"
   },
   {
    "id": "funke-akindele-the-four-london-premiere",
