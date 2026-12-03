@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Thursday, 3 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,65 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "atiku-jobs-agenda-obi-youngest-pitch",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Atiku unveils plan for 5 million jobs a year as Obi says he is the youngest candidate",
+   "p": "Atiku Abubakar has reportedly launched a jobs agenda in Ibadan targeting up to five million jobs a year. In Ekiti, Peter Obi told supporters his age and team make him the best choice.",
+   "body": [
+    "Two leading opposition candidates set out their pitches to voters on Thursday, 3 December 2026, as the 2027 presidential campaign heats up in the South-West.",
+    "## Atiku's jobs plan",
+    "ADC candidate Atiku Abubakar reportedly launched his National Jobs and Enterprise Agenda, titled 'From Potential to Paycheque', in Ibadan, Oyo State. His campaign said the plan targets the creation of up to five million decent jobs every year, with at least 55% of opportunities reserved for women and young people.",
+    "The launch follows his 11-point cost-of-living plan unveiled earlier in the week, and came a day after he met Oyo Governor Seyi Makinde behind closed doors.",
+    "## Obi's pitch",
+    "Meanwhile, NDC candidate Peter Obi told a town hall meeting in Ekiti that his age and the makeup of his team made him the most suitable candidate, noting that he was the youngest among the leading contenders. He pledged to govern alongside his ally, Rabiu Kwankwaso.",
+    "## Background",
+    "Both men are among opposition candidates holding talks about a possible joint ticket against President Tinubu, although the opposition summit ended this week without agreement on a consensus candidate."
+   ],
+   "more": [
+    "Atiku targets five million jobs a year.",
+    "55% of opportunities are for women and youths.",
+    "Obi says his youth sets him apart."
+   ],
+   "hot": 1,
+   "imgs": [
+    "img/atiku-jobs-agenda-obi-youngest-pitch-tn.jpg",
+    "img/atiku-jobs-agenda-obi-youngest-pitch-tn2.jpg"
+   ],
+   "alts": [
+    "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
+    "Peter Obi in glasses and a black top in front of the Nigerian flag"
+   ],
+   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-03T17:41Z"
+  },
+  {
+   "id": "lamine-yamal-out-hamstring-injury",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Lamine Yamal out until January with hamstring injury",
+   "p": "Barcelona say Lamine Yamal will be sidelined until January after suffering a mild hamstring injury in their win over Atlético Madrid. He will miss several league and cup matches.",
+   "body": [
+    "Barcelona have confirmed that winger Lamine Yamal will be out until January after suffering a hamstring injury in Wednesday's 2-1 win over Atlético Madrid.",
+    "## The injury",
+    "Tests at the club's training ground on Thursday, 3 December 2026, reportedly revealed a mild injury to the 19-year-old's right hamstring. Coach Hansi Flick had initially hoped the problem was just muscle fatigue, but further examinations confirmed the injury.",
+    "## Matches he will miss",
+    "Yamal will miss Saturday's LaLiga match against Celta Vigo and Barcelona's Champions League clash with Manchester City, as well as league fixtures against Málaga and Real Sociedad and the club's Copa del Rey round-of-32 tie before the Christmas break.",
+    "## When he returns",
+    "Barcelona expect him back in training ahead of the Catalan derby against Espanyol in early January."
+   ],
+   "more": [
+    "He has a mild right hamstring injury.",
+    "He will miss the Manchester City game.",
+    "He is expected back in early January."
+   ],
+   "hot": 4,
+   "at": "2026-12-03T17:41Z"
+  },
   {
    "id": "rosemary-chukwu-onumaegbu-dies-53",
    "c": "music",
@@ -35,8 +94,8 @@
     "She was known as the queen of Igbo gospel.",
     "Her hits include 'Ejim Chim Eme Onu'."
    ],
-   "hot": 1,
-   "at": "2026-12-03T14:41Z"
+   "at": "2026-12-03T14:41Z",
+   "hot": 2
   },
   {
    "id": "atiku-amaechi-meet-makinde-ibadan",
@@ -59,7 +118,6 @@
     "Details were not made public.",
     "Coalition talks on a single candidate continue."
    ],
-   "hot": 2,
    "imgs": [
     "img/atiku-amaechi-meet-makinde-ibadan-tn.jpg",
     "img/atiku-amaechi-meet-makinde-ibadan-tn2.jpg"
@@ -70,7 +128,8 @@
    ],
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Rotimi Amaechi speaking into a microphone in a dark jacket and thick-rimmed glasses",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-03T14:41Z"
+   "at": "2026-12-03T14:41Z",
+   "hot": 5
   },
   {
    "id": "cbn-opens-forex-market-fintechs",
@@ -93,8 +152,8 @@
     "They must meet a ₦10bn capital requirement.",
     "OPay and Moniepoint could benefit."
    ],
-   "hot": 5,
-   "at": "2026-12-03T14:41Z"
+   "at": "2026-12-03T14:41Z",
+   "hot": 8
   },
   {
    "id": "inec-bvas-850-voters-57000-devices",
@@ -119,7 +178,7 @@
     "Results with arithmetic errors will be blocked."
    ],
    "at": "2026-12-03T11:41Z",
-   "hot": 3
+   "hot": 6
   },
   {
    "id": "femi-adebayo-jagun-jagun-2-premiere",
@@ -144,7 +203,7 @@
     "The premiere was held at his Lagos event centre."
    ],
    "at": "2026-12-03T11:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "2baba-explains-plantashun-boiz-split",
@@ -167,8 +226,7 @@
     "He says Blackface turned it into an argument.",
     "Blackface recently claimed executives favoured 2Baba."
    ],
-   "at": "2026-12-03T09:41Z",
-   "hot": 8
+   "at": "2026-12-03T09:41Z"
   },
   {
    "id": "atiku-demands-inec-withdraw-form-eec8a",
@@ -213,8 +271,7 @@
     "Banks that overcharged could be sanctioned.",
     "Customers could get refunds."
    ],
-   "at": "2026-12-03T09:41Z",
-   "hot": 9
+   "at": "2026-12-03T09:41Z"
   },
   {
    "id": "dangote-refinery-shares-fall-day-two",
@@ -236,8 +293,7 @@
     "About ₦4.89 trillion was wiped off its value.",
     "The price is still above the ₦525 offer price."
    ],
-   "at": "2026-12-03T09:41Z",
-   "hot": 7
+   "at": "2026-12-03T09:41Z"
   },
   {
    "id": "hakimi-wins-caf-player-of-year-lagos",
@@ -254,7 +310,9 @@
     "## Team of the Year",
     "Hakimi was also named in the men's Team of the Year, alongside players including Noussair Mazraoui, Moussa Niakhate, Chancel Mbemba, Brahim Diaz, Pape Gueye, Teboho Mokoena and Sadio Mane. The women's Team of the Year included Zambia's Barbra Banda and Malawi's Temwa and Tabitha Chawinga.",
     "## A night in Lagos",
-    "The ceremony, hosted by Nigerian comedian Bovi and Ivorian presenter Rayana Assi at the Wole Soyinka Centre in Iganmu, marked Nigeria's first time hosting the awards since 2017."
+    "The ceremony, hosted by Nigerian comedian Bovi and Ivorian presenter Rayana Assi at the Wole Soyinka Centre in Iganmu, marked Nigeria's first time hosting the awards since 2017.",
+    "## Award for Mane",
+    "Senegal's Sadio Mane received the CAF President's Excellence Award for his conduct and commitment to his community. Didier Drogba presented it and paid tribute to him, while Senegal's football federation president collected it on his behalf."
    ],
    "more": [
     "Hakimi won the award for a second straight year.",
@@ -624,7 +682,8 @@
     "## Aide demands apology",
     "An associate of King Ochacho later called on Peller to apologise, accusing him of speaking about the businessman disrespectfully. In a video shared on 3 December, he claimed Ochacho had spent more than ₦70 million on Peller and helped boost his career, and urged the streamer to visit and apologise in person when Ochacho returns from Canada.",
     "## Peller responds",
-    "Peller later rejected the ₦70 million claim in a statement on his WhatsApp channel, questioning how the figure was arrived at. He said Ochacho had promised to send construction updates every two weeks but none had arrived, and that his public comments were not meant as a slight."
+    "Peller later rejected the ₦70 million claim in a statement on his WhatsApp channel, questioning how the figure was arrived at. He said Ochacho had promised to send construction updates every two weeks but none had arrived, and that his public comments were not meant as a slight.",
+    "On 3 December, Peller publicly asked Ochacho to reply to his messages, mixing an apology with a repeat of his request and saying the house was too big for someone at his current stage."
    ],
    "more": [
     "The mansion was a wedding gift in August.",
@@ -635,7 +694,7 @@
    "alt": "Peller in a red and white star top",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-02T09:41Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "pete-edochie-brother-recounts-final-hours",
@@ -662,7 +721,7 @@
   {
    "id": "igp-bans-agberos-illegal-road-levies",
    "c": "naija",
-   "n": 2,
+   "n": 3,
    "added": "2026-12-02",
    "h": "Police and FG ban agberos and illegal road tax collection nationwide",
    "p": "The Inspector-General of Police has ordered an immediate ban on illegal levy collection by motor park touts, known as agberos, on Nigeria's roads. The move is part of a new joint crackdown by the police and the Joint Revenue Board.",
@@ -674,7 +733,9 @@
     "## Why it matters",
     "The IGP said illegal checkpoints, extortion and unauthorised levies raise the cost of doing business and place extra burdens on ordinary Nigerians, while secure roads free of obstruction help supply chains and the economy. Transport operators and traders have long complained that such charges push up the cost of moving goods and people.",
     "## Background",
-    "The move comes as Nigerians brace for high transport fares during the festive season, with some travellers fearing bus fares of up to ₦100,000 for Christmas journeys."
+    "The move comes as Nigerians brace for high transport fares during the festive season, with some travellers fearing bus fares of up to ₦100,000 for Christmas journeys.",
+    "## Roadblocks to go",
+    "The police have also directed the immediate removal of illegal roadblocks and checkpoints across the country."
    ],
    "more": [
     "The IGP banned agberos from collecting levies.",
@@ -720,14 +781,17 @@
     "The case had been listed for arraignment, trial and the hearing of the bail application, but no prosecution witnesses appeared. The judge reportedly said the court would only consider bail after witnesses had testified, adjourned the case to 8 December, and ordered that both defendants remain in custody until then.",
     "Another FIJ journalist, Daniel Ojukwu, who is also in detention, reportedly collapsed during a court hearing this week.",
     "## Atiku calls for release",
-    "ADC presidential candidate Atiku Abubakar has called on the police to release Soyombo and Ojukwu, describing their detention as a troubling test of Nigeria's commitment to press freedom. He said Ojukwu reportedly collapsed after three weeks in Kuje prison, where Soyombo has now also been taken."
+    "ADC presidential candidate Atiku Abubakar has called on the police to release Soyombo and Ojukwu, describing their detention as a troubling test of Nigeria's commitment to press freedom. He said Ojukwu reportedly collapsed after three weeks in Kuje prison, where Soyombo has now also been taken.",
+    "## UN to look into case",
+    "A spokesperson for UN Secretary-General António Guterres said on 2 December that he would look into the detention of Soyombo and Ojukwu after a civil society group appealed for UN intervention, adding that the UN stands for the freedom of journalists everywhere."
    ],
    "more": [
     "He pleaded not guilty to five counts.",
     "The court refused to hear bail before witnesses testify.",
     "The case resumes on 8 December."
    ],
-   "at": "2026-12-01T20:41Z"
+   "at": "2026-12-01T20:41Z",
+   "hot": 3
   },
   {
    "id": "atiku-11-point-cost-of-living-plan",
@@ -1728,51 +1792,6 @@
     "'The Four' is her latest film."
    ],
    "at": "2026-11-30T09:41Z"
-  },
-  {
-   "id": "kano-governor-yusuf-convoy-crash",
-   "c": "politics",
-   "n": 1,
-   "added": "2026-11-30",
-   "h": "Kano Governor Abba Yusuf's convoy involved in crash on Nassarawa flyover",
-   "p": "Several vehicles in Kano Governor Abba Kabir Yusuf's convoy were reportedly damaged in a crash on the Nassarawa flyover on Sunday. The convoy was heading to Rogo for the APC governorship campaign flag-off.",
-   "body": [
-    "A road crash involving the convoy of Kano State Governor Abba Kabir Yusuf reportedly left several vehicles damaged on Sunday, 29 November 2026, along the Nassarawa flyover in Kano.",
-    "## What happened",
-    "The convoy was said to be on its way to Rogo Local Government Area, where the governor was due to flag off the APC governorship campaign in the state. The number of vehicles involved could not be independently confirmed, but a source said the collision caused heavy traffic congestion on the road.",
-    "The Kano State Government had not released an official statement or given the cause of the crash at the time of the report.",
-    "## Background",
-    "Yusuf, who now leads the APC campaign in Kano, has been at the centre of a bitter political rivalry with his former mentor, NDC chieftain Rabiu Kwankwaso, ahead of the 2027 elections. The crash follows a similar reported incident involving the convoy of Niger State Governor Mohammed Bago."
-   ],
-   "more": [
-    "Several convoy vehicles were reportedly damaged.",
-    "The governor was heading to an APC flag-off in Rogo.",
-    "No official statement has been released."
-   ],
-   "at": "2026-11-30T06:42Z"
-  },
-  {
-   "id": "denrele-edun-denies-surgery-rumours",
-   "c": "celebs",
-   "n": 1,
-   "added": "2026-11-30",
-   "h": "Denrele Edun dismisses reports he had gender surgery",
-   "p": "Media personality Denrele Edun has reportedly dismissed online reports claiming he had surgery to remove his genitals. The 44-year-old said the claims were false.",
-   "body": [
-    "Media personality Denrele Edun has reportedly dismissed reports claiming that he underwent surgery to remove his genitals, insisting the claims are false.",
-    "## What he said",
-    "The 44-year-old entertainer said he had seen Nigerian blogs and newspapers reporting the claim, and told his followers that he is still a man and that the reports were untrue.",
-    "## How people reacted",
-    "His comments have drawn attention online and brought renewed discussion of the long-running speculation about his personal life.",
-    "## Background",
-    "Denrele Edun rose to fame as a television presenter and is known for his flamboyant fashion style and androgynous look, which have often made him the subject of rumours on Nigerian social media."
-   ],
-   "more": [
-    "He says the surgery reports are false.",
-    "He says he saw the claims on blogs.",
-    "He is known for his flamboyant style."
-   ],
-   "at": "2026-11-30T06:42Z"
   }
  ]
 }
