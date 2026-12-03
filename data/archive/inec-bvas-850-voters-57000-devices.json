@@ -1,0 +1,24 @@
+{
+ "id": "inec-bvas-850-voters-57000-devices",
+ "c": "elections",
+ "n": 1,
+ "added": "2026-12-03",
+ "h": "INEC cuts voters per BVAS to 850, buys 57,000 new devices for 2027",
+ "p": "INEC has reportedly reduced the number of voters assigned to each BVAS machine from 1,250 to 850 and procured 57,000 new devices. It says an upgraded system will block result uploads with arithmetic errors.",
+ "body": [
+  "The Independent National Electoral Commission (INEC) has reduced the number of registered voters assigned to each Bimodal Voter Accreditation System (BVAS) device from 1,250 to 850, and procured 57,000 additional units ahead of the 2027 general elections.",
+  "## What INEC said",
+  "INEC Chairman Professor Joash Amupitan disclosed this in a speech delivered on his behalf by the commission's Chief Press Secretary, Dayo Oketola, at the annual conference of the International Press Institute Nigeria in Abuja on Wednesday, 2 December 2026.",
+  "He said the batteries of all existing BVAS devices had been replaced to ensure reliable power on election day, and that climate-controlled storage facilities had been built in the states to protect the batteries from heat damage.",
+  "## Result uploads",
+  "On results transmission, the chairman said an upgraded system would detect arithmetic errors and block results containing them from being uploaded to the INEC Result Viewing Portal (IReV).",
+  "## Background",
+  "The announcements come as opposition parties press INEC for guarantees of transparency. Atiku Abubakar has demanded the withdrawal of a new result form, while INEC has also been cleaning up the voter register and recently received approval for extra funding from lawmakers."
+ ],
+ "more": [
+  "Each BVAS will now serve 850 voters.",
+  "INEC bought 57,000 new devices.",
+  "Results with arithmetic errors will be blocked."
+ ],
+ "at": "2026-12-03T11:41Z"
+}

@@ -1,5 +1,5 @@
 {
- "updated": "Updated 09:41 GMT",
+ "updated": "Updated 11:41 GMT",
  "date": "Thursday, 3 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,56 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "inec-bvas-850-voters-57000-devices",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "INEC cuts voters per BVAS to 850, buys 57,000 new devices for 2027",
+   "p": "INEC has reportedly reduced the number of voters assigned to each BVAS machine from 1,250 to 850 and procured 57,000 new devices. It says an upgraded system will block result uploads with arithmetic errors.",
+   "body": [
+    "The Independent National Electoral Commission (INEC) has reduced the number of registered voters assigned to each Bimodal Voter Accreditation System (BVAS) device from 1,250 to 850, and procured 57,000 additional units ahead of the 2027 general elections.",
+    "## What INEC said",
+    "INEC Chairman Professor Joash Amupitan disclosed this in a speech delivered on his behalf by the commission's Chief Press Secretary, Dayo Oketola, at the annual conference of the International Press Institute Nigeria in Abuja on Wednesday, 2 December 2026.",
+    "He said the batteries of all existing BVAS devices had been replaced to ensure reliable power on election day, and that climate-controlled storage facilities had been built in the states to protect the batteries from heat damage.",
+    "## Result uploads",
+    "On results transmission, the chairman said an upgraded system would detect arithmetic errors and block results containing them from being uploaded to the INEC Result Viewing Portal (IReV).",
+    "## Background",
+    "The announcements come as opposition parties press INEC for guarantees of transparency. Atiku Abubakar has demanded the withdrawal of a new result form, while INEC has also been cleaning up the voter register and recently received approval for extra funding from lawmakers."
+   ],
+   "more": [
+    "Each BVAS will now serve 850 voters.",
+    "INEC bought 57,000 new devices.",
+    "Results with arithmetic errors will be blocked."
+   ],
+   "hot": 1,
+   "at": "2026-12-03T11:41Z"
+  },
+  {
+   "id": "femi-adebayo-jagun-jagun-2-premiere",
+   "c": "celebs",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Femi Adebayo kneels before parents at emotional Jagun Jagun 2 premiere",
+   "p": "Actor and filmmaker Femi Adebayo reportedly knelt before his parents, veteran actor Oga Bello and his wife, to receive their blessings at the premiere of Jagun Jagun 2. He also thanked Fuji star KWAM 1 for his support during filming.",
+   "body": [
+    "A heartwarming moment from the premiere of Jagun Jagun 2: War of Warriors has gone viral, showing Nollywood actor and filmmaker Femi Adebayo kneeling before his parents to receive their blessings.",
+    "## The moment",
+    "The premiere took place on Wednesday, 2 December 2026, at Femi's own event centre in Ikeja, Lagos. He arrived in full costume as his character, shaking a rattle as fellow actor Ibrahim Chatta chanted his praises. He then made his way to the front row, where his father, veteran actor Oga Bello, and his mother were seated, and knelt before them as they placed their hands on him and prayed.",
+    "Femi later shared the viral clip on X with a short note about his joy.",
+    "## Thanks to KWAM 1",
+    "On stage, a visibly moved Femi thanked his parents, cast and crew, and paid special tribute to Fuji music star Wasiu Ayinde Marshal, known as KWAM 1. He said the musician personally travelled to the filming location in Oyo, cooked for more than 100 people and provided drinks and money. He also prostrated in gratitude before the team.",
+    "## Background",
+    "Jagun Jagun, released on Netflix in 2023, was a major hit."
+   ],
+   "more": [
+    "He knelt before his parents for prayers.",
+    "He thanked KWAM 1 for cooking for 100 crew.",
+    "The premiere was held at his Lagos event centre."
+   ],
+   "hot": 3,
+   "at": "2026-12-03T11:41Z"
+  },
   {
    "id": "2baba-explains-plantashun-boiz-split",
    "c": "music",
@@ -35,8 +85,8 @@
     "He says Blackface turned it into an argument.",
     "Blackface recently claimed executives favoured 2Baba."
    ],
-   "hot": 2,
-   "at": "2026-12-03T09:41Z"
+   "at": "2026-12-03T09:41Z",
+   "hot": 4
   },
   {
    "id": "atiku-demands-inec-withdraw-form-eec8a",
@@ -57,11 +107,11 @@
     "His camp says the law provides only for Form EC8A.",
     "Opposition parties are pressing INEC on transparency."
    ],
-   "hot": 4,
    "img": "img/atiku-demands-inec-withdraw-form-eec8a-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-03T09:41Z"
+   "at": "2026-12-03T09:41Z",
+   "hot": 6
   },
   {
    "id": "senate-orders-cbn-audit-bank-charges-refunds",
@@ -82,8 +132,8 @@
     "Banks that overcharged could be sanctioned.",
     "Customers could get refunds."
    ],
-   "hot": 3,
-   "at": "2026-12-03T09:41Z"
+   "at": "2026-12-03T09:41Z",
+   "hot": 5
   },
   {
    "id": "dangote-refinery-shares-fall-day-two",
@@ -105,8 +155,8 @@
     "About ₦4.89 trillion was wiped off its value.",
     "The price is still above the ₦525 offer price."
    ],
-   "hot": 1,
-   "at": "2026-12-03T09:41Z"
+   "at": "2026-12-03T09:41Z",
+   "hot": 2
   },
   {
    "id": "hakimi-wins-caf-player-of-year-lagos",
@@ -131,7 +181,7 @@
     "Lagos hosted the awards for the first time since 2017."
    ],
    "at": "2026-12-03T06:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "appeal-court-voids-pantami-gombe-pdp",
@@ -156,7 +206,7 @@
     "Pantami had defected from the APC."
    ],
    "at": "2026-12-03T06:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "jonathan-urges-governors-free-campaigns",
@@ -180,8 +230,7 @@
     "He cited shootings in Delta and Edo.",
     "He urged governors to protect free campaigning."
    ],
-   "at": "2026-12-02T20:42Z",
-   "hot": 8
+   "at": "2026-12-02T20:42Z"
   },
   {
    "id": "ok-movement-urges-atiku-back-obi-kwankwaso",
@@ -208,8 +257,7 @@
    "img": "img/ok-movement-urges-atiku-back-obi-kwankwaso-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T20:42Z",
-   "hot": 9
+   "at": "2026-12-02T20:42Z"
   },
   {
    "id": "senate-confirms-inec-nominees-extra-150bn",
@@ -387,7 +435,7 @@
     "His 25th anniversary concert was set for 4 December."
    ],
    "at": "2026-12-02T11:42Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "caf-awards-lagos-hakimi-drogba-infantino",
@@ -1715,53 +1763,6 @@
     "She called the claim entirely baseless."
    ],
    "at": "2026-11-29T20:41Z"
-  },
-  {
-   "id": "imo-rainbow-coalition-rally-venue-attacked",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-11-29",
-   "h": "Thugs attack venue of pro-Tinubu Rainbow Coalition rally in Imo",
-   "p": "Armed thugs reportedly attacked the venue of a Rainbow Coalition rally backing President Tinubu in Ikeduru, Imo State, a day before it was due to hold. Canopies, chairs, generators and Tinubu and Wike billboards were said to have been burnt.",
-   "body": [
-    "Armed thugs reportedly attacked the venue of a Rainbow Coalition rally in support of President Bola Tinubu's re-election bid in Imo State, destroying property and injuring several people.",
-    "## What happened",
-    "The attack reportedly happened on Saturday, 28 November 2026, at Central School, Amaimo, in Ikeduru Local Government Area, a day before the rally was scheduled to take place. According to Ikenna Onuoha, media adviser to PDP National Secretary Samuel Anyanwu, the attackers arrived while organisers were still setting up.",
-    "Canopies, chairs, power generators and other items were said to have been set on fire, along with billboards, posters and souvenirs bearing images of President Tinubu and FCT Minister Nyesom Wike. Anyanwu confirmed the incident in a statement on Sunday.",
-    "## Background",
-    "The Rainbow Coalition is a grouping linked to Wike that has been mobilising support for Tinubu in some states. Wike recently asked the president to let him lead the campaign in Imo and another APC-controlled state, a request that drew a sharp response from the Imo APC.",
-    "## Rising concern",
-    "The incident adds to growing concern about pre-election violence. Days earlier, NDC supporters were attacked in Delta State, and INEC has listed several states as hotspots for campaign violence."
-   ],
-   "more": [
-    "The venue in Ikeduru was attacked a day before the rally.",
-    "Tinubu and Wike billboards were reportedly burnt.",
-    "Several people were said to have been injured."
-   ],
-   "at": "2026-11-29T17:41Z"
-  },
-  {
-   "id": "ycee-mourns-elder-brother-damian-karma",
-   "c": "music",
-   "n": 2,
-   "added": "2026-11-29",
-   "h": "Rapper Ycee announces death of elder brother Damian Karma",
-   "p": "Rapper Ycee has reportedly announced the death of his elder brother, music producer Alejo Olusegun Damian, known as BeatsByKarma. He said his brother had high blood pressure and a kidney infection.",
-   "body": [
-    "Nigerian rapper Ycee has reportedly announced the death of his immediate elder brother, Alejo Olusegun Damian, widely known as BeatsByKarma or Damian Karma.",
-    "## The announcement",
-    "Ycee shared the news on X and Instagram on Sunday, 29 November 2026, more than two weeks after his brother died on 15 November. He said the family had already laid him to rest before the public announcement.",
-    "According to the rapper, his brother had been managing high blood pressure for some time and had also been diagnosed with a kidney infection within the past year.",
-    "## An emotional tribute",
-    "Alongside the announcement, Ycee posted a tribute video featuring childhood photos of the two brothers, personal clips of Damian and prayers for his soul. It closed with the words 'Long live Karma' and footage celebrating his life.",
-    "Ycee said the pain he was feeling was unlike anything he had experienced before, and thanked those who had supported the family."
-   ],
-   "more": [
-    "Damian Karma died on 15 November.",
-    "He had high blood pressure and a kidney infection.",
-    "Ycee shared a tribute video of the brothers."
-   ],
-   "at": "2026-11-29T17:41Z"
   }
  ]
 }
