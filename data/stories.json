@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:42 GMT",
- "date": "Wednesday, 2 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Thursday, 3 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,56 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "hakimi-wins-caf-player-of-year-lagos",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Achraf Hakimi wins CAF Player of the Year again at Lagos ceremony",
+   "p": "Morocco and PSG defender Achraf Hakimi has reportedly been crowned 2026 African Footballer of the Year at the CAF Awards in Lagos, winning the award in consecutive years. He beat Sadio Mane, Brahim Diaz, Ismael Saibari and Pape Gueye.",
+   "body": [
+    "Morocco and Paris Saint-Germain defender Achraf Hakimi has been crowned the 2026 African Footballer of the Year at the CAF Awards ceremony in Lagos on Wednesday night, 2 December 2026.",
+    "## Back-to-back",
+    "Hakimi reportedly won the award for the second year in a row after another outstanding season. With PSG, he won the French Ligue 1 and the UEFA Champions League, while with Morocco he reached the 2025 Africa Cup of Nations final and the quarter-finals of the 2026 FIFA World Cup.",
+    "He beat competition from Moroccan teammates Ismael Saibari and Brahim Diaz, as well as Senegal's Sadio Mane and Pape Gueye.",
+    "## Team of the Year",
+    "Hakimi was also named in the men's Team of the Year, alongside players including Noussair Mazraoui, Moussa Niakhate, Chancel Mbemba, Brahim Diaz, Pape Gueye, Teboho Mokoena and Sadio Mane. The women's Team of the Year included Zambia's Barbra Banda and Malawi's Temwa and Tabitha Chawinga.",
+    "## A night in Lagos",
+    "The ceremony, hosted by Nigerian comedian Bovi and Ivorian presenter Rayana Assi at the Wole Soyinka Centre in Iganmu, marked Nigeria's first time hosting the awards since 2017."
+   ],
+   "more": [
+    "Hakimi won the award for a second straight year.",
+    "He won the Champions League with PSG.",
+    "Lagos hosted the awards for the first time since 2017."
+   ],
+   "hot": 1,
+   "at": "2026-12-03T06:41Z"
+  },
+  {
+   "id": "appeal-court-voids-pantami-gombe-pdp",
+   "c": "elections",
+   "n": 2,
+   "added": "2026-12-03",
+   "h": "Court of Appeal voids Isa Pantami's candidacy as Gombe PDP governorship candidate",
+   "p": "The Court of Appeal in Abuja has nullified Isa Pantami's candidacy as the PDP's governorship candidate in Gombe State. The court upheld an appeal arguing that his name was not on the party's membership register by the legal deadline.",
+   "body": [
+    "The Court of Appeal in Abuja has voided the candidacy of Professor Isa Pantami as the governorship candidate of the Peoples Democratic Party (PDP) in Gombe State.",
+    "## The appeal",
+    "The ruling followed an appeal by Usman Aliyu Garry, an aspirant for the party's ticket, who argued that Pantami was not qualified to contest the primary because he had defected from the All Progressives Congress (APC).",
+    "Garry argued under Section 77 of the Electoral Act 2026 that Pantami's name was not on the PDP membership register submitted to INEC by the 10 May 2026 deadline, saying Pantami only joined the party on 19 May and was therefore ineligible to take part in the primary.",
+    "## Earlier rulings",
+    "The Federal High Court had earlier nullified the PDP's 26 May governorship primary and ordered a fresh one, which Pantami won again. Garry asked the appeal court to set aside the judgment that allowed Pantami to take part in the fresh primary.",
+    "## Background",
+    "Pantami, a former Minister of Communications and Digital Economy, had been one of the most high-profile defectors to the opposition ahead of 2027. The ruling adds to a series of court decisions affecting opposition candidates, including the SDP's presidential ticket."
+   ],
+   "more": [
+    "The court voided Pantami's candidacy.",
+    "The case centred on the party register deadline.",
+    "Pantami had defected from the APC."
+   ],
+   "hot": 2,
+   "at": "2026-12-03T06:41Z"
+  },
   {
    "id": "jonathan-urges-governors-free-campaigns",
    "c": "elections",
@@ -36,8 +86,8 @@
     "He cited shootings in Delta and Edo.",
     "He urged governors to protect free campaigning."
    ],
-   "hot": 2,
-   "at": "2026-12-02T20:42Z"
+   "at": "2026-12-02T20:42Z",
+   "hot": 4
   },
   {
    "id": "ok-movement-urges-atiku-back-obi-kwankwaso",
@@ -61,11 +111,11 @@
     "It says a united ticket avoids vote-splitting.",
     "Atiku has said any step-down depends on support levels."
    ],
-   "hot": 4,
    "img": "img/ok-movement-urges-atiku-back-obi-kwankwaso-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T20:42Z"
+   "at": "2026-12-02T20:42Z",
+   "hot": 5
   },
   {
    "id": "senate-confirms-inec-nominees-extra-150bn",
@@ -89,8 +139,8 @@
     "INEC gets an extra ₦150.9bn.",
     "The funds are for 2027 election preparations."
    ],
-   "hot": 6,
-   "at": "2026-12-02T20:42Z"
+   "at": "2026-12-02T20:42Z",
+   "hot": 8
   },
   {
    "id": "thugs-attack-apc-offices-ibadan",
@@ -113,7 +163,7 @@
     "The attacks happened between midnight and 1am."
    ],
    "at": "2026-12-02T17:42Z",
-   "hot": 3
+   "hot": 6
   },
   {
    "id": "tinubu-eligibility-cases-fine-fbi-foia",
@@ -140,7 +190,7 @@
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-02T17:42Z",
-   "hot": 5
+   "hot": 9
   },
   {
    "id": "kanayo-visits-ngozi-nwosu-hospital-song",
@@ -189,8 +239,7 @@
    "img": "img/vdm-condemns-mockery-zik-nwaikiri-death-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T14:41Z",
-   "hot": 7
+   "at": "2026-12-02T14:41Z"
   },
   {
    "id": "jorginho-fails-drug-test-ban",
@@ -246,7 +295,7 @@
     "His 25th anniversary concert was set for 4 December."
    ],
    "at": "2026-12-02T11:42Z",
-   "hot": 1
+   "hot": 3
   },
   {
    "id": "caf-awards-lagos-hakimi-drogba-infantino",
@@ -262,7 +311,9 @@
     "## The hosts",
     "The ceremony will be hosted by Nigerian comedian and actor Bovi Ugboma and Ivorian television presenter Rayana Assi, with awards in 18 categories.",
     "## Background",
-    "Nigeria last hosted the awards in Abuja in January 2017, when Algeria's Riyad Mahrez and Nigeria's Asisat Oshoala won the men's and women's player of the year titles. The event will be broadcast on several television stations and streaming platforms."
+    "Nigeria last hosted the awards in Abuja in January 2017, when Algeria's Riyad Mahrez and Nigeria's Asisat Oshoala won the men's and women's player of the year titles. The event will be broadcast on several television stations and streaming platforms.",
+    "## The winner",
+    "Achraf Hakimi went on to win the Men's Player of the Year award for the second year running."
    ],
    "more": [
     "Hakimi leads the Men's Player of the Year race.",
@@ -313,8 +364,7 @@
     "He is now worth about $68.3bn.",
     "He climbed 26 places to 27th."
    ],
-   "at": "2026-12-02T09:41Z",
-   "hot": 8
+   "at": "2026-12-02T09:41Z"
   },
   {
    "id": "don-jazzy-found-woman-zodiac-worry",
@@ -352,7 +402,9 @@
     "## Peller's request",
     "In an Instagram post on Wednesday, 2 December 2026, Peller asked the businessman to swap the house for the sports car, said to cost about ₦250 million.",
     "## Background",
-    "Peller and Jarvis are among Nigeria's most-followed streamers, and their relationship and wedding have been widely followed online. King Ochacho recently claimed that Jay-Z once asked him to collaborate with his son."
+    "Peller and Jarvis are among Nigeria's most-followed streamers, and their relationship and wedding have been widely followed online. King Ochacho recently claimed that Jay-Z once asked him to collaborate with his son.",
+    "## Aide demands apology",
+    "An associate of King Ochacho later called on Peller to apologise, accusing him of speaking about the businessman disrespectfully. In a video shared on 3 December, he claimed Ochacho had spent more than ₦70 million on Peller and helped boost his career, and urged the streamer to visit and apologise in person when Ochacho returns from Canada."
    ],
    "more": [
     "The mansion was a wedding gift in August.",
@@ -362,7 +414,8 @@
    "img": "img/peller-asks-ochacho-swap-mansion-mclaren-tn.jpg",
    "alt": "Peller in a red and white star top",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T09:41Z"
+   "at": "2026-12-02T09:41Z",
+   "hot": 7
   },
   {
    "id": "pete-edochie-brother-recounts-final-hours",
@@ -454,8 +507,7 @@
     "The court refused to hear bail before witnesses testify.",
     "The case resumes on 8 December."
    ],
-   "at": "2026-12-01T20:41Z",
-   "hot": 9
+   "at": "2026-12-01T20:41Z"
   },
   {
    "id": "atiku-11-point-cost-of-living-plan",
@@ -1111,7 +1163,7 @@
   {
    "id": "jimmy-odukoya-appeals-court-orders",
    "c": "naija",
-   "n": 2,
+   "n": 3,
    "added": "2026-11-30",
    "h": "Jimmy Odukoya goes to Court of Appeal over orders barring him from church leadership",
    "p": "Pastor Jimmy Odukoya has appealed the Lagos High Court orders restraining him from acting as senior pastor of the Fountain of Life Church. Influencer Solomon Buchi has criticised him for preaching despite the injunction.",
@@ -1127,7 +1179,9 @@
     "## Sisters join trustees",
     "Jimmy's sisters, Tolu Odukoya and Tobi Odukoya-Enuha, have been named among eight trustees in a board statement dated 29 November challenging the validity of his appointment as senior pastor. The other signatories reportedly include Rotimi Okpaise, Biodun Balogun, Biodun Awosika, Gbenga Onabanjo, Fred Ohiani and Akin Osinbajo.",
     "## Board explains court action",
-    "In their 29 November statement, the trustees said they went to court only after more than a year of internal efforts and mediation by religious leaders had failed, insisting that every step they took followed the church's constitution and protected its doctrines."
+    "In their 29 November statement, the trustees said they went to court only after more than a year of internal efforts and mediation by religious leaders had failed, insisting that every step they took followed the church's constitution and protected its doctrines.",
+    "## Jimmy explains",
+    "In a statement on 2 December, Jimmy's team said his legal action against his sister and the board was defensive rather than aggressive. They said he first sought a peaceful resolution after his removal, but instead faced legal proceedings that produced an order barring him from his role."
    ],
    "more": [
     "He has appealed the High Court's restraining orders.",
@@ -1717,52 +1771,6 @@
    "alt": "Blessing CEO with long wavy hair, resting her chin on her hand",
    "credit": "Photo: Trend Naija",
    "at": "2026-11-29T14:41Z"
-  },
-  {
-   "id": "linc-edochie-denies-celebrity-donations",
-   "c": "celebs",
-   "n": 1,
-   "added": "2026-11-29",
-   "h": "Linc Edochie says no celebrity has given his family money since Pete Edochie's death",
-   "p": "Linc Edochie has reportedly said no celebrity has offered the family financial support since the death of his father, Pete Edochie. He said viral images showing stars handing over large sums are fake and AI-generated.",
-   "body": [
-    "Linc Edochie, son of the late Nollywood legend Pete Edochie, has reportedly spoken out for the first time since his father's death to dismiss claims circulating on social media.",
-    "## What he said",
-    "In a video shared on Sunday, 29 November 2026, Linc said many people had visited the family home to pay their condolences, but no celebrity had given the family any financial support. He said images going round online, which appear to show well-known figures presenting the family with large sums of money, were fabricated and generated with artificial intelligence.",
-    "## Background",
-    "Pete Edochie, best known for playing Okonkwo in the television adaptation of Chinua Achebe's Things Fall Apart, died on 25 November 2026 in Enugu at the age of 79, after a long battle with prostate cancer. His death was announced in a family statement signed by his son Leo.",
-    "## Tributes",
-    "Tributes have poured in from across Nollywood and beyond. Arts and Culture Minister Hannatu Musawa reportedly visited the family's residence in Enugu, while colleagues and family members, including Yul and Uche Edochie and Rita Edochie, have shared emotional messages."
-   ],
-   "more": [
-    "He says no celebrity has given money to the family.",
-    "He says viral donation images are AI-generated.",
-    "Pete Edochie died on 25 November at 79."
-   ],
-   "at": "2026-11-29T11:41Z"
-  },
-  {
-   "id": "chris-oyakhilome-mother-laid-to-rest-ewu",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-11-29",
-   "h": "Pastor Chris Oyakhilome's mother laid to rest in Edo hometown",
-   "p": "Deaconess Angel Oyakhilome, mother of Christ Embassy founder Pastor Chris Oyakhilome, has reportedly been buried in Ewu, Edo State. Her funeral spanned several days and drew thousands of mourners.",
-   "body": [
-    "Deaconess Angel Oyakhilome, mother of Christ Embassy founder Pastor Chris Oyakhilome, was reportedly laid to rest in Idunwele, Ewu, Edo State, on Friday, 27 November 2026.",
-    "## The burial",
-    "Photos and videos from the event showed mourners dressed in white gathered around the vault as the final rites were performed. The interment marked the end of a farewell that spanned several days and locations.",
-    "## A multi-day farewell",
-    "Her remains were earlier taken to Benin City, where a lying-in-state at the Samuel Ogbemudia Stadium reportedly drew thousands of mourners. The programme also included a service of songs and a procession to her hometown. Earlier ceremonies were attended by several prominent Nigerians, including former President Goodluck Jonathan.",
-    "## Who she was",
-    "Fondly known as Big Mummy, Deaconess Oyakhilome was born in 1938 and died on 25 September 2026 at the age of 88. Her son founded Christ Embassy, also known as Believers' LoveWorld, one of Nigeria's best-known churches."
-   ],
-   "more": [
-    "She was buried in Ewu, Edo State.",
-    "Thousands attended her lying-in-state in Benin.",
-    "She died in September at 88."
-   ],
-   "at": "2026-11-29T09:41Z"
   }
  ]
 }
