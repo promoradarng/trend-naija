@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:41 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Thursday, 3 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,88 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "rosemary-chukwu-onumaegbu-dies-53",
+   "c": "music",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Gospel singer Rosemary Chukwu Onumaegbu, 'queen of Igbo gospel', dies at 53",
+   "p": "Veteran gospel singer Rosemary Chukwu Onumaegbu has reportedly died at the age of 53. Her daughter announced that she passed away peacefully on Wednesday.",
+   "body": [
+    "Veteran Nigerian gospel singer Rosemary Chukwu Onumaegbu has reportedly died at the age of 53.",
+    "## The announcement",
+    "Her firstborn daughter, Chidera Onumaegbu, broke the news in a Facebook post on Wednesday, 2 December 2026, saying her mother had passed away peacefully that day. She described her mother as far more than a performer, calling her a devoted servant of God, a loving parent and a woman whose home was always full of warmth.",
+    "## Her career",
+    "Born in 1973, Rosemary Chukwu Onumaegbu spent decades building a name in Nigerian gospel music, earning the title 'queen of Igbo gospel songs'. Among her best-loved works are the song 'Ejim Chim Eme Onu' and her 2014 album 'Chim Na Eme N'Mma'.",
+    "## Tributes",
+    "Gospel music fans have been mourning her death, and tributes have been pouring in on social media. No details of the cause of death have been made public."
+   ],
+   "more": [
+    "She died peacefully on 2 December, her daughter said.",
+    "She was known as the queen of Igbo gospel.",
+    "Her hits include 'Ejim Chim Eme Onu'."
+   ],
+   "hot": 1,
+   "at": "2026-12-03T14:41Z"
+  },
+  {
+   "id": "atiku-amaechi-meet-makinde-ibadan",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "Atiku and Amaechi hold closed-door meeting with Makinde in Ibadan",
+   "p": "ADC candidate Atiku Abubakar and his running mate Rotimi Amaechi have reportedly held a closed-door meeting with Oyo Governor Seyi Makinde in Ibadan. Talks on a united opposition front continue.",
+   "body": [
+    "ADC presidential candidate Atiku Abubakar and his running mate, Rotimi Amaechi, have reportedly held a closed-door meeting with Oyo State Governor Seyi Makinde in Ibadan.",
+    "## The meeting",
+    "Atiku arrived with Amaechi and other senior party figures for the talks on Wednesday, 2 December 2026, as efforts to build a united opposition front against President Bola Tinubu continue. The details of the discussion were not immediately made public.",
+    "## Why it matters",
+    "The meeting is part of a series of engagements among key opposition figures, including Atiku, Makinde and NDC candidate Peter Obi, aimed at reaching a common understanding on a possible alliance and a single presidential candidate for 2027. Makinde, who is the APM's presidential candidate, has been an active participant in the coalition talks and warned this week that the opposition would have itself to blame if it failed to unite.",
+    "## Background",
+    "Atiku has been on a South-West campaign tour, launching an 11-point cost-of-living plan in Ekiti and Ondo and visiting traditional rulers. The Obidient/Kwankwasiyya Movement has urged him to step aside for the Obi-Kwankwaso ticket, while FCT Minister Nyesom Wike has predicted the coalition will collapse."
+   ],
+   "more": [
+    "The talks were held behind closed doors.",
+    "Details were not made public.",
+    "Coalition talks on a single candidate continue."
+   ],
+   "hot": 2,
+   "imgs": [
+    "img/atiku-amaechi-meet-makinde-ibadan-tn.jpg",
+    "img/atiku-amaechi-meet-makinde-ibadan-tn2.jpg"
+   ],
+   "alts": [
+    "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
+    "Rotimi Amaechi speaking into a microphone in a dark jacket and thick-rimmed glasses"
+   ],
+   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Rotimi Amaechi speaking into a microphone in a dark jacket and thick-rimmed glasses",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-03T14:41Z"
+  },
+  {
+   "id": "cbn-opens-forex-market-fintechs",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-03",
+   "h": "CBN opens official forex market to fintechs like OPay and Moniepoint",
+   "p": "The Central Bank of Nigeria has reportedly introduced reforms allowing fintech companies and payment providers to take part directly in the official foreign exchange market. Participants face strict licensing and a ₦10 billion capital requirement.",
+   "body": [
+    "The Central Bank of Nigeria (CBN) has unveiled reforms that allow financial technology companies and payment service providers to take part directly in Nigeria's official foreign exchange market, subject to strict licensing and capital requirements.",
+    "## The new rules",
+    "The CBN announced the changes in two circulars issued by its Trade and Exchange Department on 2 December 2026. They introduce a new classification of foreign exchange dealers and a regulatory framework for international remittance intermediaries. Reports said eligible firms must meet a capital requirement of ₦10 billion.",
+    "## Who it affects",
+    "The reforms could reshape the operations of leading fintech firms such as OPay, Moniepoint and PalmPay, potentially expanding access to foreign exchange services for millions of Nigerians who use their apps.",
+    "## Background",
+    "The naira has come under renewed pressure in recent days, weakening to around ₦1,382 to the dollar in the official market as external reserves dipped, amid tight dollar supply ahead of the festive season."
+   ],
+   "more": [
+    "Fintechs can now join the official forex market.",
+    "They must meet a ₦10bn capital requirement.",
+    "OPay and Moniepoint could benefit."
+   ],
+   "hot": 5,
+   "at": "2026-12-03T14:41Z"
+  },
   {
    "id": "inec-bvas-850-voters-57000-devices",
    "c": "elections",
@@ -36,8 +118,8 @@
     "INEC bought 57,000 new devices.",
     "Results with arithmetic errors will be blocked."
    ],
-   "hot": 1,
-   "at": "2026-12-03T11:41Z"
+   "at": "2026-12-03T11:41Z",
+   "hot": 3
   },
   {
    "id": "femi-adebayo-jagun-jagun-2-premiere",
@@ -61,8 +143,8 @@
     "He thanked KWAM 1 for cooking for 100 crew.",
     "The premiere was held at his Lagos event centre."
    ],
-   "hot": 3,
-   "at": "2026-12-03T11:41Z"
+   "at": "2026-12-03T11:41Z",
+   "hot": 6
   },
   {
    "id": "2baba-explains-plantashun-boiz-split",
@@ -86,7 +168,7 @@
     "Blackface recently claimed executives favoured 2Baba."
    ],
    "at": "2026-12-03T09:41Z",
-   "hot": 4
+   "hot": 8
   },
   {
    "id": "atiku-demands-inec-withdraw-form-eec8a",
@@ -110,8 +192,7 @@
    "img": "img/atiku-demands-inec-withdraw-form-eec8a-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-03T09:41Z",
-   "hot": 6
+   "at": "2026-12-03T09:41Z"
   },
   {
    "id": "senate-orders-cbn-audit-bank-charges-refunds",
@@ -133,7 +214,7 @@
     "Customers could get refunds."
    ],
    "at": "2026-12-03T09:41Z",
-   "hot": 5
+   "hot": 9
   },
   {
    "id": "dangote-refinery-shares-fall-day-two",
@@ -156,7 +237,7 @@
     "The price is still above the ₦525 offer price."
    ],
    "at": "2026-12-03T09:41Z",
-   "hot": 2
+   "hot": 7
   },
   {
    "id": "hakimi-wins-caf-player-of-year-lagos",
@@ -180,8 +261,7 @@
     "He won the Champions League with PSG.",
     "Lagos hosted the awards for the first time since 2017."
    ],
-   "at": "2026-12-03T06:41Z",
-   "hot": 7
+   "at": "2026-12-03T06:41Z"
   },
   {
    "id": "appeal-court-voids-pantami-gombe-pdp",
@@ -205,8 +285,7 @@
     "The case centred on the party register deadline.",
     "Pantami had defected from the APC."
    ],
-   "at": "2026-12-03T06:41Z",
-   "hot": 8
+   "at": "2026-12-03T06:41Z"
   },
   {
    "id": "jonathan-urges-governors-free-campaigns",
@@ -434,8 +513,7 @@
     "His family is awaiting post-mortem results.",
     "His 25th anniversary concert was set for 4 December."
    ],
-   "at": "2026-12-02T11:42Z",
-   "hot": 9
+   "at": "2026-12-02T11:42Z"
   },
   {
    "id": "caf-awards-lagos-hakimi-drogba-infantino",
@@ -544,17 +622,20 @@
     "## Background",
     "Peller and Jarvis are among Nigeria's most-followed streamers, and their relationship and wedding have been widely followed online. King Ochacho recently claimed that Jay-Z once asked him to collaborate with his son.",
     "## Aide demands apology",
-    "An associate of King Ochacho later called on Peller to apologise, accusing him of speaking about the businessman disrespectfully. In a video shared on 3 December, he claimed Ochacho had spent more than ₦70 million on Peller and helped boost his career, and urged the streamer to visit and apologise in person when Ochacho returns from Canada."
+    "An associate of King Ochacho later called on Peller to apologise, accusing him of speaking about the businessman disrespectfully. In a video shared on 3 December, he claimed Ochacho had spent more than ₦70 million on Peller and helped boost his career, and urged the streamer to visit and apologise in person when Ochacho returns from Canada.",
+    "## Peller responds",
+    "Peller later rejected the ₦70 million claim in a statement on his WhatsApp channel, questioning how the figure was arrived at. He said Ochacho had promised to send construction updates every two weeks but none had arrived, and that his public comments were not meant as a slight."
    ],
    "more": [
     "The mansion was a wedding gift in August.",
-    "Peller wants a McLaren instead.",
-    "The house is reportedly still under construction."
+    "Ochacho's aide demanded an apology.",
+    "Peller disputes the ₦70m claim."
    ],
    "img": "img/peller-asks-ochacho-swap-mansion-mclaren-tn.jpg",
    "alt": "Peller in a red and white star top",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T09:41Z"
+   "at": "2026-12-02T09:41Z",
+   "hot": 4
   },
   {
    "id": "pete-edochie-brother-recounts-final-hours",
@@ -1649,30 +1730,6 @@
    "at": "2026-11-30T09:41Z"
   },
   {
-   "id": "tobi-odukoya-speaks-daddy-freeze-jimmy",
-   "c": "naija",
-   "n": 2,
-   "added": "2026-11-30",
-   "h": "Tobi Odukoya speaks on church crisis as Daddy Freeze criticises Jimmy Odukoya",
-   "p": "Tobi Odukoya-Enuha has addressed Fountain of Life Church members for the first time since the leadership dispute began, urging them to stay focused on God. Broadcaster Daddy Freeze criticised her brother Jimmy for leading Sunday service despite a court order and warrant.",
-   "body": [
-    "Tobi Odukoya-Enuha, daughter of the late founders of The Fountain of Life Church, Taiwo and Bimbo Odukoya, has spoken publicly for the first time since the leadership crisis in the church began.",
-    "## Her message",
-    "Addressing the congregation during Sunday service on 29 November 2026 at the church's headquarters in Ilupeju, Lagos, she acknowledged that something serious was happening within the ministry. Rather than discuss the details, she drew on Isaiah 26:3 to encourage members to keep their focus on God. She also noted that Mike Okonkwo, founder of The Redeemed Evangelical Mission, had visited the previous Sunday and given members a similar message.",
-    "Tobi is the sister of Jimmy Odukoya and Tolu Odukoya, the two siblings at the centre of the dispute over the church's leadership.",
-    "## Daddy Freeze weighs in",
-    "Broadcaster Daddy Freeze criticised Jimmy for leading the same Sunday service despite a court order and a reported bench warrant against him, describing it as what he personally considered contempt of court. Quoting Romans 13 and other passages, he argued that no pastor is above the law and that believers must submit to governing authorities.",
-    "## Background",
-    "A Lagos State High Court issued a bench warrant for Jimmy last week. The church has faulted the warrant, saying due process was breached, and an interim order restraining Jimmy from presenting himself as senior pastor has been challenged."
-   ],
-   "more": [
-    "Tobi urged members to stay focused on God.",
-    "Daddy Freeze says Jimmy is not above the law.",
-    "Jimmy led Sunday service despite the warrant."
-   ],
-   "at": "2026-11-30T06:42Z"
-  },
-  {
    "id": "kano-governor-yusuf-convoy-crash",
    "c": "politics",
    "n": 1,
@@ -1716,53 +1773,6 @@
     "He is known for his flamboyant style."
    ],
    "at": "2026-11-30T06:42Z"
-  },
-  {
-   "id": "inec-disowns-neisng-fake-mock-results",
-   "c": "elections",
-   "n": 2,
-   "added": "2026-11-29",
-   "h": "INEC disowns website claiming mock election results, says no party took part",
-   "p": "INEC has disowned a website called neisng that published supposed results from Saturday's mock exercise, saying the figures are false. The APC also rejected the figures, which reportedly showed Peter Obi with over 5 million votes.",
-   "body": [
-    "The Independent National Electoral Commission (INEC) has disowned a website operating under the name 'neisng', which published what it claimed were results from INEC's nationwide mock accreditation and election exercise on Saturday, 28 November 2026.",
-    "## What INEC said",
-    "In a statement on X on Sunday, INEC's Chief Press Secretary, Adedayo Oketola, said the website has no affiliation with or authorisation from the commission, and that the figures it displayed are false and misleading.",
-    "INEC explained that the mock exercise was designed only to test its technology, processes and logistics, and did not involve real political parties or candidates. Dummy ballot papers carried made-up options, reportedly colour names such as Aqua, Blue, Coal, Cyan and Gold, and INEC declared no winner. The commission said any claim that a party or candidate won, led or trailed in the exercise is baseless, and urged Nigerians and the media not to share the figures.",
-    "The site's dashboard, titled as a mock election night simulation and timestamped Saturday evening with about half of polling units supposedly reporting, credited Obi with about 5.78 million votes, Tinubu with about 5.61 million and Atiku with about 5.47 million. INEC described the tallies as fabricated.",
-    "## APC rejects the figures",
-    "The APC Presidential Campaign Council, through spokesperson Dele Alake, also described the figures released by the so-called Nigeria Election Intelligence System as fraudulent. The figures had reportedly credited NDC candidate Peter Obi with more than 5 million votes, and Alake questioned how the tallies were calculated.",
-    "## The exercise",
-    "The mock exercise took place in two polling units per ward across the country's 8,809 wards, about 10 per cent of all polling units, to test the BVAS machines and result uploads. The ADC has separately raised concerns about missing metadata on mock result images uploaded to INEC's portal."
-   ],
-   "more": [
-    "INEC says neisng has no link to the commission.",
-    "No real parties were on the mock ballot.",
-    "The APC called the figures fraudulent."
-   ],
-   "at": "2026-11-29T20:41Z"
-  },
-  {
-   "id": "tonto-dikeh-denies-church-funds-property",
-   "c": "celebs",
-   "n": 2,
-   "added": "2026-11-29",
-   "h": "Tonto Dikeh denies using church money to buy ₦800m property",
-   "p": "Actress and pastor Tonto Dikeh has reportedly dismissed claims that she used church funds to buy a property worth ₦800 million. She said her fellowship is less than a year old and has never collected tithes or offerings.",
-   "body": [
-    "Nollywood actress Tonto Dikeh has reportedly dismissed claims that she used money from her church to buy a property said to be worth ₦800 million, describing them as entirely baseless.",
-    "## Her response",
-    "In an Instagram post on Sunday, 29 November 2026, Dikeh, who founded New Wine Prophetic Tabernacle, said her fellowship is less than a year old and has never collected tithes or offerings from members, so there could be no church fund to use.",
-    "She also questioned why her property dealings were only now drawing attention, saying she has been buying real estate in Abuja for the past eight years and owns more than 15 properties, most of which she said already have tenants. She asked how a ministry that has existed for under a year could have raised such a sum.",
-    "## Background",
-    "Dikeh, who has also been active in politics, began her ministry this year and has regularly shared videos of her church services and prophecies, which have drawn mixed reactions online."
-   ],
-   "more": [
-    "She says her fellowship takes no tithes or offerings.",
-    "She says she owns more than 15 properties in Abuja.",
-    "She called the claim entirely baseless."
-   ],
-   "at": "2026-11-29T20:41Z"
   }
  ]
 }
