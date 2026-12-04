@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Friday, 4 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,133 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "apc-adc-keyamo-hit-back-obasanjo",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-04",
+   "h": "APC and ADC hit back at Obasanjo over Obi-Kwankwaso endorsement",
+   "p": "The APC and ADC campaign councils have both rejected former President Obasanjo's open letter backing Obi and Kwankwaso. Minister Festus Keyamo also mocked the endorsement on X.",
+   "body": [
+    "The campaigns of President Bola Tinubu and Atiku Abubakar have both pushed back against former President Olusegun Obasanjo, a day after he endorsed the Nigeria Democratic Congress (NDC) ticket of Peter Obi and Rabiu Kwankwaso and urged the two men to quit the 2027 race.",
+    "## The APC's response",
+    "The APC Presidential Campaign Council reportedly said Obasanjo was free to back anyone, but that his endorsements had never decided an election. It pointed out that he backed Atiku and Obi in 2019 and Obi and Datti Baba-Ahmed in 2023, and both tickets lost.",
+    "The council also disputed his account of the economy, citing official figures showing growth rising to 4.99% in the third quarter of 2026, inflation falling to 14.06% in October and foreign reserves of about $54 billion. It said public debt stood at about 31.78% of GDP and argued that what the borrowing financed mattered more than the amount. The council also criticised Obasanjo's own record on security during his time in office.",
+    "## The ADC's response",
+    "Atiku's ADC campaign council, in a statement signed by Phrank Shaibu, reportedly said Obasanjo had no power to decide who contests. It said voters, not the former president, should settle Atiku's future, and asked why he had not made the same demand of President Tinubu. It also rejected the suggestion that Atiku's candidacy would deny any region its turn.",
+    "## Keyamo's jab",
+    "Aviation Minister Festus Keyamo joked on X that anyone hoping to win a presidential election should make sure Obasanjo does not publicly endorse them."
+   ],
+   "more": [
+    "The APC says Obasanjo's endorsements have never decided an election.",
+    "The ADC says voters, not Obasanjo, will decide Atiku's future.",
+    "Keyamo mocked the endorsement on X."
+   ],
+   "hot": 1,
+   "at": "2026-12-04T17:41Z"
+  },
+  {
+   "id": "atiku-10bn-revolving-fund-abeokuta",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-04",
+   "h": "Atiku promises $10bn revolving fund for farmers, factories and small firms",
+   "p": "ADC candidate Atiku Abubakar has reportedly unveiled a $10 billion revolving fund to finance agriculture, manufacturing and small businesses. He announced it at a campaign stop in Abeokuta.",
+   "body": [
+    "ADC presidential candidate Atiku Abubakar has reportedly announced plans for a $10 billion Revolving Economic Stimulus Fund if he wins the 2027 election.",
+    "## The plan",
+    "Atiku unveiled the fund on Friday, 4 December 2026, during a campaign stop in Abeokuta, Ogun State, according to a statement from his campaign council. He said it would channel finance into agriculture, manufacturing and micro, small and medium enterprises, with the aim of increasing local production, creating jobs and cutting Nigeria's reliance on imports.",
+    "The fund is designed to replenish itself: as businesses repay their loans, the money would return to the pool to be lent to others. Government-backed credit guarantees would sit alongside it.",
+    "## His campaign so far",
+    "The announcement builds on his 'From Potential to Paycheque' jobs agenda launched in Ibadan this week, which targets up to five million jobs a year, and his earlier 11-point plan on the cost of living.",
+    "His visit to Ogun came on the same day that former President Olusegun Obasanjo, who lives in Abeokuta, called on him to withdraw from the race. His campaign rejected that call."
+   ],
+   "more": [
+    "The fund would back farms, factories and small firms.",
+    "Repaid loans would be lent out again.",
+    "He announced it in Abeokuta, Ogun State."
+   ],
+   "hot": 3,
+   "img": "img/atiku-10bn-revolving-fund-abeokuta-tn.jpg",
+   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-04T17:41Z"
+  },
+  {
+   "id": "senegal-challenges-caf-awards-results",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-04",
+   "h": "Senegal federation challenges CAF Awards results after winning nothing",
+   "p": "Senegal's football federation has reportedly condemned what it called serious irregularities at the CAF Awards in Lagos. Morocco swept the major prizes while Senegal won none.",
+   "body": [
+    "The Senegalese Football Federation has reportedly challenged the results of the 2026 CAF Awards held in Lagos, condemning what it called serious irregularities in the voting and the running of the ceremony.",
+    "## What Senegal said",
+    "In a statement on its website, the federation said it condemned in the strongest terms the problems that marred this year's edition and undermined the prestige of the awards. It challenged CAF president Patrice Motsepe over the outcome.",
+    "## Why they are unhappy",
+    "Senegal did not win any of the categories in which they were nominated, while Morocco claimed all the major prizes, including Men's Player of the Year, Young Player of the Year, Goalkeeper of the Year and National Team of the Year.",
+    "The federation pointed out that Senegal had their 2025 Africa Cup of Nations title restored by the Court of Arbitration for Sport only after the voting period had closed, and argued that the reigning African champions were not properly recognised at the ceremony.",
+    "## Background",
+    "The awards, held at the National Theatre in Lagos, saw Morocco's Achraf Hakimi crowned African Footballer of the Year. Senegal's Sadio Mane received the CAF President's Excellence Award."
+   ],
+   "more": [
+    "Senegal won none of their nominated categories.",
+    "Morocco swept the major awards.",
+    "The federation says the champions were not recognised."
+   ],
+   "hot": 5,
+   "at": "2026-12-04T17:41Z"
+  },
+  {
+   "id": "bitcoin-falls-50000-ai-encryption-fears",
+   "c": "world",
+   "n": 1,
+   "added": "2026-12-04",
+   "h": "Bitcoin falls to about $50,000, its lowest in two years",
+   "p": "Bitcoin has reportedly dropped to around $50,000, its lowest level in about two years. The fall came amid concerns that advances in AI could threaten the encryption cryptocurrencies rely on.",
+   "body": [
+    "Bitcoin fell to about $50,000 on Friday, 4 December 2026, reportedly its lowest level in around two years.",
+    "## The fall",
+    "The world's biggest cryptocurrency dropped more than 5% to about $50,040, extending a sharp fall on Thursday. Doubts about artificial intelligence revenues also weighed on Asian stock markets.",
+    "## Why it fell",
+    "The slide followed a statement this week from the US National Security Agency and other cybersecurity bodies calling for cooperation between Washington and the AI industry to strengthen digital infrastructure and cybersecurity. The agencies said their findings on cryptographic protocols did not represent an immediate and widespread threat, but the news heightened worries that AI advances could undermine the encryption that cryptocurrencies depend on.",
+    "Several major technology companies, including Amazon, Apple, Google and Microsoft, issued a joint statement supporting the government's guidance."
+   ],
+   "more": [
+    "Bitcoin fell more than 5% in a day.",
+    "It is at its lowest level in about two years.",
+    "AI encryption fears drove the fall."
+   ],
+   "hot": 7,
+   "at": "2026-12-04T17:41Z"
+  },
+  {
+   "id": "ochacho-davido-house-promise-resurfaces",
+   "c": "creators",
+   "n": 1,
+   "added": "2026-12-04",
+   "h": "Ochacho's old promise of a N1bn house for Davido resurfaces",
+   "p": "A video of King Ochacho promising Davido a N1 billion house has resurfaced after the singer appeared to take a jab at the businessman. It adds to the row over Peller's N400m wedding gift.",
+   "body": [
+    "A video of businessman King Ochacho promising to give Davido a house worth N1 billion has resurfaced online, after the singer appeared to take a swipe at him.",
+    "## The video",
+    "In the clip, recorded alongside streamer Peller, Ochacho reportedly said he was building a property called 'Palace Seven' on 8,000 square metres to host his birthday celebration. He said Davido would anchor the event and that he planned to present the singer with a N1 billion house on the same day.",
+    "## Why it resurfaced",
+    "The clip began circulating again as Davido seemingly threw a jab at Ochacho, prompting many social media users to question whether the promise would ever be fulfilled.",
+    "## The wider row",
+    "Ochacho has been at the centre of controversy since Peller publicly called him out over a N400 million house promised to him and Jarvis as a wedding gift. Peller later softened his stance and asked Ochacho to reply to his messages, while Jarvis rejected his suggestion that the house could be her push gift. Singer Portable, meanwhile, said Ochacho had given him a Mercedes-Benz."
+   ],
+   "more": [
+    "Ochacho once promised Davido a N1bn house.",
+    "Davido appeared to take a jab at him.",
+    "It adds to the Peller house row."
+   ],
+   "hot": 4,
+   "img": "img/ochacho-davido-house-promise-resurfaces-tn.jpg",
+   "alt": "Davido in a dark beanie and grey jacket",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-04T17:41Z"
+  },
   {
    "id": "etihad-returns-lagos-march-2027",
    "c": "naija",
@@ -34,7 +161,6 @@
     "Etihad left Nigeria about five years ago.",
     "The airline now serves about 120 destinations."
    ],
-   "hot": 7,
    "at": "2026-12-04T14:41Z"
   },
   {
@@ -83,7 +209,6 @@
     "Appeal hearings are expected next week.",
     "The club continues to deny wrongdoing."
    ],
-   "hot": 6,
    "at": "2026-12-04T14:41Z"
   },
   {
@@ -107,7 +232,6 @@
     "He says a UK pastor gave him £3,500.",
     "Phyno reportedly gave a fan N1 million."
    ],
-   "hot": 3,
    "at": "2026-12-04T14:41Z"
   },
   {
@@ -132,8 +256,7 @@
     "He pointed out errors in its dates.",
     "Funeral details will come from the family."
    ],
-   "at": "2026-12-04T11:41Z",
-   "hot": 9
+   "at": "2026-12-04T11:41Z"
   },
   {
    "id": "frank-mba-denies-ndc-campaign-role",
@@ -189,7 +312,7 @@
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-04T09:42Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "jarvis-rejects-peller-ochacho-house-push-gift",
@@ -216,7 +339,7 @@
    "alt": "Peller and Jarvis together",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-04T09:42Z",
-   "hot": 2
+   "hot": 6
   },
   {
    "id": "wizkid-arrives-lagos-detty-december",
@@ -238,8 +361,7 @@
     "A clip of him carrying his daughter went viral.",
     "Fans expect Detty December shows."
    ],
-   "at": "2026-12-04T09:42Z",
-   "hot": 5
+   "at": "2026-12-04T09:42Z"
   },
   {
    "id": "petrol-depot-prices-rise-crude-96",
@@ -385,8 +507,7 @@
     "Names already submitted will stay on the ballot.",
     "It complicates talks on a single opposition candidate."
    ],
-   "at": "2026-12-04T06:42Z",
-   "hot": 8
+   "at": "2026-12-04T06:42Z"
   },
   {
    "id": "man-united-19th-piers-morgan-relegation-bet",
@@ -402,14 +523,17 @@
     "## United's position",
     "The defeat at St James' Park made Pochettino the first United manager since 1921 to lose his first three league games in charge. With just eight points from 13 matches, the 20-time English champions are 19th in the 20-team table, three points from safety.",
     "## What happens next",
-    "United host Coventry City on Saturday. The club were last relegated from England's top flight in 1974."
+    "United host Coventry City on Saturday. The club were last relegated from England's top flight in 1974.",
+    "## Pochettino speaks",
+    "Ahead of the Coventry game, Pochettino acknowledged the relegation danger and accepted full responsibility for the results. United have scored once and conceded 10 in his three league games, and briefly dropped to the bottom before Crystal Palace fell below them."
    ],
    "more": [
     "United have eight points from 13 games.",
     "Pochettino has lost his first three league games.",
     "They host Coventry City on Saturday."
    ],
-   "at": "2026-12-04T06:42Z"
+   "at": "2026-12-04T06:42Z",
+   "hot": 8
   },
   {
    "id": "bolaji-ogunmola-pulls-movie-youtube",
@@ -791,7 +915,9 @@
     "## Who it affects",
     "The reforms could reshape the operations of leading fintech firms such as OPay, Moniepoint and PalmPay, potentially expanding access to foreign exchange services for millions of Nigerians who use their apps.",
     "## Background",
-    "The naira has come under renewed pressure in recent days, weakening to around ₦1,382 to the dollar in the official market as external reserves dipped, amid tight dollar supply ahead of the festive season."
+    "The naira has come under renewed pressure in recent days, weakening to around ₦1,382 to the dollar in the official market as external reserves dipped, amid tight dollar supply ahead of the festive season.",
+    "## Market overhaul",
+    "On 4 December, the CBN announced a wider restructuring of the foreign exchange market, creating three categories of authorised dealers with share capital requirements of N20 billion and N10 billion for non-bank dealers. It also banned brokerage and intermediation in the official market, directing customers to deal directly with licensed dealers."
    ],
    "more": [
     "Fintechs can now join the official forex market.",
@@ -1439,7 +1565,7 @@
     "The case resumes on 8 December."
    ],
    "at": "2026-12-01T20:41Z",
-   "hot": 4
+   "hot": 9
   },
   {
    "id": "atiku-11-point-cost-of-living-plan",
@@ -1584,64 +1710,6 @@
    "at": "2026-12-01T17:42Z"
   },
   {
-   "id": "inec-removes-2-4m-invalid-voter-names",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-01",
-   "h": "INEC to remove 2.4 million invalid names, cutting voter register to about 100 million",
-   "p": "INEC chairman Joash Amupitan has reportedly said about 2.4 million invalid entries found in the voter register are being removed ahead of the 2027 elections. The clean-up will cut the register from about 103 million to 100 million voters.",
-   "body": [
-    "The Independent National Electoral Commission (INEC) says it has identified about 2.4 million invalid entries in Nigeria's voter register and is removing them ahead of the 2027 general elections.",
-    "## What INEC said",
-    "INEC Chairman Professor Joash Amupitan disclosed this on Tuesday, 1 December 2026, at the commission's fourth regular consultative meeting with leaders of political parties in Abuja. He said the affected records were found in the historical register covering registration exercises from 2011 to 2023.",
-    "According to the chairman, the commission completed a verification exercise after discovering duplicate registrations and other invalid entries, and decided at a meeting on 9 November to deal with duplications flagged through complaints. Their removal will reduce the national voter register from about 103 million to about 100 million.",
-    "## Why it matters",
-    "The clean-up comes as opposition parties have raised concerns about the credibility of the electoral process. At the opposition summit on Monday, NDC candidate Peter Obi called for leaders to meet the INEC chairman to demand answers on the commission's readiness, sparking a public row with the commission.",
-    "## 1.6 million removed so far",
-    "INEC later said it had so far removed 1,608,660 invalid entries from the register, following a review of questionable registrations from the 2025/2026 continuous voter registration and the public display of the preliminary register, and expects the figure to rise as the clean-up continues."
-   ],
-   "more": [
-    "About 2.4 million invalid entries were found.",
-    "The register will drop to about 100 million.",
-    "The entries date from 2011 to 2023."
-   ],
-   "at": "2026-12-01T14:42Z"
-  },
-  {
-   "id": "wike-says-atiku-obi-wont-step-down",
-   "c": "elections",
-   "n": 3,
-   "added": "2026-12-01",
-   "h": "Wike says Atiku and Obi will never step down, Reuben Abati hits back",
-   "p": "FCT Minister Nyesom Wike has predicted that the opposition coalition will collapse because neither Atiku Abubakar nor Peter Obi will give up their ambitions. Broadcaster Reuben Abati said Wike has only one vote like every other Nigerian.",
-   "body": [
-    "FCT Minister Nyesom Wike has dismissed the opposition's coalition talks, predicting that the alliance will fall apart because neither Atiku Abubakar nor Peter Obi is willing to give up his presidential ambition.",
-    "## What Wike said",
-    "Speaking at a media chat in Abuja on Tuesday, 1 December 2026, a day after the opposition summit ended without a consensus candidate, Wike said Atiku would be the last person to step down for anyone and that Obi would never agree either. He said he had never been worried about the coalition.",
-    "Wike also described himself as a political realist and declared that rivals hoping to win Rivers State in 2027 should forget it, saying the state belonged to President Tinubu. He also said Nigerians had been living a fake life before Tinubu took office.",
-    "## Abati responds",
-    "Veteran journalist Reuben Abati criticised the minister on breakfast television, saying Wike had only one vote like every other Nigerian and that the people of Rivers State would decide who wins. He argued that election outcomes are shaped by voters, not the boasts of politicians.",
-    "## Background",
-    "Wike has repeatedly mocked the opposition in recent days, including their plan for joint rallies. Atiku has said he would step down only for a candidate with stronger support, while PRP candidate Donald Duke said he was ready to step aside for a consensus candidate."
-   ],
-   "more": [
-    "Wike says the coalition will scatter.",
-    "He says Rivers belongs to Tinubu.",
-    "Abati says Wike has only one vote."
-   ],
-   "imgs": [
-    "img/wike-says-atiku-obi-wont-step-down-tn.jpg",
-    "img/wike-says-atiku-obi-wont-step-down-tn2.jpg"
-   ],
-   "alts": [
-    "Nyesom Wike in a dark cap, glasses and black outfit speaking at a desk in front of the Nigerian flag",
-    "Atiku Abubakar in a blue cap and agbada speaking into a microphone"
-   ],
-   "alt": "Nyesom Wike in a dark cap, glasses and black outfit speaking at a desk in front of the Nigerian flag and Atiku Abubakar in a blue cap and agbada speaking into a microphone",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-01T14:42Z"
-  },
-  {
    "id": "davido-says-bnxn-not-best-friend",
    "c": "music",
    "n": 1,
@@ -1667,75 +1735,6 @@
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-01T14:42Z"
-  },
-  {
-   "id": "fg-vat-relief-900-items-january",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-01",
-   "h": "FG announces VAT relief on over 900 items including food, medicine and cooking gas",
-   "p": "The Federal Government has reportedly announced tax relief covering more than 900 goods, including food, medicines, cooking gas and transport items, from January 2027. The measures are aimed at easing living costs.",
-   "body": [
-    "The Federal Government has reportedly announced fresh tax relief measures covering more than 900 goods, including food, medicines, cooking gas and transport-related products.",
-    "## The announcement",
-    "The measures were announced in Abuja on Monday, 30 November 2026, by the finance minister, Taiwo Oyedele, as part of efforts to ease the cost of living, improve business cash flow and encourage investment. They are set to take effect from 1 January 2027.",
-    "## The new rules",
-    "The changes are contained in three newly signed tax instruments, including a Value Added Tax (Modification) Order 2026 and new rules on deduction of tax at source. Under the VAT order, a wide range of essential goods will be exempt from or receive relief on VAT.",
-    "## Why it matters",
-    "Nigerians have faced high prices for food, cooking gas and transport, and the relief could reduce costs for millions of households and businesses if it is passed on to consumers. Separate new tax rules affecting digital services such as Netflix and online gaming companies are also due to take effect in 2027."
-   ],
-   "more": [
-    "Over 900 items get VAT relief.",
-    "The measures start on 1 January 2027.",
-    "Food, medicine and cooking gas are covered."
-   ],
-   "at": "2026-12-01T11:42Z"
-  },
-  {
-   "id": "chris-shalom-welcomes-twins-19-years",
-   "c": "music",
-   "n": 2,
-   "added": "2026-12-01",
-   "h": "Gospel singer Chris Shalom and wife welcome twins after 19-year wait",
-   "p": "Gospel singer Chris Shalom and his wife Fidelia have welcomed twins, a boy and a girl, after 19 years of waiting. He shared the news after the children's naming ceremony and encouraged other couples still waiting.",
-   "body": [
-    "Nigerian gospel singer Chris Shalom and his wife, Fidelia, have welcomed twins, Andre Shalom and Christabel Shalom, ending a 19-year wait for children.",
-    "## The announcement",
-    "The singer shared the news on social media on Monday, 30 November 2026, hours after the children's naming ceremony. In his post, he reflected on the years of prayer before the twins arrived, gave thanks to God, and encouraged other couples still waiting for children not to give up.",
-    "## Who he is",
-    "Chris Shalom, who turned 50 in August 2026, is a gospel singer, songwriter, producer and worship leader associated with Christ Embassy. His songs include 'Dry Bones Are Rising', 'Asante Jesu' and 'Power Belongs To You'.",
-    "## How people reacted",
-    "The news drew warm reactions from fans, many of whom celebrated the long-awaited arrival."
-   ],
-   "more": [
-    "The twins are named Andre and Christabel.",
-    "The couple waited 19 years.",
-    "He encouraged other waiting couples."
-   ],
-   "at": "2026-12-01T11:42Z"
-  },
-  {
-   "id": "sunkanmi-omobolanle-becomes-father",
-   "c": "celebs",
-   "n": 1,
-   "added": "2026-12-01",
-   "h": "Actor Sunkanmi Omobolanle welcomes first child after years of marriage",
-   "p": "Nollywood actor Sunkanmi Omobolanle, son of veteran comic actor Papi Luwe, has announced the arrival of his first child. He asked fans to start calling him 'Daddy Posi'.",
-   "body": [
-    "Nollywood actor Sunkanmi Omobolanle has announced the arrival of his first child after years of marriage.",
-    "## The announcement",
-    "In a short Instagram post on Tuesday, 1 December 2026, the actor thanked God and asked fans to start calling him 'Daddy Posi'. He tagged his wife, Abimbola, describing himself as her husband and the father of their child.",
-    "## Celebrations",
-    "Fellow Nollywood stars reportedly took to his comment section to celebrate the news and congratulate the couple.",
-    "## Background",
-    "Sunkanmi is the son of veteran comic actor Sunday Omobolanle, popularly known as Papi Luwe, and the late Kudirat Folashade Omobolanle. Veteran actress Peju Ogunmola is his stepmother. Papi Luwe recently spoke about his first wife and his bond with Ogunmola."
-   ],
-   "more": [
-    "He asked fans to call him 'Daddy Posi'.",
-    "He is the son of comic actor Papi Luwe.",
-    "Nollywood stars congratulated him."
-   ],
-   "at": "2026-12-01T11:42Z"
   }
  ]
 }
