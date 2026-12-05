@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:41 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Saturday, 5 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,57 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "courts-sack-four-opposition-governorship-candidates",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-05",
+   "h": "Courts have removed four opposition governorship candidates ahead of 2027",
+   "p": "Courts have reportedly sacked opposition governorship candidates in Kaduna, Adamawa, Ebonyi and Gombe. Most of the rulings turned on party membership registers and illegal candidate substitutions.",
+   "body": [
+    "Courts have reportedly removed four opposition governorship candidates in Kaduna, Adamawa, Ebonyi and Gombe states ahead of the 2027 elections, in rulings centred on party membership registers and candidate substitution under the Electoral Act 2026.",
+    "## Kaduna",
+    "On 4 December, a Federal High Court in Kaduna ordered INEC to drop Isa Ashiru as the ADC governorship candidate, after a rival argued that his name was missing from the membership register the party submitted to INEC. Ashiru has rejected the ruling and plans to appeal.",
+    "## Adamawa and Ebonyi",
+    "In Adamawa, a Federal High Court in Abuja reportedly removed the ADC's substitute candidate, Tukur Ribadu, around 20 November and ordered INEC to restore Omar Suleiman, who had won the primary, ruling that he had neither withdrawn voluntarily nor died.",
+    "In Ebonyi, a Federal High Court in Abakaliki reportedly cancelled the substitution primary that produced Senator Paulinus Igwe Nwagu as NDC candidate and told INEC to keep Nwofe Boniface. Nwagu has indicated he will appeal.",
+    "## Gombe",
+    "In Gombe, the Court of Appeal voided the PDP candidacy of Professor Isa Ali Pantami around 2–3 December, finding that he joined the party after the deadline for filing membership registers. It ordered a fresh primary within 21 days and barred him from taking part.",
+    "## Background",
+    "Governorship campaigns opened on 9 September 2026, and the governorship elections are scheduled for February 2027. The rulings show how strictly courts are applying the new Electoral Act's rules on membership registers and substitutions."
+   ],
+   "more": [
+    "Rulings hit candidates in Kaduna, Adamawa, Ebonyi and Gombe.",
+    "Most turned on membership registers and substitutions.",
+    "Several candidates plan to appeal."
+   ],
+   "hot": 3,
+   "at": "2026-12-05T14:41Z"
+  },
+  {
+   "id": "trump-names-mike-waltz-press-secretary",
+   "c": "world",
+   "n": 1,
+   "added": "2026-12-05",
+   "h": "Trump names UN ambassador Mike Waltz as next White House press secretary",
+   "p": "Donald Trump says Mike Waltz, the US ambassador to the United Nations, will become White House press secretary from 1 January 2027. The post has been vacant since mid-October.",
+   "body": [
+    "US President Donald Trump has announced that Mike Waltz, the US ambassador to the United Nations, will become the next White House press secretary from 1 January 2027.",
+    "## The announcement",
+    "In a post on his Truth Social platform, Trump praised Waltz as a former congressman and Army Green Beret who served first as national security adviser and then as UN ambassador. He also credited Waltz with driving reforms and cutting billions of dollars from the UN's budget.",
+    "## A vacant post",
+    "Trump has been looking for a replacement for Karoline Leavitt, who stepped down in August after defending him at combative media briefings. Her successor reportedly lasted less than a week, and the job has been vacant since mid-October.",
+    "## Who is Waltz",
+    "Waltz, 52, is a former Florida congressman. He was removed as national security adviser after the so-called 'Signalgate' affair, in which a journalist was accidentally added to a group chat in which officials discussed air strikes on Yemen. Trump then appointed him ambassador to the UN, where he took office in September 2025."
+   ],
+   "more": [
+    "Waltz starts as press secretary on 1 January.",
+    "The post has been vacant since October.",
+    "He is currently US ambassador to the UN."
+   ],
+   "hot": 9,
+   "at": "2026-12-05T14:41Z"
+  },
   {
    "id": "plateau-barkin-ladi-attacks-30-feared-dead",
    "c": "naija",
@@ -34,8 +85,8 @@
     "More than 1,000 houses were reportedly burnt.",
     "The governor ordered more security in the area."
    ],
-   "hot": 1,
-   "at": "2026-12-05T11:41Z"
+   "at": "2026-12-05T11:41Z",
+   "hot": 1
   },
   {
    "id": "obasanjo-son-adeboye-promoted-major-general",
@@ -59,11 +110,11 @@
     "He serves in the Army Corps of Engineers.",
     "He was wounded fighting Boko Haram in 2014."
    ],
-   "hot": 5,
    "img": "img/obasanjo-son-adeboye-promoted-major-general-tn.jpg",
    "alt": "Pastor Enoch Adeboye speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-05T11:41Z"
+   "at": "2026-12-05T11:41Z",
+   "hot": 6
   },
   {
    "id": "trump-pardons-billie-holiday",
@@ -132,7 +183,7 @@
     "More than 500 jobs are said to be at stake."
    ],
    "at": "2026-12-05T09:41Z",
-   "hot": 4
+   "hot": 5
   },
   {
    "id": "ronaldo-988th-goal-al-nassr",
@@ -155,8 +206,7 @@
     "João Félix provided the assist.",
     "Al-Nassr have five games left this year."
    ],
-   "at": "2026-12-05T09:41Z",
-   "hot": 9
+   "at": "2026-12-05T09:41Z"
   },
   {
    "id": "who-cannabis-smoking-probably-carcinogenic",
@@ -224,7 +274,8 @@
     "## Ashiru's response",
     "Ashiru, a former member of the House of Representatives who twice ran for Kaduna governor on the PDP platform before joining the ADC in March, rejected the ruling. In a post on X, he said a court inspection of the register on 30 November showed his name was on it, and urged his supporters to remain calm, adding that his campaign would continue.",
     "## What happens next",
-    "Copies of the written judgment are expected to be released to the parties within the coming week."
+    "Copies of the written judgment are expected to be released to the parties within the coming week.",
+    "Ashiru has said he plans to appeal the judgment, which was delivered by Justice Rilwan Aikawa."
    ],
    "more": [
     "The court ordered INEC to drop Ashiru's name.",
@@ -280,8 +331,7 @@
     "Cards will be at ward level, 9am to 3pm.",
     "New and transferred voters' cards are included."
    ],
-   "at": "2026-12-04T20:42Z",
-   "hot": 8
+   "at": "2026-12-04T20:42Z"
   },
   {
    "id": "obi-did-not-step-down-for-atiku-fact-check",
@@ -389,7 +439,7 @@
     "Keyamo mocked the endorsement on X."
    ],
    "at": "2026-12-04T17:41Z",
-   "hot": 3
+   "hot": 4
   },
   {
    "id": "atiku-10bn-revolving-fund-abeokuta",
@@ -418,7 +468,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-04T17:41Z",
-   "hot": 6
+   "hot": 7
   },
   {
    "id": "senegal-challenges-caf-awards-results",
@@ -1317,7 +1367,9 @@
     "## Background",
     "Jagun Jagun, released on Netflix in 2023, was a major hit.",
     "## K1 De Ultimate moved to tears",
-    "A video shared on 4 December showed Fuji star K1 De Ultimate in tears after watching the film. Adebayo knelt before him, and the musician later prayed for him and praised his work on the sequel."
+    "A video shared on 4 December showed Fuji star K1 De Ultimate in tears after watching the film. Adebayo knelt before him, and the musician later prayed for him and praised his work on the sequel.",
+    "## Plea against piracy",
+    "With the sequel now on Netflix, Adebayo urged fans not to watch, download or share pirated copies, and to report sites circulating it illegally, saying legal streaming revenue supports the livelihoods of everyone involved in making films."
    ],
    "more": [
     "He knelt before his parents for prayers.",
@@ -1665,65 +1717,6 @@
    "at": "2026-12-02T14:41Z"
   },
   {
-   "id": "jose-chameleone-dies-47",
-   "c": "music",
-   "n": 2,
-   "added": "2026-12-02",
-   "h": "Ugandan music star Jose Chameleone dies at 47, days before 25th anniversary concert",
-   "p": "Ugandan music star Jose Chameleone has reportedly died aged 47 after a medical emergency in Kampala. He died days before a concert planned to celebrate his 25 years in music.",
-   "body": [
-    "Ugandan music star Jose Chameleone has reportedly died at the age of 47, days before a major concert planned to celebrate his 25 years in music.",
-    "## What happened",
-    "According to his manager, the singer had a haircut on Monday, 1 December 2026, before attending a press conference, taking part in rehearsals and appearing on a television show. After rehearsals ended at about 8pm, he reportedly suffered a medical emergency and was rushed to St. Francis Hospital in Nsambya, Kampala, where he was pronounced dead.",
-    "## His mother's account",
-    "His mother, Prossy Mayanja, said the singer had recently fractured his foot during concert rehearsals and was in pain. She said she was told his condition worsened at the hospital after he received an injection for the pain, and that the family learned of his death by phone while on their way to the hospital. The family is awaiting post-mortem results, which are expected to shed more light on what happened.",
-    "## Final moments",
-    "His barber shared a video of their last session together, showing the two joking and chatting while the singer got a fresh haircut hours before his death.",
-    "## His legacy",
-    "Chameleone was one of East Africa's best-known musicians, and his Unlimited Reloaded concert, scheduled for 4 December, was meant to mark 25 years of his career. Fans across Africa have been mourning his death.",
-    "## His burial wishes",
-    "After his death, an old 2022 television interview resurfaced in which the singer, whose real name was Joseph Mayanja, shared unusual wishes for his funeral, including being buried in a transparent glass casket so mourners could see him.",
-    "## Manager's account",
-    "His long-time manager, Robert Nkuuke, said the singer died at about 11:33pm on 1 December at the hospital in Nsambya. He said Chameleone had been given an injection by his personal doctor at his hotel on the night he died, and that the effect reportedly went to his heart. The official cause of death has not yet been confirmed.",
-    "## Burial delayed",
-    "His family has said the burial will be delayed for about two months, with his body preserved in the meantime, because his children are abroad sitting academic exams.",
-    "Nigerian star Davido was among those who paid tribute, sharing a photo of himself with Chameleone alongside a heartfelt message.",
-    "## Davido's tribute",
-    "Davido paid tribute on 4 December, recalling that on his first trip to Uganda around 2013 or 2014, Chameleone personally picked him up in his Cadillac and drove him around throughout the visit. He also noted that he later worked with Chameleone's younger brother, Pallaso."
-   ],
-   "more": [
-    "He died after a medical emergency in Kampala.",
-    "His family is awaiting post-mortem results.",
-    "His 25th anniversary concert was set for 4 December."
-   ],
-   "at": "2026-12-02T11:42Z"
-  },
-  {
-   "id": "caf-awards-lagos-hakimi-drogba-infantino",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-12-02",
-   "h": "CAF Awards: Hakimi, Drogba and Infantino expected in Lagos tonight",
-   "p": "Football stars including Achraf Hakimi and Didier Drogba, as well as FIFA president Gianni Infantino, are reportedly expected in Lagos for the 2026 CAF Awards on Wednesday. Hakimi is the leading contender for Men's Player of the Year.",
-   "body": [
-    "Lagos is preparing to host some of the biggest names in football as Nigeria stages the 2026 Confederation of African Football (CAF) Awards on Wednesday, 2 December 2026, at the Wole Soyinka Centre for Culture and the Creative Arts, formerly the National Theatre.",
-    "## Who is coming",
-    "Morocco defender Achraf Hakimi, the leading contender for the Men's Player of the Year award, Ivorian legend Didier Drogba and FIFA president Gianni Infantino are among the football figures reportedly expected at the ceremony. Organisers have been finalising arrangements for security, transport, accreditation and guest management.",
-    "## The hosts",
-    "The ceremony will be hosted by Nigerian comedian and actor Bovi Ugboma and Ivorian television presenter Rayana Assi, with awards in 18 categories.",
-    "## Background",
-    "Nigeria last hosted the awards in Abuja in January 2017, when Algeria's Riyad Mahrez and Nigeria's Asisat Oshoala won the men's and women's player of the year titles. The event will be broadcast on several television stations and streaming platforms.",
-    "## The winner",
-    "Achraf Hakimi went on to win the Men's Player of the Year award for the second year running."
-   ],
-   "more": [
-    "Hakimi leads the Men's Player of the Year race.",
-    "Drogba and Infantino are expected.",
-    "Bovi and Rayana Assi will host."
-   ],
-   "at": "2026-12-02T11:42Z"
-  },
-  {
    "id": "dangote-world-27th-richest",
    "c": "naija",
    "n": 2,
@@ -1746,7 +1739,7 @@
     "He climbed 26 places to 27th."
    ],
    "at": "2026-12-02T09:41Z",
-   "hot": 7
+   "hot": 8
   }
  ]
 }
