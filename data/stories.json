@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Saturday, 5 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,101 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "chelsea-thrash-liverpool-3-0",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-05",
+   "h": "Chelsea thrash Liverpool 3-0 at Stamford Bridge",
+   "p": "Chelsea beat Liverpool 3-0, with goals from Moises Caicedo, Emmanuel Emegha and Estevao. Xabi Alonso called it his side's best all-round display of the season.",
+   "body": [
+    "Chelsea beat Liverpool 3-0 at Stamford Bridge on Saturday, 5 December 2026, for their second Premier League win in a week.",
+    "## The goals",
+    "Captain Moises Caicedo opened the scoring in the 17th minute, heading in a Pedro Neto corner. Substitute Emmanuel Emegha doubled the lead in the 82nd minute, and Estevao added a third shortly afterwards.",
+    "Chelsea had two first-half penalty appeals turned down, for contact by Virgil van Dijk on Danny Welbeck and a possible handball by Milo Kerkez, with VAR backing the referee both times.",
+    "## What Alonso said",
+    "Chelsea manager Xabi Alonso reportedly described the performance as his side's finest all-round display of the season, but urged his players not to get carried away, comparing it with how they handled their recent difficult run.",
+    "## The table",
+    "The win lifted Chelsea to seventh with 22 points, after they had lost three in a row before beating Crystal Palace 2-1 in midweek. They travel to Manchester City next."
+   ],
+   "more": [
+    "Caicedo, Emegha and Estevao scored.",
+    "Chelsea are now seventh with 22 points.",
+    "They face Manchester City next."
+   ],
+   "hot": 3,
+   "at": "2026-12-05T17:41Z"
+  },
+  {
+   "id": "mtn-network-outage-fibre-cuts",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-05",
+   "h": "MTN blames fibre cuts for network outage across Nigeria",
+   "p": "MTN subscribers across Nigeria reportedly struggled to browse, make calls or send texts on Saturday. The network blamed fibre-optic cable cuts caused by road construction.",
+   "body": [
+    "MTN Nigeria subscribers in several parts of the country reportedly struggled to use the network on Saturday, 5 December 2026, with many unable to browse the internet, make calls or receive text messages.",
+    "## What happened",
+    "The outage triggered a wave of complaints on social media from customers who said they could not access MTN services, raising concerns among people who rely on the network for business, work and daily communication.",
+    "## MTN's explanation",
+    "MTN Nigeria acknowledged that some customers were having difficulty using its services and blamed the disruption on fibre-optic cable cuts caused by road construction work in several locations. Fibre-optic cables carry the data that supports voice and internet services, so damage to them can affect large numbers of subscribers."
+   ],
+   "more": [
+    "Customers could not browse, call or text.",
+    "MTN blamed fibre cuts from road works.",
+    "Many complained on social media."
+   ],
+   "hot": 5,
+   "at": "2026-12-05T17:41Z"
+  },
+  {
+   "id": "sabinus-gehgeh-boxing-face-off",
+   "c": "creators",
+   "n": 1,
+   "added": "2026-12-05",
+   "h": "Sabinus and GehGeh face off on stage ahead of celebrity boxing nights",
+   "p": "Skit makers Sabinus and GehGeh have sparked talk of a boxing match after a tense stage face-off at a celebrity boxing show event. Neither has confirmed a fight.",
+   "body": [
+    "Comedians Sabinus and GehGeh have set social media buzzing after a tense face-off on stage at NovaWorks Live, a celebrity boxing and entertainment show.",
+    "## The face-off",
+    "Footage circulating online shows the two skit makers standing face to face and staring each other down, a moment many fans read as a preview of a fight in the ring.",
+    "## The boxing nights",
+    "The tension appears linked to a series of celebrity boxing bouts scheduled for four nights in Lagos, on 13, 15, 20 and 22 December, which aim to combine combat sport with entertainment and feature some of Nigeria's best-known online personalities.",
+    "## Will they fight?",
+    "Neither Sabinus nor GehGeh has confirmed whether, or when, they will meet in the ring."
+   ],
+   "more": [
+    "The pair staged a tense face-off.",
+    "Boxing nights are set for 13 to 22 December.",
+    "Neither has confirmed a fight."
+   ],
+   "hot": 8,
+   "at": "2026-12-05T17:41Z"
+  },
+  {
+   "id": "asake-wizkid-jogodo-top-spotify-nigeria-2026",
+   "c": "music",
+   "n": 1,
+   "added": "2026-12-05",
+   "h": "Asake and Wizkid's Jogodo is Nigeria's most-streamed song of 2026",
+   "p": "Asake and Wizkid's Jogodo topped Spotify's 2026 year-end chart in Nigeria. Asake features on seven of the top 10 songs, while newcomer Mavo has two.",
+   "body": [
+    "Asake and Wizkid's collaboration 'Jogodo' was the most-streamed song in Nigeria on Spotify in 2026, according to the platform's year-end Wrapped data released on 2 December.",
+    "## Asake's year",
+    "Asake features on seven of the 10 most-streamed songs in the country. As well as 'Jogodo', which also ranked among the most-shared songs on the platform in Nigeria, his entries include 'Forgiveness' at fourth, his collaboration with French producer DJ Snake, 'WORSHIP' at sixth and 'MCBH' at eighth.",
+    "## Rising star Mavo",
+    "Newcomer Mavo had two songs in the top 10: 'Big Bum Bum' with Kidd Carder at third and his solo record 'Tumo Weto' at seventh.",
+    "## Others on the list",
+    "BNXN and producer Sarz's 'Back Outside' came fifth."
+   ],
+   "more": [
+    "Jogodo was number one in Nigeria.",
+    "Asake is on seven of the top 10.",
+    "Mavo has two songs on the list."
+   ],
+   "hot": 9,
+   "at": "2026-12-05T17:41Z"
+  },
   {
    "id": "courts-sack-four-opposition-governorship-candidates",
    "c": "elections",
@@ -38,8 +133,8 @@
     "Most turned on membership registers and substitutions.",
     "Several candidates plan to appeal."
    ],
-   "hot": 3,
-   "at": "2026-12-05T14:41Z"
+   "at": "2026-12-05T14:41Z",
+   "hot": 7
   },
   {
    "id": "trump-names-mike-waltz-press-secretary",
@@ -62,7 +157,6 @@
     "The post has been vacant since October.",
     "He is currently US ambassador to the UN."
    ],
-   "hot": 9,
    "at": "2026-12-05T14:41Z"
   },
   {
@@ -86,7 +180,7 @@
     "The governor ordered more security in the area."
    ],
    "at": "2026-12-05T11:41Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "obasanjo-son-adeboye-promoted-major-general",
@@ -113,8 +207,7 @@
    "img": "img/obasanjo-son-adeboye-promoted-major-general-tn.jpg",
    "alt": "Pastor Enoch Adeboye speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-05T11:41Z",
-   "hot": 6
+   "at": "2026-12-05T11:41Z"
   },
   {
    "id": "trump-pardons-billie-holiday",
@@ -163,7 +256,7 @@
   {
    "id": "next-cash-carry-abuja-sealed",
    "c": "naija",
-   "n": 1,
+   "n": 3,
    "added": "2026-12-05",
    "h": "Next Cash & Carry supermarket in Abuja sealed over court order",
    "p": "Abuja authorities have reportedly sealed the Next Cash & Carry supermarket in Jahi following a court order. The reason has not been made public, and more than 500 jobs are said to be affected.",
@@ -175,7 +268,9 @@
     "## Background",
     "The supermarket reopened in August 2026 after being disrupted by a major fire in December 2021.",
     "## Reactions",
-    "Some social media users linked the closure to Peter Obi because of his past association with the business, while others accused the FCT administration of political interference. No evidence of a political motive has been presented, and neither AMAC nor the supermarket's management had given a detailed public explanation."
+    "Some social media users linked the closure to Peter Obi because of his past association with the business, while others accused the FCT administration of political interference. No evidence of a political motive has been presented, and neither AMAC nor the supermarket's management had given a detailed public explanation.",
+    "## Obi's family business",
+    "Later reports described the supermarket as a family business of NDC presidential candidate Peter Obi, who founded Next (Nig) International Ltd in the 1990s and served as its chief executive. A security official at the mall reportedly said the seal was linked to unpaid taxes, while business inside was said to be continuing as usual. Calls to the numbers on the council's notice went unanswered."
    ],
    "more": [
     "The store was sealed under a court order.",
@@ -183,7 +278,7 @@
     "More than 500 jobs are said to be at stake."
    ],
    "at": "2026-12-05T09:41Z",
-   "hot": 5
+   "hot": 1
   },
   {
    "id": "ronaldo-988th-goal-al-nassr",
@@ -257,7 +352,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-05T06:41Z",
-   "hot": 2
+   "hot": 4
   },
   {
    "id": "court-removes-ashiru-adc-kaduna-candidate",
@@ -438,8 +533,7 @@
     "The ADC says voters, not Obasanjo, will decide Atiku's future.",
     "Keyamo mocked the endorsement on X."
    ],
-   "at": "2026-12-04T17:41Z",
-   "hot": 4
+   "at": "2026-12-04T17:41Z"
   },
   {
    "id": "atiku-10bn-revolving-fund-abeokuta",
@@ -467,8 +561,7 @@
    "img": "img/atiku-10bn-revolving-fund-abeokuta-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-04T17:41Z",
-   "hot": 7
+   "at": "2026-12-04T17:41Z"
   },
   {
    "id": "senegal-challenges-caf-awards-results",
@@ -924,14 +1017,17 @@
     "## What happens next",
     "United host Coventry City on Saturday. The club were last relegated from England's top flight in 1974.",
     "## Pochettino speaks",
-    "Ahead of the Coventry game, Pochettino acknowledged the relegation danger and accepted full responsibility for the results. United have scored once and conceded 10 in his three league games, and briefly dropped to the bottom before Crystal Palace fell below them."
+    "Ahead of the Coventry game, Pochettino acknowledged the relegation danger and accepted full responsibility for the results. United have scored once and conceded 10 in his three league games, and briefly dropped to the bottom before Crystal Palace fell below them.",
+    "## Fans block team bus",
+    "On Saturday, about 100 fans reportedly protested outside the club's Carrington training ground, blocking the only access road and forcing the team bus to turn back before the Coventry match. Pochettino was seen speaking with police and protesters."
    ],
    "more": [
     "United have eight points from 13 games.",
     "Pochettino has lost his first three league games.",
     "They host Coventry City on Saturday."
    ],
-   "at": "2026-12-04T06:42Z"
+   "at": "2026-12-04T06:42Z",
+   "hot": 6
   },
   {
    "id": "bolaji-ogunmola-pulls-movie-youtube",
@@ -1596,28 +1692,6 @@
    "at": "2026-12-02T20:42Z"
   },
   {
-   "id": "thugs-attack-apc-offices-ibadan",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-02",
-   "h": "Gunshots fired as suspected thugs attack APC campaign offices in Ibadan",
-   "p": "Suspected political thugs reportedly attacked three APC campaign offices in Ibadan overnight, firing gunshots and destroying billboards of President Tinubu and governorship candidate Sharafadeen Alli. The party's campaign organisation confirmed the attacks.",
-   "body": [
-    "Suspected political thugs reportedly attacked three All Progressives Congress (APC) campaign offices in Ibadan, the Oyo State capital, firing gunshots and destroying campaign materials.",
-    "## What happened",
-    "According to Bisi Oladele, spokesperson for the Senator Sharafadeen Alli Campaign Organisation, the attacks took place between midnight and 1am. The targets reportedly included the campaign headquarters in Dandaru, an office in Mokola, and the office of Power Minister Joseph Tegbe in the Yemetu area of the city.",
-    "Billboards, posters and banners bearing the images of President Bola Tinubu and Senator Alli, the party's governorship candidate in Oyo State, were said to have been destroyed. A video of the aftermath has been circulating online.",
-    "## Rising tension",
-    "The attack is the latest in a series of incidents of pre-election violence affecting different parties. In recent weeks, NDC supporters were attacked in Delta State, a pro-Tinubu Rainbow Coalition venue was attacked in Imo State, a Rivers APC campaign official was shot dead, and the ADC raised alarm over an alleged plot against Atiku Abubakar's convoy."
-   ],
-   "more": [
-    "Three APC offices in Ibadan were reportedly attacked.",
-    "Gunshots were fired and billboards destroyed.",
-    "The attacks happened between midnight and 1am."
-   ],
-   "at": "2026-12-02T17:42Z"
-  },
-  {
    "id": "tinubu-eligibility-cases-fine-fbi-foia",
    "c": "politics",
    "n": 2,
@@ -1665,81 +1739,6 @@
     "Several colleagues have visited her."
    ],
    "at": "2026-12-02T17:42Z"
-  },
-  {
-   "id": "vdm-condemns-mockery-zik-nwaikiri-death",
-   "c": "creators",
-   "n": 1,
-   "added": "2026-12-02",
-   "h": "VeryDarkMan condemns Nigerians mocking killing of Rivers APC campaign director",
-   "p": "Activist VeryDarkMan has criticised social media users who mocked the killing of Rivers APC campaign official Zik Nwaikiri. He asked whether basic decency had been abandoned because of politics.",
-   "body": [
-    "Social media activist Martins Vincent Otse, popularly known as VeryDarkMan (VDM), has criticised Nigerians who mocked the death of an APC campaign official in Rivers State.",
-    "## What happened",
-    "Hon. Zik Nwaikiri, who reportedly served as campaign Director-General for an APC-linked figure in Rivers State, was said to have been shot dead by unknown gunmen in Omoku. After news of his death was shared online, some social media users posted mocking comments.",
-    "## VDM's reaction",
-    "In a video posted on his Instagram page on Wednesday, 2 December 2026, VDM reacted to the comments, asking whether people had abandoned basic human decency simply because of political differences. He urged Nigerians not to celebrate anyone's death over politics.",
-    "## Background",
-    "The killing adds to growing concern about violence ahead of the 2027 elections. In recent weeks, NDC supporters were attacked in Delta State, a pro-Tinubu rally venue was attacked in Imo State, and the ADC raised alarm over an alleged plot against Atiku Abubakar's convoy. VDM has also been in the news this week over his comments on Peter Obi's chances."
-   ],
-   "more": [
-    "Zik Nwaikiri was reportedly shot dead in Omoku.",
-    "Some users mocked his death online.",
-    "VDM said politics should not kill decency."
-   ],
-   "img": "img/vdm-condemns-mockery-zik-nwaikiri-death-tn.jpg",
-   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T14:41Z"
-  },
-  {
-   "id": "jorginho-fails-drug-test-ban",
-   "c": "sport",
-   "n": 2,
-   "added": "2026-12-02",
-   "h": "Former Chelsea and Arsenal star Jorginho fails drug test, faces possible four-year ban",
-   "p": "Midfielder Jorginho has reportedly failed a doping test, with both his A and B samples showing a banned diuretic. The Flamengo player could face a ban of up to four years if found guilty.",
-   "body": [
-    "Former Chelsea and Arsenal midfielder Jorginho has reportedly failed a drug test and could face a lengthy ban from football.",
-    "## The test",
-    "The 34-year-old Italy international, who now plays for Brazilian club Flamengo, reportedly tested positive before the club's Copa Libertadores semi-final against Argentine side Estudiantes in October. The test is said to have detected a type of diuretic, a substance banned under World Anti-Doping Agency rules because it can mask other prohibited substances.",
-    "Jorginho reportedly asked for his B sample to be tested, but it also returned an adverse finding.",
-    "## What happens next",
-    "He is expected to appear before the disciplinary tribunal of CONMEBOL, South American football's governing body, next week in Paraguay. If found guilty, he could face a ban of up to four years.",
-    "## Background",
-    "Jorginho won the Champions League and the European Championship in 2021 and later played for Arsenal before moving to Brazil."
-   ],
-   "more": [
-    "Both A and B samples reportedly tested positive.",
-    "The substance was a banned diuretic.",
-    "He faces a CONMEBOL tribunal next week."
-   ],
-   "at": "2026-12-02T14:41Z"
-  },
-  {
-   "id": "dangote-world-27th-richest",
-   "c": "naija",
-   "n": 2,
-   "added": "2026-12-02",
-   "h": "Dangote jumps 26 places to become world's 27th richest person",
-   "p": "Aliko Dangote's net worth reportedly rose by $29.4 billion in a single day to about $68.3 billion after his refinery's stock market debut. He is now ranked the world's 27th richest person.",
-   "body": [
-    "Africa's richest man, Aliko Dangote, has reportedly climbed 26 places to become the world's 27th wealthiest person, following the stock market debut of his petroleum refinery.",
-    "## A record day",
-    "According to the Bloomberg Billionaires Index, Dangote's estimated net worth rose by $29.4 billion on Tuesday, 1 December 2026, a jump of about 75%, taking his total fortune to about $68.3 billion.",
-    "## The listing",
-    "The surge followed the strong rally in shares of Dangote Petroleum Refinery and Petrochemicals on the Nigerian Exchange. The shares, sold to the public at ₦525 each, reportedly opened at ₦650 and traded as high as ₦682.50 during the first session.",
-    "The refinery is valued at tens of trillions of naira, making it one of the most valuable listed companies in Africa. Dangote has also set a dividend target for shareholders, following an interim dividend of ₦2.05 trillion.",
-    "## Biggest one-day gain",
-    "Later figures showed the jump was the largest single-day wealth increase recorded by any billionaire, ahead of one-day gains by figures such as Elon Musk, Jeff Bezos and Mark Zuckerberg. The refinery raised about $2.05 billion through its 'People's IPO', increasing the offer by 30% to 5.33 billion shares after receiving about 3.69 million applications."
-   ],
-   "more": [
-    "His wealth rose by $29.4bn in a day.",
-    "He is now worth about $68.3bn.",
-    "He climbed 26 places to 27th."
-   ],
-   "at": "2026-12-02T09:41Z",
-   "hot": 8
   }
  ]
 }
