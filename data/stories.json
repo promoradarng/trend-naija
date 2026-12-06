@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Saturday, 5 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Sunday, 6 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,81 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "adeleke-rejects-tinubu-apc-invitation",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-06",
+   "h": "Adeleke reportedly turns down Tinubu's invitation to join APC",
+   "p": "Osun Governor Ademola Adeleke has reportedly told President Tinubu he will not join the APC, despite two groups of emissaries sent to persuade him. He is currently a member of the Accord Party.",
+   "body": [
+    "Osun State Governor Ademola Adeleke has reportedly turned down fresh efforts by President Bola Tinubu to bring him into the All Progressives Congress (APC).",
+    "## What happened",
+    "According to APC members familiar with the matter, Tinubu sent two separate groups of emissaries to Adeleke over the past two weeks, reportedly including serving and former South-West governors and some traditional rulers.",
+    "Adeleke is said to have made his position clear during a phone call with the President in Lagos last week, held in the presence of an emissary and some of his loyalists. Tinubu reportedly told the governor that he loved him and his family and wanted him in the party.",
+    "## Adeleke's reasons",
+    "The governor, who is a member of the Accord Party, reportedly told Tinubu he was unwilling to switch, pointing to how the APC's Osun chapter had rejected him earlier when he sought to leave the Peoples Democratic Party (PDP). A source said he remained respectful throughout and wanted to avoid fresh controversy."
+   ],
+   "more": [
+    "Tinubu reportedly sent two groups of emissaries.",
+    "Adeleke told him by phone he would not switch.",
+    "He is currently in the Accord Party."
+   ],
+   "hot": 1,
+   "img": "img/adeleke-rejects-tinubu-apc-invitation-tn.jpg",
+   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-06T06:41Z"
+  },
+  {
+   "id": "adesanya-loses-to-kopylov-fifth-straight",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-06",
+   "h": "Israel Adesanya loses to Roman Kopylov, his fifth straight defeat",
+   "p": "Nigerian-born former UFC champion Israel Adesanya lost to Roman Kopylov by unanimous decision in Riyadh. It is his fifth consecutive defeat since 2023.",
+   "body": [
+    "Former UFC middleweight champion Israel Adesanya lost to Roman Kopylov by unanimous decision in the main event of UFC Saudi Arabia at the ANB Arena in Riyadh on Saturday, 5 December 2026.",
+    "## The fight",
+    "The judges scored the bout 49-46, 48-47 and 48-47 for Kopylov, who stepped in as a late replacement after Sharaputdin Magomedov withdrew on medical advice. Kopylov reportedly came close to finishing Adesanya during the fight.",
+    "## A tough run",
+    "The defeat is Adesanya's fifth in a row. Since reclaiming the middleweight title from Alex Pereira in 2023, he has lost to Sean Strickland, Dricus Du Plessis, Nassourdine Imavov, Joe Pyfer and now Kopylov. Kopylov is not in the UFC's official rankings, making him arguably the lowest-ranked opponent Adesanya has faced since 2018.",
+    "## His earnings",
+    "Despite the loss, Adesanya reportedly earned an estimated $449,000 for the bout, plus $16,000 for compliance. Kopylov took home less overall, though his total was boosted by a $100,000 performance bonus."
+   ],
+   "more": [
+    "Kopylov won by unanimous decision.",
+    "It is Adesanya's fifth straight loss.",
+    "He reportedly earned about $449,000."
+   ],
+   "hot": 5,
+   "at": "2026-12-06T06:41Z"
+  },
+  {
+   "id": "apc-chairman-200000-agents-2027",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-06",
+   "h": "APC says it has uploaded 95% of its 200,000 polling agents",
+   "p": "APC national chairman Nentawe Yilwatda says the party has uploaded 95% of more than 200,000 polling agents ahead of 2027. He also put the party's canvassers at about 1.76 million.",
+   "body": [
+    "The All Progressives Congress (APC) says it has completed 95% of the upload of its polling agents for the 2027 elections, covering more than 200,000 people.",
+    "## What the chairman said",
+    "Speaking on a podcast about how the party plans to win in 2027, APC national chairman Professor Nentawe Yilwatda said the remaining 5% would be completed before the deadline for uploading agents. He said the agents were separate from the party's canvassers.",
+    "Yilwatda said the canvasser upload, covering 10 people per polling unit, had reached about 60% nationwide, putting the target at about 1.76 million canvassers, not counting ward-level agents. He added that another 8,000 people had been captured at local government, state and national levels.",
+    "## Party structure",
+    "The chairman said the party had published the names of its executives on its portal, putting the number at more than 261,000. He also addressed the perception that APC membership protects politicians from prosecution.",
+    "## Background",
+    "The presidential election is scheduled for 27 January 2027."
+   ],
+   "more": [
+    "95% of 200,000 agents uploaded.",
+    "Canvassers put at about 1.76 million.",
+    "The party lists over 261,000 executives."
+   ],
+   "hot": 8,
+   "at": "2026-12-06T06:41Z"
+  },
   {
    "id": "chelsea-thrash-liverpool-3-0",
    "c": "sport",
@@ -37,7 +112,7 @@
     "They face Manchester City next."
    ],
    "at": "2026-12-05T17:41Z",
-   "hot": 3
+   "hot": 6
   },
   {
    "id": "mtn-network-outage-fibre-cuts",
@@ -58,8 +133,7 @@
     "MTN blamed fibre cuts from road works.",
     "Many complained on social media."
    ],
-   "at": "2026-12-05T17:41Z",
-   "hot": 5
+   "at": "2026-12-05T17:41Z"
   },
   {
    "id": "sabinus-gehgeh-boxing-face-off",
@@ -82,8 +156,7 @@
     "Boxing nights are set for 13 to 22 December.",
     "Neither has confirmed a fight."
    ],
-   "at": "2026-12-05T17:41Z",
-   "hot": 8
+   "at": "2026-12-05T17:41Z"
   },
   {
    "id": "asake-wizkid-jogodo-top-spotify-nigeria-2026",
@@ -106,8 +179,7 @@
     "Asake is on seven of the top 10.",
     "Mavo has two songs on the list."
    ],
-   "at": "2026-12-05T17:41Z",
-   "hot": 9
+   "at": "2026-12-05T17:41Z"
   },
   {
    "id": "courts-sack-four-opposition-governorship-candidates",
@@ -134,7 +206,7 @@
     "Several candidates plan to appeal."
    ],
    "at": "2026-12-05T14:41Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "trump-names-mike-waltz-press-secretary",
@@ -182,7 +254,7 @@
     "The governor ordered more security in the area."
    ],
    "at": "2026-12-05T11:41Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "obasanjo-son-adeboye-promoted-major-general",
@@ -280,7 +352,7 @@
     "More than 500 jobs are said to be at stake."
    ],
    "at": "2026-12-05T09:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "ronaldo-988th-goal-al-nassr",
@@ -354,7 +426,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-05T06:41Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "court-removes-ashiru-adc-kaduna-candidate",
@@ -1021,7 +1093,9 @@
     "## Pochettino speaks",
     "Ahead of the Coventry game, Pochettino acknowledged the relegation danger and accepted full responsibility for the results. United have scored once and conceded 10 in his three league games, and briefly dropped to the bottom before Crystal Palace fell below them.",
     "## Fans block team bus",
-    "On Saturday, about 100 fans reportedly protested outside the club's Carrington training ground, blocking the only access road and forcing the team bus to turn back before the Coventry match. Pochettino was seen speaking with police and protesters."
+    "On Saturday, about 100 fans reportedly protested outside the club's Carrington training ground, blocking the only access road and forcing the team bus to turn back before the Coventry match. Pochettino was seen speaking with police and protesters.",
+    "## First win for Pochettino",
+    "After police cleared the road, the match kicked off about 90 minutes late, and United beat Coventry 3-1 to give Pochettino his first league win. Matheus Cunha scored twice and Bruno Fernandes added a third before half-time, with Jack Rudoni pulling one back for Coventry. United host RB Leipzig in the Champions League next."
    ],
    "more": [
     "United have eight points from 13 games.",
@@ -1029,7 +1103,7 @@
     "They host Coventry City on Saturday."
    ],
    "at": "2026-12-04T06:42Z",
-   "hot": 6
+   "hot": 4
   },
   {
    "id": "bolaji-ogunmola-pulls-movie-youtube",
@@ -1621,30 +1695,6 @@
    "at": "2026-12-03T06:41Z"
   },
   {
-   "id": "jonathan-urges-governors-free-campaigns",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-02",
-   "h": "Jonathan urges governors to stop political violence and let opposition campaign freely",
-   "p": "Former President Goodluck Jonathan has reportedly written to the 36 governors urging them to condemn political violence and allow opposition parties to campaign freely ahead of 2027. He cited shootings at campaign events in Delta and Edo states.",
-   "body": [
-    "Former President Goodluck Jonathan has urged Nigeria's 36 state governors to condemn political violence and address reported restrictions on opposition campaigns ahead of the 2027 general elections.",
-    "## The letter",
-    "In a personally signed letter dated 26 November 2026 and addressed to the chairman of the Nigeria Governors' Forum, Kwara State Governor AbdulRahman AbdulRazaq, Jonathan reportedly called on the forum to act urgently against intimidation, attacks and practices that stop political parties from freely engaging voters.",
-    "He described what he called a disturbing escalation of violence and restrictions on political activity, saying reports of attacks at political gatherings, clashes between supporters, shootings and intimidation of opponents were deeply troubling. He said governors across party lines had a duty to protect democracy.",
-    "## Incidents cited",
-    "Jonathan reportedly singled out a fatal shooting at a campaign rally in Delta State and another shooting near an airport in Edo State as especially alarming, saying they should serve as a warning.",
-    "## Background",
-    "His intervention comes amid a run of violent incidents affecting different parties, including an attack on NDC supporters in Delta, attacks on APC campaign offices in Ibadan and a pro-Tinubu rally venue in Imo, and the killing of an APC campaign official in Rivers State."
-   ],
-   "more": [
-    "Jonathan wrote to the Governors' Forum chairman.",
-    "He cited shootings in Delta and Edo.",
-    "He urged governors to protect free campaigning."
-   ],
-   "at": "2026-12-02T20:42Z"
-  },
-  {
    "id": "ok-movement-urges-atiku-back-obi-kwankwaso",
    "c": "elections",
    "n": 1,
@@ -1694,55 +1744,6 @@
     "The funds are for 2027 election preparations."
    ],
    "at": "2026-12-02T20:42Z"
-  },
-  {
-   "id": "tinubu-eligibility-cases-fine-fbi-foia",
-   "c": "politics",
-   "n": 2,
-   "added": "2026-12-02",
-   "h": "Court fines Atiku's lawyer in Tinubu certificate suit as US FOIA case moves to 2027",
-   "p": "A Federal High Court in Abuja has reportedly fined the lawyer for Atiku and the ADC ₦250,000 in their suit challenging President Tinubu's eligibility. Separately, a US court set February and March 2027 for further hearings in a records case linked to Tinubu.",
-   "body": [
-    "Two legal cases linked to President Bola Tinubu's eligibility for the 2027 election saw fresh developments on Wednesday, 2 December 2026.",
-    "## Lawyer fined in Abuja",
-    "Justice Inyang Ekwo of the Federal High Court in Abuja reportedly ordered Joseph Onu, the lawyer representing Atiku Abubakar and the African Democratic Congress (ADC), to pay a ₦250,000 fine. The court said his application over subpoenas that had not been issued prevented it from hearing the suit, which challenges Tinubu's eligibility to contest. Onu had told the court that requests to compel the heads of the NYSC and INEC to appear as witnesses had not been granted.",
-    "## US records case",
-    "Meanwhile, a United States federal court has issued a new schedule in a Freedom of Information Act lawsuit involving records linked to the president, setting February and March 2027 for further hearings. Tinubu's US lawyer, Oluwole Afolabi, said in a statement released through the presidency that the order contains no adverse finding against the president and does not address his eligibility for the 2027 election.",
-    "## Background",
-    "Questions over Tinubu's records have been raised by opposition figures since the 2023 election, and the presidency has consistently insisted he is qualified to run."
-   ],
-   "more": [
-    "Atiku's lawyer was fined ₦250,000.",
-    "The US records case resumes in early 2027.",
-    "Tinubu's lawyer says there is no adverse finding."
-   ],
-   "img": "img/tinubu-eligibility-cases-fine-fbi-foia-tn.jpg",
-   "alt": "Atiku Abubakar and President Bola Tinubu side by side",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-02T17:42Z"
-  },
-  {
-   "id": "kanayo-visits-ngozi-nwosu-hospital-song",
-   "c": "celebs",
-   "n": 1,
-   "added": "2026-12-02",
-   "h": "Kanayo O. Kanayo visits ailing Ngozi Nwosu in hospital, sings their old song",
-   "p": "Veteran actor Kanayo O. Kanayo has reportedly visited Ngozi Nwosu in hospital, where the two sang a song they always shared. Nwosu is preparing for another surgery.",
-   "body": [
-    "Veteran Nollywood actor Kanayo O. Kanayo paid a heartfelt visit to his ailing colleague Ngozi Nwosu in hospital on Wednesday, 2 December 2026.",
-    "## The visit",
-    "In an Instagram post, the actor said he and Nwosu had a song they always sang whenever they met, and that they sang it again during his visit. A video showed him holding her hand and dancing beside her hospital bed, a moment that moved many fans.",
-    "## Her health",
-    "Nwosu has been battling health challenges and is preparing for another surgery. Last week, actresses Sola Sobowale, Ebele Okaro, Chinyere Wilfred and Gloria Young also visited her and appealed to Nigerians to support her financially. In July, she said she had spent three weeks in hospital and needed money for three surgeries.",
-    "## Background",
-    "Nwosu is one of Nollywood's veteran actresses."
-   ],
-   "more": [
-    "They sang their special song together.",
-    "Nwosu is preparing for another surgery.",
-    "Several colleagues have visited her."
-   ],
-   "at": "2026-12-02T17:42Z"
   }
  ]
 }
