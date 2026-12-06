@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Sunday, 6 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,82 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "obi-suspends-campaign-plateau-killings",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-06",
+   "h": "Obi suspends campaign in solidarity with Plateau attack victims",
+   "p": "NDC presidential candidate Peter Obi has reportedly suspended his campaign activities temporarily in solidarity with victims of the Barkin Ladi attacks. Separately, his party says it is keeping his manifesto under wraps for now.",
+   "body": [
+    "Peter Obi, the presidential candidate of the Nigeria Democratic Congress (NDC), has reportedly suspended his political engagements temporarily in solidarity with victims of recent killings, particularly the attacks in Barkin Ladi, Plateau State.",
+    "## What Obi said",
+    "Obi said more than 80 people, including members of the security forces, had been killed in the attacks, which began on Thursday, 3 December and left about 1,000 houses destroyed. He described the killings as unacceptable and said leaders of the ruling party had a responsibility to respond decisively to the bloodshed, calling the crisis a shared national challenge.",
+    "## Manifesto kept back",
+    "Separately, NDC national publicity secretary Osa Director said the party was deliberately keeping Obi's manifesto out of public view for now. He said the document was complete, but the party was wary of opponents lifting proposals out of context, pointing to the row over fuel subsidy removal during the 2023 election. He said the move was a political strategy, not a sign the party was unprepared.",
+    "## Background",
+    "The Plateau attacks have drawn wide condemnation. Governor Caleb Mutfwang has said the violence was a coordinated assault by attackers from outside the state. The presidential election is scheduled for 27 January 2027."
+   ],
+   "more": [
+    "Obi paused campaigning after the Plateau killings.",
+    "He urged the government to act decisively.",
+    "The NDC is keeping his manifesto back for now."
+   ],
+   "hot": 2,
+   "img": "img/obi-suspends-campaign-plateau-killings-tn.jpg",
+   "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-06T17:41Z"
+  },
+  {
+   "id": "emegha-confirms-nigerian-roots",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-06",
+   "h": "Chelsea's Emmanuel Emegha confirms his mother is from Delta State",
+   "p": "Chelsea striker Emmanuel Emegha has confirmed his Nigerian heritage, saying his mother is from Agbor in Delta State. He has chosen to play for the Netherlands.",
+   "body": [
+    "Chelsea striker Emmanuel Emegha has confirmed his Nigerian roots, revealing that his mother is from Agbor in Delta State.",
+    "## His background",
+    "The 22-year-old was born in The Hague to a Nigerian mother and a Togolese-French father, which made him eligible for four countries. He chose the Netherlands, having played for Dutch youth teams, and received his first senior call-up in November 2025 under coach Ronald Koeman. He made his debut as a substitute against Poland and has since earned a second cap.",
+    "He spoke about his heritage in a conversation with a sports content creator who visited Chelsea's training ground ahead of the club's win over Liverpool.",
+    "## Super Eagles interest",
+    "The Nigeria Football Federation reportedly tried to persuade Emegha to switch his international allegiance to the Super Eagles, but the talks came to nothing.",
+    "## In form",
+    "Emegha has become one of Chelsea's most consistent attackers in recent weeks, scoring four goals in four Premier League games, including one in the 3-0 win over Liverpool on Saturday."
+   ],
+   "more": [
+    "His mother is from Agbor, Delta State.",
+    "He has chosen to play for the Netherlands.",
+    "He has four goals in four league games."
+   ],
+   "hot": 8,
+   "at": "2026-12-06T17:41Z"
+  },
+  {
+   "id": "dangote-1-24bn-refinery-dividend",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-06",
+   "h": "Dangote to receive $1.24bn refinery dividend in January",
+   "p": "Aliko Dangote is reportedly set to collect about $1.24 billion in dividends from his refinery in January. He kept 83.6% of the company after its record-breaking public offer.",
+   "body": [
+    "Aliko Dangote is reportedly set to receive about $1.24 billion in dividends from his oil refinery in January, after keeping 83.6% of the business through its public share offer.",
+    "## The dividend",
+    "Dangote Petroleum Refinery and Petrochemicals announced an interim dividend of N16 per share ahead of its listing on the Nigerian Exchange, a total payout of about N2.05 trillion, or $1.48 billion. Because Dangote holds most of the shares, about $1.24 billion goes to him, with other qualifying shareholders sharing the rest. The dividend covers the nine months to September.",
+    "## The listing",
+    "The refinery sold 5.33 billion shares, about 4.25% of its enlarged share capital, raising about $2.04 billion in what has been described as Africa's largest ever initial public offering. Nearly 3.7 million investors bought in.",
+    "## Since then",
+    "The refinery's shares closed their first week of trading 14.5% higher. Dangote's fortune jumped by about $29 billion on the day of the listing, and his group is reportedly exploring a new refinery in Egypt."
+   ],
+   "more": [
+    "Dangote holds 83.6% of the refinery.",
+    "The total payout is about $1.48 billion.",
+    "Shares rose 14.5% in their first week."
+   ],
+   "hot": 6,
+   "at": "2026-12-06T17:41Z"
+  },
   {
    "id": "phyna-says-n50m-boxing-prize-unpaid",
    "c": "creators",
@@ -36,8 +112,8 @@
     "She says she is not begging for the money.",
     "She decided against legal action."
    ],
-   "hot": 2,
-   "at": "2026-12-06T14:41Z"
+   "at": "2026-12-06T14:41Z",
+   "hot": 4
   },
   {
    "id": "canada-cuts-new-study-permits-2027",
@@ -61,7 +137,6 @@
     "Total study permits fall to 403,000.",
     "Ontario gets the biggest share."
    ],
-   "hot": 8,
    "at": "2026-12-06T14:41Z"
   },
   {
@@ -116,7 +191,7 @@
     "The bill awaits Sanwo-Olu's signature."
    ],
    "at": "2026-12-06T11:41Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "lagos-ssg-salu-hundeyin-lagos-west-senate",
@@ -164,8 +239,7 @@
     "A 12.5kg refill averaged about N20,996.",
     "Petrol prices have eased slightly."
    ],
-   "at": "2026-12-06T11:41Z",
-   "hot": 7
+   "at": "2026-12-06T11:41Z"
   },
   {
    "id": "shettima-asaba-rally-opposition-warning",
@@ -189,7 +263,7 @@
     "He promised to revive Delta's seaports."
    ],
    "at": "2026-12-06T09:41Z",
-   "hot": 5
+   "hot": 9
   },
   {
    "id": "natasha-akpoti-sdp-adp-endorsement",
@@ -236,8 +310,7 @@
     "The naira slipped to N1,391 per dollar.",
     "The CBN says the pressure is seasonal."
    ],
-   "at": "2026-12-06T09:41Z",
-   "hot": 9
+   "at": "2026-12-06T09:41Z"
   },
   {
    "id": "marlyne-barrett-chicago-med-dies-48",
@@ -308,7 +381,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-06T06:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "adesanya-loses-to-kopylov-fifth-straight",
@@ -516,7 +589,9 @@
     "## Further details",
     "Later reports said communities in neighbouring Bokkos Local Government Area were also affected, and that the violence ran from about 5pm on Thursday until about 4pm on Friday. The Berom youth association said the affected villages had a combined population of more than 30,000 people, many of whom are now without homes.",
     "## Toll rises to 80",
-    "On Sunday, 6 December, the Barkin Ladi council chairman, Stephen Gyang Pwajok, said 52 bodies had been recovered in Gindi Akwati and 28 more in nearby Gashish, bringing the death toll to 80. The Berom youth association independently confirmed the figure. Authorities initially blamed armed gangs for the attacks."
+    "On Sunday, 6 December, the Barkin Ladi council chairman, Stephen Gyang Pwajok, said 52 bodies had been recovered in Gindi Akwati and 28 more in nearby Gashish, bringing the death toll to 80. The Berom youth association independently confirmed the figure. Authorities initially blamed armed gangs for the attacks.",
+    "## Governor speaks",
+    "Visiting affected communities on 5 December, Governor Caleb Mutfwang said the attacks were a coordinated act of aggression by fighters brought in from outside the state, rejecting suggestions that they were reprisals or farmer-herder clashes. He called for those responsible to face justice and promised to strengthen security. NDC candidate Peter Obi also suspended his campaign in solidarity with the victims."
    ],
    "more": [
     "The death toll has risen to 80.",
@@ -614,7 +689,9 @@
     "## Reactions",
     "Some social media users linked the closure to Peter Obi because of his past association with the business, while others accused the FCT administration of political interference. No evidence of a political motive has been presented, and neither AMAC nor the supermarket's management had given a detailed public explanation.",
     "## Obi's family business",
-    "Later reports described the supermarket as a family business of NDC presidential candidate Peter Obi, who founded Next (Nig) International Ltd in the 1990s and served as its chief executive. A security official at the mall reportedly said the seal was linked to unpaid taxes, while business inside was said to be continuing as usual. Calls to the numbers on the council's notice went unanswered."
+    "Later reports described the supermarket as a family business of NDC presidential candidate Peter Obi, who founded Next (Nig) International Ltd in the 1990s and served as its chief executive. A security official at the mall reportedly said the seal was linked to unpaid taxes, while business inside was said to be continuing as usual. Calls to the numbers on the council's notice went unanswered.",
+    "## Council gives reason",
+    "A spokesman for the AMAC chairman, Kingsley Madaki, later said the supermarket was sealed over unpaid television licence fees, after management ignored a demand notice, reminders and court papers. He said court enforcement officers shut the premises after the company failed to obey a final judgment, and that the council's role ended with filing the case."
    ],
    "more": [
     "The store was sealed under a court order.",
@@ -622,7 +699,7 @@
     "More than 500 jobs are said to be at stake."
    ],
    "at": "2026-12-05T09:41Z",
-   "hot": 6
+   "hot": 3
   },
   {
    "id": "ronaldo-988th-goal-al-nassr",
@@ -1631,42 +1708,6 @@
    "at": "2026-12-03T20:42Z"
   },
   {
-   "id": "atiku-jobs-agenda-obi-youngest-pitch",
-   "c": "elections",
-   "n": 2,
-   "added": "2026-12-03",
-   "h": "Atiku unveils plan for 5 million jobs a year as Obi says he is the youngest candidate",
-   "p": "Atiku Abubakar has reportedly launched a jobs agenda in Ibadan targeting up to five million jobs a year. In Ekiti, Peter Obi told supporters his age and team make him the best choice.",
-   "body": [
-    "Two leading opposition candidates set out their pitches to voters on Thursday, 3 December 2026, as the 2027 presidential campaign heats up in the South-West.",
-    "## Atiku's jobs plan",
-    "ADC candidate Atiku Abubakar reportedly launched his National Jobs and Enterprise Agenda, titled 'From Potential to Paycheque', in Ibadan, Oyo State. His campaign said the plan targets the creation of up to five million decent jobs every year, with at least 55% of opportunities reserved for women and young people.",
-    "The launch follows his 11-point cost-of-living plan unveiled earlier in the week and his meeting with Oyo Governor Seyi Makinde in Ibadan.",
-    "## Obi's pitch",
-    "Meanwhile, NDC candidate Peter Obi told a town hall meeting in Ekiti that his age and the makeup of his team made him the most suitable candidate, noting that he was the youngest among the leading contenders. He pledged to govern alongside his ally, Rabiu Kwankwaso.",
-    "## Background",
-    "Both men are among opposition candidates holding talks about a possible joint ticket against President Tinubu, although the opposition summit ended this week without agreement on a consensus candidate.",
-    "## Obi's age pitch",
-    "At the Ekiti town hall, Obi reportedly said that no Nigerian born after independence has ever been president and that he would be the first. He also claimed the average age of his team was 35, against 60 for other candidates, and called for national unity, saying no tribe is special."
-   ],
-   "more": [
-    "Atiku targets five million jobs a year.",
-    "55% of opportunities are for women and youths.",
-    "Obi says his youth sets him apart."
-   ],
-   "imgs": [
-    "img/atiku-jobs-agenda-obi-youngest-pitch-tn.jpg",
-    "img/atiku-jobs-agenda-obi-youngest-pitch-tn2.jpg"
-   ],
-   "alts": [
-    "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
-    "Peter Obi in glasses and a black top in front of the Nigerian flag"
-   ],
-   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-03T17:41Z"
-  },
-  {
    "id": "lamine-yamal-out-hamstring-injury",
    "c": "sport",
    "n": 1,
@@ -1688,64 +1729,6 @@
     "He is expected back in early January."
    ],
    "at": "2026-12-03T17:41Z"
-  },
-  {
-   "id": "atiku-amaechi-meet-makinde-ibadan",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-03",
-   "h": "Atiku and Amaechi hold closed-door meeting with Makinde in Ibadan",
-   "p": "ADC candidate Atiku Abubakar and his running mate Rotimi Amaechi have reportedly held a closed-door meeting with Oyo Governor Seyi Makinde in Ibadan. Talks on a united opposition front continue.",
-   "body": [
-    "ADC presidential candidate Atiku Abubakar and his running mate, Rotimi Amaechi, have reportedly held a closed-door meeting with Oyo State Governor Seyi Makinde in Ibadan.",
-    "## The meeting",
-    "Atiku arrived with Amaechi and other senior party figures for the talks on Wednesday, 2 December 2026, as efforts to build a united opposition front against President Bola Tinubu continue. The details of the discussion were not immediately made public.",
-    "## Why it matters",
-    "The meeting is part of a series of engagements among key opposition figures, including Atiku, Makinde and NDC candidate Peter Obi, aimed at reaching a common understanding on a possible alliance and a single presidential candidate for 2027. Makinde, who is the APM's presidential candidate, has been an active participant in the coalition talks and warned this week that the opposition would have itself to blame if it failed to unite.",
-    "## Background",
-    "Atiku has been on a South-West campaign tour, launching an 11-point cost-of-living plan in Ekiti and Ondo and visiting traditional rulers. The Obidient/Kwankwasiyya Movement has urged him to step aside for the Obi-Kwankwaso ticket, while FCT Minister Nyesom Wike has predicted the coalition will collapse."
-   ],
-   "more": [
-    "The talks were held behind closed doors.",
-    "Details were not made public.",
-    "Coalition talks on a single candidate continue."
-   ],
-   "imgs": [
-    "img/atiku-amaechi-meet-makinde-ibadan-tn.jpg",
-    "img/atiku-amaechi-meet-makinde-ibadan-tn2.jpg"
-   ],
-   "alts": [
-    "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
-    "Rotimi Amaechi speaking into a microphone in a dark jacket and thick-rimmed glasses"
-   ],
-   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Rotimi Amaechi speaking into a microphone in a dark jacket and thick-rimmed glasses",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-03T14:41Z"
-  },
-  {
-   "id": "cbn-opens-forex-market-fintechs",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-03",
-   "h": "CBN opens official forex market to fintechs like OPay and Moniepoint",
-   "p": "The Central Bank of Nigeria has reportedly introduced reforms allowing fintech companies and payment providers to take part directly in the official foreign exchange market. Participants face strict licensing and a ₦10 billion capital requirement.",
-   "body": [
-    "The Central Bank of Nigeria (CBN) has unveiled reforms that allow financial technology companies and payment service providers to take part directly in Nigeria's official foreign exchange market, subject to strict licensing and capital requirements.",
-    "## The new rules",
-    "The CBN announced the changes in two circulars issued by its Trade and Exchange Department on 2 December 2026. They introduce a new classification of foreign exchange dealers and a regulatory framework for international remittance intermediaries. Reports said eligible firms must meet a capital requirement of ₦10 billion.",
-    "## Who it affects",
-    "The reforms could reshape the operations of leading fintech firms such as OPay, Moniepoint and PalmPay, potentially expanding access to foreign exchange services for millions of Nigerians who use their apps.",
-    "## Background",
-    "The naira has come under renewed pressure in recent days, weakening to around ₦1,382 to the dollar in the official market as external reserves dipped, amid tight dollar supply ahead of the festive season.",
-    "## Market overhaul",
-    "On 4 December, the CBN announced a wider restructuring of the foreign exchange market, creating three categories of authorised dealers with share capital requirements of N20 billion and N10 billion for non-bank dealers. It also banned brokerage and intermediation in the official market, directing customers to deal directly with licensed dealers."
-   ],
-   "more": [
-    "Fintechs can now join the official forex market.",
-    "They must meet a ₦10bn capital requirement.",
-    "OPay and Moniepoint could benefit."
-   ],
-   "at": "2026-12-03T14:41Z"
   }
  ]
 }
