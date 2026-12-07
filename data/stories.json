@@ -1,5 +1,5 @@
 {
- "updated": "Updated 09:41 GMT",
+ "updated": "Updated 11:42 GMT",
  "date": "Monday, 7 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,81 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "taribo-west-broke-properties-taken",
+   "c": "sport",
+   "n": 2,
+   "added": "2026-12-07",
+   "h": "Taribo West says he is broke and five of his properties have been taken over",
+   "p": "Former Super Eagles defender Taribo West says five of his properties in Lagos, Abuja and Port Harcourt have been taken over by others, leaving him broke. He made the claims on a popular podcast.",
+   "body": [
+    "Former Super Eagles defender Taribo West has opened up about financial hardship, claiming that five of his properties across Nigeria have been taken over by other people.",
+    "## What he said",
+    "Speaking on The Honest Bunch podcast on Monday, 7 December 2026, West said he had put his life on the line for Nigeria but was now broke while people occupied property he had worked for. He said three of the properties are in Port Harcourt, one in Abuja and one in Lagos, and appealed for them to be returned to him.",
+    "He had raised similar complaints in 2013 about land gifts given to him and other players for helping Nigeria qualify for the 2002 World Cup, when he asked the Rivers State government of the time for help recovering them.",
+    "## How Nigeria treats its heroes",
+    "West also questioned how Nigeria values its football heroes, pointing to the difference in pay between current Super Eagles coach Eric Chelle and former Nigerian coaches. Recalling a career alongside players such as Pep Guardiola and Diego Simeone, he asked where his place was in Nigeria.",
+    "## His career",
+    "West played for Nigeria at the 1998 and 2002 World Cups and won Olympic gold in Atlanta in 1996. At club level he played for Inter Milan, AC Milan, Partizan Belgrade and Auxerre, among others.",
+    "## Reactions",
+    "His comments drew sympathy online, with many calling on authorities to help, while others questioned how a player with such a long European career had ended up in financial difficulty."
+   ],
+   "more": [
+    "He says five properties have been taken over.",
+    "He won Olympic gold with Nigeria in 1996.",
+    "Many called on authorities to help."
+   ],
+   "hot": 2,
+   "at": "2026-12-07T11:42Z"
+  },
+  {
+   "id": "jonathan-hits-back-donald-duke-2015-claims",
+   "c": "politics",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "Jonathan accuses Donald Duke of telling lies about the 2015 election",
+   "p": "Former President Goodluck Jonathan has accused PRP presidential candidate Donald Duke of constructing a false account of the 2015 election. Duke had claimed officials in Jonathan's government planned to disrupt the collation of results.",
+   "body": [
+    "Former President Goodluck Jonathan has hit back at former Cross River Governor Donald Duke over his claims about the 2015 presidential election, accusing him of constructing a false account to discredit his administration.",
+    "## Jonathan's response",
+    "In a lengthy statement on X on Monday, 7 December 2026, titled 'How Donald Duke Constructed a Chronology of Lies to Disparage My Administration', Jonathan said he had watched Duke's recent television interview and other appearances with disappointment and described his claims as a calculated attempt to distort a defining moment in Nigeria's democracy.",
+    "Jonathan said he would normally ignore politically motivated comments, but chose to respond because the allegations were being presented as historical fact. He said he once held Duke in high regard, recalling that they were governors at the same time, but that their relationship had deteriorated and he did not understand the source of Duke's hostility.",
+    "## Duke's claims",
+    "Duke, now the presidential candidate of the Peoples Redemption Party, had claimed that officials in Jonathan's government planned to disrupt the collation of the 2015 presidential results to force an inconclusive outcome. Former minister Godsday Orubebe has also rejected Duke's account as false and misleading."
+   ],
+   "more": [
+    "Jonathan called Duke's account a chronology of lies.",
+    "Duke claimed officials planned to disrupt collation.",
+    "Orubebe also rejected Duke's account."
+   ],
+   "hot": 4,
+   "at": "2026-12-07T11:42Z"
+  },
+  {
+   "id": "remi-tinubu-n5bn-disability-grant",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "First Lady unveils N5.45bn grant for 27,250 people with disabilities",
+   "p": "First Lady Oluremi Tinubu has unveiled a N5.45 billion programme that will give 27,250 Nigerians with disabilities N200,000 each to start or grow a small business.",
+   "body": [
+    "First Lady Oluremi Tinubu has unveiled a N5.45 billion economic empowerment programme for 27,250 Nigerians living with disabilities, with each beneficiary set to receive N200,000 to start or expand a small business.",
+    "## The programme",
+    "The grant is the second edition of the Economic Empowerment Programme for Persons with Disabilities, run through the First Lady's Renewed Hope Initiative. It was launched on 3 December 2026 to mark the International Day of Persons with Disabilities.",
+    "The programme is a major expansion on its first edition in 2025, which supported 9,500 beneficiaries.",
+    "## Its aims",
+    "The initiative aims to tackle the financial barriers faced by people with disabilities, promote entrepreneurship and create sustainable livelihoods.",
+    "## Background",
+    "The Renewed Hope Initiative is the First Lady's social intervention platform, which supports vulnerable Nigerians through empowerment and development programmes."
+   ],
+   "more": [
+    "27,250 people will get N200,000 each.",
+    "The total is N5.45 billion.",
+    "The first edition supported 9,500 people."
+   ],
+   "hot": 8,
+   "at": "2026-12-07T11:42Z"
+  },
   {
    "id": "agape-gospel-band-tanzania-crash",
    "c": "world",
@@ -35,8 +110,8 @@
     "Police blamed driver fatigue.",
     "Moses Bliss had been working on a song with them."
    ],
-   "hot": 2,
-   "at": "2026-12-07T09:41Z"
+   "at": "2026-12-07T09:41Z",
+   "hot": 3
   },
   {
    "id": "rice-prices-surge-ahead-of-christmas",
@@ -59,8 +134,8 @@
     "Local rice costs N51,500 to N78,000.",
     "Festive demand is pushing prices up."
    ],
-   "hot": 4,
-   "at": "2026-12-07T09:41Z"
+   "at": "2026-12-07T09:41Z",
+   "hot": 7
   },
   {
    "id": "ndic-raises-deposit-insurance-n5m",
@@ -83,13 +158,12 @@
     "Microfinance customers are covered up to N2m.",
     "The NDIC says 98% of depositors are fully covered."
    ],
-   "hot": 7,
    "at": "2026-12-07T09:41Z"
   },
   {
    "id": "nicki-minaj-vote-in-peace-nigeria",
    "c": "music",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-07",
    "h": "Nicki Minaj urges Nigerians to vote peacefully in 2027 elections",
    "p": "US rapper Nicki Minaj has posted a public service video urging Nigerians to turn out and vote peacefully on 16 January 2027. She said the message was not in support of any party or candidate.",
@@ -112,7 +186,7 @@
    "alt": "Nicki Minaj taking a selfie",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-07T06:41Z",
-   "hot": 5
+   "hot": 6
   },
   {
    "id": "gambia-barrow-wins-third-term",
@@ -165,7 +239,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-06T20:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "shawn-faqua-wife-expecting-first-child",
@@ -215,7 +289,7 @@
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-06T17:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "emegha-confirms-nigerian-roots",
@@ -286,8 +360,7 @@
     "She says she is not begging for the money.",
     "She decided against legal action."
    ],
-   "at": "2026-12-06T14:41Z",
-   "hot": 8
+   "at": "2026-12-06T14:41Z"
   },
   {
    "id": "canada-cuts-new-study-permits-2027",
@@ -746,7 +819,7 @@
   {
    "id": "plateau-barkin-ladi-attacks-30-feared-dead",
    "c": "naija",
-   "n": 4,
+   "n": 5,
    "added": "2026-12-05",
    "h": "Plateau attack death toll rises to 80 in Barkin Ladi",
    "p": "The death toll from attacks on communities in Barkin Ladi, Plateau State, has risen to 80, according to a local official and a youth group. More than 1,000 houses were reportedly burnt.",
@@ -765,7 +838,9 @@
     "Visiting affected communities on 5 December, Governor Caleb Mutfwang said the attacks were a coordinated act of aggression by fighters brought in from outside the state, rejecting suggestions that they were reprisals or farmer-herder clashes. He called for those responsible to face justice and promised to strengthen security. NDC candidate Peter Obi also suspended his campaign in solidarity with the victims.",
     "At an APC rally in Abeokuta on 6 December, Vice President Kashim Shettima led a minute's silence for the victims and said President Tinubu had ordered an immediate investigation and directed security forces to arrest those responsible.",
     "## Military ordered in",
-    "President Tinubu has ordered the military to begin offensive operations around Barkin Ladi and directed the Army, police and intelligence chiefs to send more personnel to restore order, presidential adviser Bayo Onanuga said on 6 December. The president said five security operatives were among those killed and ordered that the attackers be identified and prosecuted."
+    "President Tinubu has ordered the military to begin offensive operations around Barkin Ladi and directed the Army, police and intelligence chiefs to send more personnel to restore order, presidential adviser Bayo Onanuga said on 6 December. The president said five security operatives were among those killed and ordered that the attackers be identified and prosecuted.",
+    "## Surveillance cameras",
+    "Communications Minister Bosun Tijani said on 6 December that the government plans to begin installing 5,000 AI-powered surveillance cameras in Plateau State before the end of December, saying funding was available and procurement was at its final stage. The project follows a presidential directive in April after earlier attacks in Jos North. He did not give the cost or the number to be installed this month."
    ],
    "more": [
     "The death toll has risen to 80.",
@@ -872,8 +947,7 @@
     "The reason has not been made public.",
     "More than 500 jobs are said to be at stake."
    ],
-   "at": "2026-12-05T09:41Z",
-   "hot": 9
+   "at": "2026-12-05T09:41Z"
   },
   {
    "id": "ronaldo-988th-goal-al-nassr",
@@ -1576,84 +1650,6 @@
     "It affects Canadian immigration applications."
    ],
    "at": "2026-12-04T09:42Z"
-  },
-  {
-   "id": "man-united-19th-piers-morgan-relegation-bet",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Man United sit 19th as Piers Morgan bets £1,000 they will be relegated",
-   "p": "Manchester United are 19th in the Premier League after a 2-1 loss at Newcastle. Piers Morgan has reportedly accepted a £1,000 charity bet that the club will go down this season.",
-   "body": [
-    "Manchester United's troubles have deepened after a 2-1 defeat at Newcastle United on Wednesday night, and broadcaster Piers Morgan has reportedly accepted a £1,000 charity bet that the club will be relegated this season.",
-    "## The bet",
-    "During an on-air debate, Morgan reportedly said he believed United were heading for the Championship. Pundit Simon Jordan, who backs Mauricio Pochettino to keep the club up, proposed a £1,000 wager for charity, and Morgan accepted. Former Premier League manager Sean Dyche also disagreed with Morgan's prediction.",
-    "## United's position",
-    "The defeat at St James' Park made Pochettino the first United manager since 1921 to lose his first three league games in charge. With just eight points from 13 matches, the 20-time English champions are 19th in the 20-team table, three points from safety.",
-    "## What happens next",
-    "United host Coventry City on Saturday. The club were last relegated from England's top flight in 1974.",
-    "## Pochettino speaks",
-    "Ahead of the Coventry game, Pochettino acknowledged the relegation danger and accepted full responsibility for the results. United have scored once and conceded 10 in his three league games, and briefly dropped to the bottom before Crystal Palace fell below them.",
-    "## Fans block team bus",
-    "On Saturday, about 100 fans reportedly protested outside the club's Carrington training ground, blocking the only access road and forcing the team bus to turn back before the Coventry match. Pochettino was seen speaking with police and protesters.",
-    "## First win for Pochettino",
-    "After police cleared the road, the match kicked off about 90 minutes late, and United beat Coventry 3-1 to give Pochettino his first league win. Matheus Cunha scored twice and Bruno Fernandes added a third before half-time, with Jack Rudoni pulling one back for Coventry. United host RB Leipzig in the Champions League next."
-   ],
-   "more": [
-    "United have eight points from 13 games.",
-    "Pochettino has lost his first three league games.",
-    "They host Coventry City on Saturday."
-   ],
-   "at": "2026-12-04T06:42Z"
-  },
-  {
-   "id": "bolaji-ogunmola-pulls-movie-youtube",
-   "c": "celebs",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Bolaji Ogunmola pulls 7-million-view film from YouTube over ad restriction",
-   "p": "Nollywood filmmaker Bolaji Ogunmola says she has removed her film Like Mother Like Scar from YouTube after the platform restricted adverts on it. The film had passed seven million views within days.",
-   "body": [
-    "Nollywood actress and filmmaker Bolaji Ogunmola has taken down her new film, Like Mother Like Scar, from YouTube despite it passing seven million views within days of release.",
-    "## Why she removed it",
-    "In a video on Instagram on Thursday, 3 December 2026, Ogunmola explained that the film had been placed under limited advertising, which meant it could no longer earn the income she expected. Without that revenue, she said, it would be difficult to recover the money spent making it.",
-    "She said she contacted YouTube and her platform partner and filed an appeal for the decision to be reviewed, but could not keep the film online without it making money. She described the decision as an emotional one because of the effort she put into the project.",
-    "## About the film",
-    "Like Mother Like Scar premiered on her YouTube channel on 27 November 2026. The family drama follows a woman named Mary as hidden secrets, betrayal and past trauma threaten her marriage and family."
-   ],
-   "more": [
-    "The film passed seven million views in days.",
-    "YouTube limited adverts on it.",
-    "She has appealed the decision."
-   ],
-   "at": "2026-12-04T06:42Z"
-  },
-  {
-   "id": "osimhen-wont-return-until-fully-fit",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Osimhen reportedly tells Galatasaray he won't play until fully fit",
-   "p": "Victor Osimhen has reportedly told Galatasaray he will not return until he has fully recovered from knee surgery. He has been out since early November.",
-   "body": [
-    "Super Eagles striker Victor Osimhen has reportedly told Galatasaray that he will not return to action until he has fully recovered from his knee injury.",
-    "## What he reportedly said",
-    "According to a Turkish journalist, the 27-year-old told the coaching staff he did not feel ready to face Beşiktaş in the Istanbul derby on 30 November and did not want to rush his comeback. He was left out of the squad for the match, which ended 1-1.",
-    "## The injury",
-    "Osimhen hurt his left knee during Galatasaray's Champions League win over VfB Stuttgart on 3 November. A scan reportedly found a loose fragment in the joint, and he had keyhole surgery a few days later. He has since missed several club matches as well as Nigeria's November international games.",
-    "## Recovery",
-    "He has returned to individual training and rehabilitation, and the club's medical team is monitoring his progress. Assistant coach İrfan Saraloğlu said the recovery was going without complications but that the striker needed more time to regain full fitness.",
-    "## Galatasaray win without him",
-    "Galatasaray beat Caykur Rizespor 3-2 on 4 December without Osimhen, with Baris Alper Yilmaz scoring twice in the striker role. The club says his return date remains uncertain.",
-    "## Coach rules out quick return",
-    "Galatasaray coach Okan Buruk dismissed reports that Osimhen could face AEK Athens, saying he will only return once both the medical staff and the player give the green light. About four weeks have passed since his surgery. The Turkish league breaks for winter from 22 December and resumes on 15 January 2027, which could give him extra time to recover."
-   ],
-   "more": [
-    "He had knee surgery in November.",
-    "He missed the derby against Beşiktaş.",
-    "He is back in individual training."
-   ],
-   "at": "2026-12-04T06:42Z"
   },
   {
    "id": "waga-gee-challenges-vdm-2027-stance",
