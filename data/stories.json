@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:41 GMT",
+ "updated": "Updated 20:41 GMT",
  "date": "Monday, 7 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,88 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "vdm-mocks-natasha-supporters-tinubu-shirts",
+   "c": "creators",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "VeryDarkMan mocks Natasha's supporters over 'Tinubu and Natasha' campaign shirts",
+   "p": "Activist VeryDarkMan has reportedly mocked supporters of Senator Natasha Akpoti-Uduaghan after campaign shirts appeared linking her re-election bid with President Tinubu's. The videos did not show her directly endorsing Tinubu.",
+   "body": [
+    "Social media activist VeryDarkMan (VDM) has reportedly mocked supporters of Senator Natasha Akpoti-Uduaghan after campaign activities appeared to link her re-election bid with President Bola Tinubu's second-term ambition.",
+    "## What sparked it",
+    "Videos from a campaign event showed shirts bearing pictures of Natasha and Tinubu with the words 'Tinubu and Natasha 4 plus 4'. However, the circulating clips did not show the senator verbally endorsing the president.",
+    "## What VDM said",
+    "In a video on Monday, 7 December 2026, VDM recalled the backlash he faced from the senator's supporters when he criticised her in the past, including accusations that he was a misogynist and was sponsored by Senate President Godswill Akpabio. He questioned why people who oppose Tinubu's government continue to defend a politician whose campaign was now associated with the president, and argued that politicians are all the same.",
+    "## Background",
+    "Natasha, who represents Kogi Central, is seeking a second term in the 16 January 2027 senatorial election. The PDP in Kogi, as well as the SDP and ADP in her district, have endorsed her."
+   ],
+   "more": [
+    "Shirts read 'Tinubu and Natasha 4 plus 4'.",
+    "VDM says politicians are all the same.",
+    "The videos did not show her endorsing Tinubu."
+   ],
+   "hot": 2,
+   "imgs": [
+    "img/vdm-mocks-natasha-supporters-tinubu-shirts-tn.jpg",
+    "img/vdm-mocks-natasha-supporters-tinubu-shirts-tn2.jpg"
+   ],
+   "alts": [
+    "VeryDarkMan with braided hair and a cowrie-shell necklace",
+    "President Bola Tinubu in a green cap and glasses at a meeting"
+   ],
+   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and President Bola Tinubu in a green cap and glasses at a meeting",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-07T20:41Z"
+  },
+  {
+   "id": "peller-2-6-billion-tiktok-views-2026",
+   "c": "creators",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "Peller says his TikTok got 2.6 billion views in 2026 from under 209 posts",
+   "p": "Streamer Peller has shared his 2026 TikTok figures, saying his account drew 2.6 billion views from fewer than 209 posts. He also reportedly earned about $850,000 in platform rewards.",
+   "body": [
+    "Nigerian streamer Peller, whose real name is Habeeb Hamzat, has shared his TikTok figures for 2026, showing 2.6 billion views from fewer than 209 posts.",
+    "## The numbers",
+    "In a post on Saturday, 5 December, Peller revealed that his profile also recorded 158.5 million profile visits, 361 million likes and 3.7 million shares during the year. He also reportedly earned about $850,000 in platform rewards over the same period.",
+    "## Reactions",
+    "Peller expressed pride at what he had built in a single year. The post drew a wave of reactions online, with many fans marvelling at the scale of his reach and others asking how the earnings work.",
+    "## Busy year",
+    "The figures come at the end of an eventful year for the streamer, who married fellow streamer Jarvis and has been in a public row with businessman King Ochacho over a N400 million house promised as a wedding gift."
+   ],
+   "more": [
+    "2.6 billion views from under 209 posts.",
+    "He reportedly earned about $850,000.",
+    "His profile drew 361 million likes."
+   ],
+   "hot": 6,
+   "img": "img/peller-2-6-billion-tiktok-views-2026-tn.jpg",
+   "alt": "Peller in a red and white star top",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-07T20:41Z"
+  },
+  {
+   "id": "flourish-africa-n300m-grants-100-women",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "100 women entrepreneurs share N300m in grants from Alakija's foundation",
+   "p": "Flourish Africa, linked to Nigeria's richest woman Folorunso Alakija, has given 100 women entrepreneurs N3 million each in non-repayable grants. More than 32,000 women applied.",
+   "body": [
+    "Flourish Africa has awarded N300 million in business grants to 100 women entrepreneurs across Nigeria, with each receiving a non-repayable grant of N3 million.",
+    "## The awards",
+    "The grants were presented at the organisation's fifth Grant Award Ceremony in Ikoyi, Lagos, on Saturday, 5 December 2026, under the theme 'She Champions: Empowering Women, Celebrating Impact'. The initiative is associated with Folorunso Alakija, widely described as Nigeria's richest woman.",
+    "## How winners were chosen",
+    "The fifth cohort attracted 32,890 applications. Of these, 505 women were selected for a 12-module business training programme. After the training, 438 submitted business plans, 200 reached the final stage, and the finalists pitched their ideas through videos before the 100 winners were chosen."
+   ],
+   "more": [
+    "100 women got N3 million each.",
+    "32,890 women applied.",
+    "The grants do not have to be repaid."
+   ],
+   "at": "2026-12-07T20:41Z"
+  },
   {
    "id": "kano-governor-denies-ganduje-daughter-wedding",
    "c": "politics",
@@ -33,8 +115,8 @@
     "It carried photos of the governor and Ganduje's daughter.",
     "The public was urged to stop sharing it."
    ],
-   "hot": 3,
-   "at": "2026-12-07T17:41Z"
+   "at": "2026-12-07T17:41Z",
+   "hot": 4
   },
   {
    "id": "nnpc-e10-ethanol-petrol-pilot-n1080",
@@ -57,13 +139,13 @@
     "It is on trial in Lagos and Abuja only.",
     "Motorists will not be forced to buy it."
    ],
-   "hot": 6,
-   "at": "2026-12-07T17:41Z"
+   "at": "2026-12-07T17:41Z",
+   "hot": 7
   },
   {
    "id": "oyedele-says-salary-under-n500000",
    "c": "naija",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-07",
    "h": "Finance minister says he earns less than N500,000 a month",
    "p": "Finance Minister Taiwo Oyedele has reportedly said his monthly salary is under N500,000, less than some bank and oil company interns earn. He said the government is working to improve public sector pay.",
@@ -73,15 +155,16 @@
     "Speaking at a media chat on Monday, 7 December 2026, Oyedele said his salary as finance minister was less than N1 million a month, and in fact below N500,000. He questioned how a minister could function on what some interns at oil companies and banks earn.",
     "He said many civil servants' wages do not match the weight of their responsibilities.",
     "## Plans for public sector pay",
-    "Oyedele said the Federal Government was working to raise public sector pay by generating more revenue and managing public funds more efficiently."
+    "Oyedele said the Federal Government was working to raise public sector pay by generating more revenue and managing public funds more efficiently.",
+    "He later said government workers are underpaid and that the plan was to reach a point where the government can pay a decent salary, once its finances improve."
    ],
    "more": [
     "Oyedele says his salary is under N500,000.",
     "He compared it with bank interns' pay.",
     "He says the government wants to raise public pay."
    ],
-   "hot": 4,
-   "at": "2026-12-07T17:41Z"
+   "at": "2026-12-07T17:41Z",
+   "hot": 5
   },
   {
    "id": "bezos-liverpool-stake-saudi-man-utd",
@@ -103,7 +186,6 @@
     "The deal values Liverpool at up to £6bn.",
     "A Saudi group is eyeing Man United."
    ],
-   "hot": 9,
    "at": "2026-12-07T17:41Z"
   },
   {
@@ -132,7 +214,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-07T14:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "who-declares-nigeria-ebola-free",
@@ -157,7 +239,7 @@
     "All 62 contacts were cleared."
    ],
    "at": "2026-12-07T14:41Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "rema-calm-down-2-billion-spotify",
@@ -211,8 +293,7 @@
    ],
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-07T14:41Z",
-   "hot": 8
+   "at": "2026-12-07T14:41Z"
   },
   {
    "id": "tim-godfrey-davido-beat-gospel-concert",
@@ -267,7 +348,7 @@
     "Many called on authorities to help."
    ],
    "at": "2026-12-07T11:42Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "jonathan-hits-back-donald-duke-2015-claims",
@@ -1065,7 +1146,9 @@
     "President Tinubu has ordered the military to begin offensive operations around Barkin Ladi and directed the Army, police and intelligence chiefs to send more personnel to restore order, presidential adviser Bayo Onanuga said on 6 December. The president said five security operatives were among those killed and ordered that the attackers be identified and prosecuted.",
     "## Surveillance cameras",
     "Communications Minister Bosun Tijani said on 6 December that the government plans to begin installing 5,000 AI-powered surveillance cameras in Plateau State before the end of December, saying funding was available and procurement was at its final stage. The project follows a presidential directive in April after earlier attacks in Jos North. He did not give the cost or the number to be installed this month.",
-    "A Berom youth leader, Dalyop Mwantiri, said 98 victims had been given a mass burial. ADC candidate Atiku Abubakar also suspended his campaign as a mark of respect."
+    "A Berom youth leader, Dalyop Mwantiri, said 98 victims had been given a mass burial. ADC candidate Atiku Abubakar also suspended his campaign as a mark of respect.",
+    "## Governor briefs Tinubu",
+    "On 7 December, Governor Mutfwang briefed President Tinubu in Abuja, with the Defence Minister present. Tinubu ordered a full review of security in the affected areas, more troops to close gaps, and action against those who sponsored or financed the attacks as well as those who carried them out. The governor said the state's focus was on supporting displaced residents in camps and caring for the injured."
    ],
    "more": [
     "The death toll has risen to 80.",
@@ -1671,82 +1754,6 @@
     "He says any political move will come from him."
    ],
    "at": "2026-12-04T11:41Z"
-  },
-  {
-   "id": "dangote-eyes-egypt-refinery",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Dangote reportedly eyes 700,000-barrel refinery in Egypt",
-   "p": "The Dangote Group is reportedly in early talks with Egypt over a 700,000-barrel-per-day refinery. It would be the group's third major refining project in Africa.",
-   "body": [
-    "Aliko Dangote's group is reportedly considering building a 700,000-barrel-per-day refinery and petrochemicals complex in Egypt, which would be its third major refining investment in Africa.",
-    "## The plan",
-    "According to an industry report, the Dangote Group is holding preliminary talks with Egyptian authorities over the project. Morocco has also been mentioned as a possible location, and the discussions are said to be at an early stage. Neither the group nor Egypt's petroleum ministry has commented.",
-    "## Dangote's wider plans",
-    "The proposed plant would add to Dangote's flagship refinery in Lagos and a planned 700,000-barrel-per-day refinery in Lamu, Kenya, which is estimated to cost $16 billion and is targeting completion around 2030.",
-    "The businessman is also pursuing a plan to expand the Lagos refinery from 650,000 barrels per day to 1.4 million barrels per day."
-   ],
-   "more": [
-    "Talks with Egypt are said to be at an early stage.",
-    "Morocco is also a possible location.",
-    "Dangote already plans a refinery in Kenya."
-   ],
-   "at": "2026-12-04T09:42Z"
-  },
-  {
-   "id": "odumodu-credits-vdm-ratels-davido-date-row",
-   "c": "creators",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Odumodu says VeryDarkMan kept him out of jail as Ratels clash with Davido fans",
-   "p": "Rapper Odumodu has reportedly credited VeryDarkMan with helping him avoid arrest during his row with Blaqbonez. Separately, VDM's Ratels are said to be angry that a Davido event clashes with their convention date.",
-   "body": [
-    "Rapper Odumodu has reportedly credited activist VeryDarkMan (VDM) with helping him avoid arrest and possible jail time during his dispute with fellow rapper Blaqbonez.",
-    "## What Odumodu said",
-    "Speaking at the listening party for his album The Rise of the Machine in Abuja, Odumodu brought VDM on stage to thank him. He reportedly said the activist stepped in during the dispute, looked into the matter and encouraged him to seek justice through the proper channels rather than take actions that could get him into trouble. He held VDM's hands in front of the audience as he praised him.",
-    "## Ratels and Davido fans",
-    "Separately, VDM's supporters, known as Ratels, are reportedly unhappy with Davido's camp after the singer allegedly fixed an Abuja event for the same date they had already chosen for their convention. According to a social media commentator, Ratel coordinators want Davido to change his date. It is not clear whether Davido or his team will respond.",
-    "## Background",
-    "VDM has recently criticised Davido over his political stance and challenged him to declare his preferred candidate for 2027."
-   ],
-   "more": [
-    "Odumodu thanked VDM on stage in Abuja.",
-    "Ratels reportedly want Davido to move his event.",
-    "Davido's team has not responded."
-   ],
-   "imgs": [
-    "img/odumodu-credits-vdm-ratels-davido-date-row-tn.jpg",
-    "img/odumodu-credits-vdm-ratels-davido-date-row-tn2.jpg"
-   ],
-   "alts": [
-    "Odumodublvck in a red knitted bucket hat, oval sunglasses and a leopard-print fur jacket",
-    "VeryDarkMan with braided hair and a cowrie-shell necklace"
-   ],
-   "alt": "Odumodublvck in a red knitted bucket hat, oval sunglasses and a leopard-print fur jacket and VeryDarkMan with braided hair and a cowrie-shell necklace",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-04T09:42Z"
-  },
-  {
-   "id": "canada-ices-71-nigerian-institutions",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Canadian agency lists 71 Nigerian institutions whose degrees it cannot assess",
-   "p": "Canada's International Credential Evaluation Service has reportedly published a list of 71 institutions and study centres in Nigeria whose qualifications it cannot evaluate. Some public universities are named.",
-   "body": [
-    "A Canadian credential assessment agency has reportedly published a list of 71 institutions and study centres in Nigeria whose post-secondary qualifications it says it cannot evaluate.",
-    "## What the list is",
-    "The International Credential Evaluation Service (ICES) is one of the agencies designated by Immigration, Refugees and Citizenship Canada to issue Educational Credential Assessment reports. These reports compare foreign degrees and diplomas with Canadian standards for people seeking to migrate, work or study in Canada.",
-    "## Who is on it",
-    "Many of the entries are unaccredited private bodies, unrecognised satellite campuses and foreign-affiliated study centres. However, the list also reportedly includes some units linked to established public universities, including the University of Benin, Imo State University, the Federal University of Technology Owerri and Enugu State University of Science and Technology. Their inclusion has drawn wide attention from Nigerians planning to move abroad."
-   ],
-   "more": [
-    "71 Nigerian institutions and centres are listed.",
-    "Some public universities are named.",
-    "It affects Canadian immigration applications."
-   ],
-   "at": "2026-12-04T09:42Z"
   }
  ]
 }
