@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Sunday, 6 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Monday, 7 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,58 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "nicki-minaj-vote-in-peace-nigeria",
+   "c": "music",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "Nicki Minaj urges Nigerians to vote peacefully in 2027 elections",
+   "p": "US rapper Nicki Minaj has posted a public service video urging Nigerians to turn out and vote peacefully on 16 January 2027. She said the message was not in support of any party or candidate.",
+   "body": [
+    "American rapper Nicki Minaj has stepped into Nigeria's election conversation with a public service video urging citizens to vote peacefully in the general elections on Saturday, 16 January 2027.",
+    "## The video",
+    "The clip, which runs for nearly two minutes, was posted on her X account on Sunday, 6 December 2026, with the hashtag #VoteInPeace. It was reportedly sponsored by a television network.",
+    "In it, Minaj told viewers that polling units would be open from 8:30am to 2:30pm and that accreditation and voting would take place at the same time, urging people to arrive early. She also called on Nigerians in the diaspora to encourage their relatives at home to vote, and stressed that every vote counts equally.",
+    "## Not a party message",
+    "Minaj made clear that the message was not a pitch for any party or politician, but a call for peaceful conduct and respect for voters' choices.",
+    "## Background",
+    "The rapper has commented on Nigerian issues before, including insecurity and religious violence. Her video drew reactions online."
+   ],
+   "more": [
+    "The video was posted on 6 December.",
+    "She urged voters to arrive early.",
+    "She said she backs no party."
+   ],
+   "hot": 3,
+   "img": "img/nicki-minaj-vote-in-peace-nigeria-tn.jpg",
+   "alt": "Nicki Minaj taking a selfie",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-07T06:41Z"
+  },
+  {
+   "id": "gambia-barrow-wins-third-term",
+   "c": "world",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "Gambia's Adama Barrow re-elected for a third term",
+   "p": "Gambian President Adama Barrow has won a third five-year term with 39.3% of the vote, ahead of opposition leader Ousainou Darboe. He will stay in office until 2032.",
+   "body": [
+    "Gambian President Adama Barrow has been re-elected for a third five-year term, defeating his main challenger, Ousainou Darboe, in the country's presidential election.",
+    "## The results",
+    "The Independent Electoral Commission declared Barrow the winner on Sunday, 6 December 2026, a day after the vote. Barrow, 61, of the National People's Party, won 309,774 votes, or 39.3% of valid votes. Darboe of the United Democratic Party received 272,222 votes, or 34.5%, while former Kanifing mayor Talib Ahmed Bensouda came third with 104,489 votes, or 13.2%.",
+    "Barrow faced six challengers, and turnout was 68.8%.",
+    "## His time in office",
+    "The win means Barrow will remain in power until 2032, giving him 15 years in office. He first took power in 2017 after defeating long-time ruler Yahya Jammeh, whose 22-year rule was marked by widespread human rights abuses, and was re-elected in 2021.",
+    "Barrow reportedly campaigned on his government's infrastructure record, including road building and expanded access to electricity."
+   ],
+   "more": [
+    "Barrow won 39.3% of the vote.",
+    "Darboe came second with 34.5%.",
+    "He will serve until 2032."
+   ],
+   "hot": 7,
+   "at": "2026-12-07T06:41Z"
+  },
   {
    "id": "atiku-lagos-town-hall-subsidy-tax-pledges",
    "c": "elections",
@@ -38,11 +90,11 @@
     "Tax-free income would rise to N2 million a year.",
     "He would freeze electricity tariff increases."
    ],
-   "hot": 2,
    "img": "img/atiku-lagos-town-hall-subsidy-tax-pledges-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-06T20:41Z"
+   "at": "2026-12-06T20:41Z",
+   "hot": 2
   },
   {
    "id": "shawn-faqua-wife-expecting-first-child",
@@ -81,7 +133,7 @@
     "## Manifesto kept back",
     "Separately, NDC national publicity secretary Osa Director said the party was deliberately keeping Obi's manifesto out of public view for now. He said the document was complete, but the party was wary of opponents lifting proposals out of context, pointing to the row over fuel subsidy removal during the 2023 election. He said the move was a political strategy, not a sign the party was unprepared.",
     "## Background",
-    "The Plateau attacks have drawn wide condemnation. Governor Caleb Mutfwang has said the violence was a coordinated assault by attackers from outside the state. The presidential election is scheduled for 27 January 2027."
+    "The Plateau attacks have drawn wide condemnation. Governor Caleb Mutfwang has said the violence was a coordinated assault by attackers from outside the state. The presidential election is scheduled for 16 January 2027."
    ],
    "more": [
     "Obi paused campaigning after the Plateau killings.",
@@ -92,7 +144,7 @@
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-06T17:41Z",
-   "hot": 3
+   "hot": 4
   },
   {
    "id": "emegha-confirms-nigerian-roots",
@@ -116,8 +168,7 @@
     "He has chosen to play for the Netherlands.",
     "He has four goals in four league games."
    ],
-   "at": "2026-12-06T17:41Z",
-   "hot": 9
+   "at": "2026-12-06T17:41Z"
   },
   {
    "id": "dangote-1-24bn-refinery-dividend",
@@ -140,8 +191,7 @@
     "The total payout is about $1.48 billion.",
     "Shares rose 14.5% in their first week."
    ],
-   "at": "2026-12-06T17:41Z",
-   "hot": 7
+   "at": "2026-12-06T17:41Z"
   },
   {
    "id": "phyna-says-n50m-boxing-prize-unpaid",
@@ -166,7 +216,7 @@
     "She decided against legal action."
    ],
    "at": "2026-12-06T14:41Z",
-   "hot": 5
+   "hot": 6
   },
   {
    "id": "canada-cuts-new-study-permits-2027",
@@ -243,8 +293,7 @@
     "Agency fees would be capped at 5%.",
     "The bill awaits Sanwo-Olu's signature."
    ],
-   "at": "2026-12-06T11:41Z",
-   "hot": 8
+   "at": "2026-12-06T11:41Z"
   },
   {
    "id": "lagos-ssg-salu-hundeyin-lagos-west-senate",
@@ -308,7 +357,7 @@
     "He also took a swipe at ADC candidate Atiku Abubakar, saying anyone seeking to lead Nigeria must show an ability to build bridges across ethnic, religious and regional divides. He contrasted what he described as the opposition's reliance on social media campaigning with the APC's grassroots approach.",
     "## Promises for Delta",
     "Shettima pledged that a second Tinubu term would prioritise rehabilitating seaports in Sapele, Warri, Koko and Burutu to ease congestion in Lagos and boost the regional economy. He praised Governor Sheriff Oborevwori, whose defection to the APC, he said, had brought most of the state's major political figures, including former governor Ifeanyi Okowa, into the party.",
-    "The presidential election is scheduled for 27 January 2027."
+    "The presidential election is scheduled for 16 January 2027."
    ],
    "more": [
     "Shettima spoke at an APC rally in Asaba.",
@@ -367,7 +416,7 @@
   {
    "id": "marlyne-barrett-chicago-med-dies-48",
    "c": "world",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-06",
    "h": "Chicago Med star Marlyne Barrett dies at 48",
    "p": "Actress Marlyne Barrett, who played nurse Maggie Lockwood on Chicago Med, has died at 48 after a brief illness. She had previously battled cancer while working on the show.",
@@ -433,7 +482,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-06T06:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "adesanya-loses-to-kopylov-fifth-straight",
@@ -473,7 +522,7 @@
     "## Party structure",
     "The chairman said the party had published the names of its executives on its portal, putting the number at more than 261,000. He also addressed the perception that APC membership protects politicians from prosecution.",
     "## Background",
-    "The presidential election is scheduled for 27 January 2027."
+    "The presidential election is scheduled for 16 January 2027."
    ],
    "more": [
     "95% of 200,000 agents uploaded.",
@@ -752,7 +801,7 @@
     "More than 500 jobs are said to be at stake."
    ],
    "at": "2026-12-05T09:41Z",
-   "hot": 4
+   "hot": 5
   },
   {
    "id": "ronaldo-988th-goal-al-nassr",
@@ -892,7 +941,7 @@
     "## Whose cards are available",
     "The cards ready for collection include those of newly registered voters, people who transferred their registration, and those who applied to replace lost or damaged cards, along with other registered voters yet to collect theirs.",
     "## Background",
-    "The nationwide collection exercise began at ward level on 9 October 2026, alongside the display of the voters' register for claims and objections, before moving to INEC's local government offices on 16 October. Some residents in Anambra State have reportedly complained that cards were not yet being distributed. The presidential election is scheduled for 27 January 2027."
+    "The nationwide collection exercise began at ward level on 9 October 2026, alongside the display of the voters' register for claims and objections, before moving to INEC's local government offices on 16 October. Some residents in Anambra State have reportedly complained that cards were not yet being distributed. The presidential election is scheduled for 16 January 2027."
    ],
    "more": [
     "Collection runs from 7 to 13 December.",
@@ -1169,14 +1218,17 @@
     "In September, the commission found City guilty of 114 of the 115 charges brought by the Premier League, covering nine seasons between 2009/10 and 2017/18. The charges included providing misleading financial information and failing to cooperate fully with the league's investigation.",
     "City have consistently denied wrongdoing. They launched an appeal in October, arguing that the ruling contained clear errors of law and fact, and say they have evidence to overturn it.",
     "## What happens next",
-    "Appeal hearings are expected to begin next week. If City lose, they could face a points deduction, heavy fines or other sanctions, with expulsion from the league also possible under its rules."
+    "Appeal hearings are expected to begin next week. If City lose, they could face a points deduction, heavy fines or other sanctions, with expulsion from the league also possible under its rules.",
+    "## Full judgment published",
+    "On 6 December, the Premier League published the commission's full 958-page judgment, setting out the evidence behind its September verdict, including findings on sponsorship deals it said were used to inflate the club's revenues. City's appeal is due to be heard this week."
    ],
    "more": [
     "City were found guilty of 114 of 115 charges.",
     "Appeal hearings are expected next week.",
     "The club continues to deny wrongdoing."
    ],
-   "at": "2026-12-04T14:41Z"
+   "at": "2026-12-04T14:41Z",
+   "hot": 9
   },
   {
    "id": "portable-reveals-gifts-tobi-adegboyega-ochacho",
@@ -1265,7 +1317,7 @@
     "Obasanjo asked both men to 'let Nigeria breathe', saying the country had done much for them and that they should step aside for younger leaders. He told Tinubu, who is seeking a second term on the APC platform, that Nigerians were worse off than in 2023 and urged him to leave with dignity. He suggested Atiku, the ADC candidate, could do more good by mentoring the next generation.",
     "He also pointed to Nigeria's external debt, which he put at $147 billion, and said voters should back leaders able to tackle poverty, insecurity, unemployment and poor infrastructure.",
     "## Background",
-    "Obasanjo's backing has not always delivered victory. He supported Obi in 2023 and Atiku in 2019, and both lost. The presidential election is scheduled for 27 January 2027.",
+    "Obasanjo's backing has not always delivered victory. He supported Obi in 2023 and Atiku in 2019, and both lost. The presidential election is scheduled for 16 January 2027.",
     "## Reactions",
     "President Tinubu's social media aide, Dada Olusegun, said on X that Obasanjo's 2023 endorsement of Obi did not translate into votes, pointing out that Tinubu won both Obasanjo's own polling unit and Ogun State that year.",
     "An ADC chieftain, Usman Okai, warned that the endorsement could undermine opposition efforts to agree on a single candidate against President Tinubu. Obasanjo's statement, titled 'An Appeal to Nigerians: Let History Guide Our Choice in 2027', runs to nine pages."
@@ -1467,7 +1519,7 @@
     "## What the law says",
     "Under section 31 of the Act, a candidate can withdraw by sending a signed written notice, backed by an affidavit, to the party that nominated them, and the party must forward it to INEC no later than 90 days before the election. Section 33 says a party can only replace a candidate in the event of death or withdrawal, after holding a fresh primary within 14 days.",
     "## Why it matters",
-    "The issue has come to the fore as opposition candidates, including Atiku Abubakar (ADC), Peter Obi (NDC), Seyi Makinde (APM), Donald Duke (PRP) and Adewale Adebayo (SDP), explore uniting behind one candidate to face President Bola Tinubu of the APC in the presidential election scheduled for 27 January 2027. With the 90-day window now closed, INEC's position suggests that any candidate who steps aside in favour of a consensus choice would still appear on the ballot."
+    "The issue has come to the fore as opposition candidates, including Atiku Abubakar (ADC), Peter Obi (NDC), Seyi Makinde (APM), Donald Duke (PRP) and Adewale Adebayo (SDP), explore uniting behind one candidate to face President Bola Tinubu of the APC in the presidential election scheduled for 16 January 2027. With the 90-day window now closed, INEC's position suggests that any candidate who steps aside in favour of a consensus choice would still appear on the ballot."
    ],
    "more": [
     "The 90-day withdrawal window has closed.",
@@ -1648,50 +1700,6 @@
     "Nominal GDP was about ₦133.7 trillion."
    ],
    "at": "2026-12-04T06:42Z"
-  },
-  {
-   "id": "fg-n70000-transport-allowance-seven-days",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-03",
-   "h": "FG says N70,000 transport allowance will be paid within seven working days",
-   "p": "The Federal Government has reportedly told federal civil servants to expect the delayed N70,000 monthly transport allowance within seven working days. Workers were urged to stay at their posts.",
-   "body": [
-    "The Federal Government has reportedly assured federal civil servants that the N70,000 monthly transport allowance approved by President Bola Tinubu will be paid within seven working days.",
-    "## What the government said",
-    "The promise came in a statement released on Thursday, 3 December 2026, on behalf of the Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele. He reportedly urged workers not to see the delay as a sign that the government had gone back on its word, and appealed to them to remain at their duty posts while the administrative processes were completed.",
-    "## Background",
-    "President Tinubu approved the allowance after talks between the Federal Government and organised labour on 27 October 2026. It was meant to help workers cope with rising transport costs linked to higher fuel prices, and was designed to run for six months from November 2026.",
-    "Delays in payment had caused growing anxiety among federal workers in recent weeks."
-   ],
-   "more": [
-    "Payment promised within seven working days.",
-    "The allowance runs for six months from November.",
-    "Workers were asked to stay at their posts."
-   ],
-   "at": "2026-12-03T20:42Z"
-  },
-  {
-   "id": "apc-campaign-convoy-crash-borno",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-03",
-   "h": "Three APC supporters reportedly killed as campaign bus crashes in Borno",
-   "p": "At least three people reportedly died when a bus carrying APC supporters back from a zonal campaign rally crashed in Borno State. An eyewitness blamed over-speeding and a tyre burst.",
-   "body": [
-    "At least three people have reportedly died after a bus carrying supporters of the All Progressives Congress (APC) crashed in Borno State on Thursday, 3 December 2026.",
-    "## What happened",
-    "The accident reportedly happened along the Maiduguri road after Benisheikh, in Kaga Local Government Area. The supporters were said to be travelling back to Maiduguri in an 18-seater bus after a zonal campaign rally in the southern part of the state.",
-    "An eyewitness who helped with the rescue blamed the crash on over-speeding and a tyre burst. The injured were taken to hospital.",
-    "## The campaign",
-    "Governor Babagana Zulum and the APC campaign train were in Biu, where the party flagged off its zonal campaign rally."
-   ],
-   "more": [
-    "At least three people reportedly died.",
-    "The bus was returning from a rally in southern Borno.",
-    "A tyre burst and over-speeding were blamed."
-   ],
-   "at": "2026-12-03T20:42Z"
   },
   {
    "id": "chi-mcbride-dies-65",
