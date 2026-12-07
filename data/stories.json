@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Monday, 7 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,98 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "kano-governor-denies-ganduje-daughter-wedding",
+   "c": "politics",
+   "n": 2,
+   "added": "2026-12-07",
+   "h": "Kano governor denies viral invitation to wedding with Ganduje's daughter",
+   "p": "The Kano State Government has dismissed as fake a wedding invitation claiming Governor Abba Kabir Yusuf is set to marry the daughter of former governor Abdullahi Ganduje. It urged the public to stop sharing it.",
+   "body": [
+    "The Kano State Government has rejected a wedding invitation circulating on social media which claimed that Governor Abba Kabir Yusuf is set to marry Dr Asiya Balaraba Ganduje, daughter of former Kano governor Abdullahi Umar Ganduje.",
+    "## The denial",
+    "The governor's Special Adviser on Social Media, Ibrahim Adam, said in a Facebook post on Monday, 7 December 2026, that the invitation bearing the names and photographs of the governor and Dr Ganduje was fake. He urged the public to stop sharing the flyer and to verify information before passing it on.",
+    "## The flyer",
+    "The invitation began circulating across several social media platforms on Sunday, carrying photographs of both people and describing a wedding ceremony."
+   ],
+   "more": [
+    "The government says the invitation is fake.",
+    "It carried photos of the governor and Ganduje's daughter.",
+    "The public was urged to stop sharing it."
+   ],
+   "hot": 3,
+   "at": "2026-12-07T17:41Z"
+  },
+  {
+   "id": "nnpc-e10-ethanol-petrol-pilot-n1080",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "New ethanol-blend petrol goes on pilot sale at N1,080 a litre",
+   "p": "The petroleum regulator has begun a pilot sale of E10 petrol, a blend of 10% ethanol and 90% regular petrol, at N1,080 a litre at selected NNPC stations in Lagos and Abuja. Motorists will not be forced to buy it.",
+   "body": [
+    "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) has begun a pilot sale of E10 petrol, a blend of 10% ethanol and 90% regular petrol, at N1,080 a litre at selected filling stations in Lagos and Abuja.",
+    "## The launch",
+    "NMDPRA chief executive Rabiu Umar announced the programme at its launch in Abuja on Monday, 7 December 2026, with sales starting afterwards at designated NNPC retail outlets in both cities. The price is lower than the roughly N1,255 to N1,260 a litre charged for regular petrol at several major outlets.",
+    "## Why a pilot",
+    "The regulator said the trial would test how the blend performs, how safe it is and whether it makes commercial sense before any decision is taken on selling it nationwide. The ethanol in E10 is a fuel-grade alcohol that can be produced from farm crops.",
+    "## Choice for motorists",
+    "Umar said no motorist would be forced to buy the product, and that E10 would be clearly labelled at the selected stations."
+   ],
+   "more": [
+    "E10 sells for N1,080 a litre.",
+    "It is on trial in Lagos and Abuja only.",
+    "Motorists will not be forced to buy it."
+   ],
+   "hot": 6,
+   "at": "2026-12-07T17:41Z"
+  },
+  {
+   "id": "oyedele-says-salary-under-n500000",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "Finance minister says he earns less than N500,000 a month",
+   "p": "Finance Minister Taiwo Oyedele has reportedly said his monthly salary is under N500,000, less than some bank and oil company interns earn. He said the government is working to improve public sector pay.",
+   "body": [
+    "Minister of Finance and Coordinating Minister of the Economy Taiwo Oyedele has reportedly disclosed that he earns less than N500,000 a month.",
+    "## What he said",
+    "Speaking at a media chat on Monday, 7 December 2026, Oyedele said his salary as finance minister was less than N1 million a month, and in fact below N500,000. He questioned how a minister could function on what some interns at oil companies and banks earn.",
+    "He said many civil servants' wages do not match the weight of their responsibilities.",
+    "## Plans for public sector pay",
+    "Oyedele said the Federal Government was working to raise public sector pay by generating more revenue and managing public funds more efficiently."
+   ],
+   "more": [
+    "Oyedele says his salary is under N500,000.",
+    "He compared it with bank interns' pay.",
+    "He says the government wants to raise public pay."
+   ],
+   "hot": 4,
+   "at": "2026-12-07T17:41Z"
+  },
+  {
+   "id": "bezos-liverpool-stake-saudi-man-utd",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "Bezos-backed group completes £2bn deal for 38% of Liverpool",
+   "p": "A consortium backed by Jeff Bezos has completed a £2 billion deal for a 38% stake in Liverpool after receiving regulatory approval. Separately, a Saudi consortium is reportedly considering a bid for Manchester United.",
+   "body": [
+    "A consortium backed by Amazon founder Jeff Bezos has completed a £2 billion deal to buy a 38% stake in Liverpool from the club's owners, Fenway Sports Group.",
+    "## The deal",
+    "Liverpool confirmed on Monday, 7 December 2026, that the consortium, 1892 Holdings, had received approval from the Independent Football Regulator, the Premier League and the Women's Super League. The deal, first agreed in August, reportedly values the club at between £5 billion and £6 billion.",
+    "The consortium is led by British-Indian businessman Amit Bhatia, a former co-owner of Queens Park Rangers, and also includes Facebook co-founder Eduardo Saverin and the Mittal family. Bezos is reported to be the world's third-richest man.",
+    "## Man United interest",
+    "Meanwhile, a Saudi consortium is reportedly considering a bid to buy Manchester United, who are struggling near the bottom of the Premier League under Mauricio Pochettino."
+   ],
+   "more": [
+    "The Bezos group buys 38% of Liverpool for £2bn.",
+    "The deal values Liverpool at up to £6bn.",
+    "A Saudi group is eyeing Man United."
+   ],
+   "hot": 9,
+   "at": "2026-12-07T17:41Z"
+  },
   {
    "id": "atiku-suspends-campaign-plateau",
    "c": "elections",
@@ -36,11 +128,11 @@
     "Obi suspended his campaign a day earlier.",
     "98 victims were reportedly buried in a mass grave."
    ],
-   "hot": 2,
    "img": "img/atiku-suspends-campaign-plateau-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-07T14:41Z"
+   "at": "2026-12-07T14:41Z",
+   "hot": 2
   },
   {
    "id": "who-declares-nigeria-ebola-free",
@@ -64,8 +156,8 @@
     "The only case was a traveller from Uganda.",
     "All 62 contacts were cleared."
    ],
-   "hot": 3,
-   "at": "2026-12-07T14:41Z"
+   "at": "2026-12-07T14:41Z",
+   "hot": 5
   },
   {
    "id": "rema-calm-down-2-billion-spotify",
@@ -86,13 +178,12 @@
     "It is the first African song to do so.",
     "The video has over 1 billion YouTube views."
    ],
-   "hot": 5,
    "at": "2026-12-07T14:41Z"
   },
   {
    "id": "makinde-ready-to-step-aside-atiku-obi",
    "c": "elections",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-07",
    "h": "Makinde says he is ready to step aside for Atiku or Obi",
    "p": "APM candidate Seyi Makinde has said he is willing to give up his presidential ambition for Atiku Abubakar or Peter Obi to challenge President Tinubu. He said he would even 'mop the floor' if that was his assigned role.",
@@ -110,7 +201,6 @@
     "He said he would even 'mop the floor'.",
     "INEC rules complicate withdrawals."
    ],
-   "hot": 6,
    "imgs": [
     "img/makinde-ready-to-step-aside-atiku-obi-tn.jpg",
     "img/makinde-ready-to-step-aside-atiku-obi-tn2.jpg"
@@ -121,7 +211,8 @@
    ],
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone and Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-07T14:41Z"
+   "at": "2026-12-07T14:41Z",
+   "hot": 8
   },
   {
    "id": "tim-godfrey-davido-beat-gospel-concert",
@@ -146,7 +237,6 @@
     "Critics called it inappropriate for church.",
     "He says he has no regrets."
    ],
-   "hot": 7,
    "img": "img/tim-godfrey-davido-beat-gospel-concert-tn.jpg",
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
@@ -177,12 +267,12 @@
     "Many called on authorities to help."
    ],
    "at": "2026-12-07T11:42Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "jonathan-hits-back-donald-duke-2015-claims",
    "c": "politics",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-07",
    "h": "Jonathan accuses Donald Duke of telling lies about the 2015 election",
    "p": "Former President Goodluck Jonathan has accused PRP presidential candidate Donald Duke of constructing a false account of the 2015 election. Duke had claimed officials in Jonathan's government planned to disrupt the collation of results.",
@@ -192,15 +282,16 @@
     "In a lengthy statement on X on Monday, 7 December 2026, titled 'How Donald Duke Constructed a Chronology of Lies to Disparage My Administration', Jonathan said he had watched Duke's recent television interview and other appearances with disappointment and described his claims as a calculated attempt to distort a defining moment in Nigeria's democracy.",
     "Jonathan said he would normally ignore politically motivated comments, but chose to respond because the allegations were being presented as historical fact. He said he once held Duke in high regard, recalling that they were governors at the same time, but that their relationship had deteriorated and he did not understand the source of Duke's hostility.",
     "## Duke's claims",
-    "Duke, now the presidential candidate of the Peoples Redemption Party, had claimed that officials in Jonathan's government planned to disrupt the collation of the 2015 presidential results to force an inconclusive outcome. Former minister Godsday Orubebe has also rejected Duke's account as false and misleading."
+    "Duke, now the presidential candidate of the Peoples Redemption Party, had claimed that officials in Jonathan's government planned to disrupt the collation of the 2015 presidential results to force an inconclusive outcome. Former minister Godsday Orubebe has also rejected Duke's account as false and misleading.",
+    "## No foreign pressure",
+    "Jonathan also rejected Duke's claim that a former US Secretary of State had warned him over the election, insisting that no foreign power forced his concession and that he gave up power voluntarily because Nigeria's peace mattered more than his ambition."
    ],
    "more": [
     "Jonathan called Duke's account a chronology of lies.",
     "Duke claimed officials planned to disrupt collation.",
     "Orubebe also rejected Duke's account."
    ],
-   "at": "2026-12-07T11:42Z",
-   "hot": 9
+   "at": "2026-12-07T11:42Z"
   },
   {
    "id": "remi-tinubu-n5bn-disability-grant",
@@ -229,7 +320,7 @@
   {
    "id": "agape-gospel-band-tanzania-crash",
    "c": "world",
-   "n": 2,
+   "n": 3,
    "added": "2026-12-07",
    "h": "Nine members of Tanzania's Agape Gospel Band die in road crash",
    "p": "Nine members of Tanzania's popular Agape Gospel Band have died after their vehicle collided with a lorry in Kilimanjaro Region. Police blamed driver fatigue, and Nigerian singer Moses Bliss has paid tribute.",
@@ -240,15 +331,15 @@
     "## The cause",
     "The police commander ruled out alcohol and road conditions, noting that the crash happened on a dry, straight stretch of road with no blind bends. He said driver fatigue was the likely cause, and urged travellers on long journeys to take rest stops and travel with a relief driver rather than drive through the night.",
     "## Tributes",
-    "Fans across Tanzania and beyond have been mourning the group, which had a devoted following. Nigerian gospel singer Moses Bliss said he had been working on a collaboration with the band and had spoken with its president only the previous month. Singer Juma Jux, husband of Priscilla Ojo, also reacted to the tragedy."
+    "Fans across Tanzania and beyond have been mourning the group, which had a devoted following. Nigerian gospel singer Moses Bliss said he had been working on a collaboration with the band and had spoken with its president only the previous month. Singer Juma Jux, husband of Priscilla Ojo, also reacted to the tragedy.",
+    "Nigerian gospel singer Nathaniel Bassey also mourned the band members."
    ],
    "more": [
     "Nine band members have died.",
     "Police blamed driver fatigue.",
     "Moses Bliss had been working on a song with them."
    ],
-   "at": "2026-12-07T09:41Z",
-   "hot": 8
+   "at": "2026-12-07T09:41Z"
   },
   {
    "id": "rice-prices-surge-ahead-of-christmas",
@@ -1580,103 +1671,6 @@
     "He says any political move will come from him."
    ],
    "at": "2026-12-04T11:41Z"
-  },
-  {
-   "id": "jarvis-rejects-peller-ochacho-house-push-gift",
-   "c": "creators",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Jarvis rejects Peller's idea to give her Ochacho's N400m house as push gift",
-   "p": "Streamer Jarvis has reportedly turned down Peller's suggestion that the disputed N400m house from King Ochacho could be her push gift. She said any house he gives her should be bought for her.",
-   "body": [
-    "Streamer Jarvis has reportedly rejected her husband Peller's suggestion that the N400 million house promised to the couple by businessman King Ochacho could double as her push gift.",
-    "## What happened",
-    "During a livestream, Jarvis, who is expecting a baby, reminded Peller that he had promised to buy her a house as a push gift and had not yet done so. Peller suggested passing on Ochacho's house to her instead, but Jarvis reportedly refused, insisting that any house he gave her should be bought specifically for her and not handed down from someone else's gift.",
-    "## Other revelations",
-    "During the same stream, Peller reportedly said he had been thinking about getting a tattoo of Jarvis. The couple also said the total amount of dollars sprayed on them at their wedding came to no more than $2,000.",
-    "## Background",
-    "The house has been at the centre of a public row this week. Ochacho announced in August that he would give the couple a N400 million house in Abuja as a wedding gift, but Peller later said he had received no update on its completion. Peller first suggested swapping the house for a McLaren, then publicly apologised and asked Ochacho to reply to his messages."
-   ],
-   "more": [
-    "Jarvis said her house must be bought for her.",
-    "Peller is considering a tattoo of Jarvis.",
-    "The couple say wedding spraying came to $2,000."
-   ],
-   "img": "img/jarvis-rejects-peller-ochacho-house-push-gift-tn.jpg",
-   "alt": "Peller and Jarvis together",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-04T09:42Z"
-  },
-  {
-   "id": "wizkid-arrives-lagos-detty-december",
-   "c": "music",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Wizkid returns to Lagos with his family ahead of Detty December",
-   "p": "Wizkid has reportedly arrived in Lagos by private jet with his partner Jada P and their children. Fans see his return as a sign he will perform during the festive season.",
-   "body": [
-    "Grammy-winning singer Wizkid has returned to Lagos after several months spent between the United States and the United Kingdom, sending his fans into a frenzy.",
-    "## The arrival",
-    "The singer, whose full name is Ayodeji Ibrahim Balogun, reportedly landed late at night on a private jet with his partner, Jada P, their children and members of his crew. A fan page announced his arrival, and footage from the airport spread quickly online.",
-    "In the clips, Wizkid is seen smiling and greeting the crowd that gathered to welcome him before being escorted to a waiting convoy. One moment that caught attention showed him asking someone to take his bags so he could carry his youngest child and only daughter, Morayo.",
-    "## Detty December",
-    "His homecoming is widely seen as confirmation that he will be part of this year's Detty December, the busy season of concerts and parties in Lagos over Christmas and the new year. Fans are now waiting for details of his planned performances."
-   ],
-   "more": [
-    "He arrived by private jet with his family.",
-    "A clip of him carrying his daughter went viral.",
-    "Fans expect Detty December shows."
-   ],
-   "at": "2026-12-04T09:42Z"
-  },
-  {
-   "id": "petrol-depot-prices-rise-crude-96",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Petrol prices rise at depots as crude oil climbs above $96",
-   "p": "Several Lagos depots have reportedly raised petrol prices by N30 to N50 a litre after crude oil passed $96 a barrel. The rise threatens to undo recent price cuts.",
-   "body": [
-    "Petrol and diesel prices have reportedly gone up at depots across Nigeria after international crude oil prices climbed above $96 a barrel this week.",
-    "## The price changes",
-    "A midday pricing report showed several Lagos depots raising petrol prices by between N30 and N50 a litre, while diesel rose by as much as N95. One depot reportedly moved from N1,100 to N1,150 a litre, while others raised their prices from N1,090 to N1,120. A few depots cut or held their prices at about N1,090. Dangote Refinery's petrol price was put at N1,095 a litre, up from N1,060 last week.",
-    "Marketers in other cities, including Port Harcourt, also reportedly raised their prices.",
-    "## Why prices rose",
-    "Brent crude, the international benchmark, reached $96.27 a barrel on Wednesday before easing to about $94.67, amid concern about disruption to oil shipments through the Strait of Hormuz as tensions rise in the Middle East.",
-    "## What it means",
-    "The increases threaten to reverse the relief motorists enjoyed after recent price cuts by Dangote Refinery and other suppliers, and filling stations are reportedly adjusting their pump prices.",
-    "## Pump prices ease",
-    "By 5 December, several major marketers including MRS had cut pump prices by up to N40 a litre to between N1,255 and N1,260."
-   ],
-   "more": [
-    "Depot petrol prices rose by N30 to N50.",
-    "Diesel rose by up to N95 a litre.",
-    "Brent crude passed $96 a barrel."
-   ],
-   "at": "2026-12-04T09:42Z"
-  },
-  {
-   "id": "nscia-bans-campaigns-in-mosques",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Muslim council bans election campaigns in mosques",
-   "p": "The Nigerian Supreme Council for Islamic Affairs has reportedly banned political campaigns and partisan activity in mosques ahead of 2027. Imams may still preach about justice and peaceful elections.",
-   "body": [
-    "The Nigerian Supreme Council for Islamic Affairs (NSCIA) has reportedly directed that mosques across Nigeria must not be used for political campaigns, rallies, party mobilisation or partisan propaganda ahead of the 2027 elections.",
-    "## The directive",
-    "The instruction was issued in a statement signed by the council's Secretary General, Professor Is-haq Oloyede, and addressed to chief imams, imams, state councils, Islamic organisations and mosque committees nationwide.",
-    "Under the directive, no political party or politician may receive special treatment within a mosque, and imams and religious teachers may not endorse candidates or parties from the pulpit.",
-    "## Why it was issued",
-    "The council said the ban was needed to protect mosques as sacred places devoted to worship, Islamic education and moral guidance.",
-    "It said mosque leaders still have a civic role, as long as it is non-partisan. Imams may speak on themes such as justice, integrity, accountability, peaceful participation and responsible leadership."
-   ],
-   "more": [
-    "No campaigns or rallies in mosques.",
-    "Imams may not endorse candidates.",
-    "They can still preach on peaceful elections."
-   ],
-   "at": "2026-12-04T09:42Z"
   },
   {
    "id": "dangote-eyes-egypt-refinery",
