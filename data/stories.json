@@ -1,5 +1,5 @@
 {
- "updated": "Updated 06:41 GMT",
+ "updated": "Updated 09:41 GMT",
  "date": "Monday, 7 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,78 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "agape-gospel-band-tanzania-crash",
+   "c": "world",
+   "n": 2,
+   "added": "2026-12-07",
+   "h": "Nine members of Tanzania's Agape Gospel Band die in road crash",
+   "p": "Nine members of Tanzania's popular Agape Gospel Band have died after their vehicle collided with a lorry in Kilimanjaro Region. Police blamed driver fatigue, and Nigerian singer Moses Bliss has paid tribute.",
+   "body": [
+    "Nine members of Tanzania's popular Agape Gospel Band have died after their vehicle crashed into a lorry on a highway in the Mwanga District of the Kilimanjaro Region on Sunday, 6 December 2026.",
+    "## The crash",
+    "Kilimanjaro Regional Police Commander Simon Maigwa said the group had been travelling overnight from Dar es Salaam when their Toyota Alphard crossed into the path of an oncoming Rwanda-registered lorry. Eight members died at the scene. The lone survivor, Daniel Baizire, later died in intensive care, bringing the death toll to nine.",
+    "## The cause",
+    "The police commander ruled out alcohol and road conditions, noting that the crash happened on a dry, straight stretch of road with no blind bends. He said driver fatigue was the likely cause, and urged travellers on long journeys to take rest stops and travel with a relief driver rather than drive through the night.",
+    "## Tributes",
+    "Fans across Tanzania and beyond have been mourning the group, which had a devoted following. Nigerian gospel singer Moses Bliss said he had been working on a collaboration with the band and had spoken with its president only the previous month. Singer Juma Jux, husband of Priscilla Ojo, also reacted to the tragedy."
+   ],
+   "more": [
+    "Nine band members have died.",
+    "Police blamed driver fatigue.",
+    "Moses Bliss had been working on a song with them."
+   ],
+   "hot": 2,
+   "at": "2026-12-07T09:41Z"
+  },
+  {
+   "id": "rice-prices-surge-ahead-of-christmas",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "Rice prices climb ahead of Christmas as 50kg bag hits N110,000",
+   "p": "Rice prices have reportedly risen in markets across Nigeria ahead of Christmas, with a 50kg bag of foreign rice now selling for up to N110,000. Local rice sells for between N51,500 and N78,000.",
+   "body": [
+    "Rice prices have reportedly gone up in major markets across Nigeria, adding to the pressure on household budgets barely three weeks before Christmas.",
+    "## The prices",
+    "Market reports from early December show a 50kg bag of local rice selling for between N51,500 and N78,000, while foreign rice costs between N58,000 and N110,000. In some markets, prices were between N65,000 and N75,000 in November.",
+    "## Why prices are rising",
+    "The increase comes as households, companies and food vendors begin stocking up for Christmas and New Year celebrations, driving up demand for one of the country's most widely eaten staples. The rise reverses an earlier period in which prices had eased.",
+    "## Other costs",
+    "The rise in rice prices comes as the cost of refilling a 12.5kg cooking gas cylinder climbed nearly 13% in November, although petrol pump prices have fallen slightly in recent weeks."
+   ],
+   "more": [
+    "Foreign rice now sells for up to N110,000.",
+    "Local rice costs N51,500 to N78,000.",
+    "Festive demand is pushing prices up."
+   ],
+   "hot": 4,
+   "at": "2026-12-07T09:41Z"
+  },
+  {
+   "id": "ndic-raises-deposit-insurance-n5m",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-07",
+   "h": "NDIC raises deposit insurance cover to N5 million",
+   "p": "The NDIC has raised maximum deposit insurance cover for customers of commercial banks, non-interest banks and mobile money operators to N5 million. Microfinance and mortgage bank customers are covered up to N2 million.",
+   "body": [
+    "The Nigeria Deposit Insurance Corporation (NDIC) has raised the maximum deposit insurance cover for customers of commercial banks, non-interest banks and mobile money operators to N5 million.",
+    "## What it means",
+    "Under the revised arrangement, each depositor in these institutions can receive compensation of up to N5 million if the bank fails. Customers of microfinance banks, primary mortgage banks and payment service banks are covered up to N2 million. The corporation said the new limit fully protects more than 98% of depositors in insured institutions.",
+    "## The announcement",
+    "The change was announced at the NDIC's special day at the 2026 Kano International Trade Fair by a representative of its Managing Director, Thompson Sunday. He said the policy was designed to boost confidence in the financial system and protect customers' savings if insured institutions run into difficulty.",
+    "## Background",
+    "Deposit insurance guarantees that customers get back at least part of their money if an insured institution fails."
+   ],
+   "more": [
+    "Bank customers are now covered up to N5m.",
+    "Microfinance customers are covered up to N2m.",
+    "The NDIC says 98% of depositors are fully covered."
+   ],
+   "hot": 7,
+   "at": "2026-12-07T09:41Z"
+  },
   {
    "id": "nicki-minaj-vote-in-peace-nigeria",
    "c": "music",
@@ -36,11 +108,11 @@
     "She urged voters to arrive early.",
     "She said she backs no party."
    ],
-   "hot": 3,
    "img": "img/nicki-minaj-vote-in-peace-nigeria-tn.jpg",
    "alt": "Nicki Minaj taking a selfie",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-07T06:41Z"
+   "at": "2026-12-07T06:41Z",
+   "hot": 5
   },
   {
    "id": "gambia-barrow-wins-third-term",
@@ -63,7 +135,6 @@
     "Darboe came second with 34.5%.",
     "He will serve until 2032."
    ],
-   "hot": 7,
    "at": "2026-12-07T06:41Z"
   },
   {
@@ -94,7 +165,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-06T20:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "shawn-faqua-wife-expecting-first-child",
@@ -144,7 +215,7 @@
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-06T17:41Z",
-   "hot": 4
+   "hot": 6
   },
   {
    "id": "emegha-confirms-nigerian-roots",
@@ -216,7 +287,7 @@
     "She decided against legal action."
    ],
    "at": "2026-12-06T14:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "canada-cuts-new-study-permits-2027",
@@ -481,8 +552,7 @@
    "img": "img/adeleke-rejects-tinubu-apc-invitation-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-06T06:41Z",
-   "hot": 8
+   "at": "2026-12-06T06:41Z"
   },
   {
    "id": "adesanya-loses-to-kopylov-fifth-straight",
@@ -676,7 +746,7 @@
   {
    "id": "plateau-barkin-ladi-attacks-30-feared-dead",
    "c": "naija",
-   "n": 3,
+   "n": 4,
    "added": "2026-12-05",
    "h": "Plateau attack death toll rises to 80 in Barkin Ladi",
    "p": "The death toll from attacks on communities in Barkin Ladi, Plateau State, has risen to 80, according to a local official and a youth group. More than 1,000 houses were reportedly burnt.",
@@ -693,7 +763,9 @@
     "On Sunday, 6 December, the Barkin Ladi council chairman, Stephen Gyang Pwajok, said 52 bodies had been recovered in Gindi Akwati and 28 more in nearby Gashish, bringing the death toll to 80. The Berom youth association independently confirmed the figure. Authorities initially blamed armed gangs for the attacks.",
     "## Governor speaks",
     "Visiting affected communities on 5 December, Governor Caleb Mutfwang said the attacks were a coordinated act of aggression by fighters brought in from outside the state, rejecting suggestions that they were reprisals or farmer-herder clashes. He called for those responsible to face justice and promised to strengthen security. NDC candidate Peter Obi also suspended his campaign in solidarity with the victims.",
-    "At an APC rally in Abeokuta on 6 December, Vice President Kashim Shettima led a minute's silence for the victims and said President Tinubu had ordered an immediate investigation and directed security forces to arrest those responsible."
+    "At an APC rally in Abeokuta on 6 December, Vice President Kashim Shettima led a minute's silence for the victims and said President Tinubu had ordered an immediate investigation and directed security forces to arrest those responsible.",
+    "## Military ordered in",
+    "President Tinubu has ordered the military to begin offensive operations around Barkin Ladi and directed the Army, police and intelligence chiefs to send more personnel to restore order, presidential adviser Bayo Onanuga said on 6 December. The president said five security operatives were among those killed and ordered that the attackers be identified and prosecuted."
    ],
    "more": [
     "The death toll has risen to 80.",
@@ -801,7 +873,7 @@
     "More than 500 jobs are said to be at stake."
    ],
    "at": "2026-12-05T09:41Z",
-   "hot": 5
+   "hot": 9
   },
   {
    "id": "ronaldo-988th-goal-al-nassr",
@@ -1048,7 +1120,8 @@
     "FCT Minister Nyesom Wike also said on 4 December that the endorsement would have no effect on voters, noting that Obasanjo backed Obi in 2023 without success. He said other elder statesmen, including Abdulsalami Abubakar and Ibrahim Babangida, had spoken well of President Tinubu.",
     "Senator Adams Oshiomhole described Obasanjo's comments as mischief in a television interview and launched a sharp attack on his record, urging him to preach national unity like other former leaders instead.",
     "Presidential adviser Daniel Bwala also accused Obasanjo on X of pursuing a third term through Obi, whom he described as a content creator, and claimed Tinubu had achieved more in four years than Obasanjo did in eight. His comments drew mixed reactions online.",
-    "Former presidential candidate Dele Momodu also faulted Obasanjo's approach, saying he could have backed Obi without declaring that Tinubu and Atiku were not qualified."
+    "Former presidential candidate Dele Momodu also faulted Obasanjo's approach, saying he could have backed Obi without declaring that Tinubu and Atiku were not qualified.",
+    "Former senator Ben Bruce said he found the attacks on Obasanjo, Obi and Atiku repulsive, while actor and politician Kenneth Okonkwo argued that Obasanjo's letter amounted to a dictatorial statement rather than an endorsement."
    ],
    "more": [
     "The APC says Obasanjo's endorsements have never decided an election.",
@@ -1227,8 +1300,7 @@
     "Appeal hearings are expected next week.",
     "The club continues to deny wrongdoing."
    ],
-   "at": "2026-12-04T14:41Z",
-   "hot": 9
+   "at": "2026-12-04T14:41Z"
   },
   {
    "id": "portable-reveals-gifts-tobi-adegboyega-ochacho",
@@ -1506,29 +1578,6 @@
    "at": "2026-12-04T09:42Z"
   },
   {
-   "id": "inec-candidates-cannot-withdraw-after-deadline",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "INEC says candidates who missed withdrawal deadline will stay on the ballot",
-   "p": "INEC has reportedly said presidential candidates who did not withdraw before the legal deadline will remain on the ballot. The position could complicate opposition plans to field a single candidate against President Tinubu.",
-   "body": [
-    "The Independent National Electoral Commission (INEC) has reportedly said that candidates who missed the legal deadline for withdrawing from the 2027 elections will remain on the ballot, whatever arguments are made about the law.",
-    "## What INEC said",
-    "INEC national commissioner Mohammed Haruna reportedly said the commission is bound by the Electoral Act 2026 and will not remove the names of candidates who did not formally withdraw in time. He pointed to an earlier case in Anambra State, where a senatorial candidate who tried to pull out after the window had closed was unable to do so.",
-    "## What the law says",
-    "Under section 31 of the Act, a candidate can withdraw by sending a signed written notice, backed by an affidavit, to the party that nominated them, and the party must forward it to INEC no later than 90 days before the election. Section 33 says a party can only replace a candidate in the event of death or withdrawal, after holding a fresh primary within 14 days.",
-    "## Why it matters",
-    "The issue has come to the fore as opposition candidates, including Atiku Abubakar (ADC), Peter Obi (NDC), Seyi Makinde (APM), Donald Duke (PRP) and Adewale Adebayo (SDP), explore uniting behind one candidate to face President Bola Tinubu of the APC in the presidential election scheduled for 16 January 2027. With the 90-day window now closed, INEC's position suggests that any candidate who steps aside in favour of a consensus choice would still appear on the ballot."
-   ],
-   "more": [
-    "The 90-day withdrawal window has closed.",
-    "Names already submitted will stay on the ballot.",
-    "It complicates talks on a single opposition candidate."
-   ],
-   "at": "2026-12-04T06:42Z"
-  },
-  {
    "id": "man-united-19th-piers-morgan-relegation-bet",
    "c": "sport",
    "n": 1,
@@ -1700,50 +1749,6 @@
     "Nominal GDP was about ₦133.7 trillion."
    ],
    "at": "2026-12-04T06:42Z"
-  },
-  {
-   "id": "chi-mcbride-dies-65",
-   "c": "world",
-   "n": 1,
-   "added": "2026-12-03",
-   "h": "Hollywood actor Chi McBride dies at 65",
-   "p": "American actor Chi McBride, known for Boston Public and Hawaii Five-0, has died at 65. His son said he was found dead in Los Angeles and called the death unexpected.",
-   "body": [
-    "American actor Chi McBride, a familiar face on US television for three decades, has died at the age of 65.",
-    "## What we know",
-    "His son, Courtney McBride, reportedly confirmed that the actor was found dead in Los Angeles. He described the death as unexpected but did not say what caused it.",
-    "## His career",
-    "Born Kenneth McBride, he began acting in the 1990s and made an early appearance on The Fresh Prince of Bel-Air. His profile grew when he starred alongside Bruce Willis in the 1998 thriller Mercury Rising, and he later appeared in films with stars such as Tom Hanks, Nicolas Cage and Angelina Jolie.",
-    "Television viewers remember him best as Principal Steven Harper in the school drama Boston Public, and as Captain Lou Grover in Hawaii Five-0, which he joined in 2013."
-   ],
-   "more": [
-    "His son said the death was unexpected.",
-    "He starred in Boston Public and Hawaii Five-0.",
-    "No cause of death has been given."
-   ],
-   "at": "2026-12-03T20:42Z"
-  },
-  {
-   "id": "onyekuru-takes-genclerbirligi-to-fifa",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-12-03",
-   "h": "Onyekuru reportedly takes former Turkish club to FIFA over unpaid money",
-   "p": "Super Eagles forward Henry Onyekuru has reportedly filed a complaint with FIFA against Genclerbirligi. He says the club failed to pay money agreed when they parted ways.",
-   "body": [
-    "Super Eagles forward Henry Onyekuru has reportedly filed a complaint with FIFA against his former Turkish club Genclerbirligi over money he says he is owed.",
-    "## The dispute",
-    "Onyekuru and the Turkish Super League side agreed to part ways in July after one season in which he made 17 appearances without scoring. The club was reportedly meant to pay what it owed him in instalments over six months, but that arrangement is said to have broken down.",
-    "According to reports, the amount includes about €240,000 in unpaid wages and €700,000 in compensation for the part of his contract that was cut short.",
-    "## The complaint",
-    "By taking the case to FIFA, Onyekuru is seeking to force the club to pay what was agreed. His salary for the 2026/27 season had reportedly been set at €1.6 million before the contract was ended."
-   ],
-   "more": [
-    "He says the club broke its payment agreement.",
-    "About €940,000 is reportedly at stake.",
-    "He left the club in July."
-   ],
-   "at": "2026-12-03T20:42Z"
   }
  ]
 }
