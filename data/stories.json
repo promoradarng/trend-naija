@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Monday, 7 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Tuesday, 8 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,97 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "radda-presents-repentant-bandit-at-rally",
+   "c": "elections",
+   "n": 2,
+   "added": "2026-12-08",
+   "h": "Row as Katsina governor presents 'repentant' bandit leader at APC rally",
+   "p": "Katsina Governor Dikko Radda presented a man he called a repentant bandit leader at an APC rally, saying it showed his security approach was working. The ADC condemned the move as insensitive to victims of banditry.",
+   "body": [
+    "Katsina State Governor Dikko Umaru Radda has drawn criticism after publicly presenting a man he described as a repentant bandit leader at an All Progressives Congress (APC) campaign rally.",
+    "## What happened",
+    "At a Tinubu–Dikko–Jobe 2027 mobilisation rally at Safana Primary School in Safana Local Government Area on Sunday, 6 December 2026, Radda raised the hand of Kachalla Ruga before a large crowd. The governor described him as a notorious bandit leader who had once terrorised Safana and nearby communities but had since reformed.",
+    "Radda said the presence of Ruga and other repentant bandits at the rally was evidence that his administration's security approach was working, and congratulated residents on what he called a remarkable improvement in security in the area.",
+    "## The ADC's reaction",
+    "The African Democratic Congress (ADC) in Katsina condemned the governor, describing the public recognition of Ruga as impunity and insensitive to communities that have suffered from banditry. A spokesman for the party's governorship campaign noted that Safana is one of the worst-hit areas and questioned how someone allegedly linked to attacks there could be celebrated at a political event."
+   ],
+   "more": [
+    "Radda called the man a reformed bandit leader.",
+    "He said it showed his security approach works.",
+    "The ADC called it insensitive to victims."
+   ],
+   "hot": 2,
+   "at": "2026-12-08T06:41Z"
+  },
+  {
+   "id": "keyamo-ballot-box-snatchers-warning",
+   "c": "elections",
+   "n": 1,
+   "added": "2026-12-08",
+   "h": "Keyamo warns ballot box snatchers could be shot or charged with armed robbery",
+   "p": "Aviation Minister Festus Keyamo has reportedly said security agents could kill anyone caught snatching ballot boxes during the 2027 elections, or charge them with armed robbery. He also rejected the opposition's 'rig and die' slogan.",
+   "body": [
+    "Minister of Aviation Festus Keyamo has reportedly warned that people who snatch ballot boxes during the 2027 elections could be killed on the spot by security agents or prosecuted for armed robbery.",
+    "## What he said",
+    "Speaking in a television interview on Monday, 7 December 2026, Keyamo argued that using weapons or violence to seize ballot boxes could amount to robbery, a capital offence on conviction. He said prosecutors would have the option of charging offenders under the Electoral Act or other criminal laws.",
+    "## The 'rig and die' row",
+    "Keyamo made the remarks amid controversy over a 'rig and die' slogan used by some opposition supporters ahead of the elections. He rejected the slogan, arguing that the opposition cannot act as accuser, prosecutor and judge."
+   ],
+   "more": [
+    "Keyamo says snatchers could be charged with armed robbery.",
+    "He rejected the 'rig and die' slogan.",
+    "Elections hold on 16 January 2027."
+   ],
+   "hot": 6,
+   "at": "2026-12-08T06:41Z"
+  },
+  {
+   "id": "lagos-hairstylist-arrested-customer-assault",
+   "c": "naija",
+   "n": 3,
+   "added": "2026-12-08",
+   "h": "Police arrest Lagos hairstylist over attack on customer accused of phone theft",
+   "p": "Lagos police have arrested a 33-year-old hairstylist after a viral video showed him attacking a female customer he accused of stealing a phone. The woman is receiving treatment.",
+   "body": [
+    "The Lagos State Police Command has arrested a 33-year-old hairstylist over an alleged attack on a young woman he accused of stealing a phone.",
+    "## What happened",
+    "A video that spread widely online showed the stylist threatening and mistreating the customer with a machete during a dispute over a missing phone, while another person filmed instead of intervening. The footage sparked outrage across social media.",
+    "## Police action",
+    "Police spokesperson SP Abimbola Adebisi said in a statement on Monday, 7 December 2026, that the woman filed a formal complaint, after which officers tracked down and arrested the suspect. The command also gave her a medical referral so she could get treatment.",
+    "## Reactions",
+    "Activist Harrison Gwamnishu, who drew attention to the case, said the woman was receiving treatment. Her sister also spoke out about the incident online."
+   ],
+   "more": [
+    "The stylist has been arrested.",
+    "The woman is receiving treatment.",
+    "The viral video sparked outrage."
+   ],
+   "hot": 3,
+   "at": "2026-12-08T06:41Z"
+  },
+  {
+   "id": "michael-jordan-20m-retired-nba-players",
+   "c": "sport",
+   "n": 1,
+   "added": "2026-12-08",
+   "h": "Michael Jordan donates $20m to help retired NBA players",
+   "p": "Basketball legend Michael Jordan has donated $20 million to support retired NBA players facing financial, medical and mental health difficulties.",
+   "body": [
+    "NBA legend Michael Jordan has donated $20 million to help retired players cope with life after basketball, including those struggling with medical bills, financial hardship and mental health challenges.",
+    "## The donation",
+    "The NBA and the National Basketball Players Association announced on Monday, 7 December 2026, that the six-time champion had given the money to the NBA Players Legacy Fund, creating a new initiative called The Jordan Assist.",
+    "In a statement, Jordan said he had great respect for the players who came before him and felt a responsibility to make sure former players have access to the resources they need when they face difficult times.",
+    "## The fund",
+    "The NBA Players Legacy Fund has existed for more than 40 years and supports former NBA and ABA players who played at least three seasons. It offers cash grants, financial counselling, career guidance and education support, and helps with funeral costs. Jordan's donation will allow it to expand its programmes."
+   ],
+   "more": [
+    "Jordan gave $20 million.",
+    "The money supports retired players.",
+    "The new initiative is called The Jordan Assist."
+   ],
+   "at": "2026-12-08T06:41Z"
+  },
   {
    "id": "vdm-mocks-natasha-supporters-tinubu-shirts",
    "c": "creators",
@@ -35,7 +126,6 @@
     "VDM says politicians are all the same.",
     "The videos did not show her endorsing Tinubu."
    ],
-   "hot": 2,
    "imgs": [
     "img/vdm-mocks-natasha-supporters-tinubu-shirts-tn.jpg",
     "img/vdm-mocks-natasha-supporters-tinubu-shirts-tn2.jpg"
@@ -46,7 +136,8 @@
    ],
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-07T20:41Z"
+   "at": "2026-12-07T20:41Z",
+   "hot": 4
   },
   {
    "id": "peller-2-6-billion-tiktok-views-2026",
@@ -69,11 +160,11 @@
     "He reportedly earned about $850,000.",
     "His profile drew 361 million likes."
    ],
-   "hot": 6,
    "img": "img/peller-2-6-billion-tiktok-views-2026-tn.jpg",
    "alt": "Peller in a red and white star top",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-07T20:41Z"
+   "at": "2026-12-07T20:41Z",
+   "hot": 9
   },
   {
    "id": "flourish-africa-n300m-grants-100-women",
@@ -116,7 +207,7 @@
     "The public was urged to stop sharing it."
    ],
    "at": "2026-12-07T17:41Z",
-   "hot": 4
+   "hot": 8
   },
   {
    "id": "nnpc-e10-ethanol-petrol-pilot-n1080",
@@ -139,8 +230,7 @@
     "It is on trial in Lagos and Abuja only.",
     "Motorists will not be forced to buy it."
    ],
-   "at": "2026-12-07T17:41Z",
-   "hot": 7
+   "at": "2026-12-07T17:41Z"
   },
   {
    "id": "oyedele-says-salary-under-n500000",
@@ -164,7 +254,7 @@
     "He says the government wants to raise public pay."
    ],
    "at": "2026-12-07T17:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "bezos-liverpool-stake-saudi-man-utd",
@@ -214,7 +304,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-07T14:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "who-declares-nigeria-ebola-free",
@@ -238,8 +328,7 @@
     "The only case was a traveller from Uganda.",
     "All 62 contacts were cleared."
    ],
-   "at": "2026-12-07T14:41Z",
-   "hot": 8
+   "at": "2026-12-07T14:41Z"
   },
   {
    "id": "rema-calm-down-2-billion-spotify",
@@ -347,8 +436,7 @@
     "He won Olympic gold with Nigeria in 1996.",
     "Many called on authorities to help."
    ],
-   "at": "2026-12-07T11:42Z",
-   "hot": 9
+   "at": "2026-12-07T11:42Z"
   },
   {
    "id": "jonathan-hits-back-donald-duke-2015-claims",
@@ -1089,7 +1177,9 @@
     "## Gombe",
     "In Gombe, the Court of Appeal voided the PDP candidacy of Professor Isa Ali Pantami around 2–3 December, finding that he joined the party after the deadline for filing membership registers. It ordered a fresh primary within 21 days and barred him from taking part.",
     "## Background",
-    "Governorship campaigns opened on 9 September 2026, and the governorship elections are scheduled for February 2027."
+    "Governorship campaigns opened on 9 September 2026, and the governorship elections are scheduled for February 2027.",
+    "## Abia",
+    "On 7 December, a Federal High Court in Abuja also nullified Ndubuisi Ogah's emergence as the NDC governorship candidate in Abia State, ruling that Emeka-Uwakolam Bright, who scored the highest votes in the primary, was the valid candidate and directing INEC to recognise him."
    ],
    "more": [
     "Rulings hit candidates in Kaduna, Adamawa, Ebonyi and Gombe.",
@@ -1613,52 +1703,6 @@
    "at": "2026-12-04T17:41Z"
   },
   {
-   "id": "etihad-returns-lagos-march-2027",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Etihad Airways to resume daily Lagos flights in March 2027",
-   "p": "Etihad Airways will reportedly resume daily flights to Lagos on 23 March 2027, about five years after leaving Nigeria. The airline has begun courting travel agents ahead of its return.",
-   "body": [
-    "Etihad Airways is reportedly returning to Nigeria, with daily flights to Lagos set to resume on 23 March 2027, about five years after the Abu Dhabi-based airline pulled out of the country.",
-    "## Preparing for the return",
-    "The airline held a trade workshop in Lagos that drew more than 100 travel industry professionals, including members of the National Association of Nigerian Travel Agents, as it works to rebuild its presence in the market.",
-    "Speaking at the event, Lorna Kasiti, Etihad's general manager for sales, digital and distribution in sub-Saharan Africa, said Nigeria remained a critical market in the airline's African expansion and that the Lagos route reflected a renewed commitment to the continent.",
-    "## The airline's growth",
-    "Kasiti said Etihad had grown its international network from about 60 destinations in 2023 to about 120, and had carried 21.6 million passengers over the past 12 months."
-   ],
-   "more": [
-    "Daily Lagos flights resume on 23 March 2027.",
-    "Etihad left Nigeria about five years ago.",
-    "The airline now serves about 120 destinations."
-   ],
-   "at": "2026-12-04T14:41Z"
-  },
-  {
-   "id": "lagos-power-line-restored-osogbo-ikeja",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Lagos could get more power as major transmission line is restored",
-   "p": "The government says the Osogbo-Ikeja West transmission line, out since April after a tower collapse, was restored on 1 December. It could bring an extra 300 to 350MW into Lagos.",
-   "body": [
-    "Electricity supply in Lagos could improve in the coming days after the Federal Government restored a major transmission line that had been out of service for months.",
-    "## What happened",
-    "Minister of Power Joseph Tegbe said on Thursday, 3 December 2026, that the Osogbo-Ikeja West transmission line, which went down in April after a tower collapsed, was restored on 1 December. The line is expected to carry an extra 300 to 350 megawatts into Lagos.",
-    "The minister said he was optimistic that the restoration would bring noticeable improvements across the state, where households and businesses have struggled with erratic supply and the rising cost of running generators.",
-    "## Other projects",
-    "Tegbe said the government had also added more than 1,400MW of transmission capacity through work at substations in Bauchi, Gombe, Kano and Katsina, with another 480MW planned through the New Abeokuta substation. He added that the groundbreaking for a 660MW coal-fired power plant in Enugu took place on 1 December.",
-    "## A note of caution",
-    "How much consumers benefit will also depend on how much electricity is generated and how well distribution companies deliver it. The minister acknowledged that Nigerians expect bigger improvements and said work on transmission and generation would continue."
-   ],
-   "more": [
-    "The line had been down since April.",
-    "It could add 300 to 350MW for Lagos.",
-    "A 660MW coal plant has begun in Enugu."
-   ],
-   "at": "2026-12-04T14:41Z"
-  },
-  {
    "id": "man-city-appeal-uk-officials-expect-loss",
    "c": "sport",
    "n": 1,
@@ -1706,54 +1750,6 @@
     "Phyno reportedly gave a fan N1 million."
    ],
    "at": "2026-12-04T14:41Z"
-  },
-  {
-   "id": "edochie-family-disowns-fake-burial-poster",
-   "c": "celebs",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Edochie family disowns viral burial poster for Pete Edochie",
-   "p": "Leo Edochie has reportedly said a burial announcement for his late father Pete Edochie circulating online is fake. He said official details will come only from the family.",
-   "body": [
-    "The family of late Nollywood legend Pete Edochie has reportedly dismissed a burial announcement circulating on social media as fake.",
-    "## What Leo Edochie said",
-    "On Friday, 4 December 2026, the actor's son, Chief Leo Pete Edochie, shared the viral poster on Instagram alongside a disclaimer saying it had nothing to do with the family and was never approved by them.",
-    "He pointed out obvious errors in the poster, noting that the days it listed as Saturday and Sunday were actually three days apart. He urged members of the public, the media and social media users to stop sharing it, and said official funeral information would come only through authorised family representatives.",
-    "## Thanks for support",
-    "Leo also thanked people around the world for the tributes, prayers and messages the family has received, and asked for space to arrange the funeral with the dignity the late actor deserves. He signed the statement on behalf of the Edochie family.",
-    "## Background",
-    "Pete Edochie, one of Nollywood's most respected actors, died on 25 November 2026. Since his death, several members of his family have shared tributes, while others have addressed claims spreading online."
-   ],
-   "more": [
-    "Leo Edochie says the poster is fake.",
-    "He pointed out errors in its dates.",
-    "Funeral details will come from the family."
-   ],
-   "at": "2026-12-04T11:41Z"
-  },
-  {
-   "id": "frank-mba-denies-ndc-campaign-role",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-04",
-   "h": "Ex-police spokesman Frank Mba denies joining NDC campaign council",
-   "p": "Retired DIG Frank Mba has reportedly denied accepting a role on the NDC's national campaign council. He said he is not a member of any party.",
-   "body": [
-    "Retired Deputy Inspector-General of Police Frank Mba has reportedly rejected claims that he accepted a position on the national campaign council of the Nigeria Democratic Congress (NDC).",
-    "## What happened",
-    "His name had appeared on a list of committee heads announced by an NDC spokesperson on Wednesday, which linked him to the party's security and intelligence committee alongside retired Major-General John Enenche.",
-    "In a statement issued on Thursday through his Abuja law firm, Mba said he was not a member of the NDC or any other party, had not accepted any political appointment and had not authorised anyone to link his name to a party's activities. He asked the public and journalists to disregard such reports.",
-    "## Background",
-    "Mba, a former police spokesman, retired from the force in March. He said he has since focused on his law firm and interests in communications, security consultancy and real estate.",
-    "## Door left open",
-    "He said his decision to stay out of partisan politics should not be mistaken for indifference, adding that if he ever enters politics, he will announce it himself."
-   ],
-   "more": [
-    "Mba says he is not a member of any party.",
-    "His name was on an NDC committee list.",
-    "He says any political move will come from him."
-   ],
-   "at": "2026-12-04T11:41Z"
   }
  ]
 }
