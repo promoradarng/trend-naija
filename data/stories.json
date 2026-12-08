@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Tuesday, 8 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,55 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "asp-usman-nuhu-sentenced-to-death",
+   "c": "naija",
+   "n": 3,
+   "added": "2026-12-08",
+   "h": "Court sentences police officer to death for killing Delta man Oghenemine Ogidi",
+   "p": "A Delta State High Court has sentenced former anti-crime squad head ASP Usman Nuhu to death by hanging for the murder of Oghenemine Ogidi in Effurun. Another former officer got six months for failing to prevent the killing.",
+   "body": [
+    "A Delta State High Court sitting in Asaba has sentenced former anti-crime squad head Assistant Superintendent of Police Usman Nuhu to death by hanging for the murder of Oghenemine Ogidi in Effurun.",
+    "## The judgment",
+    "Justice Michael Nduka Obi delivered the judgment on Tuesday, 8 December 2026, finding Nuhu guilty over the shooting on 26 April 2026. The judge said video evidence of the shooting, along with other evidence, played a significant part in proving the prosecution's case.",
+    "A second former officer was convicted of negligence and sentenced to six months in prison for failing to prevent the killing despite having the chance to do so. Three other defendants were discharged and acquitted after the court found they were not at the scene.",
+    "## Background",
+    "The defendants were members of the Anti-Crime Squad at the Effurun Area Command under Nuhu's leadership and were dismissed from the police after the incident, which sparked public outrage. The judgment had been scheduled for 21 December but was brought forward.",
+    "## Reactions",
+    "Activist Harrison Gwamnishu, who campaigned on the case, welcomed the verdict, saying justice had finally been served, and thanked the Delta State Ministry of Justice and the lawyer who represented the Ogidi family."
+   ],
+   "more": [
+    "ASP Usman Nuhu was sentenced to death.",
+    "Another ex-officer got six months.",
+    "Three defendants were acquitted."
+   ],
+   "hot": 4,
+   "at": "2026-12-08T17:41Z"
+  },
+  {
+   "id": "nigerian-born-priest-first-black-bishop-wales",
+   "c": "world",
+   "n": 1,
+   "added": "2026-12-08",
+   "h": "Nigerian-born priest becomes first Black bishop of his rite in England and Wales",
+   "p": "Pope Leo XIV has appointed Nigerian-born Canon Benedict Koledoye as Auxiliary Bishop of Cardiff-Menevia. He will be the first Black Latin Rite priest consecrated a bishop in England and Wales.",
+   "body": [
+    "Nigerian-born Catholic priest Canon Benedict Koledoye has been appointed Auxiliary Bishop of Cardiff-Menevia in Wales by Pope Leo XIV.",
+    "## A historic appointment",
+    "The appointment, announced on 8 December 2026, means Koledoye will become the first Black Latin Rite priest to be consecrated a bishop in England and Wales. His ordination is scheduled for February 2027 at St David's Cathedral in Cardiff.",
+    "## His career",
+    "The 55-year-old currently serves as Chancellor of the Archdiocese of Cardiff-Menevia and as parish priest of St Mary of the Angels, Holy Family and St Francis in Cardiff. From 2011 he spent a decade as Administrator of St Joseph's Co-Cathedral in Swansea. As auxiliary bishop, he will assist Archbishop Mark O'Toole in running the archdiocese.",
+    "## Tinubu's message",
+    "President Bola Tinubu congratulated Koledoye in a statement issued by his adviser Bayo Onanuga."
+   ],
+   "more": [
+    "He was appointed by Pope Leo XIV.",
+    "He is the first Black Latin Rite bishop in England and Wales.",
+    "His ordination is set for February 2027."
+   ],
+   "hot": 9,
+   "at": "2026-12-08T17:41Z"
+  },
   {
    "id": "obi-kwankwaso-unveil-manifesto-one-term",
    "c": "elections",
@@ -30,26 +79,30 @@
     "Among their first actions, the pair promise to cut the pay, allowances, convoys and foreign travel of the President, Vice-President and political appointees and publish the figures. They also pledge to move the economy from consumption to production by tackling poor infrastructure, unreliable power and expensive credit, and to publish government spending.",
     "On security, the plan describes protecting citizens as a constitutional duty and proposes specialised mobile police units. The document is sharply critical of the Tinubu administration.",
     "## Context",
-    "The release comes days after the NDC said it was holding the manifesto back to stop rivals using its proposals against Obi. The APC has defended its record, pointing to faster economic growth and falling inflation."
+    "The release comes days after the NDC said it was holding the manifesto back to stop rivals using its proposals against Obi. The APC has defended its record, pointing to faster economic growth and falling inflation.",
+    "## More details",
+    "The plan also promises to raise grid power supply to more than 10,000 megawatts and end grid collapses by 2031, and proposes an optional extra year of military training for NYSC members as part of a national unity programme.",
+    "## Atiku's pitch",
+    "On the same day, ADC candidate Atiku Abubakar told a rally in Benin City that rising costs of power, transport, borrowing and security were crippling businesses, repeating his promise of a $10 billion revolving fund for agriculture, manufacturing and small firms."
    ],
    "more": [
     "Obi and Kwankwaso pledge to serve one term.",
     "They promise to cut top officials' pay and convoys.",
     "The plan lists 51 priority sectors."
    ],
-   "hot": 1,
    "img": "img/obi-kwankwaso-unveil-manifesto-one-term-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-08T14:41Z"
+   "at": "2026-12-08T14:41Z",
+   "hot": 2
   },
   {
    "id": "tinubu-to-sign-state-police-bill",
    "c": "naija",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-08",
-   "h": "Tinubu set to sign state police bill into law",
-   "p": "President Tinubu is expected to sign the constitutional amendment creating state police. It would be the first time since 1999 that the constitution recognises state-level policing.",
+   "h": "Tinubu signs state police bill into law",
+   "p": "President Tinubu has signed the constitutional amendment allowing states to set up their own police forces. Federal police will continue to operate alongside them.",
    "body": [
     "President Bola Tinubu is expected to sign into law the constitutional amendment bill establishing state police in Nigeria, at the Presidential Villa in Abuja.",
     "## What the bill does",
@@ -58,18 +111,20 @@
     "## How it got here",
     "The National Assembly sent the bill to the President on 18 November, and Tinubu said he would sign it after a review with Attorney-General Lateef Fagbemi.",
     "## Why it matters",
-    "State police has been debated for years. The move comes as the country grapples with deadly attacks, including the recent killings in Plateau State."
+    "State police has been debated for years. The move comes as the country grapples with deadly attacks, including the recent killings in Plateau State.",
+    "## Signed into law",
+    "On 8 December, presidential adviser Bayo Onanuga confirmed that Tinubu had signed the bill, calling it a historic day and saying federal police would continue to exist side by side with state forces. The bill reached the President after all 36 state houses of assembly approved it. Policing now moves from the exclusive to the concurrent legislative list, meaning both the National Assembly and state assemblies can make laws on it, and the Nigeria Police Force will continue to police states that have not yet set up their own forces."
    ],
    "more": [
-    "The bill creates a legal basis for state police.",
-    "States will set up their own police commissions.",
-    "It would be a first since 1999."
+    "States can now set up their own police.",
+    "Federal police will continue alongside them.",
+    "Policing moves to the concurrent list."
    ],
-   "hot": 2,
    "img": "img/tinubu-to-sign-state-police-bill-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-08T14:41Z"
+   "at": "2026-12-08T14:41Z",
+   "hot": 1
   },
   {
    "id": "vdm-court-clash-sowore-camp-blord-case",
@@ -92,7 +147,6 @@
     "VDM clashed with a Sowore supporter.",
     "The cause of the clash is disputed."
    ],
-   "hot": 4,
    "imgs": [
     "img/vdm-court-clash-sowore-camp-blord-case-tn.jpg",
     "img/vdm-court-clash-sowore-camp-blord-case-tn2.jpg"
@@ -103,7 +157,8 @@
    ],
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and Blord in a waistcoat stepping out of a car",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-08T14:41Z"
+   "at": "2026-12-08T14:41Z",
+   "hot": 6
   },
   {
    "id": "teens-arrested-mbappe-kidnap-plot",
@@ -124,7 +179,6 @@
     "Mbappé was among 26 celebrities listed.",
     "The plot was allegedly run from a prison cell."
    ],
-   "hot": 8,
    "at": "2026-12-08T14:41Z"
   },
   {
@@ -152,15 +206,15 @@
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-08T11:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "agf-intervenes-soyombo-ojukwu-trial",
    "c": "naija",
-   "n": 1,
+   "n": 2,
    "added": "2026-12-08",
-   "h": "Attorney-General steps into cyberstalking case against journalists Soyombo and Ojukwu",
-   "p": "The Attorney-General of the Federation has reportedly asked the court to pause the cyberstalking trial of journalists Fisayo Soyombo and Daniel Ojukwu so his office can meet both sides. Their bail application is pending.",
+   "h": "Court grants bail to journalists Soyombo and Ojukwu after AGF steps in",
+   "p": "A Federal High Court in Abuja has granted bail to investigative journalists Fisayo Soyombo and Daniel Ojukwu after the Attorney-General intervened. Each must provide a N10 million bond and a senior civil servant as surety.",
    "body": [
     "Attorney-General of the Federation Lateef Fagbemi has stepped into the cyberstalking prosecution of investigative journalists Fisayo Soyombo and Daniel Ojukwu, asking the Federal High Court in Abuja to pause proceedings so his office could meet both parties.",
     "## In court",
@@ -168,15 +222,17 @@
     "## The charges",
     "Soyombo, founder of the Foundation for Investigative Journalism, and Ojukwu face five cyberstalking charges over reports published between November 2023 and January 2024 that examined alleged irregularities in projects and spending linked to the office handling the Sustainable Development Goals.",
     "## Background",
-    "The two journalists have been held in custody, and their detention has drawn criticism from press freedom groups, the UN and politicians including NDC candidate Peter Obi, who called for their release and medical care for Ojukwu after he reportedly collapsed in court."
+    "The two journalists have been held in custody, and their detention has drawn criticism from press freedom groups, the UN and politicians including NDC candidate Peter Obi, who called for their release and medical care for Ojukwu after he reportedly collapsed in court.",
+    "## Bail granted",
+    "Later on 8 December, Justice Joyce Abdulmalik granted the journalists bail following the AGF's intervention. Each must enter a N10 million bail bond with one surety, who must live in Abuja, show at least four years of residence, and be a federal civil servant of at least Grade Level 14 within the court's division."
    ],
    "more": [
-    "The AGF asked for a pause to meet both sides.",
-    "The journalists face five cyberstalking charges.",
-    "Their bail application is pending."
+    "The journalists have been granted bail.",
+    "Each must post a N10 million bond.",
+    "Sureties must be senior federal civil servants."
    ],
    "at": "2026-12-08T11:41Z",
-   "hot": 7
+   "hot": 3
   },
   {
    "id": "army-to-recruit-28000-soldiers",
@@ -252,7 +308,7 @@
    "alt": "Peter Obi and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-08T09:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "inec-chairman-rejects-rigging-claims",
@@ -275,8 +331,7 @@
     "The opposition won two of four off-cycle polls under him.",
     "Elections hold on 16 January 2027."
    ],
-   "at": "2026-12-08T09:41Z",
-   "hot": 9
+   "at": "2026-12-08T09:41Z"
   },
   {
    "id": "lizzy-anjorin-welcomes-second-child",
@@ -1644,57 +1699,6 @@
    "at": "2026-12-05T11:41Z"
   },
   {
-   "id": "next-cash-carry-abuja-sealed",
-   "c": "naija",
-   "n": 3,
-   "added": "2026-12-05",
-   "h": "Next Cash & Carry supermarket in Abuja sealed over court order",
-   "p": "Abuja authorities have reportedly sealed the Next Cash & Carry supermarket in Jahi following a court order. The reason has not been made public, and more than 500 jobs are said to be affected.",
-   "body": [
-    "Abuja authorities have reportedly sealed Next Cash & Carry, one of the city's best-known supermarkets, following a court order.",
-    "## What happened",
-    "Officials acting for the Abuja Municipal Area Council (AMAC) under the FCT Administration pasted a notice at the entrance of the store in the Jahi/Kado area, stating that the premises had been sealed by order of the court. The notice did not say what the dispute was about, what offence was alleged or how much money was involved.",
-    "A stakeholder in the business, speaking anonymously, reportedly said management had not been served a demand notice or given a fair chance to resolve the issue before the closure. The stakeholder said more than 500 employees, as well as food vendors, drivers and POS operators who work around the store, could be affected.",
-    "## Background",
-    "The supermarket reopened in August 2026 after being disrupted by a major fire in December 2021.",
-    "## Reactions",
-    "Some social media users linked the closure to Peter Obi because of his past association with the business, while others accused the FCT administration of political interference. No evidence of a political motive has been presented, and neither AMAC nor the supermarket's management had given a detailed public explanation.",
-    "## Obi's family business",
-    "Later reports described the supermarket as a family business of NDC presidential candidate Peter Obi, who founded Next (Nig) International Ltd in the 1990s and served as its chief executive. A security official at the mall reportedly said the seal was linked to unpaid taxes, while business inside was said to be continuing as usual. Calls to the numbers on the council's notice went unanswered.",
-    "## Council gives reason",
-    "A spokesman for the AMAC chairman, Kingsley Madaki, later said the supermarket was sealed over unpaid television licence fees, after management ignored a demand notice, reminders and court papers. He said court enforcement officers shut the premises after the company failed to obey a final judgment, and that the council's role ended with filing the case."
-   ],
-   "more": [
-    "The store was sealed under a court order.",
-    "The reason has not been made public.",
-    "More than 500 jobs are said to be at stake."
-   ],
-   "at": "2026-12-05T09:41Z"
-  },
-  {
-   "id": "ronaldo-988th-goal-al-nassr",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-12-05",
-   "h": "Ronaldo scores 988th career goal, says 1,000 won't become an obsession",
-   "p": "Cristiano Ronaldo scored his 988th career goal in Al-Nassr's win over Al-Qadsiah. He is now 12 goals short of 1,000 but says he will not let the milestone weigh on him.",
-   "body": [
-    "Cristiano Ronaldo has moved within 12 goals of 1,000 in his career after scoring his 988th in Al-Nassr's Saudi Pro League win over Al-Qadsiah.",
-    "## The goal",
-    "The 40-year-old headed in a corner from João Félix in the 61st minute in Riyadh to seal the win. It was his 10th league goal of the season and his 12th in all competitions in 16 appearances. He celebrated with his trademark 'Siu' before joining players in a traditional Saudi dance.",
-    "His son, Cristiano Jr., watched from the stands after scoring twice for Al-Nassr's Under-17 side earlier the same day.",
-    "## The race to 1,000",
-    "After the match, Ronaldo reportedly said he wants to reach the milestone on his own terms and will not allow it to become an obsession. Al-Nassr have five matches left this calendar year, so it is unclear whether he can reach 1,000 before 2027.",
-    "He is joint second in the Saudi scoring chart, level with Youssef En-Nesyri and behind Ivan Toney."
-   ],
-   "more": [
-    "He is 12 goals short of 1,000.",
-    "João Félix provided the assist.",
-    "Al-Nassr have five games left this year."
-   ],
-   "at": "2026-12-05T09:41Z"
-  },
-  {
    "id": "who-cannabis-smoking-probably-carcinogenic",
    "c": "world",
    "n": 1,
@@ -1746,7 +1750,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-05T06:41Z",
-   "hot": 5
+   "hot": 7
   }
  ]
 }
