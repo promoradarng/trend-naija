@@ -1,5 +1,5 @@
 {
- "updated": "Updated 09:41 GMT",
+ "updated": "Updated 11:41 GMT",
  "date": "Wednesday, 9 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,84 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "court-dismisses-el-rufai-icpc-suit",
+   "c": "politics",
+   "n": 1,
+   "added": "2026-12-09",
+   "h": "Court dismisses El-Rufai's N1bn suit over ICPC search of his home",
+   "p": "A Federal High Court in Abuja has dismissed former Kaduna governor Nasir El-Rufai's N1 billion rights suit over an ICPC search of his residence, ruling that he went to the wrong court.",
+   "body": [
+    "A Federal High Court in Abuja has dismissed the N1 billion fundamental rights suit filed by former Kaduna State governor Nasir El-Rufai over the search of his Abuja home by the Independent Corrupt Practices and Other Related Offences Commission (ICPC).",
+    "## The ruling",
+    "Justice Joyce Abdulmalik delivered the judgment on Wednesday, 9 December 2026, upholding the commission's preliminary objection and ending the case without ruling on its substance.",
+    "El-Rufai had sued the ICPC, the Attorney-General of the Federation and the Inspector-General of Police, arguing that the search of his home on 19 February violated his rights to dignity, liberty, fair hearing and privacy.",
+    "## Why it was dismissed",
+    "The judge agreed with the ICPC that the search warrant, issued by a magistrate's court in Abuja, could only be reviewed by the FCT High Court, which supervises lower courts in the territory. She ruled that bringing the case to the Federal High Court first was premature, as a court without appellate authority over a lower court cannot supervise it.",
+    "## What next",
+    "The ruling did not decide whether the search itself was lawful."
+   ],
+   "more": [
+    "The court said El-Rufai went to the wrong court.",
+    "He had sought N1 billion in damages.",
+    "The search took place on 19 February."
+   ],
+   "hot": 5,
+   "img": "img/court-dismisses-el-rufai-icpc-suit-tn.jpg",
+   "alt": "Nasir El-Rufai in a black cap and grey kaftan",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-09T11:41Z"
+  },
+  {
+   "id": "fg-n75000-cash-transfer-5m-more-households",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-09",
+   "h": "FG plans N75,000 payments for 5 million more households",
+   "p": "The Federal Government says over 10 million households have received N75,000 cash transfers and it aims to reach 15 million. Finance Minister Taiwo Oyedele says more than N600 billion has been paid.",
+   "body": [
+    "Nearly five million more households could receive the Federal Government's N75,000 conditional cash transfer as the government works towards reaching 15 million poor and vulnerable households.",
+    "## The figures",
+    "Finance Minister Taiwo Oyedele said in a statement that more than 10 million households have already received payments worth over N600 billion under the programme. The government is targeting 15 million households nationwide, leaving almost five million still to be reached.",
+    "At N75,000 per household, paying the remaining five million would require about N375 billion.",
+    "## Why the programme exists",
+    "Oyedele said the scheme was introduced to cushion the effects of economic reforms on Nigerians facing financial hardship.",
+    "## Related relief",
+    "The announcement comes amid other relief measures, including a 30% pay rise for health workers and the release of withheld lecturers' salaries."
+   ],
+   "more": [
+    "Over 10 million households have been paid.",
+    "The target is 15 million households.",
+    "Each gets N75,000."
+   ],
+   "hot": 6,
+   "at": "2026-12-09T11:41Z"
+  },
+  {
+   "id": "enugu-air-london-flights-december-10",
+   "c": "naija",
+   "n": 1,
+   "added": "2026-12-09",
+   "h": "Enugu Air to begin London Gatwick flights on 10 December",
+   "p": "Nigeria's newest airline, Enugu Air, will reportedly launch flights to London Gatwick on Thursday, 10 December. Aviation Minister Festus Keyamo says it will compete with Air Peace and British Airways.",
+   "body": [
+    "Nigeria's newest airline, Enugu Air, is set to begin flights to London on Thursday, 10 December 2026, according to Aviation Minister Festus Keyamo.",
+    "## The announcement",
+    "Speaking in a television interview on Monday, Keyamo said the airline would operate its first flight to London Gatwick Airport, giving travellers an alternative to established carriers on the route, including Air Peace, British Airways and Virgin Atlantic.",
+    "He credited reforms by President Bola Tinubu's administration for the growing international presence of Nigerian airlines.",
+    "## What it means for passengers",
+    "The arrival of another carrier is expected to increase competition on the busy Nigeria–UK route, which could give passengers more choice and more competitive fares, especially during the festive season when demand rises.",
+    "## Background",
+    "Enugu Air recently took delivery of an Embraer 190 aircraft."
+   ],
+   "more": [
+    "Enugu Air's first London flight is on 10 December.",
+    "It will fly to London Gatwick.",
+    "It joins Air Peace and BA on the route."
+   ],
+   "hot": 8,
+   "at": "2026-12-09T11:41Z"
+  },
   {
    "id": "obi-rejects-n17bn-withdrawal-claims",
    "c": "elections",
@@ -36,11 +114,11 @@
     "Obi's office says the claims are politically motivated.",
     "The claims have not been proven."
    ],
-   "hot": 2,
    "img": "img/obi-rejects-n17bn-withdrawal-claims-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-09T09:41Z"
+   "at": "2026-12-09T09:41Z",
+   "hot": 2
   },
   {
    "id": "atiku-slams-tinubu-over-plateau-killings",
@@ -64,11 +142,11 @@
     "He called for better police pay and welfare.",
     "Tinubu has ordered more troops to Plateau."
    ],
-   "hot": 3,
    "img": "img/atiku-slams-tinubu-over-plateau-killings-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-09T09:41Z"
+   "at": "2026-12-09T09:41Z",
+   "hot": 4
   },
   {
    "id": "jega-urges-full-bvas-irev-2027",
@@ -91,7 +169,6 @@
     "He wants financial autonomy for INEC.",
     "He urged arrests of vote buyers during elections."
    ],
-   "hot": 9,
    "at": "2026-12-09T09:41Z"
   },
   {
@@ -115,11 +192,11 @@
     "Tems features on Dave's 'Raindance'.",
     "Beyoncé and Springsteen are also included."
    ],
-   "hot": 6,
    "img": "img/obama-favourite-songs-asake-tems-tn.jpg",
    "alt": "Tems with curly hair and rimless glasses",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-09T09:41Z"
+   "at": "2026-12-09T09:41Z",
+   "hot": 7
   },
   {
    "id": "mercy-eke-n121m-trapped-heritage-bank",
@@ -141,8 +218,8 @@
     "Heritage Bank's licence was revoked in 2024.",
     "She says the NDIC has not paid her."
    ],
-   "hot": 8,
-   "at": "2026-12-09T09:41Z"
+   "at": "2026-12-09T09:41Z",
+   "hot": 9
   },
   {
    "id": "lagos-alagbado-truck-crash-brt-queue",
@@ -164,8 +241,7 @@
     "The FRSC blamed brake failure and speeding.",
     "It happened at a BRT queue in Alagbado."
    ],
-   "at": "2026-12-09T06:41Z",
-   "hot": 5
+   "at": "2026-12-09T06:41Z"
   },
   {
    "id": "dangote-steps-back-social-events-vision-2030",
@@ -189,8 +265,7 @@
     "His group targets $150bn revenue by 2030.",
     "It plans to invest $70bn across Africa."
    ],
-   "at": "2026-12-09T06:41Z",
-   "hot": 7
+   "at": "2026-12-09T06:41Z"
   },
   {
    "id": "lagos-hoperide-n20000-transport-credit",
@@ -435,7 +510,9 @@
     "## Why it matters",
     "State police has been debated for years. The move comes as the country grapples with deadly attacks, including the recent killings in Plateau State.",
     "## Signed into law",
-    "On 8 December, presidential adviser Bayo Onanuga confirmed that Tinubu had signed the bill, calling it a historic day and saying federal police would continue to exist side by side with state forces. The bill reached the President after all 36 state houses of assembly approved it. Policing now moves from the exclusive to the concurrent legislative list, meaning both the National Assembly and state assemblies can make laws on it, and the Nigeria Police Force will continue to police states that have not yet set up their own forces."
+    "On 8 December, presidential adviser Bayo Onanuga confirmed that Tinubu had signed the bill, calling it a historic day and saying federal police would continue to exist side by side with state forces. The bill reached the President after all 36 state houses of assembly approved it. Policing now moves from the exclusive to the concurrent legislative list, meaning both the National Assembly and state assemblies can make laws on it, and the Nigeria Police Force will continue to police states that have not yet set up their own forces.",
+    "## States respond",
+    "Lagos Governor Babajide Sanwo-Olu said the state plans to bring 8,000 to 9,000 personnel from the Lagos Neighbourhood Safety Agency into its new state police structure, and that the state was close to ready, though leadership, funding, technology and accountability would be essential. The opposition APM in Lagos has also proposed a Lagos State Police Service with body cameras and a central command centre as part of its governorship campaign."
    ],
    "more": [
     "States can now set up their own police.",
@@ -446,7 +523,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-08T14:41Z",
-   "hot": 4
+   "hot": 3
   },
   {
    "id": "vdm-court-clash-sowore-camp-blord-case",
@@ -1583,29 +1660,6 @@
    "at": "2026-12-06T11:41Z"
   },
   {
-   "id": "shettima-asaba-rally-opposition-warning",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-06",
-   "h": "Shettima accuses opposition of plotting chaos if they lose 2027 election",
-   "p": "Vice President Kashim Shettima has reportedly accused opposition politicians of planning to cause unrest if they lose in 2027. He spoke at an APC rally in Asaba, where he also promised to revive Delta's seaports.",
-   "body": [
-    "Vice President Kashim Shettima has reportedly accused opposition politicians of plotting to plunge Nigeria into chaos if they lose the 2027 elections, saying the ruling All Progressives Congress (APC) would not allow it.",
-    "## What he said",
-    "Shettima made the remarks at an APC presidential campaign rally in Asaba, Delta State, where he represented President Bola Tinubu. He urged Nigerians to resist provocation and deny anyone the chance to incite violence, arguing that ordinary citizens' interests must come before politicians' ambitions.",
-    "He also took a swipe at ADC candidate Atiku Abubakar, saying anyone seeking to lead Nigeria must show an ability to build bridges across ethnic, religious and regional divides. He contrasted what he described as the opposition's reliance on social media campaigning with the APC's grassroots approach.",
-    "## Promises for Delta",
-    "Shettima pledged that a second Tinubu term would prioritise rehabilitating seaports in Sapele, Warri, Koko and Burutu to ease congestion in Lagos and boost the regional economy. He praised Governor Sheriff Oborevwori, whose defection to the APC, he said, had brought most of the state's major political figures, including former governor Ifeanyi Okowa, into the party.",
-    "The presidential election is scheduled for 16 January 2027."
-   ],
-   "more": [
-    "Shettima spoke at an APC rally in Asaba.",
-    "He took a swipe at Atiku.",
-    "He promised to revive Delta's seaports."
-   ],
-   "at": "2026-12-06T09:41Z"
-  },
-  {
    "id": "natasha-akpoti-sdp-adp-endorsement",
    "c": "elections",
    "n": 1,
@@ -1696,53 +1750,6 @@
     "It comes ahead of Christmas."
    ],
    "at": "2026-12-06T09:41Z"
-  },
-  {
-   "id": "adesanya-loses-to-kopylov-fifth-straight",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-12-06",
-   "h": "Israel Adesanya loses to Roman Kopylov, his fifth straight defeat",
-   "p": "Nigerian-born former UFC champion Israel Adesanya lost to Roman Kopylov by unanimous decision in Riyadh. It is his fifth consecutive defeat since 2023.",
-   "body": [
-    "Former UFC middleweight champion Israel Adesanya lost to Roman Kopylov by unanimous decision in the main event of UFC Saudi Arabia at the ANB Arena in Riyadh on Saturday, 5 December 2026.",
-    "## The fight",
-    "The judges scored the bout 49-46, 48-47 and 48-47 for Kopylov, who stepped in as a late replacement after Sharaputdin Magomedov withdrew on medical advice. Kopylov reportedly came close to finishing Adesanya during the fight.",
-    "## A tough run",
-    "The defeat is Adesanya's fifth in a row. Since reclaiming the middleweight title from Alex Pereira in 2023, he has lost to Sean Strickland, Dricus Du Plessis, Nassourdine Imavov, Joe Pyfer and now Kopylov. Kopylov is not in the UFC's official rankings, making him arguably the lowest-ranked opponent Adesanya has faced since 2018.",
-    "## His earnings",
-    "Despite the loss, Adesanya reportedly earned an estimated $449,000 for the bout, plus $16,000 for compliance. Kopylov took home less overall, though his total was boosted by a $100,000 performance bonus."
-   ],
-   "more": [
-    "Kopylov won by unanimous decision.",
-    "It is Adesanya's fifth straight loss.",
-    "He reportedly earned about $449,000."
-   ],
-   "at": "2026-12-06T06:41Z"
-  },
-  {
-   "id": "apc-chairman-200000-agents-2027",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-06",
-   "h": "APC says it has uploaded 95% of its 200,000 polling agents",
-   "p": "APC national chairman Nentawe Yilwatda says the party has uploaded 95% of more than 200,000 polling agents ahead of 2027. He also put the party's canvassers at about 1.76 million.",
-   "body": [
-    "The All Progressives Congress (APC) says it has completed 95% of the upload of its polling agents for the 2027 elections, covering more than 200,000 people.",
-    "## What the chairman said",
-    "Speaking on a podcast about how the party plans to win in 2027, APC national chairman Professor Nentawe Yilwatda said the remaining 5% would be completed before the deadline for uploading agents. He said the agents were separate from the party's canvassers.",
-    "Yilwatda said the canvasser upload, covering 10 people per polling unit, had reached about 60% nationwide, putting the target at about 1.76 million canvassers, not counting ward-level agents. He added that another 8,000 people had been captured at local government, state and national levels.",
-    "## Party structure",
-    "The chairman said the party had published the names of its executives on its portal, putting the number at more than 261,000. He also addressed the perception that APC membership protects politicians from prosecution.",
-    "## Background",
-    "The presidential election is scheduled for 16 January 2027."
-   ],
-   "more": [
-    "95% of 200,000 agents uploaded.",
-    "Canvassers put at about 1.76 million.",
-    "The party lists over 261,000 executives."
-   ],
-   "at": "2026-12-06T06:41Z"
   }
  ]
 }
