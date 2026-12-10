@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Thursday, 10 December 2026",
  "categories": {
   "all": "All gist",
@@ -15,18 +15,226 @@
  },
  "stories": [
   {
+   "id": "uk-removes-32-jobs-skilled-worker-visa",
+   "c": "world",
+   "h": "UK cuts 32 jobs from skilled worker visa shortage list from January",
+   "p": "Britain is removing 32 occupations from its Temporary Shortage List for Skilled Worker visas from 1 January 2027, cutting it from 52 roles to 28. IT support technicians, bookkeepers, lab technicians and HR officers are among those affected.",
+   "n": 1,
+   "more": [
+    "The changes were announced on 10 December and take effect on 1 January 2027.",
+    "Eight new roles, mostly building trades, are being added.",
+    "Employers must show efforts to recruit and train British workers."
+   ],
+   "body": [
+    "The United Kingdom has reportedly announced new limits on overseas recruitment, removing 32 occupations from the list of jobs that qualify for temporary access to its Skilled Worker visa route. The changes were announced on Thursday, 10 December 2026, and will take effect on 1 January 2027.",
+    "## What is changing",
+    "The Temporary Shortage List, which lets employers recruit overseas workers for some medium-skilled roles, will reportedly shrink from 52 occupations to 28. The changes follow recommendations from the Migration Advisory Committee, which reviewed jobs facing shortages and whether employers had credible plans to train British workers.",
+    "Roles losing eligibility are said to include laboratory technicians, IT support technicians, bookkeepers, insurance underwriters, photographers, vehicle technicians, refrigeration and air-conditioning installers, marketing professionals and human resources officers. Authors, writers, translators, dancers, clothing designers, credit controllers and financial administrative workers are also affected.",
+    "## Roles still open",
+    "Of the 28 occupations that keep access, 20 are carried over from the current list and eight are new. The new roles reportedly include sheet metal workers, plasterers, bricklayers, roofers, carpenters and chemical process operatives.",
+    "## Why the UK says it is acting",
+    "The government said overseas recruitment should be limited to jobs where there is a clear economic case, and that employers must show they are trying to recruit, train and keep British workers.",
+    "## Context",
+    "The changes come the same day Britain suspended visitor visas for Eritrean nationals in a separate dispute over deportations."
+   ],
+   "added": "2026-12-10",
+   "hot": 1,
+   "at": "2026-12-10T17:42Z"
+  },
+  {
+   "id": "adc-warns-inec-against-postponing-election",
+   "c": "elections",
+   "h": "ADC warns INEC against any postponement of 16 January presidential poll",
+   "p": "The ADC has warned INEC not to shift the 16 January presidential election, accusing the commission of missing key legal deadlines. INEC is due to publish the final voter register by 15 December.",
+   "n": 1,
+   "more": [
+    "The ADC says the preliminary register came out eight days late.",
+    "It says the deadline for recruiting election staff was moved from 18 November to 3 December.",
+    "The party vowed to use all lawful means to resist any shift."
+   ],
+   "body": [
+    "The African Democratic Congress (ADC) has reportedly warned the Independent National Electoral Commission (INEC) against moving the presidential election set for 16 January 2027. In a statement on Thursday, 10 December, the party's national publicity secretary, Bolaji Abdullahi, said the ADC would resist any change to the timetable.",
+    "## The party's concerns",
+    "With about five weeks to go, the ADC is said to have expressed concern that INEC's failure to meet key deadlines could create grounds for a postponement, which it argued could benefit the incumbent.",
+    "The party claimed the preliminary voter register was released eight days after the 18 October legal deadline, that the register was still being revised after the permitted period, and that the closing date for recruiting election staff was moved from 18 November to 3 December. Abdullahi reportedly questioned whether these could still be treated as ordinary mistakes.",
+    "## What the ADC wants",
+    "The ADC said the Electoral Act 2026 places binding duties on INEC. It raised doubts about the commission's readiness to publish the final certified voter register by 15 December, and demanded full disclosure of INEC's preparations and a clear commitment that the election will hold on 16 January.",
+    "The party vowed to use every lawful means to stop anyone from manipulating the timetable for partisan gain.",
+    "## What happens next",
+    "INEC had not publicly responded to the statement at the time of writing."
+   ],
+   "added": "2026-12-10",
+   "hot": 3,
+   "at": "2026-12-10T17:42Z"
+  },
+  {
+   "id": "obi-kwankwaso-cancel-jigawa-trip-weather",
+   "c": "elections",
+   "h": "Bad weather forces Obi and Kwankwaso to abandon Jigawa campaign trip",
+   "p": "NDC candidates Peter Obi and Rabiu Kwankwaso called off a planned town hall meeting in Jigawa after their plane could not land because of poor visibility. The aircraft returned safely to Abuja.",
+   "n": 1,
+   "more": [
+    "Pilots could not land at the first stop in Kano.",
+    "Weather checks showed conditions in Jigawa were just as bad.",
+    "Kwankwaso announced the cancellation on Facebook."
+   ],
+   "body": [
+    "Peter Obi, the presidential candidate of the Nigeria Democratic Congress (NDC), and his running mate Rabiu Kwankwaso have reportedly called off a campaign visit to Jigawa State planned for Thursday, 10 December, because of bad weather.",
+    "## What happened",
+    "Kwankwaso explained in a statement on his Facebook page that the trip to Dutse, the state capital, ended on Thursday morning without the pair reaching their destination.",
+    "He said the aircraft was routed through Kano as its first stop, but the pilots could not land there because of poor visibility. Checks on the weather in Jigawa showed conditions there were just as bad, so the crew flew back to Abuja, where the plane landed safely.",
+    "## What was planned",
+    "The visit was meant to host an Obi-Kwankwaso town hall meeting with supporters in the state.",
+    "## Context",
+    "The NDC ticket unveiled its manifesto and its promise to serve a single term earlier this week."
+   ],
+   "added": "2026-12-10",
+   "hot": 6,
+   "img": "img/obi-kwankwaso-cancel-jigawa-trip-weather-tn.jpg",
+   "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-10T17:42Z"
+  },
+  {
+   "id": "makinde-atiku-praise-abure-urges-quit",
+   "c": "elections",
+   "h": "Atiku praises Makinde's Ibadan road as Abure urges governor to quit race for Tinubu",
+   "p": "ADC candidate Atiku Abubakar praised Oyo Governor Seyi Makinde for completing a 32.2km section of the Ibadan Circular Road. On the same day, former Labour Party chairman Julius Abure urged Makinde, the APM candidate, to drop his presidential bid and back President Tinubu.",
+   "n": 1,
+   "more": [
+    "Atiku attended the commissioning at Makinde's invitation.",
+    "Abure says Makinde should help keep the presidency in the South.",
+    "Makinde has not responded to the call to step down."
+   ],
+   "body": [
+    "Oyo State Governor Seyi Makinde, the presidential candidate of the Allied Peoples Movement (APM), found himself at the centre of two very different political messages on Thursday, 10 December 2026.",
+    "## Atiku's praise",
+    "ADC presidential candidate Atiku Abubakar reportedly praised Makinde for completing the 32.2-kilometre south-eastern section of the Senator Rashidi Adewolu Ladoja Circular Road in Ibadan. Atiku's spokesman, Phrank Shaibu, said the former Vice President attended the commissioning at the governor's invitation alongside other opposition leaders.",
+    "Atiku is said to have described the road as a meaningful investment in the movement of people, goods and opportunity, and said its real value would be felt in everyday economic activity in the state.",
+    "## Abure's appeal",
+    "On the same day, Julius Abure, the former national chairman of the Labour Party, reportedly urged Makinde to abandon the race and back President Bola Tinubu's re-election. Speaking at a Labour Party South-West town hall meeting in Lagos, Abure said Makinde should merge his votes with Tinubu's to keep the presidency in the South for another four years, and urged the President to bring the governor into his next government.",
+    "Abure said his faction of the party had already settled on Tinubu and set a target of three to six million votes.",
+    "## Context",
+    "Makinde earlier this week urged police to act against Sunday Igboho's Iru Ekun security group. He has not publicly responded to Abure's call."
+   ],
+   "added": "2026-12-10",
+   "hot": 4,
+   "img": "img/makinde-atiku-praise-abure-urges-quit-tn.jpg",
+   "alt": "Atiku Abubakar and President Bola Tinubu side by side",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-10T17:42Z"
+  },
+  {
+   "id": "meraiah-ekeinde-traditional-wedding",
+   "c": "celebs",
+   "h": "Omotola's daughter Meraiah shares glimpse of her traditional wedding",
+   "p": "Meraiah Ekeinde, second daughter of Nollywood star Omotola Jalade Ekeinde, has shared a teaser video from her traditional wedding to her fiancé, Manny. Fans celebrated the union of her Edo heritage with his Igbo background.",
+   "n": 2,
+   "more": [
+    "The teaser was posted on Instagram on 9 December.",
+    "She also shared a pre-wedding video with her fiancé.",
+    "Her mother is Nollywood icon Omotola Jalade Ekeinde."
+   ],
+   "body": [
+    "Meraiah Ekeinde, the second daughter of Nollywood icon Omotola Jalade Ekeinde, has given fans a first look at her wedding celebrations with a teaser video posted on Instagram on Wednesday, 9 December 2026.",
+    "## The video",
+    "The professionally filmed clip shows scenes from her traditional ceremony at a decorated outdoor venue, with floral arrangements, white draped backdrops, close-up shots and soft natural light. She also shared a separate pre-wedding video with her fiancé, Manny.",
+    "## Two cultures",
+    "The post confirmed that Manny is of Igbo heritage, while Meraiah identifies with her Edo roots. The blend of the two cultures drew warm responses from fans, many of whom celebrated the union.",
+    "## Background",
+    "Omotola is one of Nollywood's most celebrated actresses, and her family's milestones regularly draw strong interest from fans."
+   ],
+   "added": "2026-12-10",
+   "hot": 7,
+   "at": "2026-12-10T17:42Z"
+  },
+  {
+   "id": "2baba-says-cool-with-annie-after-album",
+   "c": "music",
+   "h": "2Baba says he is on good terms with Annie after she praised his album",
+   "p": "2Baba says he is grateful that his ex-wife, Annie Macaulay-Idibia, liked his new album. The couple announced their separation in January 2025.",
+   "n": 1,
+   "more": [
+    "He spoke in a radio interview.",
+    "He has continued to speak respectfully about Annie since the split.",
+    "It comes days after he said he had settled with Blackface."
+   ],
+   "body": [
+    "Music legend Innocent Idibia, popularly known as 2Baba, has reportedly spoken about where things stand with his ex-wife, Annie Macaulay-Idibia, after she showed support for his latest album.",
+    "## What he said",
+    "In a radio interview, 2Baba said he was grateful that Annie liked his new body of work and indicated that the two are on good terms.",
+    "## Background",
+    "2Baba and Annie announced their separation in January 2025 after years of marriage. Their relationship had long been followed closely by fans because of their celebrity status and the public challenges they faced.",
+    "Since the split, the singer has continued to speak respectfully about Annie, saying their relationship simply stopped working.",
+    "## A week of reconciliations",
+    "The comments come days after 2Baba revealed that he and his former Plantashun Boiz bandmate Blackface have settled their long-running feud."
+   ],
+   "added": "2026-12-10",
+   "at": "2026-12-10T17:42Z"
+  },
+  {
+   "id": "barrister-wayne-vdm-handshake-video",
+   "c": "creators",
+   "h": "Barrister Wayne denies trying to shake VeryDarkMan's hand in viral video",
+   "p": "Lawyer Barrister Wayne says he never stretched out his hand to shake VeryDarkMan, insisting a viral video of their encounter has been misread. He also described VDM and his Ratel followers as content creators.",
+   "n": 1,
+   "more": [
+    "The encounter between the two went viral online.",
+    "Some users accused Wayne of contradicting his earlier stance.",
+    "Others defended him as someone who stands his ground."
+   ],
+   "body": [
+    "Lawyer Barrister Wayne has reportedly responded to reactions over his viral encounter with activist VeryDarkMan (VDM), insisting he never stretched out his hand to shake him.",
+    "## What he said",
+    "In a recent statement, Wayne is said to have argued that the interaction was being portrayed differently from what actually happened. He also described VDM and members of his Ratel movement as content creators.",
+    "## How people reacted",
+    "His clarification drew mixed reactions online. Some social media users questioned his explanation and accused him of trying to defend himself after the video spread. Others said he had contradicted his earlier position about not engaging with VDM, while a few defended the lawyer as someone who does not back down from confrontation.",
+    "## Background",
+    "The exchange has kept online conversation about the two men going."
+   ],
+   "added": "2026-12-10",
+   "hot": 8,
+   "img": "img/barrister-wayne-vdm-handshake-video-tn.jpg",
+   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-10T17:42Z"
+  },
+  {
+   "id": "fifa-drops-peace-prize-2026",
+   "c": "sport",
+   "h": "FIFA will not award its Peace Prize in 2026 after Trump controversy",
+   "p": "FIFA has decided not to hand out its Peace Prize this year and has delayed a decision on the award's future until 2027. The prize was first given to US President Donald Trump in December 2025.",
+   "n": 1,
+   "more": [
+    "Trump received the prize at the World Cup draw in Washington in 2025.",
+    "FIFA president Gianni Infantino faced criticism over the award.",
+    "A FIFA committee has recommended considering alternatives."
+   ],
+   "body": [
+    "FIFA has reportedly decided not to award its Peace Prize in 2026, following controversy over its first edition, which went to US President Donald Trump last year. The football body is also said to have postponed a decision on the award's future until 2027, leaving open the possibility that it could be scrapped or redesigned.",
+    "## What happened",
+    "FIFA's Football Social Responsibility Committee has reportedly recommended that the organisation's leadership consider alternative proposals for the award. The recommendation comes amid concerns among FIFA officials about how the prize was created and why its first edition went to the US President.",
+    "## Background",
+    "Trump received the award from FIFA president Gianni Infantino during the draw for the 2026 World Cup at the Kennedy Center in Washington on 5 December 2025. Infantino praised Trump's efforts at the time, but the decision drew wide criticism.",
+    "## What happens next",
+    "The future of the award will be decided in 2027."
+   ],
+   "added": "2026-12-10",
+   "at": "2026-12-10T17:42Z"
+  },
+  {
    "id": "tinubu-approves-police-pension-increase",
    "c": "naija",
    "h": "Tinubu approves pension increase for retired police officers",
    "p": "President Tinubu has approved higher monthly pensions for retired police officers under the Contributory Pension Scheme. PenCom says payments will start on 21 December for retirees who complete verification in time.",
-   "n": 1,
+   "n": 2,
    "more": [
     "The new benchmark is up to 80% of final salary for 35 years of service.",
     "The increase is added on top of what retirees already receive.",
     "PenCom warns retirees not to pay anyone to speed up the process."
    ],
    "body": [
-    "President Bola Tinubu has reportedly approved an increase in the monthly pensions of retired Nigeria Police Force personnel under the Contributory Pension Scheme. The National Pension Commission (PenCom) announced the decision in a statement on Thursday, 10 December 2026, saying it is meant to address long-standing complaints about the adequacy of police pensions.",
+    "President Bola Tinubu has approved an increase in the monthly pensions of retired Nigeria Police Force personnel under the Contributory Pension Scheme. The National Pension Commission (PenCom) announced the decision in a statement on Thursday, 10 December 2026, saying it is meant to address long-standing complaints about the adequacy of police pensions.",
     "## What changes",
     "Eligible retirees will have their monthly pensions raised to the level set out in the Second Schedule of the Pension Reform Act 2014. That benchmark provides for 80 percent of a retiree's final salary after 35 years of service, with lower percentages for those who served for shorter periods.",
     "PenCom said the increase will be paid on top of what retirees already receive through their Pension Fund Administrators (PFAs) or retiree life annuity arrangements.",
@@ -39,11 +247,11 @@
     "Police pensions have been a political talking point in recent days. Speaking at a rally in Uyo on 9 December, ADC candidate Atiku Abubakar accused the government of leaving police retirees without answers on their pensions."
    ],
    "added": "2026-12-10",
-   "hot": 1,
    "img": "img/tinubu-approves-police-pension-increase-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T14:41Z"
+   "at": "2026-12-10T14:41Z",
+   "hot": 2
   },
   {
    "id": "uk-suspends-visitor-visas-eritrea",
@@ -67,7 +275,6 @@
     "British officials reportedly warned other countries that fail to cooperate on returns that they could face similar measures."
    ],
    "added": "2026-12-10",
-   "hot": 9,
    "at": "2026-12-10T14:41Z"
   },
   {
@@ -94,7 +301,6 @@
     "The Psquare brothers have been at loggerheads for months, and Peter Obi was earlier seen visiting Paul and Jude in a bid to settle the dispute."
    ],
    "added": "2026-12-10",
-   "hot": 5,
    "at": "2026-12-10T14:41Z"
   },
   {
@@ -145,7 +351,6 @@
     "The anniversary also brought tributes to Pastor Bimbo Odukoya, the popular Fountain of Life Church pastor who died in the crash. The church honoured her 21 years on, and her daughter Tolu Odukoya also marked the day in memory of her mother."
    ],
    "added": "2026-12-10",
-   "hot": 7,
    "at": "2026-12-10T14:41Z"
   },
   {
@@ -175,7 +380,7 @@
    "alt": "Blord in a waistcoat stepping out of a car",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-10T11:41Z",
-   "hot": 3
+   "hot": 9
   },
   {
    "id": "atiku-rescue-plan-policy-document",
@@ -202,8 +407,7 @@
    "img": "img/atiku-rescue-plan-policy-document-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T11:41Z",
-   "hot": 6
+   "at": "2026-12-10T11:41Z"
   },
   {
    "id": "vdm-reacts-adeleke-1-5m-votes-promise",
@@ -235,8 +439,7 @@
    ],
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T11:41Z",
-   "hot": 4
+   "at": "2026-12-10T11:41Z"
   },
   {
    "id": "sanwo-olu-opens-opebi-link-bridge",
@@ -333,8 +536,7 @@
    "img": "img/tinubu-arrives-florida-g20-summit-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T09:42Z",
-   "hot": 8
+   "at": "2026-12-10T09:42Z"
   },
   {
    "id": "dangote-raises-cooking-gas-price-n1100",
@@ -1475,57 +1677,6 @@
    "at": "2026-12-09T06:41Z"
   },
   {
-   "id": "fg-30-percent-pay-rise-health-workers",
-   "c": "naija",
-   "n": 2,
-   "added": "2026-12-08",
-   "h": "FG approves 30% pay rise for health workers from January",
-   "p": "The Federal Government has reportedly agreed a 30% salary increase for health workers, taking effect in January 2027. The unions had demanded 50% and the government had offered 25%.",
-   "body": [
-    "The Federal Government has reportedly approved a 30% salary increase for health workers in Nigeria, with the new pay expected to take effect from January 2027.",
-    "## The agreement",
-    "The deal was reached on Tuesday, 8 December 2026, at a collective bargaining meeting at the Ministry of Labour and Employment in Abuja, attended by government representatives and three major health unions: the Nigerian Medical Association, the Joint Health Sector Unions and the National Association of Nigeria Nurses and Midwives.",
-    "The government had initially offered a 25% rise in basic salaries, while the unions wanted 50%. The two sides settled on a 30% interim increase while a job evaluation by the National Salaries, Incomes and Wages Commission and wider negotiations continue.",
-    "## Next steps",
-    "Under the agreement, the government is expected to sign a memorandum of understanding with the unions within 24 hours.",
-    "## Background",
-    "The rise comes on the same day the President agreed to release withheld salaries owed to university lecturers. Finance Minister Taiwo Oyedele said this week that public workers are underpaid and that pay would improve as government revenue grows.",
-    "Later reports confirmed the rise applies to basic salary and every allowance calculated from it, covering workers on the CONMESS and CONHESS salary structures, and takes effect on 1 January 2027. Both sides described it as an interim arrangement."
-   ],
-   "more": [
-    "Health workers get a 30% interim rise.",
-    "It takes effect in January 2027.",
-    "Unions had demanded 50%."
-   ],
-   "at": "2026-12-08T20:41Z"
-  },
-  {
-   "id": "tinubu-approves-asuu-withheld-salaries",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-08",
-   "h": "Tinubu agrees to pay ASUU lecturers' withheld salaries",
-   "p": "President Tinubu has agreed to release the remaining three and a half months of salaries withheld from university lecturers during their 2022 strike. He met ASUU leaders at the State House.",
-   "body": [
-    "President Bola Tinubu has agreed to release the outstanding three and a half months of salaries owed to members of the Academic Staff Union of Universities (ASUU), which were withheld in 2022.",
-    "## The meeting",
-    "Presidential adviser Bayo Onanuga announced the decision on Tuesday, 8 December 2026, after Tinubu met an ASUU delegation at the State House. The team was led by ASUU President Professor Christopher Piwuna and included former union leaders Professors Assisi Asobie, Nasir Fagge Isa and Biodun Ogunyemi.",
-    "## Background",
-    "The government stopped paying the lecturers under its 'no work, no pay' rule after the union went on a nationwide strike that lasted almost eight months in 2022. After taking office, Tinubu paid four of the seven and a half months owed and signed a new agreement with ASUU, replacing earlier agreements from 2009 and 2022 that had proved unworkable.",
-    "## Why it matters",
-    "The unpaid salaries have been a long-running grievance for university lecturers. The decision comes on the same day the government agreed a 30% pay rise for health workers."
-   ],
-   "more": [
-    "Tinubu will pay the remaining 3.5 months.",
-    "The salaries were withheld during the 2022 strike.",
-    "He met ASUU leaders at the State House."
-   ],
-   "img": "img/tinubu-approves-asuu-withheld-salaries-tn.jpg",
-   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-08T20:41Z"
-  },
-  {
    "id": "bandits-attack-kogi-school-abduct-students",
    "c": "naija",
    "n": 3,
@@ -1551,7 +1702,7 @@
     "Community leaders want urgent rescue efforts."
    ],
    "at": "2026-12-08T20:41Z",
-   "hot": 2
+   "hot": 5
   },
   {
    "id": "fg-denies-plot-to-stop-atiku-2027",
@@ -1599,177 +1750,6 @@
     "Cenat is 24 years old."
    ],
    "at": "2026-12-08T20:41Z"
-  },
-  {
-   "id": "asp-usman-nuhu-sentenced-to-death",
-   "c": "naija",
-   "n": 4,
-   "added": "2026-12-08",
-   "h": "Court sentences police officer to death for killing Delta man Oghenemine Ogidi",
-   "p": "A Delta State High Court has sentenced former anti-crime squad head ASP Usman Nuhu to death by hanging for the murder of Oghenemine Ogidi in Effurun. Another former officer got six months for failing to prevent the killing.",
-   "body": [
-    "A Delta State High Court sitting in Asaba has sentenced former anti-crime squad head Assistant Superintendent of Police Usman Nuhu to death by hanging for the murder of Oghenemine Ogidi in Effurun.",
-    "## The judgment",
-    "Justice Michael Nduka Obi delivered the judgment on Tuesday, 8 December 2026, finding Nuhu guilty over the shooting on 26 April 2026. The judge said video evidence of the shooting, along with other evidence, played a significant part in proving the prosecution's case.",
-    "A second former officer was convicted of negligence and sentenced to six months in prison for failing to prevent the killing despite having the chance to do so. Three other defendants were discharged and acquitted after the court found they were not at the scene.",
-    "## Background",
-    "The defendants were members of the Anti-Crime Squad at the Effurun Area Command under Nuhu's leadership and were dismissed from the police after the incident, which sparked public outrage. The judgment had been scheduled for 21 December but was brought forward.",
-    "## Reactions",
-    "Activist Harrison Gwamnishu, who campaigned on the case, welcomed the verdict, saying justice had finally been served, and thanked the Delta State Ministry of Justice and the lawyer who represented the Ogidi family.",
-    "## Brought to court on a stretcher",
-    "Photos shared by Harrison Gwamnishu showed the officer being wheeled into court on a stretcher on 8 December, wearing leg braces with a small oxygen cylinder beside him. Gwamnishu said Usman had fallen seriously ill in prison, but the judge declined to postpone and delivered judgment. The ruling had earlier been brought forward from 21 December because of his health."
-   ],
-   "more": [
-    "ASP Usman Nuhu was sentenced to death.",
-    "Another ex-officer got six months.",
-    "Three defendants were acquitted."
-   ],
-   "at": "2026-12-08T17:41Z"
-  },
-  {
-   "id": "nigerian-born-priest-first-black-bishop-wales",
-   "c": "world",
-   "n": 1,
-   "added": "2026-12-08",
-   "h": "Nigerian-born priest becomes first Black bishop of his rite in England and Wales",
-   "p": "Pope Leo XIV has appointed Nigerian-born Canon Benedict Koledoye as Auxiliary Bishop of Cardiff-Menevia. He will be the first Black Latin Rite priest consecrated a bishop in England and Wales.",
-   "body": [
-    "Nigerian-born Catholic priest Canon Benedict Koledoye has been appointed Auxiliary Bishop of Cardiff-Menevia in Wales by Pope Leo XIV.",
-    "## A historic appointment",
-    "The appointment, announced on 8 December 2026, means Koledoye will become the first Black Latin Rite priest to be consecrated a bishop in England and Wales. His ordination is scheduled for February 2027 at St David's Cathedral in Cardiff.",
-    "## His career",
-    "The 55-year-old currently serves as Chancellor of the Archdiocese of Cardiff-Menevia and as parish priest of St Mary of the Angels, Holy Family and St Francis in Cardiff. From 2011 he spent a decade as Administrator of St Joseph's Co-Cathedral in Swansea. As auxiliary bishop, he will assist Archbishop Mark O'Toole in running the archdiocese.",
-    "## Tinubu's message",
-    "President Bola Tinubu congratulated Koledoye in a statement issued by his adviser Bayo Onanuga."
-   ],
-   "more": [
-    "He was appointed by Pope Leo XIV.",
-    "He is the first Black Latin Rite bishop in England and Wales.",
-    "His ordination is set for February 2027."
-   ],
-   "at": "2026-12-08T17:41Z"
-  },
-  {
-   "id": "obi-kwankwaso-unveil-manifesto-one-term",
-   "c": "elections",
-   "n": 3,
-   "added": "2026-12-08",
-   "h": "Obi and Kwankwaso unveil manifesto, pledge to serve a single four-year term",
-   "p": "NDC candidates Peter Obi and Rabiu Kwankwaso have released their 2027 manifesto, pledging to serve one term and to cut the pay, convoys and foreign trips of top officials from day one.",
-   "body": [
-    "NDC presidential candidate Peter Obi and his running mate, Rabiu Kwankwaso, have unveiled their joint manifesto for the 2027 election, pledging to serve a single four-year term together if elected.",
-    "## The document",
-    "The manifesto, titled 'A New and Productive Nigeria Is Possible, and Nigeria Will Be OK', sets out their plans for 2027 to 2031. In a jointly signed foreword, the two men called their arrangement unusual in Nigerian politics and urged voters to judge them by their records as governors of Anambra and Kano rather than by campaign rhetoric.",
-    "It lists 10 guiding convictions, with national unity at the centre, 12 pillars and 51 priority sectors ranging from security and the economy to healthcare, education, broadband, the creative industry, fishing and port development.",
-    "## Key pledges",
-    "Among their first actions, the pair promise to cut the pay, allowances, convoys and foreign travel of the President, Vice-President and political appointees and publish the figures. They also pledge to move the economy from consumption to production by tackling poor infrastructure, unreliable power and expensive credit, and to publish government spending.",
-    "On security, the plan describes protecting citizens as a constitutional duty and proposes specialised mobile police units. The document is sharply critical of the Tinubu administration.",
-    "## Context",
-    "The release comes days after the NDC said it was holding the manifesto back to stop rivals using its proposals against Obi. The APC has defended its record, pointing to faster economic growth and falling inflation.",
-    "## More details",
-    "The plan also promises to raise grid power supply to more than 10,000 megawatts and end grid collapses by 2031, and proposes an optional extra year of military training for NYSC members as part of a national unity programme.",
-    "## Atiku's pitch",
-    "On the same day, ADC candidate Atiku Abubakar told a rally in Benin City that rising costs of power, transport, borrowing and security were crippling businesses, repeating his promise of a $10 billion revolving fund for agriculture, manufacturing and small firms.",
-    "## Why one term",
-    "Sharing the Obi-Kwankwaso Plan for Government 2027-2031 with supporters on 9 December, Rabiu Kwankwaso said Nigeria does not lack potential but needs leaders who put citizens first. He recalled that he and Obi ran on different platforms in 2023, and said that while they may not agree on everything, they have reached an understanding on key issues. He said the decision to share a ticket and serve a single term was driven by the need to pursue a common national development agenda."
-   ],
-   "more": [
-    "Obi and Kwankwaso pledge to serve one term.",
-    "They promise to cut top officials' pay and convoys.",
-    "The plan lists 51 priority sectors."
-   ],
-   "img": "img/obi-kwankwaso-unveil-manifesto-one-term-tn.jpg",
-   "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-08T14:41Z"
-  },
-  {
-   "id": "tinubu-to-sign-state-police-bill",
-   "c": "naija",
-   "n": 3,
-   "added": "2026-12-08",
-   "h": "Tinubu signs state police bill into law",
-   "p": "President Tinubu has signed the constitutional amendment allowing states to set up their own police forces. Federal police will continue to operate alongside them.",
-   "body": [
-    "President Bola Tinubu is expected to sign into law the constitutional amendment bill establishing state police in Nigeria, at the Presidential Villa in Abuja.",
-    "## What the bill does",
-    "If signed, it will be the first time since Nigeria's return to democracy in 1999 that the constitution formally recognises state-level police forces alongside the federal police.",
-    "The bill sets national minimum standards for policing, provides for independent state police service commissions and creates a framework for cooperation between federal and state governments on security. Once it becomes law, each state will be able to pass its own state police law, as long as it meets the national standards and oversight rules.",
-    "## How it got here",
-    "The National Assembly sent the bill to the President on 18 November, and Tinubu said he would sign it after a review with Attorney-General Lateef Fagbemi.",
-    "## Why it matters",
-    "State police has been debated for years. The move comes as the country grapples with deadly attacks, including the recent killings in Plateau State.",
-    "## Signed into law",
-    "On 8 December, presidential adviser Bayo Onanuga confirmed that Tinubu had signed the bill, calling it a historic day and saying federal police would continue to exist side by side with state forces. The bill reached the President after all 36 state houses of assembly approved it. Policing now moves from the exclusive to the concurrent legislative list, meaning both the National Assembly and state assemblies can make laws on it, and the Nigeria Police Force will continue to police states that have not yet set up their own forces.",
-    "## States respond",
-    "Lagos Governor Babajide Sanwo-Olu said the state plans to bring 8,000 to 9,000 personnel from the Lagos Neighbourhood Safety Agency into its new state police structure, and that the state was close to ready, though leadership, funding, technology and accountability would be essential. The opposition APM in Lagos has also proposed a Lagos State Police Service with body cameras and a central command centre as part of its governorship campaign.",
-    "## Political reactions",
-    "At a rally in Uyo, Akwa Ibom State, on 9 December, ADC presidential candidate Atiku Abubakar accused the President of using the new policing framework for political advantage ahead of 2027. He said further legislation is still needed before state police can work in practice, and pointed to retired police officers still waiting for answers on their pensions, noting that the Police Exit Bill reached the President in March 2026.",
-    "APC chieftain Belusochukwu Enwere, national coordinator of the South East Renewed Hope Agenda, praised the signing as a historic step, saying it showed political will to tackle insecurity and could create jobs for young Nigerians."
-   ],
-   "more": [
-    "States can now set up their own police.",
-    "Federal police will continue alongside them.",
-    "Policing moves to the concurrent list."
-   ],
-   "img": "img/tinubu-to-sign-state-police-bill-tn.jpg",
-   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-08T14:41Z"
-  },
-  {
-   "id": "vdm-court-clash-sowore-camp-blord-case",
-   "c": "creators",
-   "n": 2,
-   "added": "2026-12-08",
-   "h": "VeryDarkMan clashes with Sowore's supporter at Abuja court during Blord case",
-   "p": "VeryDarkMan and crypto businessman Blord appeared at the Federal High Court in Abuja in their ongoing dispute. A confrontation between VDM and a member of Omoyele Sowore's team at the court went viral.",
-   "body": [
-    "Social media activist VeryDarkMan (VDM) and cryptocurrency businessman Linus Williams, known as Blord, appeared at the Federal High Court in Abuja on Tuesday, 8 December 2026, as their legal dispute continued.",
-    "## The case",
-    "The dispute began when VDM accused Blord of using his image and identity without permission to promote his business. Blord was later arraigned on charges related to alleged impersonation. He pleaded not guilty and was granted bail on conditions that included surrendering his international passport. Activist Omoyele Sowore had intervened after Blord's arrest.",
-    "## The courtroom clash",
-    "Videos from the court showed a confrontation between VDM and members of Sowore's team, including a supporter named Mezie. One account circulating online claimed the row started after VDM walked between Sowore's lawyer and Mezie, who felt disrespected. The exact circumstances have not been independently established.",
-    "## Reactions",
-    "The appearance drew mixed reactions online. Some users joked that the two were 'two businessmen' and that only the lawyers would benefit from the long-running dispute, while others criticised the conduct of those involved in the clash."
-   ],
-   "more": [
-    "VDM and Blord were back in court.",
-    "VDM clashed with a Sowore supporter.",
-    "The cause of the clash is disputed."
-   ],
-   "imgs": [
-    "img/vdm-court-clash-sowore-camp-blord-case-tn.jpg",
-    "img/vdm-court-clash-sowore-camp-blord-case-tn2.jpg"
-   ],
-   "alts": [
-    "VeryDarkMan with braided hair and a cowrie-shell necklace",
-    "Blord in a waistcoat stepping out of a car"
-   ],
-   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and Blord in a waistcoat stepping out of a car",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-08T14:41Z"
-  },
-  {
-   "id": "teens-arrested-mbappe-kidnap-plot",
-   "c": "sport",
-   "n": 1,
-   "added": "2026-12-08",
-   "h": "Six teenagers arrested over alleged plot to target Mbappé and other celebrities",
-   "p": "French police have reportedly arrested six teenagers over an alleged plot to kidnap or rob Kylian Mbappé and other celebrities. The plan was allegedly directed from a prison cell.",
-   "body": [
-    "Six teenagers have reportedly been arrested in France over an alleged plot targeting Real Madrid star Kylian Mbappé and other high-profile celebrities.",
-    "## The arrests",
-    "According to French media, the boys, aged between 15 and 18, were arrested on 30 November in police raids in the Seine-et-Marne and Yvelines regions around Paris. They are suspected of involvement in a series of attempted home invasions targeting famous people, coordinated through Snapchat.",
-    "## Directed from prison",
-    "Investigators believe the group was directed by an 18-year-old already serving a prison sentence near Paris, who allegedly gave instructions from his cell. Police found two mobile phones in his cell containing the addresses of 26 celebrities, including Mbappé, and further investigation suggested that nearly 50 well-known people had been listed as possible targets."
-   ],
-   "more": [
-    "Six teenagers were arrested near Paris.",
-    "Mbappé was among 26 celebrities listed.",
-    "The plot was allegedly run from a prison cell."
-   ],
-   "at": "2026-12-08T14:41Z"
   }
  ]
 }
