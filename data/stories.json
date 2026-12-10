@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:41 GMT",
+ "updated": "Updated 20:41 GMT",
  "date": "Thursday, 10 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,104 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "bank-customers-demand-refunds-cbn-audit",
+   "c": "naija",
+   "h": "Bank customers demand refunds as CBN prepares audit of charges",
+   "p": "Bank customers and analysts are urging the Central Bank and the National Assembly to punish banks for excessive and unauthorised deductions. The Senate has ordered the CBN to audit bank charges over the past two years and ensure refunds.",
+   "n": 1,
+   "more": [
+    "The Senate resolution was passed on 2 December.",
+    "The audit is expected to take 60 days.",
+    "Customers want the findings published and charges made uniform."
+   ],
+   "body": [
+    "Bank customers have reportedly called on the Central Bank of Nigeria (CBN) and the National Assembly to impose tougher penalties on banks found guilty of excessive, duplicate or unauthorised deductions from customers' accounts.",
+    "## The Senate's directive",
+    "The calls follow a Senate resolution on 2 December 2026 directing the CBN to audit bank charges over the past 24 months and make sure wrongly debited customers get refunds. The audit, expected to take 60 days, is meant to identify questionable deductions, establish how many customers were affected and compel banks to return money taken in breach of approved guidelines.",
+    "## What experts say",
+    "A financial institutions analyst at a ratings agency described the directive as a welcome step that could improve transparency and confidence in the banking sector. The head of a financial journalism centre urged the CBN to publish its findings, saying some charges may be legitimate but others need closer scrutiny.",
+    "## What customers say",
+    "Some customers said the intervention was overdue, arguing that frequent deductions discourage people from keeping money in banks. One recalled being debited for a failed ATM transaction. Others called for lower and uniform charges, and said low-income earners and pensioners suffer most from repeated deductions. They argued that customers should not have to chase refunds when banks already hold their transaction records.",
+    "## What happens next",
+    "The audit is expected to run for 60 days from the Senate's directive."
+   ],
+   "added": "2026-12-10",
+   "hot": 2,
+   "at": "2026-12-10T20:41Z"
+  },
+  {
+   "id": "nestle-confirms-cybersecurity-breach",
+   "c": "world",
+   "h": "Nestlé confirms hackers accessed staff and customer data",
+   "p": "Food giant Nestlé says unauthorised people gained access to some company data, including information on employees, consumers and business partners. It says the incident has been contained and has not disrupted its operations.",
+   "n": 1,
+   "more": [
+    "Nestlé disclosed the breach on its website on 10 December.",
+    "It has hired outside cybersecurity experts to investigate.",
+    "It has not said how many people were affected."
+   ],
+   "body": [
+    "Global food and drinks company Nestlé has reportedly confirmed that unauthorised individuals gained access to some of its data, including information about employees, consumers and business partners. The company disclosed the incident in an update on its website on Thursday, 10 December 2026.",
+    "## What Nestlé said",
+    "The company said it had contained the incident and brought in external cybersecurity experts to investigate how far it went. Preliminary findings showed that some company information had been accessed without permission.",
+    "Nestlé said the breach had not disrupted its business or its ability to serve customers. It said it regretted any anxiety the incident might cause and was treating it seriously.",
+    "## Next steps",
+    "The company said it was notifying the relevant authorities and would contact affected individuals where necessary. It did not say how many people might have had their information exposed.",
+    "## Advice to customers",
+    "Nestlé urged employees, consumers and business partners to be cautious with unexpected messages."
+   ],
+   "added": "2026-12-10",
+   "hot": 9,
+   "at": "2026-12-10T20:41Z"
+  },
+  {
+   "id": "wizkid-gives-woman-money-asks-not-filmed",
+   "c": "music",
+   "h": "Wizkid quietly gives money to mother, asks for it not to be filmed",
+   "p": "A video of Wizkid sending money to a woman who brought her baby to meet him has gone viral. What caught fans' attention was the singer asking that the transfer not be recorded.",
+   "n": 1,
+   "more": [
+    "The clip was posted on X on 9 December.",
+    "Wizkid asked the woman to hold her baby herself for photos.",
+    "Fans praised him for keeping his giving private."
+   ],
+   "body": [
+    "A video of Afrobeats star Wizkid quietly helping a woman and her child has reportedly gone viral after it was posted on X on Wednesday, 9 December 2026.",
+    "## What happened",
+    "In the clip, a promoter is seen leading the woman through an outdoor event venue decorated with hanging plants and string lights to where Wizkid was standing. The promoter tried to hand the woman's baby to the singer, but Wizkid told her to hold the child herself while they took photos together.",
+    "After the photos, Wizkid reportedly asked for the woman's account details and transferred money to her. He then turned to the promoter and quietly asked that the transfer not be filmed.",
+    "## How fans reacted",
+    "The clip spread quickly, with many viewers praising the singer for trying to keep his act of kindness private instead of turning it into a publicity moment. The woman is also said to have spoken warmly about him afterwards."
+   ],
+   "added": "2026-12-10",
+   "hot": 5,
+   "at": "2026-12-10T20:41Z"
+  },
+  {
+   "id": "court-upholds-adc-jigawa-governorship-candidate",
+   "c": "elections",
+   "h": "Court upholds Sabo Nakudu as ADC governorship candidate in Jigawa",
+   "p": "A Federal High Court in Abuja has dismissed a suit seeking to stop Sabo Nakudu from standing as the ADC's governorship candidate in Jigawa. The case was filed by Bashir Jumbo, who lost the May primary.",
+   "n": 2,
+   "more": [
+    "Nakudu won the primary with 35,939 votes to Jumbo's 19,537.",
+    "Nakudu called the ruling a win for internal democracy.",
+    "Jumbo had not reacted publicly to the judgment."
+   ],
+   "body": [
+    "A Federal High Court in Abuja has thrown out a suit that sought to stop Sabo Nakudu from contesting the 2027 Jigawa State governorship election as the candidate of the African Democratic Congress (ADC). Justice M. G. Umar delivered the judgment on Thursday, 10 December 2026, upholding the validity of Nakudu's nomination.",
+    "## The dispute",
+    "The case was filed by Bashir Jumbo, another aspirant in the party's primary held in May. Nakudu, a former APC senator for Jigawa South-West, won with 35,939 votes, while Jumbo polled 19,537.",
+    "Jumbo's camp rejected the result, alleging irregularities, and his supporters claimed that Nakudu had taken over the party structure from long-standing ADC members. Jumbo first took his complaint to the party's appeal committee and went to court after internal reconciliation efforts failed.",
+    "## Reactions",
+    "The ADC campaign council's spokesperson in Jigawa, Mati Ali, announced the ruling. He said Nakudu welcomed the decision and reached out to his opponent and to unhappy party members. Nakudu described the judgment as a victory for internal democracy rather than a personal triumph and urged members to unite behind the ticket. Jumbo had not reacted publicly.",
+    "## Context",
+    "The ruling comes days after the ADC lost its entire leadership and more than 1,500 members in Kaugama Local Government Area of Jigawa to the APC. Governorship elections hold on 6 February 2027."
+   ],
+   "added": "2026-12-10",
+   "at": "2026-12-10T20:41Z"
+  },
   {
    "id": "uk-removes-32-jobs-skilled-worker-visa",
    "c": "world",
@@ -38,8 +136,8 @@
     "The changes come the same day Britain suspended visitor visas for Eritrean nationals in a separate dispute over deportations."
    ],
    "added": "2026-12-10",
-   "hot": 1,
-   "at": "2026-12-10T17:42Z"
+   "at": "2026-12-10T17:42Z",
+   "hot": 1
   },
   {
    "id": "adc-warns-inec-against-postponing-election",
@@ -64,8 +162,8 @@
     "INEC had not publicly responded to the statement at the time of writing."
    ],
    "added": "2026-12-10",
-   "hot": 3,
-   "at": "2026-12-10T17:42Z"
+   "at": "2026-12-10T17:42Z",
+   "hot": 4
   },
   {
    "id": "obi-kwankwaso-cancel-jigawa-trip-weather",
@@ -89,7 +187,6 @@
     "The NDC ticket unveiled its manifesto and its promise to serve a single term earlier this week."
    ],
    "added": "2026-12-10",
-   "hot": 6,
    "img": "img/obi-kwankwaso-cancel-jigawa-trip-weather-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
@@ -118,11 +215,11 @@
     "Makinde earlier this week urged police to act against Sunday Igboho's Iru Ekun security group. He has not publicly responded to Abure's call."
    ],
    "added": "2026-12-10",
-   "hot": 4,
    "img": "img/makinde-atiku-praise-abure-urges-quit-tn.jpg",
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T17:42Z"
+   "at": "2026-12-10T17:42Z",
+   "hot": 6
   },
   {
    "id": "meraiah-ekeinde-traditional-wedding",
@@ -145,8 +242,8 @@
     "Omotola is one of Nollywood's most celebrated actresses, and her family's milestones regularly draw strong interest from fans."
    ],
    "added": "2026-12-10",
-   "hot": 7,
-   "at": "2026-12-10T17:42Z"
+   "at": "2026-12-10T17:42Z",
+   "hot": 8
   },
   {
    "id": "2baba-says-cool-with-annie-after-album",
@@ -193,7 +290,6 @@
     "The exchange has kept online conversation about the two men going."
    ],
    "added": "2026-12-10",
-   "hot": 8,
    "img": "img/barrister-wayne-vdm-handshake-video-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
@@ -251,7 +347,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-10T14:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "uk-suspends-visitor-visas-eritrea",
@@ -379,8 +475,7 @@
    "img": "img/blord-google-most-searched-nigerian-2026-tn.jpg",
    "alt": "Blord in a waistcoat stepping out of a car",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T11:41Z",
-   "hot": 9
+   "at": "2026-12-10T11:41Z"
   },
   {
    "id": "atiku-rescue-plan-policy-document",
@@ -1602,57 +1697,6 @@
    "at": "2026-12-09T09:41Z"
   },
   {
-   "id": "lagos-alagbado-truck-crash-brt-queue",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-09",
-   "h": "Five killed as truck ploughs into BRT queue in Lagos",
-   "p": "Five people have reportedly died and three were injured after a truck lost control and crashed into a minibus and commuters waiting at a BRT queue in Alagbado, Lagos. The FRSC blamed brake failure and speeding.",
-   "body": [
-    "Five people have reportedly died and three others were injured after a truck lost control and crashed into a commercial minibus and commuters waiting at a Bus Rapid Transit (BRT) queue in the Alagbado area of Lagos State.",
-    "## What happened",
-    "The crash happened at about 6am on Tuesday, 8 December 2026, near the Ijaiye area. The truck first hit the minibus before veering into commuters queuing to board buses.",
-    "The Federal Road Safety Corps (FRSC) Ogun State Sector Command said eight people were involved: five men and three women. Four men and one woman died, while the other three were injured. Two trucks and a commercial vehicle were involved, and the FRSC blamed brake failure and speeding.",
-    "## Warning to drivers",
-    "The command's acting sector commander, Gbadebo Adeniyi, urged motorists, especially heavy-duty truck drivers, to maintain their vehicles regularly and respect speed limits."
-   ],
-   "more": [
-    "Five people died and three were injured.",
-    "The FRSC blamed brake failure and speeding.",
-    "It happened at a BRT queue in Alagbado."
-   ],
-   "at": "2026-12-09T06:41Z"
-  },
-  {
-   "id": "dangote-steps-back-social-events-vision-2030",
-   "c": "naija",
-   "n": 3,
-   "added": "2026-12-09",
-   "h": "Dangote to skip most social events for two years to focus on $70bn expansion",
-   "p": "Aliko Dangote says he will stay away from most social events for the next 24 to 30 months to supervise his group's expansion. The Dangote Group has raised its 2030 revenue target to $150 billion.",
-   "body": [
-    "Africa's richest man, Aliko Dangote, has announced that he will stay away from most social events for the next 24 to 30 months to focus on expanding his business empire.",
-    "## His announcement",
-    "Speaking in Lagos on Tuesday, 8 December 2026, at the unveiling of the Dangote Group's Vision 2030 Version 2.0, Dangote said the scale of the group's planned investments required him to supervise major projects personally, as his reputation and the company's credibility were tied to delivering them.",
-    "He apologised in advance to friends, associates and business partners who might invite him to events, saying he could not guarantee attendance but would attend some when his schedule allowed. He also thanked them for their support over the years.",
-    "## Vision 2030",
-    "Under the revised strategy, the group raised its 2030 revenue target from $100 billion to $150 billion, a 50% increase, and plans to invest about $70 billion across Africa by 2030 in sectors including petroleum refining, fertiliser, mining and electricity generation.",
-    "## Busy period",
-    "The announcement follows the listing of the Dangote refinery on the Nigerian Exchange, which boosted his fortune by about $29 billion in a single day.",
-    "## New refineries planned",
-    "At a company event in Lagos on 8 December, the group's chief strategy officer, Aliyu Suleiman, said Dangote Industries plans to invest at least $68 billion by 2030. The plan includes a 700,000 barrels-per-day refinery in Egypt, a similar plant in Kenya, and doubling the Lagos refinery to 1.4 million barrels per day, with expansion work in Nigeria speeding up from next year.",
-    "Chief financial officer Murat Erden said more than two-thirds of the money would go into oil refining, 16 percent into new businesses and 11 percent into fertiliser. More than half would come from the group's own cash, with the rest raised through debt and equity, including Eurobonds, international share listings and green bonds for fertiliser projects.",
-    "## Kenyan listing",
-    "Dangote Petroleum Refinery and Petrochemicals has also become the first Nigerian company to list on the Nairobi Securities Exchange, through Global Depositary Receipts traded in Kenyan shillings. The instruments let Kenyan and international investors gain exposure to the refinery without buying its shares on the Nigerian Exchange, where it debuted on 1 December. It is also the first inward GDR programme under the framework of Kenya's Capital Markets Authority."
-   ],
-   "more": [
-    "Dangote will skip most social events for up to 30 months.",
-    "His group targets $150bn revenue by 2030.",
-    "It plans to invest $70bn across Africa."
-   ],
-   "at": "2026-12-09T06:41Z"
-  },
-  {
    "id": "lagos-hoperide-n20000-transport-credit",
    "c": "naija",
    "n": 1,
@@ -1702,54 +1746,7 @@
     "Community leaders want urgent rescue efforts."
    ],
    "at": "2026-12-08T20:41Z",
-   "hot": 5
-  },
-  {
-   "id": "fg-denies-plot-to-stop-atiku-2027",
-   "c": "elections",
-   "n": 1,
-   "added": "2026-12-08",
-   "h": "FG denies plot to stop Atiku from contesting 2027 election",
-   "p": "The Federal Government has rejected claims that the Tinubu administration is working to stop Atiku Abubakar from running in 2027. It said candidate eligibility is a matter for INEC and the courts.",
-   "body": [
-    "The Federal Government has rejected claims that President Bola Tinubu's administration is plotting to stop former Vice President Atiku Abubakar from contesting the 2027 presidential election.",
-    "## What the government said",
-    "In a statement, Information Minister Mohammed Idris said Tinubu had no intention of interfering with any eligible Nigerian's constitutional right to take part in the election. He reaffirmed the government's commitment to free, fair and inclusive elections open to all qualified parties and candidates.",
-    "The government said the constitution and electoral laws already set out how parties nominate candidates, that INEC administers elections, and that disputes over eligibility belong in the courts, not with the executive.",
-    "## Background",
-    "Atiku is the presidential candidate of the African Democratic Congress (ADC). He has gone to court challenging Tinubu's eligibility, a case adjourned until after the election."
-   ],
-   "more": [
-    "The FG says it is not targeting Atiku.",
-    "It says eligibility is for INEC and the courts.",
-    "It promised free and fair elections."
-   ],
-   "img": "img/fg-denies-plot-to-stop-atiku-2027-tn.jpg",
-   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-08T20:41Z"
-  },
-  {
-   "id": "kai-cenat-125m-amazon-deal",
-   "c": "creators",
-   "n": 1,
-   "added": "2026-12-08",
-   "h": "Streamer Kai Cenat reportedly signs $125m deal with Amazon",
-   "p": "American streamer Kai Cenat has reportedly signed a multi-year deal with Amazon worth up to $125 million, covering Twitch, Prime Video and other Amazon businesses.",
-   "body": [
-    "American streamer Kai Cenat has reportedly signed a multi-year deal with Amazon worth up to $125 million, described as one of the biggest partnerships between a digital creator and a major entertainment company.",
-    "## The deal",
-    "The agreement will see the 24-year-old work with several Amazon businesses, including Twitch, Prime Video, Amazon MGM Studios and the podcast company Wondery. It reportedly covers distribution of his regular content, exclusive livestream events, original programmes and sponsorship opportunities.",
-    "Some of his biggest livestream events will be shown exclusively on Twitch and Prime Video for a week before appearing on YouTube, and Prime Video will license some of his original titles and existing content for subscribers worldwide.",
-    "## His reaction",
-    "Cenat described the partnership as a major moment for himself and his community, saying it would let them take their content to bigger platforms."
-   ],
-   "more": [
-    "The deal is worth up to $125 million.",
-    "It covers Twitch and Prime Video.",
-    "Cenat is 24 years old."
-   ],
-   "at": "2026-12-08T20:41Z"
+   "hot": 7
   }
  ]
 }
