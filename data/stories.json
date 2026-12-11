@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:41 GMT",
+ "updated": "Updated 20:41 GMT",
  "date": "Friday, 11 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,104 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "miami-anti-tinubu-trucks-apc-adc-row",
+   "c": "elections",
+   "h": "APC and ADC clash over anti-Tinubu advertising trucks in Miami",
+   "p": "The APC has condemned Atiku Abubakar over advertising trucks in Miami that criticised President Tinubu on the sidelines of the G-20 Summit. The ADC campaign hit back, saying criticising a president is not an attack on Nigeria.",
+   "n": 1,
+   "more": [
+    "APC spokesman Felix Morka called the move unpatriotic and a disgrace.",
+    "ADC's Phrank Shaibu said Tinubu should not be placed beyond scrutiny.",
+    "Tinubu is in Florida for the G-20 Summit."
+   ],
+   "body": [
+    "The All Progressives Congress (APC) and the African Democratic Congress (ADC) have traded words over advertising trucks reportedly deployed in Miami, United States, to criticise President Bola Tinubu on the sidelines of the G-20 Summit.",
+    "## The APC's position",
+    "In a statement on Friday, 11 December 2026, APC National Publicity Secretary Felix Morka blamed former Vice President Atiku Abubakar for the trucks and described the move as unpatriotic and a disgrace. He argued that because a sitting president represents the sovereign authority of the state, the campaign effectively painted all Nigerians in a bad light before the world. The party also referred to Atiku's ongoing court cases against the President in Nigeria and the United States.",
+    "## The ADC's reply",
+    "The ADC presidential campaign council rejected the APC's argument. Its director of strategic communication, Phrank Shaibu, said in a statement that equating Tinubu with the Nigerian state was misleading and an insult to citizens who can tell the difference between their country and the person holding office. He said the APC was trying to place an elected official beyond scrutiny, and rejected the suggestion that matters before the courts should be kept out of public debate.",
+    "## Context",
+    "President Tinubu arrived in Florida on 10 December for the G-20 Summit at the invitation of US President Donald Trump. The presidential election holds on 16 January 2027."
+   ],
+   "added": "2026-12-11",
+   "hot": 1,
+   "at": "2026-12-11T20:41Z"
+  },
+  {
+   "id": "lagos-free-airport-rides-detty-december",
+   "c": "naija",
+   "h": "Lagos offers free airport rides to foreign visitors for Detty December",
+   "p": "The Lagos State Government and ride-hailing firm Lagride have started free airport rides for international visitors arriving for Detty December. Domestic passengers get 50 percent off fares through the festive season.",
+   "n": 2,
+   "more": [
+    "The scheme is called the Lagos Airport Welcome Rides programme.",
+    "Slots are reserved for people aged 65 and above and persons with disabilities.",
+    "It aims to end kerbside price haggling at the Lagos airport."
+   ],
+   "body": [
+    "The Lagos State Government and ride-hailing company Lagride have begun offering free airport rides to international visitors arriving for this year's Detty December festivities, while domestic passengers will pay half the normal fare.",
+    "## The scheme",
+    "The Special Adviser to the Governor on Tourism, Arts and Culture, Idris Aregbe, announced the Lagos Airport Welcome Rides programme on Friday, 11 December, at a briefing in Victoria Island. The initiative brings together his office, CIG Motors and Lagride.",
+    "It is aimed at the price bargaining that passengers often face at the kerbside of Murtala Muhammed International Airport in Ikeja as diaspora Nigerians and foreign tourists fly in for the festivities.",
+    "## Who qualifies",
+    "International arrivals qualify for the fully funded rides, with slots reserved for people aged 65 and above, persons with disabilities and guests invited to official December events in the state. Both international and domestic passengers can also get 50 percent off their fares throughout the festive season, using codes announced for each category.",
+    "## Context",
+    "Detty December brings thousands of visitors to Lagos for concerts, parties and family reunions. The scheme comes as the federal government also halves train fares for the holidays."
+   ],
+   "added": "2026-12-11",
+   "hot": 4,
+   "at": "2026-12-11T20:41Z"
+  },
+  {
+   "id": "yobe-attack-four-customs-officers-killed",
+   "c": "naija",
+   "h": "Four Customs officers killed as suspected Boko Haram fighters attack Yobe community",
+   "p": "Suspected Boko Haram insurgents killed four Customs officers and burnt three police patrol vehicles in an attack on Garin-Alkali in Bursari LGA, Yobe State. Police say the attack happened on Thursday night.",
+   "n": 2,
+   "more": [
+    "The attackers struck the police division and a Customs checkpoint at the same time.",
+    "They fled with a Customs patrol vehicle.",
+    "The Yobe police commissioner visited the community on Friday."
+   ],
+   "body": [
+    "Suspected Boko Haram insurgents killed four personnel of the Nigeria Customs Service and burnt three police patrol vehicles in a coordinated attack on Garin-Alkali community in Bursari Local Government Area of Yobe State.",
+    "## What happened",
+    "The state police spokesman, ASP Yusuf Adamu Aliyu, said the attackers arrived at about 9.30pm on Thursday, 10 December 2026, and launched simultaneous strikes on the local police division and a nearby Customs checkpoint.",
+    "At the police division, the attackers opened fire and set three patrol vehicles ablaze; a civilian vehicle at a neighbouring property was also destroyed. At the Customs checkpoint, four officers were shot and later died from their injuries. The attackers fled with one of the Customs patrol vehicles.",
+    "## Response",
+    "The Yobe State Commissioner of Police, CP Usman Kanfani Jibrin, visited the community on Friday with other security officials.",
+    "## Context",
+    "The attack is the latest in a series of insurgent attacks in the North-East this week. Earlier, suspected Boko Haram fighters killed 14 people in Hong, Adamawa State."
+   ],
+   "added": "2026-12-11",
+   "hot": 6,
+   "at": "2026-12-11T20:41Z"
+  },
+  {
+   "id": "arsenal-lose-4-2-real-madrid-arteta",
+   "c": "sport",
+   "h": "Arteta urges Arsenal to fight back after 4-2 home loss to Real Madrid",
+   "p": "Mikel Arteta has called on his Arsenal players to use their struggles as motivation after a 4-2 Champions League defeat to Real Madrid at the Emirates. Arsenal still top the Premier League despite a run of draws.",
+   "n": 1,
+   "more": [
+    "The defeat followed a string of league draws.",
+    "Arsenal remain four points clear at the top of the Premier League.",
+    "Saka is still out injured and Saliba is regaining sharpness."
+   ],
+   "body": [
+    "Arsenal manager Mikel Arteta has reportedly urged his players to turn their difficulties into motivation after a 4-2 Champions League defeat to Real Madrid at the Emirates Stadium in midweek.",
+    "## A tough spell",
+    "The loss came after a run of draws in the Premier League, one of the toughest periods of Arteta's time in charge. Speaking at his pre-match press conference ahead of the league game against AFC Bournemouth, the Spaniard said the club must face adversity with the right mindset rather than retreat from it.",
+    "## Still top",
+    "Despite the poor run, Arsenal remain top of the Premier League table, four points ahead of second-placed Manchester City, who are also going through a difficult patch. The gap gives Arteta some breathing room, but the pressure to return to winning ways is growing.",
+    "## Injuries",
+    "Arsenal have been without two key players during this period. Defender William Saliba has returned from injury but is still regaining match sharpness, while winger Bukayo Saka remains sidelined. Their absence is seen as a factor in the team's struggles to beat opponents in recent weeks."
+   ],
+   "added": "2026-12-11",
+   "hot": 9,
+   "at": "2026-12-11T20:41Z"
+  },
   {
    "id": "adc-sues-to-bar-7-apc-governors",
    "c": "elections",
@@ -37,8 +135,8 @@
     "Governorship elections hold on 6 February 2027."
    ],
    "added": "2026-12-11",
-   "hot": 1,
-   "at": "2026-12-11T17:41Z"
+   "at": "2026-12-11T17:41Z",
+   "hot": 2
   },
   {
    "id": "shettima-plateau-idp-camp-rebuild-homes",
@@ -64,8 +162,8 @@
     "The Plateau killings have drawn criticism from opposition candidates, and a US congressman this week urged the State Department to press Nigeria to do more."
    ],
    "added": "2026-12-11",
-   "hot": 3,
-   "at": "2026-12-11T17:41Z"
+   "at": "2026-12-11T17:41Z",
+   "hot": 7
   },
   {
    "id": "atiku-warri-ports-oil-revenue-gap",
@@ -88,7 +186,6 @@
     "Atiku campaigned in Uyo, Akwa Ibom, earlier this week and attended a road commissioning in Ibadan. The presidential election holds on 16 January 2027."
    ],
    "added": "2026-12-11",
-   "hot": 7,
    "img": "img/atiku-warri-ports-oil-revenue-gap-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
@@ -159,7 +256,6 @@
     "Obasanjo, a retired Army General and former military Head of State, has done this for his son before. In January 2022, he decorated Adeboye with the rank of Brigadier General at the Nigerian Army Engineers headquarters in Lagos."
    ],
    "added": "2026-12-11",
-   "hot": 8,
    "at": "2026-12-11T17:41Z"
   },
   {
@@ -182,7 +278,7 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T14:41Z",
-   "hot": 2
+   "hot": 5
   },
   {
    "id": "crayon-apologises-don-jazzy-rema-mavin",
@@ -204,8 +300,7 @@
     "Crayon was signed to Mavin Records, the label led by Don Jazzy that is also home to Rema. In recent months he had made heated public accusations against the label over alleged mistreatment and unpaid earnings."
    ],
    "added": "2026-12-11",
-   "at": "2026-12-11T14:41Z",
-   "hot": 5
+   "at": "2026-12-11T14:41Z"
   },
   {
    "id": "francis-duru-laid-to-rest-imo",
@@ -227,8 +322,7 @@
     "Duru's widow broke down as she paid a final tribute at the funeral, addressing him as her king, her hero and her cheerleader, and saying he always saw the best in her and left too soon. Veteran actor Kanayo O. Kanayo also became emotional while speaking at the ceremony."
    ],
    "added": "2026-12-11",
-   "at": "2026-12-11T14:41Z",
-   "hot": 9
+   "at": "2026-12-11T14:41Z"
   },
   {
    "id": "enugu-air-london-plans-lagos-inaugural",
@@ -277,9 +371,9 @@
   {
    "id": "rhema-case-more-suspects-court",
    "c": "naija",
-   "h": "More suspects held in Rhema assault case as hairstylist heads to court",
-   "p": "Activist Harrison Gwamnishu says more than one suspect is now in custody in the case of Rhema, the young woman assaulted at a Lagos salon, and that there will be no settlement. The hairstylist's family has again begged for forgiveness ahead of his court appearance.",
-   "n": 3,
+   "h": "Hairstylist charged in court over assault on Rhema in Lagos",
+   "p": "Hairstylist Christian Obinna and one other person have been charged before a Lagos court over the alleged mistreatment of 22-year-old Rhema at his Ikotun salon. Activist Harrison Gwamnishu says there will be no settlement.",
+   "n": 4,
    "more": [
     "Gwamnishu credited the Lagos police Gender Unit for the arrests.",
     "The case was due in court on Friday, 11 December.",
@@ -292,11 +386,13 @@
     "## Family's plea",
     "A member of hairstylist Christian Obinna's family, said to be his brother, has appealed to Nigerians and to Rhema to forgive him ahead of his court appearance, describing his actions as wrong and asking for mercy. The appeal drew mixed reactions online, with many questioning why the family was asking for mercy after the incident.",
     "## Background",
-    "The case drew national attention after a video showed Rhema being assaulted and humiliated at the salon. The stylist had accused her of taking his phone, which she denies, saying she was attacked and forced to confess. He was arrested after she reported the incident, and Gwamnishu has repeatedly rejected the family's pleas for an out-of-court settlement."
+    "The case drew national attention after a video showed Rhema being assaulted and humiliated at the salon. The stylist had accused her of taking his phone, which she denies, saying she was attacked and forced to confess. He was arrested after she reported the incident, and Gwamnishu has repeatedly rejected the family's pleas for an out-of-court settlement.",
+    "## Charged in court",
+    "On 11 December, Gwamnishu shared details of the charge sheet. It names Obinna, 33, and one other defendant, along with others said to be at large, over the alleged mistreatment of the 22-year-old customer at the Ikotun salon on 6 December. The charges were filed under the Criminal Laws of Lagos State, 2015."
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T11:41Z",
-   "hot": 6
+   "hot": 3
   },
   {
    "id": "yeidep-n500000-grants-january-5",
@@ -368,7 +464,7 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T09:41Z",
-   "hot": 4
+   "hot": 8
   },
   {
    "id": "davido-chioma-only-one-who-can-say-no",
@@ -1591,98 +1687,6 @@
    ],
    "added": "2026-12-10",
    "at": "2026-12-10T06:42Z"
-  },
-  {
-   "id": "adc-kaugama-executives-defect-to-apc",
-   "c": "politics",
-   "h": "ADC loses entire Kaugama leadership and 1,500 members to APC in Jigawa",
-   "p": "The ADC's whole local government executive in Kaugama, Jigawa State, along with more than 1,500 members, has reportedly defected to the APC. Governor Umar Namadi received them at Government House in Dutse.",
-   "n": 1,
-   "more": [
-    "The defectors were reportedly led in by a state commissioner from the area.",
-    "Namadi promised them equal rights with long-standing APC members.",
-    "The governor cited N7bn approved for irrigation in Kaugama."
-   ],
-   "body": [
-    "The African Democratic Congress (ADC) has reportedly lost its entire leadership in Kaugama Local Government Area of Jigawa State, after the local executives and more than 1,500 members moved to the All Progressives Congress (APC). Governor Umar Namadi is said to have received the defectors at Government House in Dutse on Tuesday, 8 December.",
-    "## Who defected",
-    "The group reportedly included the whole ADC local government executive in Kaugama as well as every ward executive in the area. They were led into the APC by the state Commissioner for Land, Housing and Urban Development, Ahmed Kaugama, whose mobilisation and reconciliation efforts are said to have prompted the move.",
-    "## What the governor said",
-    "Namadi reportedly told the new members they would enjoy the same rights, recognition and status as people who had been in the APC for years. He asked party leaders at state and local levels to settle them in and involve them in all party activities.",
-    "He also pointed to his government's farming interventions in Kaugama and to N7 billion recently approved by the state executive council for irrigation in the area.",
-    "## Context",
-    "The ADC's presidential candidate for 2027 is Atiku Abubakar."
-   ],
-   "added": "2026-12-09",
-   "at": "2026-12-09T20:42Z"
-  },
-  {
-   "id": "boko-haram-attack-hong-adamawa-14-killed",
-   "c": "naija",
-   "h": "14 killed as suspected Boko Haram fighters attack Adamawa community",
-   "p": "Suspected Boko Haram fighters reportedly killed 14 people and abducted a nine-year-old girl in an attack on Mbalwaha community in Hong LGA, Adamawa State. More than 40 houses, shops and food stores were said to be burnt.",
-   "n": 1,
-   "more": [
-    "The attack reportedly happened in the early hours of Tuesday, 8 December.",
-    "Four people were injured and taken to hospital.",
-    "Many residents fled into nearby bushes and are now displaced."
-   ],
-   "body": [
-    "Fourteen people were reportedly killed and a nine-year-old girl abducted when suspected Boko Haram insurgents attacked Mbalwaha community in Hong Local Government Area of Adamawa State. The attack is said to have taken place in the early hours of Tuesday, 8 December 2026.",
-    "## What happened",
-    "The chairman of Hong LGA, Dr Sa'ad Aliyu Yerima, reportedly confirmed the attack. He said residents fled in different directions, with many running into nearby bushes to escape. Four people were said to have been injured and taken to hospital.",
-    "More than 40 houses, business premises and food stores were reportedly set on fire by the attackers.",
-    "## Aftermath",
-    "According to the council chairman, most of those killed were given a mass burial, while some were buried separately by their families. Many residents who fled their homes are now said to be sheltering elsewhere.",
-    "## Background",
-    "Adamawa is one of the North-East states that has suffered repeated insurgent attacks over the years."
-   ],
-   "added": "2026-12-09",
-   "at": "2026-12-09T20:42Z"
-  },
-  {
-   "id": "bts-record-586m-billboard-top-tour",
-   "c": "music",
-   "h": "BTS smash Billboard tour record with $586.3m year",
-   "p": "K-pop group BTS have topped Billboard's year-end Top Tours chart with $586.3 million in ticket sales, the highest year-end gross in Billboard Boxscore history. The total beats Beyoncé's $570.5 million from 2023.",
-   "n": 1,
-   "more": [
-    "BTS reportedly sold nearly three million tickets across 48 shows.",
-    "Bad Bunny came second on the chart.",
-    "It is their first tour since all seven members finished military service."
-   ],
-   "body": [
-    "K-pop superstars BTS have reportedly topped Billboard's year-end Top Tours chart after earning $586.3 million in ticket sales. The chart, released on Wednesday, 9 December, credits the group with the highest year-end gross in Billboard Boxscore history, passing the $570.5 million Beyoncé recorded in 2023.",
-    "## The numbers",
-    "The haul came from BTS's first tour since all seven members completed South Korea's mandatory military service. They reached the figure in under six months, selling almost three million tickets across 48 shows between the tour's start on 9 April and Billboard's reporting deadline of 30 September.",
-    "The group played at least two shows in every city on the tour and earned more than $10 million in each of the 20 cities they visited. Their two lowest-grossing stops were in South Korea, where tickets were much cheaper. Puerto Rican star Bad Bunny finished second on the chart.",
-    "## Background",
-    "BTS debuted in 2013 and went on to top Billboard's singles chart several times. The group went on a break in 2022 as members began their national service, and the last member finished in June 2025. The new record beats their previous best year-end tour ranking, third place in 2019."
-   ],
-   "added": "2026-12-09",
-   "at": "2026-12-09T20:42Z"
-  },
-  {
-   "id": "christian-eriksen-retires-at-34",
-   "c": "sport",
-   "h": "Christian Eriksen retires from football at 34",
-   "p": "Former Tottenham and Manchester United midfielder Christian Eriksen has announced his retirement, ending a 16-year career. The Denmark star said the decision was his own and not on medical advice.",
-   "n": 1,
-   "more": [
-    "Eriksen most recently played for Wolfsburg in Germany.",
-    "He suffered a cardiac arrest at Euro 2020 and was later fitted with a defibrillator.",
-    "He called the decision difficult but right."
-   ],
-   "body": [
-    "Denmark midfielder Christian Eriksen has reportedly announced his retirement from professional football at the age of 34, bringing a 16-year career to a close. He shared the news in a video on social media.",
-    "## What he said",
-    "Eriksen said it had taken time to be ready to say the words out loud, and described it as a difficult decision after a lifetime of playing the game he loved. He said it felt like the right time to stop and stressed that the choice was entirely his own, adding that no doctors had told him to quit.",
-    "Eriksen played for Tottenham Hotspur and Manchester United during his career and most recently turned out for German club Wolfsburg.",
-    "## Comeback from cardiac arrest",
-    "He is also remembered for his remarkable recovery after suffering a cardiac arrest while playing for Denmark at the 2020 European Championship at Parken Stadium. He was fitted with an implantable cardioverter-defibrillator."
-   ],
-   "added": "2026-12-09",
-   "at": "2026-12-09T20:42Z"
   },
   {
    "id": "spotify-cuts-400-jobs",
