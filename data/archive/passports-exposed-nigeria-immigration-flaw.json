@@ -1,0 +1,25 @@
+{
+ "id": "passports-exposed-nigeria-immigration-flaw",
+ "c": "naija",
+ "h": "Passports of Harry, Meghan, Gates and world leaders exposed via Nigeria immigration flaw",
+ "p": "A security researcher says flaws in immigration systems run by Nigeria and five other countries exposed passport and travel records of world figures, including Prince Harry, Meghan, Bill Gates and Emmanuel Macron. The UK says it is urgently investigating, and Nigeria's immigration service has responded.",
+ "n": 2,
+ "more": [
+  "The flaws were revealed at the Black Hat Europe conference in London.",
+  "The researcher says Nigeria's flaw has since been patched.",
+  "Sam Altman's details were reportedly reachable after his 2023 Lagos visit."
+ ],
+ "body": [
+  "Passport and travel records of world leaders, royals and business figures were exposed through security gaps in immigration systems run by Nigeria and five other countries, according to an independent cybersecurity researcher. Eaton Zveare presented his findings at the Black Hat Europe 2026 conference in London on Thursday, 10 December.",
+  "## Who was affected",
+  "The research said the flaws affected passport, visa and immigration platforms in Nigeria, Ethiopia, Fiji, Ghana, Sri Lanka and Zambia, exposing personal details of millions of travellers. Microsoft co-founder Bill Gates's records were in the Nigerian, Ethiopian and Zambian databases.",
+  "Others named include Prince Harry and Meghan, who visited Nigeria in 2024, Prince Edward, Queen Mary of Denmark, Crown Princess Victoria of Sweden, German President Frank-Walter Steinmeier, French President Emmanuel Macron, former UK prime ministers Boris Johnson and Tony Blair, and Indian Prime Minister Narendra Modi. OpenAI chief Sam Altman's details were reportedly reachable through Nigeria's system after his 2023 visit to Lagos; OpenAI has confirmed he was affected and replaced his passport.",
+  "## How it happened",
+  "Zveare said basic oversights, including missing authentication checks, left government systems open on the internet. He said unauthorised users could have reached sensitive records and, on some platforms, approved or rejected visa applications. He claimed the Nigerian flaw gave access to about 830,000 passport applications and hundreds of thousands of visa applications.",
+  "He said he warned US authorities last December, and they alerted Nigeria, which has since patched the flaw.",
+  "## Official responses",
+  "Downing Street said security officials were urgently investigating a potential breach. The Nigeria Immigration Service responded on social media, saying it has set up an Integrated Operations Centre that uses intelligence from several sources and AI-assisted analysis to detect suspicious activity early and respond quickly to new cyber threats."
+ ],
+ "added": "2026-12-11",
+ "at": "2026-12-11T09:41Z"
+}

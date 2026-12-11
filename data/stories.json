@@ -1,5 +1,5 @@
 {
- "updated": "Updated 06:41 GMT",
+ "updated": "Updated 09:41 GMT",
  "date": "Friday, 11 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,133 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "passports-exposed-nigeria-immigration-flaw",
+   "c": "naija",
+   "h": "Passports of Harry, Meghan, Gates and world leaders exposed via Nigeria immigration flaw",
+   "p": "A security researcher says flaws in immigration systems run by Nigeria and five other countries exposed passport and travel records of world figures, including Prince Harry, Meghan, Bill Gates and Emmanuel Macron. The UK says it is urgently investigating, and Nigeria's immigration service has responded.",
+   "n": 2,
+   "more": [
+    "The flaws were revealed at the Black Hat Europe conference in London.",
+    "The researcher says Nigeria's flaw has since been patched.",
+    "Sam Altman's details were reportedly reachable after his 2023 Lagos visit."
+   ],
+   "body": [
+    "Passport and travel records of world leaders, royals and business figures were exposed through security gaps in immigration systems run by Nigeria and five other countries, according to an independent cybersecurity researcher. Eaton Zveare presented his findings at the Black Hat Europe 2026 conference in London on Thursday, 10 December.",
+    "## Who was affected",
+    "The research said the flaws affected passport, visa and immigration platforms in Nigeria, Ethiopia, Fiji, Ghana, Sri Lanka and Zambia, exposing personal details of millions of travellers. Microsoft co-founder Bill Gates's records were in the Nigerian, Ethiopian and Zambian databases.",
+    "Others named include Prince Harry and Meghan, who visited Nigeria in 2024, Prince Edward, Queen Mary of Denmark, Crown Princess Victoria of Sweden, German President Frank-Walter Steinmeier, French President Emmanuel Macron, former UK prime ministers Boris Johnson and Tony Blair, and Indian Prime Minister Narendra Modi. OpenAI chief Sam Altman's details were reportedly reachable through Nigeria's system after his 2023 visit to Lagos; OpenAI has confirmed he was affected and replaced his passport.",
+    "## How it happened",
+    "Zveare said basic oversights, including missing authentication checks, left government systems open on the internet. He said unauthorised users could have reached sensitive records and, on some platforms, approved or rejected visa applications. He claimed the Nigerian flaw gave access to about 830,000 passport applications and hundreds of thousands of visa applications.",
+    "He said he warned US authorities last December, and they alerted Nigeria, which has since patched the flaw.",
+    "## Official responses",
+    "Downing Street said security officials were urgently investigating a potential breach. The Nigeria Immigration Service responded on social media, saying it has set up an Integrated Operations Centre that uses intelligence from several sources and AI-assisted analysis to detect suspicious activity early and respond quickly to new cyber threats."
+   ],
+   "added": "2026-12-11",
+   "hot": 1,
+   "at": "2026-12-11T09:41Z"
+  },
+  {
+   "id": "davido-chioma-only-one-who-can-say-no",
+   "c": "music",
+   "h": "Davido says Chioma is the one person who can tell him no",
+   "p": "Davido says his wife Chioma is the one person whose 'no' he always obeys, no matter how much money is involved. He also revealed he moved his friends and staff to another house after marriage for privacy.",
+   "n": 3,
+   "more": [
+    "He made the remarks on a podcast released on 10 December.",
+    "In another clip, he named his wife and his father as the only people he obeys.",
+    "His security team now stays outside his main home."
+   ],
+   "body": [
+    "Davido has revealed that his wife, Chioma, is the one person who can tell him no and get him to listen. The Afrobeats star made the remarks in a podcast conversation released on Thursday, 10 December 2026, and the clip quickly spread online.",
+    "## What he said",
+    "Asked when someone last told him no and there was nothing, not even money, he could do about it, Davido answered immediately that it was his wife. In another part of the conversation, he said the only people who can tell him no and make him keep quiet are his wife and his father.",
+    "## Life after marriage",
+    "In the same podcast, Davido explained that marriage changed his priorities. He said he used to have little personal space because so many people were always around him, so he moved most of his friends and staff to another house.",
+    "His security personnel now stay outside his main residence, and his long-time chef is one of the few people who stays inside the house with the family.",
+    "## Other talking points",
+    "The podcast has produced several talking points this week, including his claim that songwriter Peruzzi has earned him more than $30 million."
+   ],
+   "added": "2026-12-11",
+   "hot": 4,
+   "img": "img/davido-chioma-only-one-who-can-say-no-tn.jpg",
+   "alt": "Davido in a dark beanie and grey jacket",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-11T09:41Z"
+  },
+  {
+   "id": "blessing-ceo-ivd-feud-escalates",
+   "c": "celebs",
+   "h": "IVD and Blessing CEO feud escalates with leaked audio as Nkechi Blessing weighs in",
+   "p": "The public row between businessman IVD and relationship therapist Blessing CEO has escalated. IVD released an audio clip said to feature her discussing VeryDarkMan, and demanded a 70 percent share of income from content about them, while actress Nkechi Blessing mocked his ex.",
+   "n": 3,
+   "more": [
+    "The audio began circulating on Instagram on 10 December.",
+    "IVD's 70-30 claim about monetisation is his own account.",
+    "Nkechi Blessing has publicly sided with IVD."
+   ],
+   "body": [
+    "The online feud between businessman Ikechukwu Ogbonna, known as IVD, and relationship therapist Blessing Okoro, known as Blessing CEO, has escalated after a string of posts from both sides this week.",
+    "## The leaked audio",
+    "An audio recording began circulating on Instagram on 10 December, apparently released by IVD. In it, voices can be heard discussing how to deal with activist VeryDarkMan (VDM), with Blessing CEO describing her approach as deliberate and calculated. A second part of the recording reportedly features her speaking to a lawyer linked to VDM.",
+    "## The monetisation demand",
+    "IVD also asked his followers to tag Blessing CEO in a video, claiming he was entitled to the larger share of revenue from online content involving the two of them. The proposed 70-30 split is his own account and has not been confirmed by her.",
+    "## Nkechi Blessing joins in",
+    "Nollywood actress Nkechi Blessing reacted to IVD's post with a comment mocking Blessing CEO. IVD replied in a playful tone, and the actress has since appeared to throw her support behind him as the row continues.",
+    "## Background",
+    "The two were once in a relationship, and their break-up has played out publicly, drawing heavy attention online."
+   ],
+   "added": "2026-12-11",
+   "hot": 3,
+   "img": "img/blessing-ceo-ivd-feud-escalates-tn.jpg",
+   "alt": "Blessing CEO with long wavy hair, resting her chin on her hand",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-11T09:41Z"
+  },
+  {
+   "id": "adekunle-gold-pick-up-dangote-rabiu-dance",
+   "c": "music",
+   "h": "Dangote and Rabiu dance as Adekunle Gold sings 'Pick Up' to them",
+   "p": "A video of Adekunle Gold performing his hit 'Pick Up', which mentions Aliko Dangote, with Dangote and Abdulsamad Rabiu dancing beside him has gone viral. Rabiu even recorded part of the moment on his phone.",
+   "n": 1,
+   "more": [
+    "The clip surfaced on Instagram on 10 December.",
+    "Dangote reportedly hesitated before Rabiu pulled him up to dance.",
+    "The song's lyrics reference Dangote's wealth."
+   ],
+   "body": [
+    "A video of singer Adekunle Gold sharing the dance floor with two of Africa's richest men has reportedly gone viral after it surfaced on Instagram on Thursday, 10 December 2026.",
+    "## What happened",
+    "The clip shows Adekunle Gold performing his popular song 'Pick Up' at an event. The song references Aliko Dangote and his great wealth as the singer asks God to answer his prayers, and Dangote happened to be in the room.",
+    "When he reached the verse that mentions the billionaire, Adekunle Gold walked over to where Dangote and fellow business mogul Abdulsamad Rabiu were seated. Dangote appeared hesitant at first, but Rabiu quickly pulled him up, and the two men danced alongside the singer. At some points, Rabiu is said to have pulled out his phone to record the moment."
+   ],
+   "added": "2026-12-11",
+   "hot": 7,
+   "at": "2026-12-11T09:41Z"
+  },
+  {
+   "id": "diesel-price-falls-n1485-depots",
+   "c": "naija",
+   "h": "Diesel falls to N1,485 a litre as depots undercut Dangote",
+   "p": "Depot owners in Lagos have cut diesel prices by N50 per litre to N1,485, less than a day after Dangote's refinery lowered its own gantry price. The drop could ease costs for businesses that rely on generators and haulage.",
+   "n": 1,
+   "more": [
+    "Several Lagos depots reportedly now sell at N1,485.",
+    "The price was previously N1,535 per litre.",
+    "Cooking gas prices, by contrast, rose this week."
+   ],
+   "body": [
+    "Diesel prices have reportedly fallen further at major petroleum depots in Lagos, as marketers respond to a price cut by Dangote Petroleum Refinery. Depot owners slashed the wholesale price of automotive gas oil by N50 per litre, from N1,535 to N1,485.",
+    "## What changed",
+    "The move came less than 24 hours after Dangote's refinery announced a significant reduction in its own diesel gantry price, setting off fresh competition in the downstream market. A market survey showed several major Lagos depots selling diesel at N1,485 per litre.",
+    "## Why it matters",
+    "Diesel powers generators, trucks and much of industrial activity, so a lower price can help reduce costs for businesses and transporters.",
+    "## Mixed picture",
+    "The fall in diesel contrasts with cooking gas, where Dangote's refinery raised its gantry price by 10 percent earlier this week. Petrol depot prices have also stayed above N1,080 per litre despite lower global crude prices."
+   ],
+   "added": "2026-12-11",
+   "at": "2026-12-11T09:41Z"
+  },
   {
    "id": "netanyahu-ousted-eisenkot-israel-pm",
    "c": "world",
@@ -36,8 +163,8 @@
     "He reportedly told parliament that the new government was opening a new page and would not follow the path of the outgoing one."
    ],
    "added": "2026-12-11",
-   "hot": 1,
-   "at": "2026-12-11T06:41Z"
+   "at": "2026-12-11T06:41Z",
+   "hot": 2
   },
   {
    "id": "copp-lead-13-parties-consensus-candidate-jan-4",
@@ -61,7 +188,6 @@
     "The announcement on 4 January will come less than two weeks before the presidential election on 16 January."
    ],
    "added": "2026-12-11",
-   "hot": 6,
    "at": "2026-12-11T06:41Z"
   },
   {
@@ -85,11 +211,11 @@
     "The declaration came the same day the Action Alliance said it would back President Tinubu through the Rainbow Coalition."
    ],
    "added": "2026-12-11",
-   "hot": 2,
    "img": "img/miyetti-allah-backs-atiku-2027-tn.jpg",
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T06:41Z"
+   "at": "2026-12-11T06:41Z",
+   "hot": 6
   },
   {
    "id": "portable-meets-peter-obi",
@@ -112,11 +238,11 @@
     "He had also previously described an alleged encounter with Obi on a flight, claiming that he flew first class while the former governor sat in economy and only offered him a handshake."
    ],
    "added": "2026-12-11",
-   "hot": 4,
    "img": "img/portable-meets-peter-obi-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T06:41Z"
+   "at": "2026-12-11T06:41Z",
+   "hot": 9
   },
   {
    "id": "davido-says-peruzzi-made-him-30m",
@@ -138,7 +264,6 @@
     "In the same podcast, Davido is said to have spoken candidly about betrayal, including people he helped who later turned against him."
    ],
    "added": "2026-12-11",
-   "hot": 7,
    "img": "img/davido-says-peruzzi-made-him-30m-tn.jpg",
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
@@ -190,8 +315,7 @@
     "The audit is expected to run for 60 days from the Senate's directive."
    ],
    "added": "2026-12-10",
-   "at": "2026-12-10T20:41Z",
-   "hot": 9
+   "at": "2026-12-10T20:41Z"
   },
   {
    "id": "nestle-confirms-cybersecurity-breach",
@@ -287,8 +411,7 @@
     "The changes come the same day Britain suspended visitor visas for Eritrean nationals in a separate dispute over deportations."
    ],
    "added": "2026-12-10",
-   "at": "2026-12-10T17:42Z",
-   "hot": 5
+   "at": "2026-12-10T17:42Z"
   },
   {
    "id": "adc-warns-inec-against-postponing-election",
@@ -313,8 +436,7 @@
     "INEC had not publicly responded to the statement at the time of writing."
    ],
    "added": "2026-12-10",
-   "at": "2026-12-10T17:42Z",
-   "hot": 8
+   "at": "2026-12-10T17:42Z"
   },
   {
    "id": "obi-kwankwaso-cancel-jigawa-trip-weather",
@@ -999,9 +1121,9 @@
   {
    "id": "naira-falls-n1515-black-market",
    "c": "naija",
-   "h": "Naira slides to N1,515 per dollar at black market as December demand rises",
+   "h": "Naira slides past N1,500 per dollar as CBN urges calm",
    "p": "The naira fell to N1,515 per dollar at the parallel market on Wednesday, its weakest level there since mid-January. It also slipped to N1,393.67 at the official market.",
-   "n": 2,
+   "n": 3,
    "more": [
     "The rate reportedly fell N35 in one day, from N1,480.",
     "Bureau de change traders in Lagos bought at N1,505 and sold at N1,515.",
@@ -1015,10 +1137,14 @@
     "## A difficult week",
     "The currency has fallen every day this week at the parallel market, from N1,470 on Monday to N1,480 on Tuesday and N1,515 on Wednesday. The fall is linked to increased demand for dollars ahead of the Detty December season.",
     "## Official market",
-    "Central Bank figures showed intraday trades at the official window ranged between N1,391 and N1,399 per dollar on Wednesday. Interbank turnover fell by more than 64 percent to about $89.3 million across 99 deals, down from about $249 million the previous day, as dollar supply stayed thin."
+    "Central Bank figures showed intraday trades at the official window ranged between N1,391 and N1,399 per dollar on Wednesday. Interbank turnover fell by more than 64 percent to about $89.3 million across 99 deals, down from about $249 million the previous day, as dollar supply stayed thin.",
+    "## CBN responds",
+    "Appearing before the Senate banking committee, CBN Governor Olayemi Cardoso urged Nigerians not to panic, saying the economy's fundamentals remain strong. He linked the recent pressure partly to a global market sell-off and investor caution ahead of the elections, and said occasional currency moves are normal under a flexible exchange rate. He said gross reserves peaked above $55 billion in September, enough for more than 10 months of imports.",
+    "By Thursday, the black market rate had climbed above N1,520 per dollar despite the CBN's weekly dollar allocations to bureau de change operators."
    ],
    "added": "2026-12-10",
-   "at": "2026-12-10T06:42Z"
+   "at": "2026-12-10T06:42Z",
+   "hot": 5
   },
   {
    "id": "davido-pop-cola-brand-ambassador",
@@ -1324,7 +1450,7 @@
    ],
    "added": "2026-12-09",
    "at": "2026-12-09T17:42Z",
-   "hot": 3
+   "hot": 8
   },
   {
    "id": "sowore-asks-to-stream-with-peller",
@@ -1428,31 +1554,6 @@
    ],
    "added": "2026-12-09",
    "at": "2026-12-09T17:42Z"
-  },
-  {
-   "id": "uk-travel-advisory-nigeria-detty-december",
-   "c": "naija",
-   "h": "UK warns citizens heading to Nigeria for Detty December to stay alert",
-   "p": "Britain's foreign office advisory for Nigeria, still in force this festive season, lists states to avoid completely and others for essential travel only. It flags kidnapping, terrorism, street crime and scams as the main risks.",
-   "n": 1,
-   "more": [
-    "Borno, Yobe, Adamawa, Gombe, Katsina, Zamfara and Sokoto are on the 'avoid all travel' list.",
-    "Riverine areas of five southern states are also marked off-limits.",
-    "Travellers are urged to check the latest guidance before flying."
-   ],
-   "body": [
-    "The United Kingdom's Foreign, Commonwealth and Development Office (FCDO) is reportedly warning British nationals travelling to Nigeria for the Detty December season to take serious precautions. Its advisory, last updated on 10 November 2026, was said to still be current as of 9 December.",
-    "## What the advisory says",
-    "The guidance is said to cover land border crossings, street and vehicle crime, financial scams, terrorism, kidnapping for ransom, road and transport hazards, and sea travel.",
-    "The strictest warning, against all travel, reportedly applies to Borno, Yobe, Adamawa and Gombe in the North East and to Katsina, Zamfara and Sokoto in the North West. It also covers riverine areas of Delta, Bayelsa, Rivers, Akwa Ibom and Cross River, meaning river and swamp locations that can only be reached by boat.",
-    "A second tier advises against all but essential travel. It reportedly includes Bauchi; Kaduna, Kano, Kebbi and Jigawa; and Niger, Kogi, Plateau, Taraba, Kwara and Benue in the North Central zone.",
-    "## Why it matters now",
-    "December is the busiest month for diaspora visits, with concerts, weddings and parties drawing many Nigerians living in the UK back home.",
-    "## What happens next",
-    "The FCDO updates its pages when conditions change. Travellers are advised to check the latest version before they fly and to follow local news during their stay."
-   ],
-   "added": "2026-12-09",
-   "at": "2026-12-09T14:43Z"
   },
   {
    "id": "fg-opens-portal-abuja-renewed-hope-homes",
@@ -1648,103 +1749,6 @@
    ],
    "added": "2026-12-09",
    "at": "2026-12-09T14:43Z"
-  },
-  {
-   "id": "court-dismisses-el-rufai-icpc-suit",
-   "c": "politics",
-   "n": 1,
-   "added": "2026-12-09",
-   "h": "Court dismisses El-Rufai's N1bn suit over ICPC search of his home",
-   "p": "A Federal High Court in Abuja has dismissed former Kaduna governor Nasir El-Rufai's N1 billion rights suit over an ICPC search of his residence, ruling that he went to the wrong court.",
-   "body": [
-    "A Federal High Court in Abuja has dismissed the N1 billion fundamental rights suit filed by former Kaduna State governor Nasir El-Rufai over the search of his Abuja home by the Independent Corrupt Practices and Other Related Offences Commission (ICPC).",
-    "## The ruling",
-    "Justice Joyce Abdulmalik delivered the judgment on Wednesday, 9 December 2026, upholding the commission's preliminary objection and ending the case without ruling on its substance.",
-    "El-Rufai had sued the ICPC, the Attorney-General of the Federation and the Inspector-General of Police, arguing that the search of his home on 19 February violated his rights to dignity, liberty, fair hearing and privacy.",
-    "## Why it was dismissed",
-    "The judge agreed with the ICPC that the search warrant, issued by a magistrate's court in Abuja, could only be reviewed by the FCT High Court, which supervises lower courts in the territory. She ruled that bringing the case to the Federal High Court first was premature, as a court without appellate authority over a lower court cannot supervise it.",
-    "## What next",
-    "The ruling did not decide whether the search itself was lawful."
-   ],
-   "more": [
-    "The court said El-Rufai went to the wrong court.",
-    "He had sought N1 billion in damages.",
-    "The search took place on 19 February."
-   ],
-   "img": "img/court-dismisses-el-rufai-icpc-suit-tn.jpg",
-   "alt": "Nasir El-Rufai in a black cap and grey kaftan",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-09T11:41Z"
-  },
-  {
-   "id": "fg-n75000-cash-transfer-5m-more-households",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-09",
-   "h": "FG plans N75,000 payments for 5 million more households",
-   "p": "The Federal Government says over 10 million households have received N75,000 cash transfers and it aims to reach 15 million. Finance Minister Taiwo Oyedele says more than N600 billion has been paid.",
-   "body": [
-    "Nearly five million more households could receive the Federal Government's N75,000 conditional cash transfer as the government works towards reaching 15 million poor and vulnerable households.",
-    "## The figures",
-    "Finance Minister Taiwo Oyedele said in a statement that more than 10 million households have already received payments worth over N600 billion under the programme. The government is targeting 15 million households nationwide, leaving almost five million still to be reached.",
-    "At N75,000 per household, paying the remaining five million would require about N375 billion.",
-    "## Why the programme exists",
-    "Oyedele said the scheme was introduced to cushion the effects of economic reforms on Nigerians facing financial hardship.",
-    "## Related relief",
-    "The announcement comes amid other relief measures, including a 30% pay rise for health workers and the release of withheld lecturers' salaries."
-   ],
-   "more": [
-    "Over 10 million households have been paid.",
-    "The target is 15 million households.",
-    "Each gets N75,000."
-   ],
-   "at": "2026-12-09T11:41Z"
-  },
-  {
-   "id": "enugu-air-london-flights-december-10",
-   "c": "naija",
-   "n": 1,
-   "added": "2026-12-09",
-   "h": "Enugu Air to begin London Gatwick flights on 10 December",
-   "p": "Nigeria's newest airline, Enugu Air, will reportedly launch flights to London Gatwick on Thursday, 10 December. Aviation Minister Festus Keyamo says it will compete with Air Peace and British Airways.",
-   "body": [
-    "Nigeria's newest airline, Enugu Air, is set to begin flights to London on Thursday, 10 December 2026, according to Aviation Minister Festus Keyamo.",
-    "## The announcement",
-    "Speaking in a television interview on Monday, Keyamo said the airline would operate its first flight to London Gatwick Airport, giving travellers an alternative to established carriers on the route, including Air Peace and British Airways.",
-    "He credited reforms by President Bola Tinubu's administration for the growing international presence of Nigerian airlines.",
-    "## What it means for passengers",
-    "The arrival of another carrier is expected to increase competition on the busy Nigeria–UK route, which could give passengers more choice and more competitive fares, especially during the festive season when demand rises.",
-    "## Background",
-    "Enugu Air recently took delivery of an Embraer 190 aircraft."
-   ],
-   "more": [
-    "Enugu Air's first London flight is on 10 December.",
-    "It will fly to London Gatwick.",
-    "It joins Air Peace and BA on the route."
-   ],
-   "at": "2026-12-09T11:41Z"
-  },
-  {
-   "id": "mercy-eke-n121m-trapped-heritage-bank",
-   "c": "celebs",
-   "n": 2,
-   "added": "2026-12-09",
-   "h": "Mercy Eke says N121m savings still trapped in collapsed Heritage Bank",
-   "p": "Former BBNaija winner Mercy Eke says N121 million, including her show prize, is still trapped in the defunct Heritage Bank and she has not been paid by the NDIC.",
-   "body": [
-    "Former Big Brother Naija winner Mercy Eke says N121 million of her money remains trapped in the defunct Heritage Bank, and that she has yet to receive any payment from the Nigeria Deposit Insurance Corporation (NDIC).",
-    "## What she said",
-    "In a social media post on Wednesday, 9 December 2026, Mercy said her N30 million prize from the reality show, together with earnings from her M&M brand, added up to N121 million. She shared a fixed-deposit confirmation letter dated May 2024 showing a N100 million investment with the bank.",
-    "## The bank's collapse",
-    "The Central Bank of Nigeria revoked Heritage Bank's licence on 3 June 2024 and appointed the NDIC as liquidator. Insured depositors were entitled to a maximum of N5 million each at the time, with larger balances to be paid through liquidation dividends as assets and debts are recovered.",
-    "In an August 2026 report, the NDIC said it had paid more than N54.2 billion to over 715,000 insured depositors of the bank."
-   ],
-   "more": [
-    "Mercy says N121 million is trapped.",
-    "Heritage Bank's licence was revoked in 2024.",
-    "She says the NDIC has not paid her."
-   ],
-   "at": "2026-12-09T09:41Z"
   }
  ]
 }
