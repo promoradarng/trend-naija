@@ -1,5 +1,5 @@
 {
- "updated": "Updated 09:41 GMT",
+ "updated": "Updated 11:41 GMT",
  "date": "Friday, 11 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,78 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "rhema-case-more-suspects-court",
+   "c": "naija",
+   "h": "More suspects held in Rhema assault case as hairstylist heads to court",
+   "p": "Activist Harrison Gwamnishu says more than one suspect is now in custody in the case of Rhema, the young woman assaulted at a Lagos salon, and that there will be no settlement. The hairstylist's family has again begged for forgiveness ahead of his court appearance.",
+   "n": 3,
+   "more": [
+    "Gwamnishu credited the Lagos police Gender Unit for the arrests.",
+    "The case was due in court on Friday, 11 December.",
+    "Rhema has denied the theft claim made against her."
+   ],
+   "body": [
+    "The case of Rhema Chiamaka, the young woman filmed being assaulted at a hair salon in Ikotun, Lagos, has moved to court, with activist Harrison Gwamnishu saying more than one suspect is now in custody. In an Instagram update, he said proceedings were set for court on Friday morning and stated plainly that there would be no settlement.",
+    "## More arrests",
+    "Gwamnishu credited the officer in charge of the Gender Unit of the Lagos State Police Command for the progress, saying the unit's involvement had been key to bringing more suspects into custody. The case was earlier moved from the Ikotun Divisional Police Station to the Gender Unit.",
+    "## Family's plea",
+    "A member of hairstylist Christian Obinna's family, said to be his brother, has appealed to Nigerians and to Rhema to forgive him ahead of his court appearance, describing his actions as wrong and asking for mercy. The appeal drew mixed reactions online, with many questioning why the family was asking for mercy after the incident.",
+    "## Background",
+    "The case drew national attention after a video showed Rhema being assaulted and humiliated at the salon. The stylist had accused her of taking his phone, which she denies, saying she was attacked and forced to confess. He was arrested after she reported the incident, and Gwamnishu has repeatedly rejected the family's pleas for an out-of-court settlement."
+   ],
+   "added": "2026-12-11",
+   "hot": 2,
+   "at": "2026-12-11T11:41Z"
+  },
+  {
+   "id": "yeidep-n500000-grants-january-5",
+   "c": "naija",
+   "h": "YEIDEP to pay first grants of up to N500,000 on 5 January",
+   "p": "The federal Youth Economic Intervention and De-Radicalisation Programme says it will pay its first batch of beneficiaries on 5 January 2027. It aims to reach 20 million young Nigerians and is seeking $20 billion in donor funding.",
+   "n": 1,
+   "more": [
+    "Grants under the scheme reportedly range from N50,000 to N500,000.",
+    "The coordinator says moves to bring in $3bn of donor money began on 8 December.",
+    "Registration is reportedly still open."
+   ],
+   "body": [
+    "The federal government's Youth Economic Intervention and De-Radicalisation Programme (YEIDEP) reportedly says it will pay its first batch of beneficiaries on 5 January 2027. The scheme aims to reach 20 million young Nigerians with jobs, business support and self-employment opportunities.",
+    "## What the coordinator said",
+    "The programme's coordinator-general, Comrade Kennedy Iyere, announced the payment date in a statement. He said the scheme is seeking $20 billion in donor funding to help lift young people out of unemployment and poverty.",
+    "Iyere said steps to bring $3 billion in external donor funding into Nigeria began on 8 December, ahead of the first payments and the full rollout at grassroots level. He said he would write to relevant government agencies, especially the Central Bank, to request support in bringing the money into the country.",
+    "## How much",
+    "Grants under the programme reportedly range from N50,000 to N500,000, and registration is said to be continuing."
+   ],
+   "added": "2026-12-11",
+   "hot": 8,
+   "at": "2026-12-11T11:41Z"
+  },
+  {
+   "id": "alake-n70000-workers-better-off",
+   "c": "politics",
+   "h": "Alake says workers on N70,000 are better off than those who earned N30,000",
+   "p": "APC campaign spokesman Dele Alake says workers earning the N70,000 minimum wage today are better off than those on N30,000 four years ago. He pointed to student loans and a N20,000 monthly welfare allowance.",
+   "n": 1,
+   "more": [
+    "Alake made the remarks in a TV interview on 9 December.",
+    "He cited the education loan fund as a gain for families.",
+    "The cost of living is a key campaign issue."
+   ],
+   "body": [
+    "Minister of Solid Minerals Development Dele Alake has reportedly argued that Nigerian workers earning N70,000 a month under President Bola Tinubu are financially better off than those who earned N30,000 four years ago, despite the rising cost of living. Alake, who is also spokesman for the APC presidential campaign, made the claim during a television interview on Wednesday, 9 December.",
+    "## His argument",
+    "Alake is said to have argued that salary figures alone do not tell the full story, noting that workers in the past had to pay university fees from even lower wages.",
+    "He pointed to two government benefits that he said reduce the burden on workers' incomes: the Nigerian Education Loan Fund, which gives loans to eligible students in public tertiary institutions to cover tuition, and a monthly N20,000 welfare allowance paid to workers. He asked whether that was not a gain for the worker.",
+    "## The debate",
+    "The cost of living has become a central issue in the campaign. ADC candidate Atiku Abubakar, for example, has pledged to restore fuel and electricity subsidies.",
+    "## What happens next",
+    "The presidential election holds on 16 January 2027."
+   ],
+   "added": "2026-12-11",
+   "hot": 6,
+   "at": "2026-12-11T11:41Z"
+  },
   {
    "id": "passports-exposed-nigeria-immigration-flaw",
    "c": "naija",
@@ -37,8 +109,8 @@
     "Downing Street said security officials were urgently investigating a potential breach. The Nigeria Immigration Service responded on social media, saying it has set up an Integrated Operations Centre that uses intelligence from several sources and AI-assisted analysis to detect suspicious activity early and respond quickly to new cyber threats."
    ],
    "added": "2026-12-11",
-   "hot": 1,
-   "at": "2026-12-11T09:41Z"
+   "at": "2026-12-11T09:41Z",
+   "hot": 1
   },
   {
    "id": "davido-chioma-only-one-who-can-say-no",
@@ -59,14 +131,16 @@
     "In the same podcast, Davido explained that marriage changed his priorities. He said he used to have little personal space because so many people were always around him, so he moved most of his friends and staff to another house.",
     "His security personnel now stay outside his main residence, and his long-time chef is one of the few people who stays inside the house with the family.",
     "## Other talking points",
-    "The podcast has produced several talking points this week, including his claim that songwriter Peruzzi has earned him more than $30 million."
+    "The podcast has produced several talking points this week, including his claim that songwriter Peruzzi has earned him more than $30 million.",
+    "## On the 'Big Three'",
+    "In the same conversation, Davido said the biggest lie in the music industry is that Nigeria's top three stars cannot stand each other. He said fan bases and their loyal supporters keep the tension alive, while the artists themselves are far more cordial when they meet."
    ],
    "added": "2026-12-11",
-   "hot": 4,
    "img": "img/davido-chioma-only-one-who-can-say-no-tn.jpg",
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T09:41Z"
+   "at": "2026-12-11T09:41Z",
+   "hot": 5
   },
   {
    "id": "blessing-ceo-ivd-feud-escalates",
@@ -91,18 +165,18 @@
     "The two were once in a relationship, and their break-up has played out publicly, drawing heavy attention online."
    ],
    "added": "2026-12-11",
-   "hot": 3,
    "img": "img/blessing-ceo-ivd-feud-escalates-tn.jpg",
    "alt": "Blessing CEO with long wavy hair, resting her chin on her hand",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T09:41Z"
+   "at": "2026-12-11T09:41Z",
+   "hot": 3
   },
   {
    "id": "adekunle-gold-pick-up-dangote-rabiu-dance",
    "c": "music",
    "h": "Dangote and Rabiu dance as Adekunle Gold sings 'Pick Up' to them",
    "p": "A video of Adekunle Gold performing his hit 'Pick Up', which mentions Aliko Dangote, with Dangote and Abdulsamad Rabiu dancing beside him has gone viral. Rabiu even recorded part of the moment on his phone.",
-   "n": 1,
+   "n": 2,
    "more": [
     "The clip surfaced on Instagram on 10 December.",
     "Dangote reportedly hesitated before Rabiu pulled him up to dance.",
@@ -115,7 +189,6 @@
     "When he reached the verse that mentions the billionaire, Adekunle Gold walked over to where Dangote and fellow business mogul Abdulsamad Rabiu were seated. Dangote appeared hesitant at first, but Rabiu quickly pulled him up, and the two men danced alongside the singer. At some points, Rabiu is said to have pulled out his phone to record the moment."
    ],
    "added": "2026-12-11",
-   "hot": 7,
    "at": "2026-12-11T09:41Z"
   },
   {
@@ -164,7 +237,7 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T06:41Z",
-   "hot": 2
+   "hot": 4
   },
   {
    "id": "copp-lead-13-parties-consensus-candidate-jan-4",
@@ -214,8 +287,7 @@
    "img": "img/miyetti-allah-backs-atiku-2027-tn.jpg",
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T06:41Z",
-   "hot": 6
+   "at": "2026-12-11T06:41Z"
   },
   {
    "id": "portable-meets-peter-obi",
@@ -241,8 +313,7 @@
    "img": "img/portable-meets-peter-obi-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T06:41Z",
-   "hot": 9
+   "at": "2026-12-11T06:41Z"
   },
   {
    "id": "davido-says-peruzzi-made-him-30m",
@@ -1099,7 +1170,7 @@
    "c": "world",
    "h": "Rubio says US will help Nigeria fight groups accused of attacking Christians",
    "p": "US Secretary of State Marco Rubio says Washington is ready to help Nigeria confront extremist groups accused of targeting Christian communities. He said the Nigerian government had shown willingness to work with the US.",
-   "n": 1,
+   "n": 2,
    "more": [
     "Rubio reportedly spoke at his year-end news conference on 9 December.",
     "He recalled US military action authorised by Trump last Christmas.",
@@ -1113,10 +1184,13 @@
     "## Background",
     "The remarks come amid renewed concern over deadly attacks in Plateau State, where dozens of people were reportedly killed in recent days.",
     "## What happens next",
-    "Details of any new US assistance have not been announced."
+    "Details of any new US assistance have not been announced.",
+    "## Congressman demands more pressure",
+    "A day after Rubio's briefing, US Congressman Riley Moore of West Virginia said on X that the Tinubu government was not doing nearly enough to combat terrorist groups attacking Christians, despite what he called its cooperative talk in Washington. He urged the State Department to put real pressure on the Nigerian government. The federal government has said it is working to improve security."
    ],
    "added": "2026-12-10",
-   "at": "2026-12-10T06:42Z"
+   "at": "2026-12-10T06:42Z",
+   "hot": 9
   },
   {
    "id": "naira-falls-n1515-black-market",
@@ -1144,7 +1218,7 @@
    ],
    "added": "2026-12-10",
    "at": "2026-12-10T06:42Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "davido-pop-cola-brand-ambassador",
@@ -1449,8 +1523,7 @@
     "In a video that spread on X on 10 December, Sunday Igboho rejected the governor's order, insisting that Makinde has no power to stop the Iru Ekun group. He said he was not in the country at the moment, claimed that President Tinubu and security agencies were aware of the group's activities, and warned those he believed were behind the governor's position that the attempt would fail."
    ],
    "added": "2026-12-09",
-   "at": "2026-12-09T17:42Z",
-   "hot": 8
+   "at": "2026-12-09T17:42Z"
   },
   {
    "id": "sowore-asks-to-stream-with-peller",
@@ -1554,85 +1627,6 @@
    ],
    "added": "2026-12-09",
    "at": "2026-12-09T17:42Z"
-  },
-  {
-   "id": "fg-opens-portal-abuja-renewed-hope-homes",
-   "c": "naija",
-   "h": "FG opens applications as 1,900 Renewed Hope homes near completion in Abuja",
-   "p": "More than 1,900 housing units have reportedly been completed at the Renewed Hope City estate in Karsana, Abuja. The housing minister says over 2,000 Nigerians have already applied to buy them.",
-   "n": 3,
-   "more": [
-    "Completed units reportedly rose from about 400 in May to over 1,900.",
-    "The plan was cut from 3,112 to 2,744 homes to widen roads.",
-    "The application form reportedly has a check to stop one buyer taking several homes."
-   ],
-   "body": [
-    "The Federal Government has reportedly completed more than 1,900 housing units at the Renewed Hope City estate in Karsana, Abuja, and applications to buy them are already outstripping supply. Housing and Urban Development Minister Muttaqa Rabe Darma is said to have shared the figures on Tuesday while inspecting the site.",
-    "## Progress on the estate",
-    "According to the minister, completed units rose from just over 400 in May to more than 1,900 after the government set a six-month delivery target with the developers. He reportedly said the pace had brought the estate closer to being commissioned by President Bola Tinubu.",
-    "The project was first designed for 3,112 units on more than 52 hectares. That figure has reportedly been cut to 2,744 to allow for wider access roads and other infrastructure.",
-    "## Jobs and demand",
-    "Darma was quoted as saying more than 150,000 Nigerians had worked on the project since construction began about 18 months ago. He described it as one of the largest government-backed housing schemes in Africa.",
-    "More than 2,000 prospective buyers have reportedly subscribed for the completed homes. To stop a few people from buying several units, the online form is said to require each applicant to supply their identity details.",
-    "## What happens next",
-    "The estate is expected to be formally commissioned once the remaining work is done.",
-    "## NIN and BVN now required",
-    "The minister has made National Identification Number (NIN) and Bank Verification Number (BVN) checks compulsory for everyone applying under the Renewed Hope Housing Scheme. He said this is to stop any one person from getting more than one unit. The online platform also blocks an applicant from applying in another category once they have chosen one. He put the number of completed units at Karsana at 1,944 and said similar projects are under way in other states, including Lagos and Kano.",
-    "## Prices and payment options",
-    "Under the wider Renewed Hope Cities and Estates Programme, prices for selected government-funded homes start from N8.5 million. Buyers can choose outright purchase, instalments, mortgages or rent-to-own. Applicants must be Nigerians aged 18 and above, whether living at home or abroad."
-   ],
-   "added": "2026-12-09",
-   "at": "2026-12-09T14:43Z"
-  },
-  {
-   "id": "mtn-ends-n75-daily-data-plan",
-   "c": "naija",
-   "h": "MTN scraps its N75 daily data plan from 10 December",
-   "p": "MTN Nigeria is reportedly withdrawing its cheapest daily data bundle from Thursday. Subscribers will need to move to other packages, including bundles of up to 3.5GB for N1,000.",
-   "n": 1,
-   "more": [
-    "The change reportedly takes effect on Thursday, 10 December.",
-    "Other bundles are available through the MTN USSD menu.",
-    "Customers are advised to check validity periods before subscribing."
-   ],
-   "body": [
-    "MTN Nigeria is reportedly discontinuing its N75 daily data plan from Thursday, 10 December 2026. The network is said to have confirmed the change and listed other bundles for customers who relied on the low-cost option.",
-    "## What is changing",
-    "The N75 bundle was one of the cheapest ways to stay online for a day. Once it is withdrawn, subscribers will have to pick from other daily, weekly or monthly packages. Higher options reportedly include bundles of up to 3.5GB for N1,000.",
-    "Customers can see and buy the available plans through MTN's USSD subscription menu. They are advised to check each bundle's validity period and terms before subscribing.",
-    "## Why people are talking",
-    "The move comes as many Nigerians are already struggling with the cost of calls and data.",
-    "## What happens next",
-    "Subscribers who use the N75 bundle regularly have until the deadline to plan their switch."
-   ],
-   "added": "2026-12-09",
-   "at": "2026-12-09T14:43Z"
-  },
-  {
-   "id": "petrol-depot-prices-stay-high-crude-falls",
-   "c": "naija",
-   "h": "Petrol depot prices stay above N1,080 even as crude drops below $90",
-   "p": "Depot prices for petrol reportedly sit between N1,088 and N1,110 per litre across Lagos, Warri, Port Harcourt and Calabar. This is despite Brent crude falling to about $89.81 a barrel.",
-   "n": 3,
-   "more": [
-    "Dangote's refinery reportedly sold at N1,090 per litre in Lagos.",
-    "Some private depots are said to be undercutting Dangote, and marketers are shifting where they load.",
-    "Motorists hoping for cheaper fuel before Christmas may be disappointed."
-   ],
-   "body": [
-    "Petrol prices at Nigerian depots have stayed high despite a fall in global crude prices, dimming hopes of cheaper fuel before Christmas. Latest depot figures show petrol trading between N1,088 and N1,110 per litre across Lagos, Warri, Port Harcourt and Calabar.",
-    "## The numbers",
-    "Brent crude, the global benchmark, fell to $89.81 a barrel on Tuesday, 8 December, while West Texas Intermediate traded at $81.42.",
-    "In Lagos, the Dangote Petroleum Refinery and some other depots were quoted at N1,090 per litre, while a few depots sold at N1,088. Others charged between N1,095 and N1,110. Warri prices ranged from N1,100 to N1,105, Port Harcourt was around N1,098, and Calabar was between N1,104 and N1,105.",
-    "## Competition among suppliers",
-    "Separate reports say some private depots are now selling below Dangote's price, and marketers are moving their loading to those depots to save money. Small differences per litre add up quickly for marketers who buy in bulk.",
-    "## What it means for motorists",
-    "Depot prices are only the starting point. Filling stations add transport, operating costs and margins, so pump prices are higher still. Unless depot prices fall further, motorists may not see much relief at the pump during the festive season.",
-    "## Latest depot changes",
-    "A mid-day price report on 9 December showed several Lagos depots raising prices. One major depot went up by N20 to N1,110 per litre, while others rose to N1,100. Dangote's refinery held its price at N1,090, and one depot stayed slightly cheaper at N1,088."
-   ],
-   "added": "2026-12-09",
-   "at": "2026-12-09T14:43Z"
   },
   {
    "id": "fire-kofar-wambai-market-kano",
