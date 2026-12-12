@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:41 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Saturday, 12 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,78 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "asp-nuhu-usman-dies-in-prison",
+   "c": "naija",
+   "h": "Ex-police officer sentenced to death for killing Mene Ogidi dies in prison",
+   "p": "Former ASP Nuhu Usman, who was sentenced to death for killing Delta musician Mene Ogidi, has reportedly died in custody. Activist Harrison Gwamnishu shared the news on Saturday.",
+   "n": 1,
+   "more": [
+    "Usman was reportedly held in a condemned cell at Warri prison.",
+    "He was brought to court on a stretcher days before his sentencing.",
+    "The judge brought the judgment forward because of his poor health."
+   ],
+   "body": [
+    "Nuhu Usman, the dismissed police officer sentenced to death for killing Delta State musician Mene Ogidi, has reportedly died in custody. Human rights activist Harrison Gwamnishu shared the news in a video on Instagram on Saturday, 12 December 2026, saying Usman died that morning.",
+    "## Where he was held",
+    "According to Gwamnishu, the former officer had been moved to the prison in Warri, Delta State, where he was held in a condemned cell.",
+    "## Failing health",
+    "The death came just days after Gwamnishu shared photos of Usman lying on a stretcher in court, visibly ill, with leg braces and an oxygen cylinder beside him. Gwamnishu had said Usman fell seriously ill in prison. The judge, concerned that he might not survive to the original date, brought the judgment forward and refused to postpone it.",
+    "## Background",
+    "Usman was convicted of the killing of Oghenemine 'Mene' Ogidi, a case that drew wide public attention and was championed by Gwamnishu, who campaigned for justice for the musician's family. The court sentenced the officer to death earlier this month."
+   ],
+   "added": "2026-12-12",
+   "hot": 2,
+   "at": "2026-12-12T14:41Z"
+  },
+  {
+   "id": "the-four-box-office-records-uk-us",
+   "c": "celebs",
+   "h": "Funke Akindele's The Four breaks Nollywood box office records abroad",
+   "p": "Funke Akindele's new film The Four: No One Fights Alone has recorded the biggest opening week ever for a Nollywood title in the UK and Ireland, earning £88,658. It also made $167,663 in the US and Canada in its first week.",
+   "n": 1,
+   "more": [
+    "The figures were shared by the film's distributor on 11 December.",
+    "Preview screenings in Nigeria made N32.4 million.",
+    "The film is showing at ODEON cinemas in the UK and Ireland."
+   ],
+   "body": [
+    "Funke Akindele's new film, The Four: No One Fights Alone, has reportedly posted the biggest opening week ever recorded by a Nollywood title in the United Kingdom and Ireland, earning £88,658, according to its distributor, FilmOne Entertainment.",
+    "## Strong start abroad",
+    "In the same week, the film reportedly took $167,663 in the United States and Canada. FilmOne shared the figures on social media on Friday, 11 December, thanking diaspora audiences and describing the numbers as a milestone for the Nigerian film industry. The film is showing at ODEON cinemas in the UK and Ireland.",
+    "## At home",
+    "In Nigeria, preview screenings on Wednesday and Thursday reportedly brought in N32.4 million from 3,821 admissions, placing it third on the box office chart for 7 to 10 December ahead of its nationwide release.",
+    "## About the film",
+    "Akindele wrote, directed and produced the film, which follows a woman named Esosa and three loyal friends who join forces to protect the future of a young man they care about. Before its release, she urged fans not to record or share clips from cinema screenings to protect the film from piracy."
+   ],
+   "added": "2026-12-12",
+   "hot": 3,
+   "at": "2026-12-12T14:41Z"
+  },
+  {
+   "id": "supreme-court-upholds-ndubueze-imo-north",
+   "c": "elections",
+   "h": "Supreme Court upholds Ndubueze as APC candidate for Imo North senatorial seat",
+   "p": "The Supreme Court has dismissed Senator Ifeanyi Ararume's appeal against Senator Patrick Ndubueze's nomination as the APC candidate for Imo North. A five-member panel ruled unanimously that the appeal had no merit.",
+   "n": 1,
+   "more": [
+    "The judgment was delivered on Friday, 11 December.",
+    "It upheld earlier rulings by the Court of Appeal and the Federal High Court.",
+    "The ruling also covers a related appeal by the APC."
+   ],
+   "body": [
+    "The Supreme Court on Friday, 11 December 2026, reportedly dismissed the appeal filed by Senator Ifeanyi Ararume against the nomination of Senator Patrick Ndubueze as the All Progressives Congress (APC) candidate for Imo North senatorial district in the 2027 election.",
+    "## The judgment",
+    "Justice Mohammed Idris delivered the unanimous decision of a five-member panel led by Justice Mohammed Garba, holding that the appeal had no merit. The panel resolved all five issues Ararume raised against him.",
+    "The court upheld the Court of Appeal's ruling of 28 October, which had backed the Federal High Court's decision of 26 August in Ndubueze's favour. The parties agreed that the judgment would also cover a related appeal filed by the APC.",
+    "## How the dispute began",
+    "The case started at the Federal High Court in Owerri, which ruled on 25 June that Ndubueze won the party's primary in the district. Ararume challenged the outcome through the appeal courts until the Supreme Court's final ruling.",
+    "## What happens next",
+    "With the Supreme Court's decision, Ndubueze remains the APC's candidate for the senatorial election on 16 January 2027."
+   ],
+   "added": "2026-12-12",
+   "at": "2026-12-12T14:41Z"
+  },
   {
    "id": "air-peace-warns-harmattan-flight-delays",
    "c": "naija",
@@ -36,7 +108,7 @@
    ],
    "added": "2026-12-12",
    "at": "2026-12-12T09:41Z",
-   "hot": 5
+   "hot": 9
   },
   {
    "id": "dangote-raises-jaiz-bank-stake-18-percent",
@@ -59,15 +131,14 @@
     "The move adds to a busy period for the Dangote group, which recently listed its refinery on the Nigerian Exchange and the Nairobi Securities Exchange and announced plans to invest at least $68 billion by 2030."
    ],
    "added": "2026-12-12",
-   "at": "2026-12-12T09:41Z",
-   "hot": 8
+   "at": "2026-12-12T09:41Z"
   },
   {
    "id": "anthony-joshua-beats-tyson-fury",
    "c": "sport",
    "h": "Anthony Joshua beats Tyson Fury to become three-time heavyweight champion",
    "p": "British-Nigerian boxer Anthony Joshua has defeated Tyson Fury after 12 rounds at the Principality Stadium in Cardiff. Two judges scored it 116-112 for Joshua, while the third had it level at 114-114.",
-   "n": 3,
+   "n": 4,
    "more": [
     "The fight took place on the night of 11 December.",
     "The two fighters were reportedly set to share a purse of about £150 million.",
@@ -90,7 +161,9 @@
     "## Apology to his daughter",
     "Speaking to the crowd after the fight, Joshua apologised for missing the birth of his newborn daughter while in training camp, saying he had to get the job done and that he could now take the belt home to her.",
     "## Drake loses big bet",
-    "Canadian rapper Drake reportedly lost a $900,000 bet he had placed on Fury to win, adding to a long list of high-profile betting losses."
+    "Canadian rapper Drake reportedly lost a $900,000 bet he had placed on Fury to win, adding to a long list of high-profile betting losses.",
+    "## Tinubu congratulates Joshua",
+    "President Tinubu congratulated Joshua in a State House statement on 12 December, saying the win showed bravery, discipline and the determination of a champion."
    ],
    "added": "2026-12-12",
    "at": "2026-12-12T06:41Z",
@@ -119,7 +192,7 @@
    ],
    "added": "2026-12-12",
    "at": "2026-12-12T06:41Z",
-   "hot": 3
+   "hot": 6
   },
   {
    "id": "warri-itakpe-train-derailment-dec-11",
@@ -143,8 +216,7 @@
     "The incident comes just days before the NRC begins a 50 percent fare discount for the festive season, which includes the Warri-Itakpe route, from 17 December."
    ],
    "added": "2026-12-12",
-   "at": "2026-12-12T06:41Z",
-   "hot": 7
+   "at": "2026-12-12T06:41Z"
   },
   {
    "id": "gta-6-wins-game-of-the-year",
@@ -214,7 +286,7 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T20:41Z",
-   "hot": 2
+   "hot": 5
   },
   {
    "id": "lagos-free-airport-rides-detty-december",
@@ -238,8 +310,7 @@
     "Detty December brings thousands of visitors to Lagos for concerts, parties and family reunions. The scheme comes as the federal government also halves train fares for the holidays."
    ],
    "added": "2026-12-11",
-   "at": "2026-12-11T20:41Z",
-   "hot": 9
+   "at": "2026-12-11T20:41Z"
   },
   {
    "id": "yobe-attack-four-customs-officers-killed",
@@ -312,7 +383,7 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T17:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "shettima-plateau-idp-camp-rebuild-homes",
@@ -459,14 +530,14 @@
    "c": "music",
    "h": "Crayon apologises to Don Jazzy, Rema and Mavin after months of outbursts",
    "p": "Singer Crayon has publicly apologised to Don Jazzy, Rema and his former Mavin Records colleagues after months of accusations online. He said therapy helped him reflect on his mistakes after the death of his mother.",
-   "n": 2,
+   "n": 3,
    "more": [
     "Crayon posted the apology on X on 11 December.",
     "He described therapy as a God-sent avenue.",
     "He asked fans and those he offended for grace."
    ],
    "body": [
-    "Singer Crayon, whose real name is Charles Chibueze Chukwu, has reportedly issued a public apology to music executive Don Jazzy, singer Rema and his former colleagues at Mavin Records. He posted the statement on his X account on Friday, 11 December 2026.",
+    "Singer Crayon, whose real name is Charles Chibueze Chukwu, has issued a public apology to music executive Don Jazzy, singer Rema and his former colleagues at Mavin Records. He posted the statement on his X account on Friday, 11 December 2026.",
     "## What he said",
     "In the post, Crayon said he regretted his behaviour and hoped those he hurt would find it in their hearts to forgive him. He credited therapy with helping him gain perspective and reach a better state of mind, describing it as a God-sent avenue to reflect on his mistakes.",
     "He pointed to the death of his mother as the painful background to a very difficult period in his life, saying he still misses her voice, hugs and prayers every day. He thanked everyone who stood by him and asked fans and those he offended for grace and love.",
@@ -568,7 +639,7 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T11:41Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "yeidep-n500000-grants-january-5",
@@ -675,7 +746,7 @@
    "c": "celebs",
    "h": "IVD and Blessing CEO feud escalates with leaked audio as Nkechi Blessing weighs in",
    "p": "The public row between businessman IVD and relationship therapist Blessing CEO has escalated. IVD released an audio clip said to feature her discussing VeryDarkMan, and demanded a 70 percent share of income from content about them, while actress Nkechi Blessing mocked his ex.",
-   "n": 3,
+   "n": 4,
    "more": [
     "The audio began circulating on Instagram on 10 December.",
     "IVD's 70-30 claim about monetisation is his own account.",
@@ -690,13 +761,16 @@
     "## Nkechi Blessing joins in",
     "Nollywood actress Nkechi Blessing reacted to IVD's post with a comment mocking Blessing CEO. IVD replied in a playful tone, and the actress has since appeared to throw her support behind him as the row continues.",
     "## Background",
-    "The two were once in a relationship, and their break-up has played out publicly, drawing heavy attention online."
+    "The two were once in a relationship, and their break-up has played out publicly, drawing heavy attention online.",
+    "## VeryDarkMan reacts",
+    "VeryDarkMan responded to the leaked audio on Instagram on 12 December, saying he was not caught unaware and had warned her to build a real brand instead of chasing attention. He also criticised some of those now piling on her."
    ],
    "added": "2026-12-11",
    "img": "img/blessing-ceo-ivd-feud-escalates-tn.jpg",
    "alt": "Blessing CEO with long wavy hair, resting her chin on her hand",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T09:41Z"
+   "at": "2026-12-11T09:41Z",
+   "hot": 4
   },
   {
    "id": "adekunle-gold-pick-up-dangote-rabiu-dance",
@@ -1479,34 +1553,6 @@
    "at": "2026-12-10T11:41Z"
   },
   {
-   "id": "tinubu-arrives-florida-g20-summit",
-   "c": "politics",
-   "h": "Tinubu lands in Florida ahead of G-20 Summit on Trump's invitation",
-   "p": "President Bola Tinubu has arrived in Miami, Florida, with First Lady Remi Tinubu ahead of the G-20 Summit, after an invitation from US President Donald Trump. His spokesman says the trip will include a series of high-level bilateral meetings.",
-   "n": 1,
-   "more": [
-    "He was received at Fort Lauderdale Airport by Nigeria's ambassador and top officials.",
-    "The trip reportedly includes government-to-government and business meetings.",
-    "The visit drew mixed reactions online."
-   ],
-   "body": [
-    "President Bola Ahmed Tinubu has reportedly arrived in Miami, Florida, in the United States on Thursday, 10 December 2026, ahead of the G-20 Summit. He travelled with his wife, First Lady Senator Oluremi Tinubu, following an invitation from US President Donald Trump.",
-    "## Who received him",
-    "Presidential spokesman Sunday Dare announced the arrival in a post on X. He said Nigeria's Ambassador to the United States, Kayode Are, the Minister of Foreign Affairs and the Director-General of the National Intelligence Agency were among the officials who received the President at Fort Lauderdale Airport.",
-    "## What the trip involves",
-    "Dare reportedly described the visit as one that will feature a busy schedule of high-level bilateral meetings, covering both government-to-government talks and engagements with businesses.",
-    "## Context",
-    "The trip comes a day after US Secretary of State Marco Rubio said Washington was ready to help Nigeria confront extremist groups accused of attacking Christian communities.",
-    "## How people reacted",
-    "The news drew mixed responses from Nigerians on X, with some welcoming the trip and others criticising it."
-   ],
-   "added": "2026-12-10",
-   "img": "img/tinubu-arrives-florida-g20-summit-tn.jpg",
-   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T09:42Z"
-  },
-  {
    "id": "dangote-raises-cooking-gas-price-n1100",
    "c": "naija",
    "h": "Dangote refinery raises cooking gas price by 10% to N1,100 per kg",
@@ -1694,52 +1740,6 @@
    ],
    "added": "2026-12-10",
    "at": "2026-12-10T09:42Z"
-  },
-  {
-   "id": "deacon-famous-ngozi-ezeonu-death-hoax",
-   "c": "celebs",
-   "h": "Ngozi Ezeonu death report is false; Deacon Famous offers reward to find poster",
-   "p": "Deacon Famous has reacted angrily to a viral post that falsely announced the death of veteran actress Ngozi Ezeonu. He offered a reward for information that leads to the man's arrest.",
-   "n": 1,
-   "more": [
-    "Deacon Famous reportedly said the false post appeared on Facebook.",
-    "Deacon Famous wants security agencies to track down the poster.",
-    "Social media users backed calls for consequences."
-   ],
-   "body": [
-    "Social media personality Deacon Famous has reportedly reacted angrily to a viral post by a young man who falsely announced the death of veteran Nollywood actress Ngozi Ezeonu. The false report caused concern among fans of the actress before it was dismissed.",
-    "## His reaction",
-    "Deacon Famous is said to have called on anyone with information about the man behind the post to come forward so that security agencies can track him down. He also promised to reward anyone whose information leads to the man's arrest.",
-    "## How people reacted",
-    "Many social media users backed his stance, criticising people who post false news about others and saying the poster should face consequences.",
-    "## Background",
-    "Ngozi Ezeonu is one of Nollywood's best-known veteran actresses. Concerns about false death reports involving celebrities on social media continue to grow."
-   ],
-   "added": "2026-12-10",
-   "at": "2026-12-10T06:42Z"
-  },
-  {
-   "id": "gombe-governor-asks-forgiveness-apc-campaign",
-   "c": "politics",
-   "h": "Gombe governor asks residents to forgive his government as APC campaign begins",
-   "p": "Gombe Governor Muhammadu Inuwa Yahaya has asked people in Nafada to forgive his administration for any hurt caused by its policies over seven and a half years. He then flagged off the APC's 2027 campaign in Gombe North.",
-   "n": 1,
-   "more": [
-    "He made the appeal during a visit to the Emir of Nafada.",
-    "He said any harm was not intentional.",
-    "He urged residents to vote APC in all positions."
-   ],
-   "body": [
-    "Gombe State Governor Muhammadu Inuwa Yahaya has reportedly asked residents of Nafada Local Government Area to forgive his administration for any harm its policies and decisions may have caused during his seven and a half years in office.",
-    "## Where and when",
-    "The governor is said to have made the appeal during a courtesy visit to the Emir of Nafada, Alhaji Muhammad Dadum Hamza, shortly before he flagged off the All Progressives Congress (APC) 2027 campaign tour of the Gombe North Senatorial District.",
-    "## What he said",
-    "Yahaya reportedly said his government might have affected people through some of its policies and decisions, but stressed that it was not intentional. He urged residents to put any grievances behind them and vote for the APC in all positions in the 2027 elections, so the party can continue and complete the projects it started.",
-    "## Context",
-    "The governorship elections hold on 6 February 2027, after the presidential and National Assembly polls on 16 January."
-   ],
-   "added": "2026-12-10",
-   "at": "2026-12-10T06:42Z"
   }
  ]
 }
