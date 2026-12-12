@@ -1,5 +1,5 @@
 {
- "updated": "Updated 06:41 GMT",
+ "updated": "Updated 09:41 GMT",
  "date": "Saturday, 12 December 2026",
  "categories": {
   "all": "All gist",
@@ -15,11 +15,59 @@
  },
  "stories": [
   {
+   "id": "air-peace-warns-harmattan-flight-delays",
+   "c": "naija",
+   "h": "Air Peace warns of December flight delays as harmattan haze sets in",
+   "p": "Air Peace has told passengers to expect possible changes to flight schedules as harmattan haze reduces visibility in parts of Nigeria. The airline says safety will come first.",
+   "n": 1,
+   "more": [
+    "The notice was posted on the airline's X account on 11 December.",
+    "Reduced visibility mainly affects take-off and landing.",
+    "Obi and Kwankwaso cancelled a Jigawa trip this week because of poor visibility."
+   ],
+   "body": [
+    "Air Peace has reportedly advised passengers to prepare for possible changes to flight schedules as harmattan weather begins to affect aviation in parts of Nigeria. The airline shared a public notice on its X account on Thursday, 11 December 2026, warning of potential delays.",
+    "## Why delays may happen",
+    "The airline explained that reduced visibility caused by haze and dust could disrupt scheduled departures and arrivals, particularly during take-off and landing, making schedule adjustments necessary to keep passengers and crew safe.",
+    "## What the airline says",
+    "Air Peace spokesperson Osifo-Whiskey Efe said the operations team was closely monitoring weather conditions and working with aviation authorities to keep disruption to a minimum while maintaining safety standards. He said adjustments would be made as conditions change. The airline apologised for any inconvenience.",
+    "## Context",
+    "Earlier this week, NDC candidates Peter Obi and Rabiu Kwankwaso abandoned a campaign trip to Jigawa after their plane could not land because of poor visibility. The warning comes at the start of the busy festive travel season."
+   ],
+   "added": "2026-12-12",
+   "hot": 5,
+   "at": "2026-12-12T09:41Z"
+  },
+  {
+   "id": "dangote-raises-jaiz-bank-stake-18-percent",
+   "c": "naija",
+   "h": "Dangote Industries raises Jaiz Bank stake to 18% with N32bn share purchase",
+   "p": "Dangote Industries has bought nearly 5 billion more shares in Jaiz Bank for about N32.2 billion, lifting its stake to 18.05 percent. The deal makes it one of the bank's largest shareholders.",
+   "n": 1,
+   "more": [
+    "The shares were bought at N6.45 each on 9 December.",
+    "Dangote previously held about 6.85% of the bank.",
+    "Its total holding is now worth about N51.9bn at that price."
+   ],
+   "body": [
+    "Dangote Industries Limited has reportedly increased its investment in Jaiz Bank Plc, buying an additional 4.99 billion shares worth about N32.22 billion and raising its stake in the bank to 18.05 percent.",
+    "## The deal",
+    "The transaction was executed on the Nigerian Exchange on 9 December 2026, with 4,995,758,858 shares bought at N6.45 each. Details were contained in a corporate disclosure filed by Jaiz Bank and signed by its company secretary, Mohammed Shehu. The block represents about 11.2 percent of the bank's 44.59 billion issued shares.",
+    "## A bigger stake",
+    "Before the purchase, Dangote Industries held about 3.05 billion shares, or roughly 6.85 percent of the bank. Its total holding is now about 8.05 billion shares. At the purchase price, the combined stake is worth about N51.92 billion.",
+    "## Context",
+    "The move adds to a busy period for the Dangote group, which recently listed its refinery on the Nigerian Exchange and the Nairobi Securities Exchange and announced plans to invest at least $68 billion by 2030."
+   ],
+   "added": "2026-12-12",
+   "hot": 8,
+   "at": "2026-12-12T09:41Z"
+  },
+  {
    "id": "anthony-joshua-beats-tyson-fury",
    "c": "sport",
-   "h": "Anthony Joshua beats Tyson Fury on points in Cardiff",
+   "h": "Anthony Joshua beats Tyson Fury to become three-time heavyweight champion",
    "p": "British-Nigerian boxer Anthony Joshua has defeated Tyson Fury after 12 rounds at the Principality Stadium in Cardiff. Two judges scored it 116-112 for Joshua, while the third had it level at 114-114.",
-   "n": 2,
+   "n": 3,
    "more": [
     "The fight took place on the night of 11 December.",
     "The two fighters were reportedly set to share a purse of about £150 million.",
@@ -36,11 +84,17 @@
     "The win comes after a painful period for Joshua. Nearly a year ago, he lost two close friends, trainer Latif Ayodele and Sina Ghami, in a road accident in Nigeria. He also recently became a father for the second time, welcoming a baby girl weeks before the fight, but missed the birth because he was in training camp.",
     "Before the bout, Joshua ended his training arrangement with the camp of Oleksandr Usyk, who had predicted a Joshua win.",
     "## What happens next",
-    "Joshua is reportedly expected to face WBA 'regular' champion Murat Gassiev next."
+    "Joshua is reportedly expected to face WBA 'regular' champion Murat Gassiev next.",
+    "## Title and records",
+    "The bout was for the vacant WBA 'Super' heavyweight title, and the 116-112, 116-112 and 114-114 cards gave the 37-year-old a majority decision, making him a world heavyweight champion for the third time. His record moved to 31 wins and four defeats, while Fury's now stands at 36 wins, three losses and one draw.",
+    "## Apology to his daughter",
+    "Speaking to the crowd after the fight, Joshua apologised for missing the birth of his newborn daughter while in training camp, saying he had to get the job done and that he could now take the belt home to her.",
+    "## Drake loses big bet",
+    "Canadian rapper Drake reportedly lost a $900,000 bet he had placed on Fury to win, adding to a long list of high-profile betting losses."
    ],
    "added": "2026-12-12",
-   "hot": 1,
-   "at": "2026-12-12T06:41Z"
+   "at": "2026-12-12T06:41Z",
+   "hot": 1
   },
   {
    "id": "fg-begins-n70000-transport-allowance",
@@ -64,8 +118,8 @@
     "The payments come as the government also announced a pension increase for retired police officers and half-price train fares for the festive season."
    ],
    "added": "2026-12-12",
-   "hot": 3,
-   "at": "2026-12-12T06:41Z"
+   "at": "2026-12-12T06:41Z",
+   "hot": 3
   },
   {
    "id": "warri-itakpe-train-derailment-dec-11",
@@ -89,8 +143,8 @@
     "The incident comes just days before the NRC begins a 50 percent fare discount for the festive season, which includes the Warri-Itakpe route, from 17 December."
    ],
    "added": "2026-12-12",
-   "hot": 6,
-   "at": "2026-12-12T06:41Z"
+   "at": "2026-12-12T06:41Z",
+   "hot": 7
   },
   {
    "id": "gta-6-wins-game-of-the-year",
@@ -114,7 +168,6 @@
     "The game has also drawn criticism over its violent and adult content. Iraq banned its sale this week, threatening retailers with fines of about $20,000, while Japan reportedly censored parts of it."
    ],
    "added": "2026-12-12",
-   "hot": 9,
    "at": "2026-12-12T06:41Z"
   },
   {
@@ -186,7 +239,7 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T20:41Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "yobe-attack-four-customs-officers-killed",
@@ -210,8 +263,7 @@
     "The attack is the latest in a series of insurgent attacks in the North-East this week. Earlier, suspected Boko Haram fighters killed 14 people in Hong, Adamawa State."
    ],
    "added": "2026-12-11",
-   "at": "2026-12-11T20:41Z",
-   "hot": 8
+   "at": "2026-12-11T20:41Z"
   },
   {
    "id": "arsenal-lose-4-2-real-madrid-arteta",
@@ -260,7 +312,7 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T17:41Z",
-   "hot": 5
+   "hot": 6
   },
   {
    "id": "shettima-plateau-idp-camp-rebuild-homes",
@@ -1640,52 +1692,6 @@
    ],
    "added": "2026-12-10",
    "at": "2026-12-10T09:42Z"
-  },
-  {
-   "id": "gambari-warns-vote-buying-2027",
-   "c": "elections",
-   "h": "Gambari warns vote-buying and disputed results could taint 2027 polls",
-   "p": "Former UN under-secretary-general Ibrahim Gambari says vote-buying, disputed results and poor results management are major threats to the 2027 elections. He called for a more independent INEC and audits of election technology.",
-   "n": 1,
-   "more": [
-    "Gambari said vote-buying now happens openly near polling units.",
-    "He called for early release of INEC funds.",
-    "He urged security agencies to stay neutral."
-   ],
-   "body": [
-    "Ibrahim Gambari, a former United Nations under-secretary-general and former chief of staff to the late President Muhammadu Buhari, has reportedly warned that vote-buying, disputed results and weak post-election management could damage the credibility of Nigeria's 2027 elections. He spoke on Wednesday, 9 December, at a national dialogue on electoral integrity in Abuja organised by civil society groups.",
-    "## The threats he listed",
-    "Gambari reportedly said credible elections depend on how well INEC, political parties, security agencies and the courts fix existing weaknesses. He named irregular party primaries, voter registration problems, intimidation of voters and poor results management as key risks.",
-    "He said vote-buying, which once happened in secret, is now done openly, sometimes only metres from polling units. He described the period between voting and the declaration of results as one of the most vulnerable stages, and said the performance of BVAS and the IReV portal in 2023 fell short of public expectations.",
-    "## His proposals",
-    "He reportedly called for more independence for INEC, including changes to how its leaders are appointed and funded, early release of its money, and public testing and independent audits of election technology before polling day. He warned security agencies against partisan deployments.",
-    "He also raised concerns about the low number of women in legislatures, the use of young people as foot soldiers rather than candidates, inaccessible polling units for persons with disabilities, and AI-generated misinformation.",
-    "## What happens next",
-    "The presidential and National Assembly elections are on 16 January 2027, with governorship elections on 6 February."
-   ],
-   "added": "2026-12-10",
-   "at": "2026-12-10T06:42Z"
-  },
-  {
-   "id": "funke-akindele-the-four-piracy-plea",
-   "c": "celebs",
-   "h": "Funke Akindele begs fans not to record her new film The Four in cinemas",
-   "p": "Funke Akindele has asked moviegoers not to record or share clips from cinema screenings of her new film, The Four: No One Fights Alone. She said even a few seconds of footage spoils the experience for others.",
-   "n": 1,
-   "more": [
-    "She wrote, directed and produced the film.",
-    "It follows a woman named Esosa and three loyal friends.",
-    "She shared a fan's call for audiences to challenge anyone filming."
-   ],
-   "body": [
-    "Nollywood filmmaker Funke Akindele has reportedly urged fans not to record or circulate clips from cinema screenings of her upcoming film, The Four: No One Fights Alone. She made the appeal in a post on X on 9 December as excitement builds around the release.",
-    "## Her message",
-    "Akindele is said to have thanked fans for their enthusiasm but warned that even a few seconds of footage filmed in a cinema can ruin the experience for other viewers. She also shared a fan's post calling on audiences to stand together against piracy and to challenge anyone caught filming during screenings.",
-    "## About the film",
-    "Akindele wrote, directed and produced The Four under her Funke Akindele Network banner, with FilmOne Entertainment handling distribution. The story follows a woman named Esosa and three devoted friends who join forces to protect the future of a young man they all care about, with themes of friendship, courage, faith and resilience."
-   ],
-   "added": "2026-12-10",
-   "at": "2026-12-10T06:42Z"
   },
   {
    "id": "deacon-famous-ngozi-ezeonu-death-hoax",
