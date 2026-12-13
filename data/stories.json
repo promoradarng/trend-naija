@@ -1,5 +1,5 @@
 {
- "updated": "Updated 06:41 GMT",
+ "updated": "Updated 09:41 GMT",
  "date": "Sunday, 13 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,83 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "anambra-ndc-chairman-defects-to-adc",
+   "c": "elections",
+   "h": "Anambra NDC chairman quits Obi's party, joins ADC",
+   "p": "David Chukwudifu, the Anambra chairman of the Nigeria Democratic Congress, has left the party with other officials and members and joined the ADC. He blamed an unresolved leadership dispute in the state chapter.",
+   "n": 2,
+   "more": [
+    "He was received at the ADC campaign office in Awka on 12 December.",
+    "He said the NDC national leadership failed to settle the dispute.",
+    "Anambra is Peter Obi's home state."
+   ],
+   "body": [
+    "David Chukwudifu, the Anambra State chairman of the Nigeria Democratic Congress (NDC), has left the party along with other officials and members and joined the African Democratic Congress (ADC). He announced his exit on Saturday, 12 December 2026, at the ADC campaign headquarters in Awka, where the party's state chairman, Ben Chucks, received him.",
+    "## Why he left",
+    "Chukwudifu blamed a leadership crisis in the NDC's Anambra chapter that he said the party's national leadership refused to resolve despite repeated appeals. He said some members questioned the authority of the recognised state leadership, and another person was allowed to present himself as the party's chairman in the state.",
+    "He said the dispute had dragged on for months, and that consultations with stakeholders across all 21 local government areas shaped his decision. He argued that the problem went beyond positions, saying the party's processes for guiding members and settling disputes had broken down.",
+    "## Why it matters",
+    "The defection is significant because Anambra is the home state of Peter Obi, the NDC's presidential candidate, whose running mate is Rabiu Kwankwaso. The NDC has not publicly responded to his exit.",
+    "## Context",
+    "Defections between parties are common in the weeks before elections. The presidential election holds on 16 January 2027."
+   ],
+   "added": "2026-12-13",
+   "hot": 2,
+   "img": "img/anambra-ndc-chairman-defects-to-adc-tn.jpg",
+   "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-13T09:41Z"
+  },
+  {
+   "id": "petrol-pump-prices-fall-abuja",
+   "c": "naija",
+   "h": "Petrol pump prices fall again as major marketers cut rates",
+   "p": "Major fuel retailers including MRS, AA Rano and NIPCO have reduced their pump prices in Abuja and nearby areas. Petrol now sells for between N1,190 and N1,260 per litre in the area.",
+   "n": 2,
+   "more": [
+    "AA Rano made the biggest cut, by N50 to N1,200 per litre.",
+    "MRS cut by N12 to N1,243, and NIPCO by N15 to N1,225.",
+    "Falling depot and global crude prices are driving the cuts."
+   ],
+   "body": [
+    "Filling stations have cut petrol pump prices again, giving motorists some relief as depot prices and global crude oil prices continue to fall. A market survey on Saturday, 12 December 2026, showed major fuel retailers had lowered their prices in Abuja and neighbouring areas.",
+    "## The new prices",
+    "AA Rano made the biggest cut, reducing its pump price by N50 from N1,250 to N1,200 per litre. MRS cut its price by N12 from N1,255 to N1,243, while NIPCO reduced its price by N15 from N1,240 to N1,225.",
+    "With the changes, petrol now sells for between N1,190 and N1,260 per litre at filling stations in Abuja and its environs. For a motorist buying 40 litres, the AA Rano cut means a saving of N2,000.",
+    "## Why prices are falling",
+    "The reductions follow falling wholesale prices at depots and a drop in global crude oil prices, raising hopes of further cuts. Earlier this week, diesel prices also fell after Dangote's refinery cut its gantry price, while NNPC's price in Abuja dropped to N1,190 per litre.",
+    "## Mixed picture",
+    "Cooking gas has moved the other way, with Dangote's refinery raising its LPG price by 10 percent earlier in the week."
+   ],
+   "added": "2026-12-13",
+   "hot": 4,
+   "at": "2026-12-13T09:41Z"
+  },
+  {
+   "id": "oyedepo-shiloh-prayer-2027-elections",
+   "c": "naija",
+   "h": "Oyedepo's Shiloh prayer against election killers goes viral",
+   "p": "A video of Bishop David Oyedepo praying at Shiloh 2026 against anyone who would kill to win an election has spread widely online. Many Nigerians read it as a comment on the tense run-up to the 2027 polls.",
+   "n": 1,
+   "more": [
+    "The video surfaced on Instagram on 12 December.",
+    "Oyedepo is the founder of Living Faith Church Worldwide.",
+    "The prayer comes after claims of violence at an opposition rally in Rivers."
+   ],
+   "body": [
+    "A video of Bishop David Oyedepo, founder of Living Faith Church Worldwide, praying at the church's Shiloh 2026 conference has reportedly gone viral after it surfaced on Instagram on Saturday, 12 December 2026.",
+    "## The prayer",
+    "In the clip, Oyedepo is seen leading his congregation in a strong spiritual declaration ahead of the 2027 general elections, repeatedly calling out anyone who would resort to killing to secure political victory.",
+    "## How people reacted",
+    "The video spread quickly on social media, with many Nigerians interpreting the prayer as a direct comment on the country's often tense election climate. Users weighed in on what they saw as its political undertones.",
+    "## Context",
+    "The prayer comes at a time of heightened concern over election-related violence. On the same day, the ADC alleged that gunmen attacked Atiku Abubakar's convoy in Rivers State and that two supporters were killed, claims the state police say they have not received any report of. The presidential election holds on 16 January 2027."
+   ],
+   "added": "2026-12-13",
+   "hot": 5,
+   "at": "2026-12-13T09:41Z"
+  },
   {
    "id": "kano-governor-fundraiser-dangote-rabiu-donate",
    "c": "elections",
@@ -36,8 +113,8 @@
     "Yusuf was elected on the NNPP ticket in 2023 but has since joined the APC. He is one of seven governors the ADC has asked a court to bar from the 2027 polls on the grounds that they changed parties without resigning. The governorship election holds on 6 February 2027."
    ],
    "added": "2026-12-13",
-   "hot": 3,
-   "at": "2026-12-13T06:41Z"
+   "at": "2026-12-13T06:41Z",
+   "hot": 3
   },
   {
    "id": "fagbemi-tinubu-economy-light-at-end-of-tunnel",
@@ -64,7 +141,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-12T20:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "ethel-caterham-worlds-oldest-dies-117",
@@ -86,8 +163,7 @@
     "Her death means that 116-year-old Naomi Whitehead of Greenville, Pennsylvania, is now the world's oldest living person, according to the US-based Gerontology Research Group. Whitehead, born on 26 September 1910, is the first American to hold the title in a decade. She has 28 great-grandchildren, more than 50 great-great-grandchildren and three great-great-great-grandchildren."
    ],
    "added": "2026-12-12",
-   "at": "2026-12-12T20:41Z",
-   "hot": 9
+   "at": "2026-12-12T20:41Z"
   },
   {
    "id": "netflix-wins-us-world-cup-rights-2030-2034",
@@ -138,14 +214,14 @@
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-12T20:41Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "adc-says-atiku-convoy-attacked-rivers",
    "c": "elections",
-   "h": "ADC says gunmen shot at Atiku's convoy in Rivers, two supporters killed",
-   "p": "The ADC campaign says gunmen fired at the vehicle carrying Atiku Abubakar in Rivers State on Saturday, calling it a planned attempt on his life. It says two supporters were killed on their way to the Port Harcourt rally, which went ahead.",
-   "n": 2,
+   "h": "ADC alleges attack on Atiku convoy in Rivers; police say no report received",
+   "p": "The ADC says gunmen fired at Atiku Abubakar's vehicle in Rivers State and two supporters were killed on their way to the Port Harcourt rally. Rivers police say they have received no report of such an attack, and the APC campaign has condemned any violence and called for arrests.",
+   "n": 3,
    "more": [
     "The campaign says trucks were parked to block the convoy's route on the airport road.",
     "It has asked the Inspector-General of Police to preserve evidence and investigate.",
@@ -163,7 +239,11 @@
     "## What happens next",
     "The claims have not been independently verified, and there was no official police account of the incident at the time of reporting. The presidential election holds on 16 January 2027.",
     "## Amaechi's account",
-    "Speaking at the rally, the ADC's vice-presidential candidate, Rotimi Amaechi, said police officers blocked his route, forcing him to walk about six kilometres to reach them. He claimed that when he dared them to shoot him, they fired, and that he left with an empty bullet casing. The police had not publicly responded to his account."
+    "Speaking at the rally, the ADC's vice-presidential candidate, Rotimi Amaechi, said police officers blocked his route, forcing him to walk about six kilometres to reach them. He claimed that when he dared them to shoot him, they fired, and that he left with an empty bullet casing. The police had not publicly responded to his account.",
+    "## Police respond",
+    "The Rivers State Police Command said it had received no report of an attack on Atiku and, after checking with relevant sources, found nothing to support the claim. It asked anyone with credible information to come forward. The police said roads were blocked by youths in Eleme protesting over alleged unpaid obligations by companies, which officers dispersed, and by sanitation activities at Ubima, and that personnel were deployed to the rally venue once roads were cleared.",
+    "## APC condemns violence",
+    "The APC Presidential Campaign Council, through its spokesman Dele Alake, condemned any form of violence against Atiku or any other candidate and asked security agencies to arrest and prosecute anyone behind the reported attack. It said campaigns should be a contest of ideas, not violence."
    ],
    "added": "2026-12-12",
    "img": "img/adc-says-atiku-convoy-attacked-rivers-tn.jpg",
@@ -287,8 +367,7 @@
     "Usman was convicted of the killing of Oghenemine 'Mene' Ogidi, a case that drew wide public attention and was championed by Gwamnishu, who campaigned for justice for the musician's family. The court sentenced the officer to death earlier this month."
    ],
    "added": "2026-12-12",
-   "at": "2026-12-12T14:41Z",
-   "hot": 5
+   "at": "2026-12-12T14:41Z"
   },
   {
    "id": "the-four-box-office-records-uk-us",
@@ -312,7 +391,7 @@
    ],
    "added": "2026-12-12",
    "at": "2026-12-12T14:41Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "supreme-court-upholds-ndubueze-imo-north",
@@ -418,7 +497,7 @@
    ],
    "added": "2026-12-12",
    "at": "2026-12-12T06:41Z",
-   "hot": 2
+   "hot": 6
   },
   {
    "id": "fg-begins-n70000-transport-allowance",
@@ -468,8 +547,7 @@
     "On 12 December, the NRC temporarily suspended the Warri-Itakpe service so the line can be cleared, inspected and certified safe before trains resume. Passengers booked to travel from Itakpe to Warri that day will receive refunds in their booking wallets."
    ],
    "added": "2026-12-12",
-   "at": "2026-12-12T06:41Z",
-   "hot": 8
+   "at": "2026-12-12T06:41Z"
   },
   {
    "id": "gta-6-wins-game-of-the-year",
@@ -1642,85 +1720,6 @@
    ],
    "added": "2026-12-10",
    "at": "2026-12-10T14:41Z"
-  },
-  {
-   "id": "vdm-reacts-adeleke-1-5m-votes-promise",
-   "c": "creators",
-   "h": "VeryDarkMan criticises Adeleke's promise of 1.5m Osun votes for Tinubu",
-   "p": "Activist VeryDarkMan has criticised Osun Governor Ademola Adeleke after he reportedly promised to deliver 1.5 million votes for President Tinubu at a campaign rally. VDM said the pledge suggests voters' choices will not be respected.",
-   "n": 1,
-   "more": [
-    "The promise was reportedly made at a rally in Osun State.",
-    "VDM said the pledge makes the result look decided in advance.",
-    "VDM regularly comments on politics and public figures."
-   ],
-   "body": [
-    "Social media activist VeryDarkMan (VDM) has reportedly criticised Osun State Governor Ademola Adeleke over his promise to deliver 1.5 million votes for President Bola Tinubu during a campaign rally in the state.",
-    "## What VDM said",
-    "VDM is said to have argued that the pledge shows a lack of regard for what voters actually want. He suggested that such a promise gives the impression that results could be written in advance, rather than reflecting the decisions people make at the polls.",
-    "## Why it matters",
-    "His comments have added to online discussion about electoral credibility, campaign promises and the right of citizens to freely choose their candidates at the ballot box. Adeleke has not publicly responded.",
-    "VDM has a large following on social media and frequently comments on politics and public figures."
-   ],
-   "added": "2026-12-10",
-   "imgs": [
-    "img/vdm-reacts-adeleke-1-5m-votes-promise-tn.jpg",
-    "img/vdm-reacts-adeleke-1-5m-votes-promise-tn2.jpg"
-   ],
-   "alts": [
-    "VeryDarkMan with braided hair and a cowrie-shell necklace",
-    "President Bola Tinubu in a green cap and glasses at a meeting"
-   ],
-   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and President Bola Tinubu in a green cap and glasses at a meeting",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T11:41Z"
-  },
-  {
-   "id": "sanwo-olu-opens-opebi-link-bridge",
-   "c": "naija",
-   "h": "Sanwo-Olu opens Opebi link bridge, jokes Nollywood should 'let Lekki-Ikoyi Bridge rest'",
-   "p": "Lagos Governor Babajide Sanwo-Olu has opened the Opebi-Odo-Iya Alaro Link Bridge, creating a new route between Opebi, Ikeja, Mende, Maryland and Ojota. He also joked that filmmakers now have a new backdrop for their montages.",
-   "n": 1,
-   "more": [
-    "The bridge was declared open on 9 December and opened to motorists on 10 December.",
-    "The governor said the project was delivered before the end of the year as promised.",
-    "Nollywood often uses the Lekki-Ikoyi Bridge in film montages."
-   ],
-   "body": [
-    "Lagos State Governor Babajide Sanwo-Olu has officially opened the Opebi-Odo-Iya Alaro Link Bridge, giving motorists a new route linking Opebi, Ikeja, Mende, Maryland and Ojota. He announced the opening on Wednesday, 9 December, after a symbolic walk and drive across the bridge.",
-    "## When it opens",
-    "The bridge was expected to open to traffic from Thursday, 10 December, once the remaining works and its architectural monument were completed.",
-    "In a post celebrating the project, the governor said the government had promised to finish it before the end of the year and had delivered.",
-    "## A message to Nollywood",
-    "Sanwo-Olu also made a light-hearted appeal to Nollywood filmmakers, who have long used the Lekki-Ikoyi Bridge as a backdrop for romantic scenes and movie montages. He told them they now have another beautiful location and asked them to let the Lekki-Ikoyi Bridge rest a bit.",
-    "## Why it matters",
-    "The new link gives motorists another route between Ikeja and the Maryland-Ojota axis."
-   ],
-   "added": "2026-12-10",
-   "at": "2026-12-10T11:41Z"
-  },
-  {
-   "id": "mbappe-on-kane-ballon-dor-2026",
-   "c": "sport",
-   "h": "Mbappe admits sadness at losing Ballon d'Or to Harry Kane",
-   "p": "Kylian Mbappe says he felt sad when Harry Kane was named 2026 Ballon d'Or winner, but called the Bayern Munich striker a worthy champion. Kane won by just 28 points.",
-   "n": 1,
-   "more": [
-    "The ceremony was held in London on 26 October, the first outside Paris.",
-    "Mbappe is already among the early favourites for 2027.",
-    "Lamine Yamal was also left disappointed."
-   ],
-   "body": [
-    "Real Madrid forward Kylian Mbappe has reportedly opened up about his reaction to Harry Kane winning the 2026 Ballon d'Or, admitting he felt sad but insisting the England captain deserved the award.",
-    "## A close race",
-    "The ceremony was held on 26 October at the Palladium Theatre in London, the first time the event took place outside Paris. Kane reportedly beat Mbappe by just 28 points, one of the narrowest margins in recent years. Barcelona's Lamine Yamal, who had spoken publicly about his own chances, was also left disappointed.",
-    "## What Mbappe said",
-    "Mbappe acknowledged that the race had been extremely close and gave full credit to the Bayern Munich striker, describing him as a worthy winner.",
-    "## Looking ahead",
-    "The French star is already seen as one of the early favourites for the 2027 award. He has reportedly scored 14 goals and provided three assists in 16 La Liga games this season, and has eight goals and two assists in six Champions League matches."
-   ],
-   "added": "2026-12-10",
-   "at": "2026-12-10T11:41Z"
   },
   {
    "id": "iraq-bans-gta-6",
