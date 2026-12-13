@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Saturday, 12 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Sunday, 13 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,31 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "kano-governor-fundraiser-dangote-rabiu-donate",
+   "c": "elections",
+   "h": "Dangote, Rabiu give N1bn each to Kano governor's re-election campaign",
+   "p": "Aliko Dangote and Abdul Samad Rabiu each pledged N1 billion to Kano Governor Abba Kabir Yusuf's re-election campaign at a fundraising dinner on Saturday. The Kwankwaso family also gave N10 million, despite the governor's rift with Rabiu Kwankwaso.",
+   "n": 1,
+   "more": [
+    "Senator Barau Jibrin reportedly gave N500 million.",
+    "Friends of Abubakar Abba Bichi pledged N2 billion, the largest bloc named.",
+    "Kwankwaso is now the NDC's vice-presidential candidate."
+   ],
+   "body": [
+    "Billionaires Aliko Dangote and Abdul Samad Rabiu each reportedly pledged N1 billion to Kano State Governor Abba Kabir Yusuf's re-election campaign at a fundraising dinner in Kano on Saturday, 12 December 2026. Senator Barau Jibrin gave N500 million, bringing the three contributions to N2.5 billion, according to the governor's campaign spokesmen.",
+    "## Who gave what",
+    "One of the campaign's spokesmen, Bashir Ahmad, and a senior aide to the governor shared the list of donations on X. According to them, the Kano business community gave N750 million, two business figures together contributed N300 million, and federal appointees from Kano pooled another N300 million.",
+    "Friends and associates of Abubakar Abba Bichi pledged N2 billion, the largest bloc named after the three headline donors. The state's elected councillors' forum gave N20 million, and the family of the late Sule Galadima Garo gave N50 million.",
+    "## The Kwankwaso donation",
+    "The Kwankwaso family reportedly gave N10 million, presented on its behalf by a Kano titleholder. The gift drew attention because of the public rift between Governor Yusuf and his former political mentor, Rabiu Kwankwaso, who is now the vice-presidential candidate of the Nigeria Democratic Congress (NDC).",
+    "## Context",
+    "Yusuf was elected on the NNPP ticket in 2023 but has since joined the APC. He is one of seven governors the ADC has asked a court to bar from the 2027 polls on the grounds that they changed parties without resigning. The governorship election holds on 6 February 2027."
+   ],
+   "added": "2026-12-13",
+   "hot": 3,
+   "at": "2026-12-13T06:41Z"
+  },
   {
    "id": "fagbemi-tinubu-economy-light-at-end-of-tunnel",
    "c": "elections",
@@ -35,11 +60,11 @@
     "On the same day, the ADC held its presidential rally in Port Harcourt amid claims of blocked roads and violence. The presidential election holds on 16 January 2027."
    ],
    "added": "2026-12-12",
-   "hot": 5,
    "img": "img/fagbemi-tinubu-economy-light-at-end-of-tunnel-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-12T20:41Z"
+   "at": "2026-12-12T20:41Z",
+   "hot": 6
   },
   {
    "id": "ethel-caterham-worlds-oldest-dies-117",
@@ -61,8 +86,8 @@
     "Her death means that 116-year-old Naomi Whitehead of Greenville, Pennsylvania, is now the world's oldest living person, according to the US-based Gerontology Research Group. Whitehead, born on 26 September 1910, is the first American to hold the title in a decade. She has 28 great-grandchildren, more than 50 great-great-grandchildren and three great-great-great-grandchildren."
    ],
    "added": "2026-12-12",
-   "hot": 8,
-   "at": "2026-12-12T20:41Z"
+   "at": "2026-12-12T20:41Z",
+   "hot": 9
   },
   {
    "id": "netflix-wins-us-world-cup-rights-2030-2034",
@@ -85,7 +110,6 @@
     "Fox Sports, the main US broadcaster of the 2026 World Cup, said it was disappointed not to keep the rights. It argued that exclusive coverage on a subscription service would limit access to the tournament and raise costs for viewers."
    ],
    "added": "2026-12-12",
-   "hot": 9,
    "at": "2026-12-12T20:41Z"
   },
   {
@@ -110,11 +134,11 @@
     "The trip comes in the same week that VDM reacted to a leaked audio clip linked to Blessing CEO and criticised Osun Governor Ademola Adeleke's promise of 1.5 million votes for President Tinubu."
    ],
    "added": "2026-12-12",
-   "hot": 3,
    "img": "img/vdm-private-jet-marlians-fest-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-12T20:41Z"
+   "at": "2026-12-12T20:41Z",
+   "hot": 4
   },
   {
    "id": "adc-says-atiku-convoy-attacked-rivers",
@@ -264,7 +288,7 @@
    ],
    "added": "2026-12-12",
    "at": "2026-12-12T14:41Z",
-   "hot": 4
+   "hot": 5
   },
   {
    "id": "the-four-box-office-records-uk-us",
@@ -288,7 +312,7 @@
    ],
    "added": "2026-12-12",
    "at": "2026-12-12T14:41Z",
-   "hot": 6
+   "hot": 7
   },
   {
    "id": "supreme-court-upholds-ndubueze-imo-north",
@@ -445,7 +469,7 @@
    ],
    "added": "2026-12-12",
    "at": "2026-12-12T06:41Z",
-   "hot": 7
+   "hot": 8
   },
   {
    "id": "gta-6-wins-game-of-the-year",
@@ -1618,33 +1642,6 @@
    ],
    "added": "2026-12-10",
    "at": "2026-12-10T14:41Z"
-  },
-  {
-   "id": "atiku-rescue-plan-policy-document",
-   "c": "elections",
-   "h": "Atiku to unveil 'Atiku Rescue Plan' with promise to restore fuel and power subsidies",
-   "p": "ADC presidential candidate Atiku Abubakar will release his personal 2027 policy document, The Atiku Rescue Plan, next week. His campaign says it will include restoring subsidies on petrol and electricity to cut living costs.",
-   "n": 1,
-   "more": [
-    "The plan also includes a 'Police Dignity Guarantee Plan'.",
-    "It was announced by campaign spokesman Phrank Shaibu on 10 December.",
-    "Atiku says it will explain how he would implement his policies."
-   ],
-   "body": [
-    "Atiku Abubakar, the presidential candidate of the African Democratic Congress (ADC), will reportedly release his personal policy document for the 2027 election next week. The document is titled The Atiku Rescue Plan.",
-    "## What it will contain",
-    "In a statement on Thursday, 10 December, Atiku's communications adviser and director of strategic communication for the ADC campaign council, Phrank Shaibu, said the document will spell out the former Vice President's policy choices and explain how he plans to carry them out if elected.",
-    "According to Shaibu, the plan will include a commitment to restoring subsidies on petroleum products and electricity, along with other steps aimed at lowering the cost of living for families and businesses. It will also reportedly introduce a Police Dignity Guarantee Plan.",
-    "## Context",
-    "Atiku recently criticised the President over the welfare of police retirees while speaking at a rally in Uyo. The NDC ticket of Peter Obi and Rabiu Kwankwaso unveiled its own manifesto earlier this week.",
-    "## What happens next",
-    "The presidential and National Assembly elections hold on 16 January 2027."
-   ],
-   "added": "2026-12-10",
-   "img": "img/atiku-rescue-plan-policy-document-tn.jpg",
-   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T11:41Z"
   },
   {
    "id": "vdm-reacts-adeleke-1-5m-votes-promise",
