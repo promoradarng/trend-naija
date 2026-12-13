@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:41 GMT",
+ "updated": "Updated 20:41 GMT",
  "date": "Sunday, 13 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,32 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "yobe-4784-mahamid-arab-refugees-niger",
+   "c": "naija",
+   "h": "Yobe confirms 4,784 refugees expelled from Niger have crossed into the state",
+   "p": "The Yobe State Government says 4,784 Mahamid Arab refugees from 736 households have entered Geidam and Yunusari LGAs after Niger's military government ordered them out. Residents have raised security concerns.",
+   "n": 2,
+   "more": [
+    "Niger's junta ordered the group to leave by 31 December, citing terrorism claims they deny.",
+    "The first group arrived in the first week of November.",
+    "Many are sheltering in open spaces and unfinished buildings."
+   ],
+   "body": [
+    "The Yobe State Government has confirmed that 4,784 Mahamid Arab refugees have crossed into border communities in Geidam and Yunusari Local Government Areas from Niger Republic, raising security concerns among residents and community leaders.",
+    "## Who they are",
+    "The refugees, from 736 households, are of Chadian citizenship and Shuwa Arab extraction. They were forced out of Niger after the country's military government ordered them to leave by 31 December 2026. The junta cited unverified claims linking the group to terrorism, which the refugees have consistently denied.",
+    "## How they arrived",
+    "Dr Mohamed Jalo, Director of Search and Rescue Operations at the Yobe State Emergency Management Agency (SEMA), said the agency has worked with development partners to register and document all new arrivals. The first group of more than 200 households entered Nigeria in the first week of November, with more arriving in vehicles in the following weeks.",
+    "## Humanitarian situation",
+    "Many of the refugees are sheltering in open spaces and unfinished buildings in Geidam town and nearby communities, and face severe shortages of food, clean water and shelter.",
+    "## Concerns",
+    "Residents and community leaders have raised concerns about security in the border area."
+   ],
+   "added": "2026-12-13",
+   "hot": 3,
+   "at": "2026-12-13T20:41Z"
+  },
   {
    "id": "court-voids-ndc-primaries-enugu",
    "c": "elections",
@@ -36,22 +62,22 @@
     "Governorship and state assembly elections hold on 6 February 2027, after the presidential and National Assembly polls on 16 January."
    ],
    "added": "2026-12-13",
-   "hot": 2,
-   "at": "2026-12-13T17:41Z"
+   "at": "2026-12-13T17:41Z",
+   "hot": 2
   },
   {
    "id": "ladi-akeredolu-ale-dies",
    "c": "naija",
    "h": "Veteran broadcaster Ladi Akeredolu-Ale dies",
    "p": "Veteran broadcaster Dr Ladi Akeredolu-Ale, a former Channels TV current affairs controller and head of Enugu State's broadcasting service, has died. His family says he passed away on Saturday, 12 December.",
-   "n": 1,
+   "n": 2,
    "more": [
     "He led the Osun State Broadcasting Corporation from 2009 to 2017.",
     "He became head of the Enugu State Broadcasting Service in July 2023.",
     "Funeral arrangements will be announced later."
    ],
    "body": [
-    "Veteran Nigerian broadcaster Dr Ladi Akeredolu-Ale has reportedly died. In a statement, the Akeredolu-Ale family said he passed away on Saturday, 12 December 2026.",
+    "Veteran Nigerian broadcaster Dr Ladi Akeredolu-Ale has died. In a statement, the Akeredolu-Ale family said he passed away on Saturday, 12 December 2026.",
     "## His career",
     "Akeredolu-Ale previously served as Controller of Current Affairs at Channels Television, where he was a familiar face on news programmes. He later became Director-General and Chief Executive of the Osun State Broadcasting Corporation, serving from 2009 to 2017.",
     "On 4 July 2023, he was appointed Managing Director and Chief Executive of the Enugu State Broadcasting Service, where he continued his work in broadcasting and media management.",
@@ -61,8 +87,8 @@
     "He is survived by his wife, children, brother and other members of the extended family. The family said funeral arrangements would be announced later and asked for privacy as they mourn."
    ],
    "added": "2026-12-13",
-   "hot": 4,
-   "at": "2026-12-13T17:41Z"
+   "at": "2026-12-13T17:41Z",
+   "hot": 5
   },
   {
    "id": "christian-leaders-north-west-endorse-tinubu",
@@ -84,8 +110,8 @@
     "Endorsements from religious and community groups are flowing in for the major candidates. Earlier this week, the cattle breeders' group Miyetti Allah declared its support for ADC candidate Atiku Abubakar. The presidential election holds on 16 January 2027."
    ],
    "added": "2026-12-13",
-   "hot": 5,
-   "at": "2026-12-13T17:41Z"
+   "at": "2026-12-13T17:41Z",
+   "hot": 6
   },
   {
    "id": "asake-mother-prayer-o2-documentary",
@@ -105,8 +131,8 @@
     "In the clip, his mother congratulates him on his preparations for the show before launching into a heartfelt prayer, with Quranic recitations, asking God to surround him with mercy and protection. She extended the blessing to everyone who would attend the concert and called him her sweetheart."
    ],
    "added": "2026-12-13",
-   "hot": 8,
-   "at": "2026-12-13T17:41Z"
+   "at": "2026-12-13T17:41Z",
+   "hot": 9
   },
   {
    "id": "opposition-coalition-inec-readiness-report",
@@ -130,7 +156,7 @@
    ],
    "added": "2026-12-13",
    "at": "2026-12-13T14:41Z",
-   "hot": 3
+   "hot": 4
   },
   {
    "id": "dangote-loses-5-4bn-refinery-shares-fall",
@@ -156,7 +182,7 @@
    ],
    "added": "2026-12-13",
    "at": "2026-12-13T14:41Z",
-   "hot": 6
+   "hot": 7
   },
   {
    "id": "sokoto-lawmaker-habibu-modachi-dies",
@@ -247,7 +273,7 @@
    ],
    "added": "2026-12-13",
    "at": "2026-12-13T11:41Z",
-   "hot": 7
+   "hot": 8
   },
   {
    "id": "toyin-abraham-bestie-dedicated-pete-edochie",
@@ -318,8 +344,7 @@
    "img": "img/anambra-ndc-chairman-defects-to-adc-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-13T09:41Z",
-   "hot": 9
+   "at": "2026-12-13T09:41Z"
   },
   {
    "id": "petrol-pump-prices-fall-abuja",
@@ -517,7 +542,9 @@
     "## Police respond",
     "The Rivers State Police Command said it had received no report of an attack on Atiku and, after checking with relevant sources, found nothing to support the claim. It asked anyone with credible information to come forward. The police said roads were blocked by youths in Eleme protesting over alleged unpaid obligations by companies, which officers dispersed, and by sanitation activities at Ubima, and that personnel were deployed to the rally venue once roads were cleared.",
     "## APC condemns violence",
-    "The APC Presidential Campaign Council, through its spokesman Dele Alake, condemned any form of violence against Atiku or any other candidate and asked security agencies to arrest and prosecute anyone behind the reported attack. It said campaigns should be a contest of ideas, not violence."
+    "The APC Presidential Campaign Council, through its spokesman Dele Alake, condemned any form of violence against Atiku or any other candidate and asked security agencies to arrest and prosecute anyone behind the reported attack. It said campaigns should be a contest of ideas, not violence.",
+    "## ADC demands independent probe",
+    "On 13 December, the ADC campaign rejected the police response and called for an independent investigation into the incident, saying live bullets were fired at Atiku's vehicle and others in his convoy. It said it would pursue the truth about who fired and who gave the orders, and mourned the two supporters it says were killed on their way to the rally."
    ],
    "added": "2026-12-12",
    "img": "img/adc-says-atiku-convoy-attacked-rivers-tn.jpg",
@@ -1348,7 +1375,7 @@
    "c": "celebs",
    "h": "IVD and Blessing CEO feud escalates with leaked audio as Nkechi Blessing weighs in",
    "p": "The public row between businessman IVD and relationship therapist Blessing CEO has escalated. IVD released an audio clip said to feature her discussing VeryDarkMan, and demanded a 70 percent share of income from content about them, while actress Nkechi Blessing mocked his ex.",
-   "n": 4,
+   "n": 5,
    "more": [
     "The audio began circulating on Instagram on 10 December.",
     "IVD's 70-30 claim about monetisation is his own account.",
@@ -1660,32 +1687,6 @@
    ],
    "added": "2026-12-10",
    "at": "2026-12-10T20:41Z"
-  },
-  {
-   "id": "barrister-wayne-vdm-handshake-video",
-   "c": "creators",
-   "h": "Barrister Wayne denies trying to shake VeryDarkMan's hand in viral video",
-   "p": "Lawyer Barrister Wayne says he never stretched out his hand to shake VeryDarkMan, insisting a viral video of their encounter has been misread. He also described VDM and his Ratel followers as content creators.",
-   "n": 1,
-   "more": [
-    "The encounter between the two went viral online.",
-    "Some users accused Wayne of contradicting his earlier stance.",
-    "Others defended him as someone who stands his ground."
-   ],
-   "body": [
-    "Lawyer Barrister Wayne has reportedly responded to reactions over his viral encounter with activist VeryDarkMan (VDM), insisting he never stretched out his hand to shake him.",
-    "## What he said",
-    "In a recent statement, Wayne is said to have argued that the interaction was being portrayed differently from what actually happened. He also described VDM and members of his Ratel movement as content creators.",
-    "## How people reacted",
-    "His clarification drew mixed reactions online. Some social media users questioned his explanation and accused him of trying to defend himself after the video spread. Others said he had contradicted his earlier position about not engaging with VDM, while a few defended the lawyer as someone who does not back down from confrontation.",
-    "## Background",
-    "The exchange has kept online conversation about the two men going."
-   ],
-   "added": "2026-12-10",
-   "img": "img/barrister-wayne-vdm-handshake-video-tn.jpg",
-   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-10T17:42Z"
   },
   {
    "id": "fifa-drops-peace-prize-2026",
