@@ -1,0 +1,22 @@
+{
+ "id": "meta-outage-whatsapp-instagram-restored",
+ "c": "world",
+ "h": "WhatsApp, Instagram and Facebook recover after widespread outage",
+ "p": "Meta's Instagram, Facebook and WhatsApp were returning to normal on Monday after an outage disrupted services for thousands of users in several countries. Business and ad tools were also affected.",
+ "n": 2,
+ "more": [
+  "Meta's AI agent, Muse, was also hit.",
+  "WhatsApp Business messaging tools were affected.",
+  "Downdetector logged reports across several countries."
+ ],
+ "body": [
+  "Meta's major platforms, including Instagram, Facebook and WhatsApp, were gradually returning to normal on Monday, 14 December 2026, after a widespread outage disrupted services for thousands of users in several countries.",
+  "## What was affected",
+  "According to outage-tracking site Downdetector and Meta's own status page, the disruption also hit Meta's artificial intelligence agent, Muse, and several business and advertising tools.",
+  "Meta's status page showed the company had resolved issues affecting parts of its WhatsApp Business Platform late on Sunday. Affected services included the Marketing Messages API and Coexistence messaging tools, which businesses use to send promotional messages and communicate with customers. Facebook Ads Manager and Meta's Marketing API were also affected.",
+  "## Why it matters",
+  "WhatsApp, Instagram and Facebook are widely used in Nigeria, including by small businesses to reach customers."
+ ],
+ "added": "2026-12-14",
+ "at": "2026-12-14T11:41Z"
+}

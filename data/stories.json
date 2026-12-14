@@ -1,5 +1,5 @@
 {
- "updated": "Updated 09:41 GMT",
+ "updated": "Updated 11:41 GMT",
  "date": "Monday, 14 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,130 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "nigeria-second-deadliest-armed-conflict-2026",
+   "c": "naija",
+   "h": "Nigeria ranked world's second-deadliest country for armed conflict in 2026",
+   "p": "A conflict monitor says more than 15,400 people were killed in conflict-related violence in Nigeria between January and November 2026, about 42 a day. Only Ukraine ranked deadlier.",
+   "n": 1,
+   "more": [
+    "Borno remains the country's deadliest state, the report says.",
+    "Nigeria reportedly moved up two places in the ranking.",
+    "About 100 million Nigerians are said to live near sites of violent incidents."
+   ],
+   "body": [
+    "Nigeria has been ranked the world's second-deadliest country for armed conflict in 2026, according to a report by the conflict monitoring group Armed Conflict Location and Event Data (ACLED). Only war-torn Ukraine ranked higher.",
+    "## The numbers",
+    "The report reportedly found that more than 15,400 people were killed in conflict-related violence in Nigeria from the start of 2026 to 30 November, an average of about 42 people a day, or one death every 34 minutes. Nigeria is said to have moved up two places in the ranking, with Borno State in the North-East remaining the deadliest region.",
+    "## What is driving it",
+    "The rise is linked to expanding jihadist activity, armed banditry and intercommunal clashes. Nigeria faces several threats at once, from insurgents in the North-East and armed gangs in the North-West to farmer-herder clashes in central states. Kidnapping for ransom is also widespread.",
+    "Researchers reportedly estimate that more than 100 million Nigerians, about 45 percent of the population, live within five kilometres of places where violent incidents have occurred.",
+    "## Context",
+    "The report comes after a week of deadly attacks, including killings in Plateau, an insurgent attack in Hong, Adamawa, and an assault on Customs officers in Yobe. Insecurity has become a major issue in the campaign ahead of the 16 January 2027 elections."
+   ],
+   "added": "2026-12-14",
+   "hot": 2,
+   "at": "2026-12-14T11:41Z"
+  },
+  {
+   "id": "wizkid-abuja-concert-chaos-fans-complain",
+   "c": "music",
+   "h": "Fans complain of chaos and insecurity at Wizkid's Abuja concert",
+   "p": "Fans who attended Wizkid's concert at Eagle Square in Abuja on 13 December have complained of poor organisation and security lapses, including crowds breaking barricades and phone snatching. Many praised the performance itself.",
+   "n": 2,
+   "more": [
+    "The concert was held at Eagle Square on Sunday night.",
+    "Some attendees say they felt unsafe as crowds ran at points.",
+    "Organisers have not publicly responded."
+   ],
+   "body": [
+    "Wizkid's concert at Eagle Square in Abuja on Sunday, 13 December 2026, has drawn sharp criticism from some fans who attended, with several describing poor organisation and security problems that left them feeling unsafe.",
+    "## What fans say",
+    "One attendee who posted a video on TikTok the next day described the event as badly disorganised. He said panicked crowds ran for safety at some points, and claimed people believed to be armed were seen snatching phones from guests. Others reportedly said some people broke through security barricades with little resistance from event staff.",
+    "The same fan said Wizkid's performance itself was enjoyable, but that everything around it was a disaster.",
+    "## A tense moment",
+    "A separate clip from the night showing a chaotic exchange between Wizkid and fans near the stage also drew reactions online.",
+    "## Background",
+    "The concert was promoted as part of a beer brand's celebration of Nigerian Breweries at 80. Organisers had not publicly responded to the complaints at the time of reporting."
+   ],
+   "added": "2026-12-14",
+   "hot": 3,
+   "at": "2026-12-14T11:41Z"
+  },
+  {
+   "id": "meta-outage-whatsapp-instagram-restored",
+   "c": "world",
+   "h": "WhatsApp, Instagram and Facebook recover after widespread outage",
+   "p": "Meta's Instagram, Facebook and WhatsApp were returning to normal on Monday after an outage disrupted services for thousands of users in several countries. Business and ad tools were also affected.",
+   "n": 2,
+   "more": [
+    "Meta's AI agent, Muse, was also hit.",
+    "WhatsApp Business messaging tools were affected.",
+    "Downdetector logged reports across several countries."
+   ],
+   "body": [
+    "Meta's major platforms, including Instagram, Facebook and WhatsApp, were gradually returning to normal on Monday, 14 December 2026, after a widespread outage disrupted services for thousands of users in several countries.",
+    "## What was affected",
+    "According to outage-tracking site Downdetector and Meta's own status page, the disruption also hit Meta's artificial intelligence agent, Muse, and several business and advertising tools.",
+    "Meta's status page showed the company had resolved issues affecting parts of its WhatsApp Business Platform late on Sunday. Affected services included the Marketing Messages API and Coexistence messaging tools, which businesses use to send promotional messages and communicate with customers. Facebook Ads Manager and Meta's Marketing API were also affected.",
+    "## Why it matters",
+    "WhatsApp, Instagram and Facebook are widely used in Nigeria, including by small businesses to reach customers."
+   ],
+   "added": "2026-12-14",
+   "hot": 5,
+   "at": "2026-12-14T11:41Z"
+  },
+  {
+   "id": "harry-kane-bbc-sports-personality-2026",
+   "c": "sport",
+   "h": "Harry Kane wins BBC Sports Personality of the Year",
+   "p": "England captain and Bayern Munich striker Harry Kane has been named 2026 BBC Sports Personality of the Year after a public vote. Sprinter Amy Hunt was runner-up.",
+   "n": 1,
+   "more": [
+    "Kane reportedly scored 73 goals in 65 games in 2025-26.",
+    "He won the Ballon d'Or in October.",
+    "He recently became England's most-capped men's player."
+   ],
+   "body": [
+    "England captain and Bayern Munich striker Harry Kane has been crowned 2026 BBC Sports Personality of the Year following a public vote at the awards ceremony at MediaCity in Salford on Sunday, 13 December.",
+    "## The result",
+    "Kane beat British sprinter Amy Hunt, who finished second, while double Winter Olympic gold medallist Matt Weston came third.",
+    "## A remarkable year",
+    "The 33-year-old was recognised for an outstanding 2025-26 season in which he reportedly scored 73 goals in 65 appearances for Bayern Munich and England, won the Bundesliga title and helped England win bronze at the FIFA World Cup.",
+    "He also won the Ballon d'Or in October, narrowly beating Kylian Mbappe, and last month became England's most-capped men's international, passing goalkeeper Peter Shilton's record of 125 appearances. Kane was unable to attend the ceremony in person."
+   ],
+   "added": "2026-12-14",
+   "hot": 9,
+   "at": "2026-12-14T11:41Z"
+  },
+  {
+   "id": "vdm-says-sowore-made-same-mistake",
+   "c": "creators",
+   "h": "VeryDarkMan says he cannot go into politics, claims Sowore made the same mistake",
+   "p": "Activist VeryDarkMan says he could never be a politician in Nigeria because he did not use his platform well, and claims AAC candidate Omoyele Sowore made the same mistake. He also referred to Femi Falana's failed governorship bid.",
+   "n": 1,
+   "more": [
+    "VDM said Sowore should have focused on politics early on.",
+    "He also mentioned Femi Falana's governorship bid.",
+    "Sowore is the AAC's presidential candidate for 2027."
+   ],
+   "body": [
+    "Social media activist VeryDarkMan (VDM) has reportedly said he could never become a politician in Nigeria, admitting he did not make the best use of the influence he built online.",
+    "## What he said",
+    "VDM made the remarks while discussing fellow activist and politician Omoyele Sowore, the African Action Congress (AAC) presidential candidate. He argued that Sowore made a similar mistake, saying that when Sowore first gained a platform he should have concentrated on politics instead of trying to follow the path of an activist.",
+    "He also referred to human rights lawyer Femi Falana, noting that Falana once ran for governor and lost.",
+    "## How people reacted",
+    "His comparison between his own approach to activism and Sowore's political journey drew attention online.",
+    "## Context",
+    "VDM has been in the news repeatedly this month, from flying a private jet to Naira Marley's concert to criticising Osun Governor Ademola Adeleke's promise of 1.5 million votes for President Tinubu. Sowore is running for president again in January 2027."
+   ],
+   "added": "2026-12-14",
+   "hot": 6,
+   "img": "img/vdm-says-sowore-made-same-mistake-tn.jpg",
+   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-14T11:41Z"
+  },
   {
    "id": "china-gansu-earthquake-61-dead",
    "c": "world",
@@ -34,7 +158,6 @@
     "A rescue team of more than 900 people, with 202 vehicles and 26 dogs, was reportedly sent to the area. President Xi Jinping, who is in Miami for the G-20 Summit, instructed rescuers to carry out thorough search operations, limit casualties and make sure those affected are kept warm."
    ],
    "added": "2026-12-14",
-   "hot": 4,
    "at": "2026-12-14T09:41Z"
   },
   {
@@ -58,7 +181,6 @@
     "The victories capped a memorable weekend for Nigerian fighters, coming hours after British-Nigerian boxer Anthony Joshua beat Tyson Fury in Cardiff."
    ],
    "added": "2026-12-14",
-   "hot": 3,
    "at": "2026-12-14T09:41Z"
   },
   {
@@ -81,15 +203,14 @@
     "The film is part of a crowded festive season at the box office, alongside Funke Akindele's The Four and Toyin Abraham's Bestie."
    ],
    "added": "2026-12-14",
-   "hot": 7,
    "at": "2026-12-14T09:41Z"
   },
   {
    "id": "chef-jackie-200-hour-cookathon-enugu",
    "c": "viral",
-   "h": "Enugu chef completes 200-hour cooking marathon",
+   "h": "Enugu chef hits 200 hours in cooking marathon, raises target to 250",
    "p": "Chef Chinoyelum Adaora Nwanekezie, known as Chef Jackie, has finished a 200-hour cooking marathon in Enugu, focused on Igbo dishes. Her attempt still needs Guinness World Records' review.",
-   "n": 1,
+   "n": 2,
    "more": [
     "She cooked from 5 December at the International Conference Centre, Enugu.",
     "Fans celebrated as she finished on 14 December.",
@@ -102,18 +223,20 @@
     "## What comes next",
     "Reaching the target number of hours is only part of the process. Anyone attempting a Guinness World Record must follow the organisation's guidelines and submit evidence, which assessors review before any record is confirmed.",
     "## Background",
-    "Nigerian cookathon attempts drew global attention in 2023, when chef Hilda Baci's cooking marathon put the country in the spotlight and sparked a wave of similar record attempts."
+    "Nigerian cookathon attempts drew global attention in 2023, when chef Hilda Baci's cooking marathon put the country in the spotlight and sparked a wave of similar record attempts.",
+    "## Target raised to 250 hours",
+    "Chef Jackie later said a kitchen mishap had affected her timing, meaning extra hours had to be added. She has now set a new target of 250 hours and thanked supporters in Enugu and beyond."
    ],
    "added": "2026-12-14",
-   "hot": 8,
-   "at": "2026-12-14T09:41Z"
+   "at": "2026-12-14T09:41Z",
+   "hot": 8
   },
   {
    "id": "peller-police-accident-content-trend",
    "c": "creators",
    "h": "Peller says police blamed him for trend of filming accidents for content",
    "p": "Streamer Peller says police contacted him and blamed him for starting the trend of content creators using accident scenes for online content. His comments have sparked debate about the practice.",
-   "n": 1,
+   "n": 2,
    "more": [
     "Peller said police told him other creators were copying him.",
     "The trend has drawn criticism for turning real incidents into entertainment.",
@@ -129,11 +252,11 @@
     "Peller is one of Nigeria's most popular live streamers, with a huge young following on TikTok. Earlier this month, AAC presidential candidate Omoyele Sowore invited him to stream together, an invitation Peller said he would accept only on certain conditions."
    ],
    "added": "2026-12-14",
-   "hot": 5,
    "img": "img/peller-police-accident-content-trend-tn.jpg",
    "alt": "Peller in a red and white star top",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-14T09:41Z"
+   "at": "2026-12-14T09:41Z",
+   "hot": 7
   },
   {
    "id": "reserves-drop-1bn-december",
@@ -156,8 +279,8 @@
     "The decline comes as the naira has weakened past N1,500 per dollar at the parallel market. The CBN has reportedly injected about $1.18 billion into the foreign exchange market in two weeks, and its governor has urged Nigerians not to panic, saying reserves peaked above $55 billion in September."
    ],
    "added": "2026-12-14",
-   "hot": 2,
-   "at": "2026-12-14T09:41Z"
+   "at": "2026-12-14T09:41Z",
+   "hot": 4
   },
   {
    "id": "man-utd-lose-relegation-derby-crystal-palace",
@@ -253,8 +376,7 @@
     "Governorship and state assembly elections hold on 6 February 2027, after the presidential and National Assembly polls on 16 January."
    ],
    "added": "2026-12-13",
-   "at": "2026-12-13T17:41Z",
-   "hot": 9
+   "at": "2026-12-13T17:41Z"
   },
   {
    "id": "ladi-akeredolu-ale-dies",
@@ -557,8 +679,7 @@
     "By the weekend, some filling stations had cut prices to as low as N1,130 per litre as depot prices fell further. MRS outlets sold at between N1,130 and N1,190, NNPC stations from about N1,140 to N1,190, and some independent marketers also went as low as N1,130."
    ],
    "added": "2026-12-13",
-   "at": "2026-12-13T09:41Z",
-   "hot": 6
+   "at": "2026-12-13T09:41Z"
   },
   {
    "id": "oyedepo-shiloh-prayer-2027-elections",
@@ -736,7 +857,9 @@
     "## ADC demands independent probe",
     "On 13 December, the ADC campaign rejected the police response and called for an independent investigation into the incident, saying live bullets were fired at Atiku's vehicle and others in his convoy. It said it would pursue the truth about who fired and who gave the orders, and mourned the two supporters it says were killed on their way to the rally.",
     "## Rivers ADC rejects police account",
-    "The party's Rivers chairman, Dr Chukwudi Dimkpa, rejected the police denial in a statement on 13 December, describing it as an attempt to play down what happened. The party alleged that roads to the stadium were barricaded and that tear gas and gunshots were fired at supporters. The police have maintained that they received no report of an attack on Atiku."
+    "The party's Rivers chairman, Dr Chukwudi Dimkpa, rejected the police denial in a statement on 13 December, describing it as an attempt to play down what happened. The party alleged that roads to the stadium were barricaded and that tear gas and gunshots were fired at supporters. The police have maintained that they received no report of an attack on Atiku.",
+    "## Why the ADC did not report to police",
+    "Speaking on television on 13 December, Atiku's spokesman Phrank Shaibu said the campaign did not report the incident to the Rivers State Police Command because it considers the command complicit, and rejected the police claim that no complaint or credible evidence existed. The police have not responded to that allegation."
    ],
    "added": "2026-12-12",
    "img": "img/adc-says-atiku-convoy-attacked-rivers-tn.jpg",
@@ -1329,7 +1452,7 @@
    "c": "naija",
    "h": "Train fares cut by half for Christmas and New Year travel",
    "p": "The Nigerian Railway Corporation says passenger train fares will drop by 50 percent from 17 December 2026 to 18 January 2027. The discount covers the Abuja-Kaduna, Lagos-Ibadan and Warri-Itakpe routes, plus mass transit services.",
-   "n": 2,
+   "n": 3,
    "more": [
     "The discount applies on both standard and narrow gauge lines.",
     "It runs from Thursday, 17 December to Monday, 18 January.",
@@ -1509,60 +1632,6 @@
    "at": "2026-12-11T11:41Z"
   },
   {
-   "id": "passports-exposed-nigeria-immigration-flaw",
-   "c": "naija",
-   "h": "Passports of Harry, Meghan, Gates and world leaders exposed via Nigeria immigration flaw",
-   "p": "A security researcher says flaws in immigration systems run by Nigeria and five other countries exposed passport and travel records of world figures, including Prince Harry, Meghan, Bill Gates and Emmanuel Macron. The UK says it is urgently investigating, and Nigeria's immigration service has responded.",
-   "n": 2,
-   "more": [
-    "The flaws were revealed at the Black Hat Europe conference in London.",
-    "The researcher says Nigeria's flaw has since been patched.",
-    "Sam Altman's details were reportedly reachable after his 2023 Lagos visit."
-   ],
-   "body": [
-    "Passport and travel records of world leaders, royals and business figures were exposed through security gaps in immigration systems run by Nigeria and five other countries, according to an independent cybersecurity researcher. Eaton Zveare presented his findings at the Black Hat Europe 2026 conference in London on Thursday, 10 December.",
-    "## Who was affected",
-    "The research said the flaws affected passport, visa and immigration platforms in Nigeria, Ethiopia, Fiji, Ghana, Sri Lanka and Zambia, exposing personal details of millions of travellers. Microsoft co-founder Bill Gates's records were in the Nigerian, Ethiopian and Zambian databases.",
-    "Others named include Prince Harry and Meghan, who visited Nigeria in 2024, Prince Edward, Queen Mary of Denmark, Crown Princess Victoria of Sweden, German President Frank-Walter Steinmeier, French President Emmanuel Macron, former UK prime ministers Boris Johnson and Tony Blair, and Indian Prime Minister Narendra Modi. OpenAI chief Sam Altman's details were reportedly reachable through Nigeria's system after his 2023 visit to Lagos; OpenAI has confirmed he was affected and replaced his passport.",
-    "## How it happened",
-    "Zveare said basic oversights, including missing authentication checks, left government systems open on the internet. He said unauthorised users could have reached sensitive records and, on some platforms, approved or rejected visa applications. He claimed the Nigerian flaw gave access to about 830,000 passport applications and hundreds of thousands of visa applications.",
-    "He said he warned US authorities last December, and they alerted Nigeria, which has since patched the flaw.",
-    "## Official responses",
-    "Downing Street said security officials were urgently investigating a potential breach. The Nigeria Immigration Service responded on social media, saying it has set up an Integrated Operations Centre that uses intelligence from several sources and AI-assisted analysis to detect suspicious activity early and respond quickly to new cyber threats."
-   ],
-   "added": "2026-12-11",
-   "at": "2026-12-11T09:41Z"
-  },
-  {
-   "id": "davido-chioma-only-one-who-can-say-no",
-   "c": "music",
-   "h": "Davido says Chioma is the one person who can tell him no",
-   "p": "Davido says his wife Chioma is the one person whose 'no' he always obeys, no matter how much money is involved. He also revealed he moved his friends and staff to another house after marriage for privacy.",
-   "n": 3,
-   "more": [
-    "He made the remarks on a podcast released on 10 December.",
-    "In another clip, he named his wife and his father as the only people he obeys.",
-    "His security team now stays outside his main home."
-   ],
-   "body": [
-    "Davido has revealed that his wife, Chioma, is the one person who can tell him no and get him to listen. The Afrobeats star made the remarks in a podcast conversation released on Thursday, 10 December 2026, and the clip quickly spread online.",
-    "## What he said",
-    "Asked when someone last told him no and there was nothing, not even money, he could do about it, Davido answered immediately that it was his wife. In another part of the conversation, he said the only people who can tell him no and make him keep quiet are his wife and his father.",
-    "## Life after marriage",
-    "In the same podcast, Davido explained that marriage changed his priorities. He said he used to have little personal space because so many people were always around him, so he moved most of his friends and staff to another house.",
-    "His security personnel now stay outside his main residence, and his long-time chef is one of the few people who stays inside the house with the family.",
-    "## Other talking points",
-    "The podcast has produced several talking points this week, including his claim that songwriter Peruzzi has earned him more than $30 million.",
-    "## On the 'Big Three'",
-    "In the same conversation, Davido said the biggest lie in the music industry is that Nigeria's top three stars cannot stand each other. He said fan bases and their loyal supporters keep the tension alive, while the artists themselves are far more cordial when they meet."
-   ],
-   "added": "2026-12-11",
-   "img": "img/davido-chioma-only-one-who-can-say-no-tn.jpg",
-   "alt": "Davido in a dark beanie and grey jacket",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T09:41Z"
-  },
-  {
    "id": "blessing-ceo-ivd-feud-escalates",
    "c": "celebs",
    "h": "IVD and Blessing CEO feud escalates with leaked audio as Nkechi Blessing weighs in",
@@ -1636,80 +1705,6 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T09:41Z"
-  },
-  {
-   "id": "portable-meets-peter-obi",
-   "c": "celebs",
-   "h": "Portable prostrates to greet Peter Obi, makes plea on the economy",
-   "p": "Singer Portable has been filmed prostrating to greet NDC candidate Peter Obi, who tried to lift him up. Portable used the moment to make an emotional appeal about the state of the economy.",
-   "n": 1,
-   "more": [
-    "The video spread on 11 December; it is not clear where it was filmed.",
-    "Portable previously said he would vote Tinubu even if Obi paid him N200m.",
-    "He had also told a story about an earlier flight encounter with Obi."
-   ],
-   "body": [
-    "Singer Habeeb Okikiola, popularly known as Portable, has reportedly had an unexpected meeting with Peter Obi, the presidential candidate of the Nigeria Democratic Congress (NDC). A video of the encounter began circulating on social media on Friday, 11 December 2026.",
-    "## What the video shows",
-    "In the clip, the Zazu singer is seen prostrating to greet Obi, who tries to help him back to his feet. Portable appears excited as he introduces the moment, saying he was meeting Obi, before making an emotional appeal about the country's economic situation.",
-    "The video did not reveal where the meeting took place or what brought the two men together.",
-    "## Why it caught attention",
-    "The meeting stood out because of Portable's earlier comments about the 2027 race. On a popular podcast, the singer said he would still vote for President Bola Tinubu even if Obi offered him N200 million to campaign for him.",
-    "He had also previously described an alleged encounter with Obi on a flight, claiming that he flew first class while the former governor sat in economy and only offered him a handshake."
-   ],
-   "added": "2026-12-11",
-   "img": "img/portable-meets-peter-obi-tn.jpg",
-   "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T06:41Z"
-  },
-  {
-   "id": "davido-says-peruzzi-made-him-30m",
-   "c": "music",
-   "h": "Davido says Peruzzi's songwriting has earned him over $30m",
-   "p": "Davido says songwriter Peruzzi's contributions to his music have earned him more than $30 million over the years. He also recalled receiving N20 million from Peruzzi as a birthday gift.",
-   "n": 1,
-   "more": [
-    "Davido made the remarks on a podcast released on 10 December.",
-    "Peruzzi is linked to hits such as Assurance, Risky and Unavailable.",
-    "Davido praised him for never demanding anything in return."
-   ],
-   "body": [
-    "Afrobeats star Davido has reportedly revealed how much he believes songwriter and singer Peruzzi has made him through his work on his songs. He spoke during an appearance on a podcast released on Thursday, 10 December 2026.",
-    "## What he said",
-    "According to Davido, Peruzzi's songwriting has generated more than $30 million for him over the years. Peruzzi has been linked to several of Davido's biggest records, including Assurance, Risky and Unavailable.",
-    "Davido also recalled receiving N20 million from Peruzzi as a birthday gift, and praised the songwriter for never demanding anything in return despite the success of the songs he wrote.",
-    "## Other remarks",
-    "In the same podcast, Davido is said to have spoken candidly about betrayal, including people he helped who later turned against him."
-   ],
-   "added": "2026-12-11",
-   "img": "img/davido-says-peruzzi-made-him-30m-tn.jpg",
-   "alt": "Davido in a dark beanie and grey jacket",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T06:41Z"
-  },
-  {
-   "id": "zuckerberg-chan-expecting-fourth-child",
-   "c": "world",
-   "h": "Mark Zuckerberg and Priscilla Chan expecting fourth child",
-   "p": "Meta founder Mark Zuckerberg and his wife Priscilla Chan have announced that they are expecting their fourth child. Zuckerberg shared a photo of Chan cradling her baby bump on Instagram.",
-   "n": 2,
-   "more": [
-    "The couple already have three daughters.",
-    "They have been married since 2012.",
-    "Zuckerberg's caption called his pregnant wife 'the cutest'."
-   ],
-   "body": [
-    "Meta founder Mark Zuckerberg and his wife, Priscilla Chan, are expecting their fourth child. The couple shared the news on Instagram on Thursday, 10 December 2026.",
-    "## The announcement",
-    "Zuckerberg, 42, posted a selfie of himself with Chan, 41, who wore a white T-shirt and rested a hand on her baby bump. He kept his caption short and sweet, describing his pregnant wife as the cutest.",
-    "## The family",
-    "The couple, who married in 2012, already have three daughters: Maxima, 10, August, 9, and Aurelia, 3. Chan is a paediatrician and philanthropist.",
-    "## A rare glimpse",
-    "Zuckerberg and Chan rarely put their children in the spotlight, but they have shared occasional glimpses of family life. Last November, Zuckerberg posted photos from the family's food-themed Halloween celebrations."
-   ],
-   "added": "2026-12-11",
-   "at": "2026-12-11T06:41Z"
   }
  ]
 }
