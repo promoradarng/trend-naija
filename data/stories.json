@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:41 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Monday, 14 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,56 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "timipre-sylva-reportedly-arrested-uk",
+   "c": "politics",
+   "h": "Ex-Bayelsa governor Timipre Sylva reportedly arrested in the UK",
+   "p": "Former Bayelsa governor and ex-petroleum minister Timipre Sylva has reportedly been arrested in the United Kingdom and is said to be held in Wandsworth Prison. The EFCC had earlier declared him wanted over an alleged $14.8 million fraud, which he has not been convicted of.",
+   "n": 2,
+   "more": [
+    "He is reportedly due before Westminster Magistrates' Court on 17 December.",
+    "There has been no official confirmation from UK authorities.",
+    "Sylva served as Minister of State for Petroleum Resources under Buhari."
+   ],
+   "body": [
+    "Former Bayelsa State Governor and ex-Minister of State for Petroleum Resources, Timipre Sylva, has reportedly been arrested in the United Kingdom. A source quoted in Nigerian media said he was arrested two days earlier and is being held at Wandsworth Prison in London, with an appearance at Westminster Magistrates' Court expected on 17 December 2026.",
+    "## Why he was reportedly held",
+    "According to the reports, the arrest relates to Sylva's status as a wanted person in Nigeria. The Economic and Financial Crimes Commission (EFCC) had earlier declared him wanted over an alleged $14.8 million fraud involving the Nigerian Content Development and Monitoring Board. He has not been convicted of any offence.",
+    "Sylva was also reportedly listed as a defendant in a separate case but was said to be at large.",
+    "## No official confirmation",
+    "There has been no official statement from UK authorities or from Sylva's representatives confirming the arrest or the reasons for it.",
+    "## Who he is",
+    "Sylva served as governor of Bayelsa State and later as Minister of State for Petroleum Resources under former President Muhammadu Buhari. He was a prominent figure in the APC."
+   ],
+   "added": "2026-12-14",
+   "hot": 1,
+   "at": "2026-12-14T14:41Z"
+  },
+  {
+   "id": "osun-gunmen-attack-bus-adeleke-orders-rescue",
+   "c": "naija",
+   "h": "Gunmen attack bus in Osun, kill passenger and abduct others",
+   "p": "Gunmen ambushed a commercial bus on the Ife-Ede road in Osun State on Sunday, killing at least one passenger and abducting others. Governor Ademola Adeleke has ordered security agencies to rescue the victims.",
+   "n": 2,
+   "more": [
+    "The attack happened near Agbungbu village.",
+    "Witnesses said the attackers took advantage of the poor road.",
+    "Amotekun and other agencies have been deployed."
+   ],
+   "body": [
+    "Gunmen killed at least one passenger and abducted an unknown number of others after ambushing a commercial bus at Agbungbu village along the Ife-Ede Road in Osun State on Sunday, 13 December 2026.",
+    "## What happened",
+    "According to witnesses, the attackers took advantage of the poor condition of the road to stop the bus. A man speaking in a video from near the scene described the attackers as armed robbers, and others suggested some passengers had been taken away.",
+    "## Government response",
+    "Governor Ademola Adeleke ordered security agencies to begin an immediate operation to find the missing passengers. His spokesman, Olawale Rasheed, said the governor had been briefed by his security team and had directed operatives, including the Amotekun Corps, to search the Sekona-Moro Road corridor.",
+    "Adeleke also commended the Commissioner of Police, Ibrahim Zungura, the Department of State Services and other security chiefs, saying operatives were already pursuing the suspects.",
+    "## Context",
+    "The attack comes as a new report ranks Nigeria as the world's second-deadliest country for armed conflict in 2026, with kidnapping for ransom widespread across many states."
+   ],
+   "added": "2026-12-14",
+   "hot": 6,
+   "at": "2026-12-14T14:41Z"
+  },
   {
    "id": "nigeria-second-deadliest-armed-conflict-2026",
    "c": "naija",
@@ -36,8 +86,8 @@
     "The report comes after a week of deadly attacks, including killings in Plateau, an insurgent attack in Hong, Adamawa, and an assault on Customs officers in Yobe. Insecurity has become a major issue in the campaign ahead of the 16 January 2027 elections."
    ],
    "added": "2026-12-14",
-   "hot": 2,
-   "at": "2026-12-14T11:41Z"
+   "at": "2026-12-14T11:41Z",
+   "hot": 3
   },
   {
    "id": "wizkid-abuja-concert-chaos-fans-complain",
@@ -61,8 +111,8 @@
     "The concert was promoted as part of a beer brand's celebration of Nigerian Breweries at 80. Organisers had not publicly responded to the complaints at the time of reporting."
    ],
    "added": "2026-12-14",
-   "hot": 3,
-   "at": "2026-12-14T11:41Z"
+   "at": "2026-12-14T11:41Z",
+   "hot": 5
   },
   {
    "id": "meta-outage-whatsapp-instagram-restored",
@@ -84,8 +134,8 @@
     "WhatsApp, Instagram and Facebook are widely used in Nigeria, including by small businesses to reach customers."
    ],
    "added": "2026-12-14",
-   "hot": 5,
-   "at": "2026-12-14T11:41Z"
+   "at": "2026-12-14T11:41Z",
+   "hot": 9
   },
   {
    "id": "harry-kane-bbc-sports-personality-2026",
@@ -107,7 +157,6 @@
     "He also won the Ballon d'Or in October, narrowly beating Kylian Mbappe, and last month became England's most-capped men's international, passing goalkeeper Peter Shilton's record of 125 appearances. Kane was unable to attend the ceremony in person."
    ],
    "added": "2026-12-14",
-   "hot": 9,
    "at": "2026-12-14T11:41Z"
   },
   {
@@ -132,7 +181,6 @@
     "VDM has been in the news repeatedly this month, from flying a private jet to Naira Marley's concert to criticising Osun Governor Ademola Adeleke's promise of 1.5 million votes for President Tinubu. Sowore is running for president again in January 2027."
    ],
    "added": "2026-12-14",
-   "hot": 6,
    "img": "img/vdm-says-sowore-made-same-mistake-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
@@ -228,8 +276,7 @@
     "Chef Jackie later said a kitchen mishap had affected her timing, meaning extra hours had to be added. She has now set a new target of 250 hours and thanked supporters in Enugu and beyond."
    ],
    "added": "2026-12-14",
-   "at": "2026-12-14T09:41Z",
-   "hot": 8
+   "at": "2026-12-14T09:41Z"
   },
   {
    "id": "peller-police-accident-content-trend",
@@ -255,8 +302,7 @@
    "img": "img/peller-police-accident-content-trend-tn.jpg",
    "alt": "Peller in a red and white star top",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-14T09:41Z",
-   "hot": 7
+   "at": "2026-12-14T09:41Z"
   },
   {
    "id": "reserves-drop-1bn-december",
@@ -280,7 +326,7 @@
    ],
    "added": "2026-12-14",
    "at": "2026-12-14T09:41Z",
-   "hot": 4
+   "hot": 8
   },
   {
    "id": "man-utd-lose-relegation-derby-crystal-palace",
@@ -866,7 +912,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-12T17:41Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "oyo-13th-month-salary-december",
@@ -967,7 +1013,7 @@
    "c": "naija",
    "h": "Ex-police officer sentenced to death for killing Mene Ogidi dies in prison",
    "p": "Former ASP Nuhu Usman, who was sentenced to death for killing Delta musician Mene Ogidi, has reportedly died in custody. Activist Harrison Gwamnishu shared the news on Saturday.",
-   "n": 2,
+   "n": 3,
    "more": [
     "Usman was reportedly held in a condemned cell at Warri prison.",
     "He was brought to court on a stretcher days before his sentencing.",
@@ -980,33 +1026,39 @@
     "## Failing health",
     "The death came just days after Gwamnishu shared photos of Usman lying on a stretcher in court, visibly ill, with leg braces and an oxygen cylinder beside him. Gwamnishu had said Usman fell seriously ill in prison. The judge, concerned that he might not survive to the original date, brought the judgment forward and refused to postpone it.",
     "## Background",
-    "Usman was convicted of the killing of Oghenemine 'Mene' Ogidi, a case that drew wide public attention and was championed by Gwamnishu, who campaigned for justice for the musician's family. The court sentenced the officer to death earlier this month."
+    "Usman was convicted of the killing of Oghenemine 'Mene' Ogidi, a case that drew wide public attention and was championed by Gwamnishu, who campaigned for justice for the musician's family. The court sentenced the officer to death earlier this month.",
+    "## Correctional service opens probe",
+    "The Nigerian Correctional Service has opened an investigation into his death. Its spokesperson, Jane Osuji, said he died early on Saturday, 12 December, at the custodial centre in Warri, and that records showed he had repeatedly refused food and medication despite efforts by officials, medical staff and relatives. He had been held since June 2026, and the court sentenced him on 8 December for the killing of 28-year-old Oghenemine Ogidi in Effurun in April."
    ],
    "added": "2026-12-12",
-   "at": "2026-12-12T14:41Z"
+   "at": "2026-12-12T14:41Z",
+   "hot": 7
   },
   {
    "id": "the-four-box-office-records-uk-us",
    "c": "celebs",
-   "h": "Funke Akindele's The Four breaks Nollywood box office records abroad",
+   "h": "Funke Akindele's The Four sets Nollywood opening-weekend record",
    "p": "Funke Akindele's new film The Four: No One Fights Alone has recorded the biggest opening week ever for a Nollywood title in the UK and Ireland, earning £88,658. It also made $167,663 in the US and Canada in its first week.",
-   "n": 1,
+   "n": 2,
    "more": [
     "The figures were shared by the film's distributor on 11 December.",
     "Preview screenings in Nigeria made N32.4 million.",
     "The film is showing at ODEON cinemas in the UK and Ireland."
    ],
    "body": [
-    "Funke Akindele's new film, The Four: No One Fights Alone, has reportedly posted the biggest opening week ever recorded by a Nollywood title in the United Kingdom and Ireland, earning £88,658, according to its distributor, FilmOne Entertainment.",
+    "Funke Akindele's new film, The Four: No One Fights Alone, has posted the biggest opening week ever recorded by a Nollywood title in the United Kingdom and Ireland, earning £88,658, according to its distributor, FilmOne Entertainment.",
     "## Strong start abroad",
     "In the same week, the film reportedly took $167,663 in the United States and Canada. FilmOne shared the figures on social media on Friday, 11 December, thanking diaspora audiences and describing the numbers as a milestone for the Nigerian film industry. The film is showing at ODEON cinemas in the UK and Ireland.",
     "## At home",
     "In Nigeria, preview screenings on Wednesday and Thursday reportedly brought in N32.4 million from 3,821 admissions, placing it third on the box office chart for 7 to 10 December ahead of its nationwide release.",
     "## About the film",
-    "Akindele wrote, directed and produced the film, which follows a woman named Esosa and three loyal friends who join forces to protect the future of a young man they care about. Before its release, she urged fans not to record or share clips from cinema screenings to protect the film from piracy."
+    "Akindele wrote, directed and produced the film, which follows a woman named Esosa and three loyal friends who join forces to protect the future of a young man they care about. Before its release, she urged fans not to record or share clips from cinema screenings to protect the film from piracy.",
+    "## Record weekend at home",
+    "In Nigeria, the film took N279 million in its opening weekend, which its distributor called the biggest opening weekend in Nollywood history. It also made about N122 million in a single day and recorded 36,671 admissions, the highest for any film released in 2026. The distributor said it is Funke Akindele's sixth opening-weekend box office record."
    ],
    "added": "2026-12-12",
-   "at": "2026-12-12T14:41Z"
+   "at": "2026-12-12T14:41Z",
+   "hot": 4
   },
   {
    "id": "supreme-court-upholds-ndubueze-imo-north",
@@ -1630,56 +1682,6 @@
    ],
    "added": "2026-12-11",
    "at": "2026-12-11T11:41Z"
-  },
-  {
-   "id": "blessing-ceo-ivd-feud-escalates",
-   "c": "celebs",
-   "h": "IVD and Blessing CEO feud escalates with leaked audio as Nkechi Blessing weighs in",
-   "p": "The public row between businessman IVD and relationship therapist Blessing CEO has escalated. IVD released an audio clip said to feature her discussing VeryDarkMan, and demanded a 70 percent share of income from content about them, while actress Nkechi Blessing mocked his ex.",
-   "n": 5,
-   "more": [
-    "The audio began circulating on Instagram on 10 December.",
-    "IVD's 70-30 claim about monetisation is his own account.",
-    "Nkechi Blessing has publicly sided with IVD."
-   ],
-   "body": [
-    "The online feud between businessman Ikechukwu Ogbonna, known as IVD, and relationship therapist Blessing Okoro, known as Blessing CEO, has escalated after a string of posts from both sides this week.",
-    "## The leaked audio",
-    "An audio recording began circulating on Instagram on 10 December, apparently released by IVD. In it, voices can be heard discussing how to deal with activist VeryDarkMan (VDM), with Blessing CEO describing her approach as deliberate and calculated. A second part of the recording reportedly features her speaking to a lawyer linked to VDM.",
-    "## The monetisation demand",
-    "IVD also asked his followers to tag Blessing CEO in a video, claiming he was entitled to the larger share of revenue from online content involving the two of them. The proposed 70-30 split is his own account and has not been confirmed by her.",
-    "## Nkechi Blessing joins in",
-    "Nollywood actress Nkechi Blessing reacted to IVD's post with a comment mocking Blessing CEO. IVD replied in a playful tone, and the actress has since appeared to throw her support behind him as the row continues.",
-    "## Background",
-    "The two were once in a relationship, and their break-up has played out publicly, drawing heavy attention online.",
-    "## VeryDarkMan reacts",
-    "VeryDarkMan responded to the leaked audio on Instagram on 12 December, saying he was not caught unaware and had warned her to build a real brand instead of chasing attention. He also criticised some of those now piling on her."
-   ],
-   "added": "2026-12-11",
-   "img": "img/blessing-ceo-ivd-feud-escalates-tn.jpg",
-   "alt": "Blessing CEO with long wavy hair, resting her chin on her hand",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-11T09:41Z"
-  },
-  {
-   "id": "adekunle-gold-pick-up-dangote-rabiu-dance",
-   "c": "music",
-   "h": "Dangote and Rabiu dance as Adekunle Gold sings 'Pick Up' to them",
-   "p": "A video of Adekunle Gold performing his hit 'Pick Up', which mentions Aliko Dangote, with Dangote and Abdulsamad Rabiu dancing beside him has gone viral. Rabiu even recorded part of the moment on his phone.",
-   "n": 2,
-   "more": [
-    "The clip surfaced on Instagram on 10 December.",
-    "Dangote reportedly hesitated before Rabiu pulled him up to dance.",
-    "The song's lyrics reference Dangote's wealth."
-   ],
-   "body": [
-    "A video of singer Adekunle Gold sharing the dance floor with two of Africa's richest men has reportedly gone viral after it surfaced on Instagram on Thursday, 10 December 2026.",
-    "## What happened",
-    "The clip shows Adekunle Gold performing his popular song 'Pick Up' at an event. The song references Aliko Dangote and his great wealth as the singer asks God to answer his prayers, and Dangote happened to be in the room.",
-    "When he reached the verse that mentions the billionaire, Adekunle Gold walked over to where Dangote and fellow business mogul Abdulsamad Rabiu were seated. Dangote appeared hesitant at first, but Rabiu quickly pulled him up, and the two men danced alongside the singer. At some points, Rabiu is said to have pulled out his phone to record the moment."
-   ],
-   "added": "2026-12-11",
-   "at": "2026-12-11T09:41Z"
   },
   {
    "id": "diesel-price-falls-n1485-depots",
