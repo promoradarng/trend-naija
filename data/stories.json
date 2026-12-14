@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Sunday, 13 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Monday, 14 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,55 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "man-utd-lose-relegation-derby-crystal-palace",
+   "c": "sport",
+   "h": "Manchester United lose 'relegation derby' 2-1 at Crystal Palace",
+   "p": "Manchester United fell to a 2-1 defeat at Crystal Palace in a clash between the Premier League's bottom two sides. Jean-Philippe Mateta scored twice before Bryan Mbeumo pulled one back late.",
+   "n": 1,
+   "more": [
+    "United started the day 19th and Palace 20th in the table.",
+    "Marcus Rashford returned from injury to set up Mbeumo's goal.",
+    "It was Pochettino's fourth defeat in five league games."
+   ],
+   "body": [
+    "Manchester United suffered a 2-1 defeat at Crystal Palace on matchday 15 of the 2026/27 Premier League season, in a game billed as a battle between the bottom two clubs. United went into the match 19th and Palace 20th, with fans dubbing it the 'relegation derby'.",
+    "## How the game went",
+    "French forward Jean-Philippe Mateta opened the scoring at Selhurst Park in the 35th minute from a Dario Osorio assist. The same pair combined again in the 59th minute, with Osorio setting up Mateta for his second.",
+    "United pulled one back in the 81st minute when Marcus Rashford, returning from injury, set up Bryan Mbeumo, but they could not find an equaliser.",
+    "## Pochettino's reaction",
+    "Speaking after the game, manager Mauricio Pochettino reportedly admitted his side lacked ruthlessness in front of goal, pointing to poor finishing and costly errors as the deciding factors.",
+    "## Pressure mounts",
+    "The defeat was reportedly Pochettino's fourth in five Premier League games, adding to the pressure on the manager."
+   ],
+   "added": "2026-12-14",
+   "hot": 5,
+   "at": "2026-12-14T06:41Z"
+  },
+  {
+   "id": "apc-sweeps-ekiti-council-elections",
+   "c": "politics",
+   "h": "APC sweeps all chairmanship and councillor seats in Ekiti council polls",
+   "p": "The APC won every chairmanship seat across Ekiti's 16 local governments and 22 LCDAs, plus all 177 councillor seats, in elections held on Saturday. The state electoral commission announced the results on Sunday.",
+   "n": 2,
+   "more": [
+    "The results were announced in Ado-Ekiti on 13 December.",
+    "The electoral commission praised the peaceful conduct of the polls.",
+    "Ekiti is governed by the APC's Biodun Oyebanji."
+   ],
+   "body": [
+    "The All Progressives Congress (APC) has won every chairmanship position across Ekiti State's 16 local government areas and 22 Local Council Development Areas, as well as all 177 councillor seats, in council elections held on Saturday, 12 December 2026.",
+    "## The announcement",
+    "The chairman of the Ekiti State Independent Electoral Commission (EKSIEC), retired Justice Cornelius Akintayo, announced the results on Sunday, 13 December, at the commission's office in Ado-Ekiti, after returning officers from each council area presented their collated results.",
+    "## Peaceful exercise",
+    "Akintayo credited the peaceful conduct of the elections to thorough training for ad hoc staff, and thanked residents, political parties, security agencies and the media for their roles.",
+    "## Context",
+    "Ekiti is governed by the APC's Biodun Oyebanji. The national presidential election holds on 16 January 2027."
+   ],
+   "added": "2026-12-14",
+   "hot": 7,
+   "at": "2026-12-14T06:41Z"
+  },
   {
    "id": "yobe-4784-mahamid-arab-refugees-niger",
    "c": "naija",
@@ -37,8 +86,8 @@
     "Residents and community leaders have raised concerns about security in the border area."
    ],
    "added": "2026-12-13",
-   "hot": 3,
-   "at": "2026-12-13T20:41Z"
+   "at": "2026-12-13T20:41Z",
+   "hot": 4
   },
   {
    "id": "court-voids-ndc-primaries-enugu",
@@ -63,7 +112,7 @@
    ],
    "added": "2026-12-13",
    "at": "2026-12-13T17:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "ladi-akeredolu-ale-dies",
@@ -87,8 +136,7 @@
     "He is survived by his wife, children, brother and other members of the extended family. The family said funeral arrangements would be announced later and asked for privacy as they mourn."
    ],
    "added": "2026-12-13",
-   "at": "2026-12-13T17:41Z",
-   "hot": 5
+   "at": "2026-12-13T17:41Z"
   },
   {
    "id": "christian-leaders-north-west-endorse-tinubu",
@@ -111,7 +159,7 @@
    ],
    "added": "2026-12-13",
    "at": "2026-12-13T17:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "asake-mother-prayer-o2-documentary",
@@ -131,8 +179,7 @@
     "In the clip, his mother congratulates him on his preparations for the show before launching into a heartfelt prayer, with Quranic recitations, asking God to surround him with mercy and protection. She extended the blessing to everyone who would attend the concert and called him her sweetheart."
    ],
    "added": "2026-12-13",
-   "at": "2026-12-13T17:41Z",
-   "hot": 9
+   "at": "2026-12-13T17:41Z"
   },
   {
    "id": "opposition-coalition-inec-readiness-report",
@@ -156,7 +203,7 @@
    ],
    "added": "2026-12-13",
    "at": "2026-12-13T14:41Z",
-   "hot": 4
+   "hot": 6
   },
   {
    "id": "dangote-loses-5-4bn-refinery-shares-fall",
@@ -182,7 +229,7 @@
    ],
    "added": "2026-12-13",
    "at": "2026-12-13T14:41Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "sokoto-lawmaker-habibu-modachi-dies",
@@ -272,8 +319,7 @@
     "Embarrassed by the public snub, Nneoma took to Instagram to vent. She accused Untouchable of inviting her to his wedding only to disgrace her, and criticised the bride, claiming she was already showing bad character just hours into her marriage."
    ],
    "added": "2026-12-13",
-   "at": "2026-12-13T11:41Z",
-   "hot": 8
+   "at": "2026-12-13T11:41Z"
   },
   {
    "id": "toyin-abraham-bestie-dedicated-pete-edochie",
@@ -349,9 +395,9 @@
   {
    "id": "petrol-pump-prices-fall-abuja",
    "c": "naija",
-   "h": "Petrol pump prices fall again as major marketers cut rates",
+   "h": "Petrol drops to as low as N1,130 per litre as price war heats up",
    "p": "Major fuel retailers including MRS, AA Rano and NIPCO have reduced their pump prices in Abuja and nearby areas. Petrol now sells for between N1,190 and N1,260 per litre in the area.",
-   "n": 2,
+   "n": 3,
    "more": [
     "AA Rano made the biggest cut, by N50 to N1,200 per litre.",
     "MRS cut by N12 to N1,243, and NIPCO by N15 to N1,225.",
@@ -365,10 +411,13 @@
     "## Why prices are falling",
     "The reductions follow falling wholesale prices at depots and a drop in global crude oil prices, raising hopes of further cuts. Earlier this week, diesel prices also fell after Dangote's refinery cut its gantry price, while NNPC's price in Abuja dropped to N1,190 per litre.",
     "## Mixed picture",
-    "Cooking gas has moved the other way, with Dangote's refinery raising its LPG price by 10 percent earlier in the week."
+    "Cooking gas has moved the other way, with Dangote's refinery raising its LPG price by 10 percent earlier in the week.",
+    "## Price war deepens",
+    "By the weekend, some filling stations had cut prices to as low as N1,130 per litre as depot prices fell further. MRS outlets sold at between N1,130 and N1,190, NNPC stations from about N1,140 to N1,190, and some independent marketers also went as low as N1,130."
    ],
    "added": "2026-12-13",
-   "at": "2026-12-13T09:41Z"
+   "at": "2026-12-13T09:41Z",
+   "hot": 2
   },
   {
    "id": "oyedepo-shiloh-prayer-2027-elections",
@@ -520,7 +569,7 @@
    "c": "elections",
    "h": "ADC alleges attack on Atiku convoy in Rivers; police say no report received",
    "p": "The ADC says gunmen fired at Atiku Abubakar's vehicle in Rivers State and two supporters were killed on their way to the Port Harcourt rally. Rivers police say they have received no report of such an attack, and the APC campaign has condemned any violence and called for arrests.",
-   "n": 3,
+   "n": 4,
    "more": [
     "The campaign says trucks were parked to block the convoy's route on the airport road.",
     "It has asked the Inspector-General of Police to preserve evidence and investigate.",
@@ -544,7 +593,9 @@
     "## APC condemns violence",
     "The APC Presidential Campaign Council, through its spokesman Dele Alake, condemned any form of violence against Atiku or any other candidate and asked security agencies to arrest and prosecute anyone behind the reported attack. It said campaigns should be a contest of ideas, not violence.",
     "## ADC demands independent probe",
-    "On 13 December, the ADC campaign rejected the police response and called for an independent investigation into the incident, saying live bullets were fired at Atiku's vehicle and others in his convoy. It said it would pursue the truth about who fired and who gave the orders, and mourned the two supporters it says were killed on their way to the rally."
+    "On 13 December, the ADC campaign rejected the police response and called for an independent investigation into the incident, saying live bullets were fired at Atiku's vehicle and others in his convoy. It said it would pursue the truth about who fired and who gave the orders, and mourned the two supporters it says were killed on their way to the rally.",
+    "## Rivers ADC rejects police account",
+    "The party's Rivers chairman, Dr Chukwudi Dimkpa, rejected the police denial in a statement on 13 December, describing it as an attempt to play down what happened. The party alleged that roads to the stadium were barricaded and that tear gas and gunshots were fired at supporters. The police have maintained that they received no report of an attack on Atiku."
    ],
    "added": "2026-12-12",
    "img": "img/adc-says-atiku-convoy-attacked-rivers-tn.jpg",
@@ -1594,31 +1645,6 @@
    "at": "2026-12-11T06:41Z"
   },
   {
-   "id": "bank-customers-demand-refunds-cbn-audit",
-   "c": "naija",
-   "h": "Bank customers demand refunds as CBN prepares audit of charges",
-   "p": "Bank customers and analysts are urging the Central Bank and the National Assembly to punish banks for excessive and unauthorised deductions. The Senate has ordered the CBN to audit bank charges over the past two years and ensure refunds.",
-   "n": 1,
-   "more": [
-    "The Senate resolution was passed on 2 December.",
-    "The audit is expected to take 60 days.",
-    "Customers want the findings published and charges made uniform."
-   ],
-   "body": [
-    "Bank customers have reportedly called on the Central Bank of Nigeria (CBN) and the National Assembly to impose tougher penalties on banks found guilty of excessive, duplicate or unauthorised deductions from customers' accounts.",
-    "## The Senate's directive",
-    "The calls follow a Senate resolution on 2 December 2026 directing the CBN to audit bank charges over the past 24 months and make sure wrongly debited customers get refunds. The audit, expected to take 60 days, is meant to identify questionable deductions, establish how many customers were affected and compel banks to return money taken in breach of approved guidelines.",
-    "## What experts say",
-    "A financial institutions analyst at a ratings agency described the directive as a welcome step that could improve transparency and confidence in the banking sector. The head of a financial journalism centre urged the CBN to publish its findings, saying some charges may be legitimate but others need closer scrutiny.",
-    "## What customers say",
-    "Some customers said the intervention was overdue, arguing that frequent deductions discourage people from keeping money in banks. One recalled being debited for a failed ATM transaction. Others called for lower and uniform charges, and said low-income earners and pensioners suffer most from repeated deductions. They argued that customers should not have to chase refunds when banks already hold their transaction records.",
-    "## What happens next",
-    "The audit is expected to run for 60 days from the Senate's directive."
-   ],
-   "added": "2026-12-10",
-   "at": "2026-12-10T20:41Z"
-  },
-  {
    "id": "nestle-confirms-cybersecurity-breach",
    "c": "world",
    "h": "Nestlé confirms hackers accessed staff and customer data",
@@ -1687,29 +1713,6 @@
    ],
    "added": "2026-12-10",
    "at": "2026-12-10T20:41Z"
-  },
-  {
-   "id": "fifa-drops-peace-prize-2026",
-   "c": "sport",
-   "h": "FIFA will not award its Peace Prize in 2026 after Trump controversy",
-   "p": "FIFA has decided not to hand out its Peace Prize this year and has delayed a decision on the award's future until 2027. The prize was first given to US President Donald Trump in December 2025.",
-   "n": 1,
-   "more": [
-    "Trump received the prize at the World Cup draw in Washington in 2025.",
-    "FIFA president Gianni Infantino faced criticism over the award.",
-    "A FIFA committee has recommended considering alternatives."
-   ],
-   "body": [
-    "FIFA has reportedly decided not to award its Peace Prize in 2026, following controversy over its first edition, which went to US President Donald Trump last year. The football body is also said to have postponed a decision on the award's future until 2027, leaving open the possibility that it could be scrapped or redesigned.",
-    "## What happened",
-    "FIFA's Football Social Responsibility Committee has reportedly recommended that the organisation's leadership consider alternative proposals for the award. The recommendation comes amid concerns among FIFA officials about how the prize was created and why its first edition went to the US President.",
-    "## Background",
-    "Trump received the award from FIFA president Gianni Infantino during the draw for the 2026 World Cup at the Kennedy Center in Washington on 5 December 2025. Infantino praised Trump's efforts at the time, but the decision drew wide criticism.",
-    "## What happens next",
-    "The future of the award will be decided in 2027."
-   ],
-   "added": "2026-12-10",
-   "at": "2026-12-10T17:42Z"
   }
  ]
 }
