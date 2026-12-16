@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:42 GMT",
- "date": "Tuesday, 15 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Wednesday, 16 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,77 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "ice-3000-christmas-bonus-self-deport",
+   "c": "world",
+   "h": "US offers undocumented migrants $3,000 'Christmas bonus' and free flights to leave",
+   "p": "US Immigration and Customs Enforcement is offering free flights and a $3,000 payment to undocumented migrants who leave the country voluntarily, booked through the CBP Home app.",
+   "n": 2,
+   "more": [
+    "The payment is made only after departure is confirmed.",
+    "The offer was promoted with a retro 'ICE Airlines' video.",
+    "It is part of the Trump administration's push for voluntary departures."
+   ],
+   "body": [
+    "US Immigration and Customs Enforcement (ICE) has offered undocumented migrants a $3,000 \"Christmas bonus\" and free flights if they leave the United States voluntarily.",
+    "## The offer",
+    "The agency announced the incentive on its official X account on Monday, 14 December 2026, telling migrants they could leave \"on your own terms\" by booking a return trip through the CBP Home app. The post came with a Christmas-themed, retro-style video advertising holiday flights on \"ICE Airlines\".",
+    "## How it works",
+    "Migrants who want to take up the offer must register their intention to leave through the CBP Home app, which is run by US Customs and Border Protection and has previously been used for immigration check-ins. The Department of Homeland Security then helps with travel arrangements, provides the flight and assists with travel documents. The $3,000 payment is released only after the government confirms the person has left the country.",
+    "## Why it matters",
+    "The programme is part of President Donald Trump's wider immigration strategy, which encourages people without legal status to leave on their own rather than face arrest, detention and formal deportation. The cash and free airfare are a significant incentive, particularly for migrants from countries where $3,000 is a large sum."
+   ],
+   "added": "2026-12-16",
+   "hot": 4,
+   "at": "2026-12-16T06:42Z"
+  },
+  {
+   "id": "ted-abudu-filmone-row-funke-record",
+   "c": "celebs",
+   "h": "Mo Abudu's daughter Ted clashes with FilmOne over caption on Funke Akindele's box office record",
+   "p": "Ted Abudu, daughter of media executive Mo Abudu, has criticised FilmOne over a caption celebrating Funke Akindele's latest box office record, saying it took a swipe at other industry players. A FilmOne executive hit back in the comments.",
+   "n": 1,
+   "more": [
+    "Ted congratulated Funke but called the caption distasteful.",
+    "FilmOne's Zeenat Akinlolu told critics to 'wear the shade with pride'.",
+    "She also accused some rivals of unhealthy competition behind closed doors."
+   ],
+   "body": [
+    "Ted Abudu, the daughter of media executive Mo Abudu, has reportedly called out film distributor FilmOne over a caption on its post celebrating Funke Akindele's latest box office record.",
+    "## What Ted said",
+    "In an Instagram post, Ted questioned who the caption was aimed at, saying it appeared to take a dig at other industry players who had long pushed boundaries and set standards in Nollywood. While congratulating Akindele on her success, she said there was no need to belittle others' achievements to make a new record look bigger, describing the caption as \"distasteful\" and disappointing.",
+    "She urged industry leaders to celebrate collective progress rather than take swipes at each other, saying success should not come at the expense of those who had helped build the industry.",
+    "## FilmOne's response",
+    "FilmOne's Zeenat Akinlolu replied in the comments, telling Ted that anyone who felt targeted should wear the shade with pride. She accused some industry players of promoting healthy competition in public while competing unfairly behind closed doors, and said those described as industry leaders should acknowledge the people who sustained Nollywood before their return to it."
+   ],
+   "added": "2026-12-16",
+   "hot": 7,
+   "at": "2026-12-16T06:42Z"
+  },
+  {
+   "id": "messi-third-straight-mls-mvp",
+   "c": "sport",
+   "h": "Messi named MLS Most Valuable Player for a record third straight year",
+   "p": "Lionel Messi has won the MLS Most Valuable Player award for the third season in a row, the first player to do so, after scoring 26 goals and providing 17 assists for Inter Miami.",
+   "n": 1,
+   "more": [
+    "He received 79.11 percent of the votes.",
+    "He also won the Golden Boot for the second year running.",
+    "Nashville's Hany Mukhtar finished second."
+   ],
+   "body": [
+    "Argentine star Lionel Messi has reportedly been named Major League Soccer's Most Valuable Player for the third consecutive season, becoming the first player in the league's history to win the award three times.",
+    "## The award",
+    "The 39-year-old Inter Miami captain was announced as the winner of the 2026 Landon Donovan MLS MVP award on Tuesday, 15 December. He also won it in 2024 and 2025. The award was introduced in 1996.",
+    "## His season",
+    "Messi finished the 2026 regular season with 26 goals and 17 assists in 31 appearances. His 43 goal contributions were the most in the league and earned him the Golden Boot for the second year in a row. He also became the first player in MLS history to record at least 40 goal contributions in three straight seasons.",
+    "## The vote",
+    "Messi received 79.11 percent of the votes from MLS players, club technical staff and media. Nashville SC midfielder Hany Mukhtar was second with 10.93 percent, and FC Cincinnati's Evander third with 2.02 percent.",
+    "Messi is an eight-time Ballon d'Or winner and joined Inter Miami in 2023."
+   ],
+   "added": "2026-12-16",
+   "at": "2026-12-16T06:42Z"
+  },
   {
    "id": "nnpc-cedes-51-percent-refineries-chinese-consortium",
    "c": "naija",
@@ -36,8 +107,8 @@
     "President Bola Tinubu commended the NNPC board and management for moving the partnership from a memorandum to a collaboration agreement. He described it as an important step towards securing the expertise, investment and operating capacity needed to restore the refineries to sustainable and commercially viable operation."
    ],
    "added": "2026-12-15",
-   "hot": 2,
-   "at": "2026-12-15T20:42Z"
+   "at": "2026-12-15T20:42Z",
+   "hot": 2
   },
   {
    "id": "fg-grants-citizenship-119-foreigners",
@@ -59,8 +130,8 @@
     "Four British nationals and five Americans were among those naturalised, while three Americans and one British national were among those granted citizenship by registration. The rest of the beneficiaries held citizenship of 30 other countries."
    ],
    "added": "2026-12-15",
-   "hot": 5,
-   "at": "2026-12-15T20:42Z"
+   "at": "2026-12-15T20:42Z",
+   "hot": 6
   },
   {
    "id": "court-dismisses-nwoko-suit-okowa-delta-north",
@@ -84,11 +155,11 @@
     "The judgment came on the same day the Court of Appeal restored Governor Hope Uzodimma as the APC candidate for Imo West, also on the grounds that the challenge against him was filed outside the 14-day window."
    ],
    "added": "2026-12-15",
-   "hot": 7,
    "img": "img/court-dismisses-nwoko-suit-okowa-delta-north-tn.jpg",
    "alt": "Ifeanyi Okowa in a red cap and glasses",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-15T20:42Z"
+   "at": "2026-12-15T20:42Z",
+   "hot": 9
   },
   {
    "id": "lassa-fever-deaths-283-2026",
@@ -138,7 +209,6 @@
     "Akindele does appear in the sequel, playing Asa, the leader of the Asa clan. Other new cast members include Kaffy, Kie Kie, Bidemi Kosoko and Kiitan Bukola. The original Jagun Jagun became one of the most-watched Nigerian films on Netflix after its release, raising expectations for the follow-up."
    ],
    "added": "2026-12-15",
-   "hot": 9,
    "at": "2026-12-15T20:42Z"
   },
   {
@@ -187,7 +257,7 @@
    ],
    "added": "2026-12-15",
    "at": "2026-12-15T17:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "philip-asiodu-dies-92",
@@ -234,7 +304,7 @@
    ],
    "added": "2026-12-15",
    "at": "2026-12-15T17:41Z",
-   "hot": 4
+   "hot": 5
   },
   {
    "id": "judge-dismisses-charges-james-comey",
@@ -362,8 +432,7 @@
    "img": "img/appeal-court-restores-uzodimma-imo-west-tn.jpg",
    "alt": "Hope Uzodimma and Rochas Okorocha side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-15T14:41Z",
-   "hot": 8
+   "at": "2026-12-15T14:41Z"
   },
   {
    "id": "russia-christmas-ceasefire-ukraine",
@@ -1586,54 +1655,6 @@
    "at": "2026-12-13T17:41Z"
   },
   {
-   "id": "opposition-coalition-inec-readiness-report",
-   "c": "elections",
-   "h": "Seven opposition parties raise alarm over INEC's readiness for 2027 polls",
-   "p": "A coalition of seven opposition parties, including the ADC, NDC, PDP and SDP, has released a report warning that gaps in INEC's preparations could undermine the 16 January elections. It flags eight areas needing urgent attention.",
-   "n": 1,
-   "more": [
-    "The report is titled 'Is Nigeria Ready?'.",
-    "It warns that the Christmas court recess could delay pending election cases.",
-    "The coalition includes the AA, ADC, APM, NDC, PDP, PRP and SDP."
-   ],
-   "body": [
-    "A coalition of seven opposition parties has reportedly raised fresh concerns about the Independent National Electoral Commission's (INEC) readiness for the 2027 general elections, warning that gaps in preparations could damage the credibility of the polls scheduled for 16 January 2027.",
-    "## Who is involved",
-    "The Coalition for Democracy is made up of the Action Alliance (AA), African Democratic Congress (ADC), Allied Peoples Movement (APM), Nigeria Democratic Congress (NDC), Peoples Democratic Party (PDP), People's Redemption Party (PRP) and Social Democratic Party (SDP). It released a report titled 'Is Nigeria Ready? The State of Preparations for the 2027 General Elections', which identifies eight areas needing urgent attention from INEC and other institutions.",
-    "## Key concerns",
-    "The report flags ongoing court disputes over party leadership, candidate nominations and eligibility as a major risk, noting that the Christmas judicial recess could stop these cases from being resolved in time. The coalition insisted that administrative deadlines must not override people's rights to have their cases heard.",
-    "## Context",
-    "The report follows a separate warning by the ADC this week against any postponement of the presidential election, in which the party accused INEC of missing several legal deadlines. INEC is due to publish the final voter register by 15 December. The commission's chairman has previously rejected claims of plans to rig the election."
-   ],
-   "added": "2026-12-13",
-   "at": "2026-12-13T14:41Z"
-  },
-  {
-   "id": "dangote-loses-5-4bn-refinery-shares-fall",
-   "c": "naija",
-   "h": "Dangote's wealth drops $5.4bn as refinery shares slide",
-   "p": "Aliko Dangote's stake in his refinery has reportedly lost about $5.4 billion in value in one week after five straight days of falls on the Nigerian Exchange. The shares closed at N530, just above the N525 IPO price.",
-   "n": 1,
-   "more": [
-    "The shares fell 11.8% from N601 on 4 December.",
-    "The refinery's market value is now about N66.5 trillion ($48.5bn).",
-    "The company listed on the NGX on 1 December."
-   ],
-   "body": [
-    "Africa's richest man, Aliko Dangote, has reportedly seen the value of his stake in Dangote Petroleum Refinery and Petrochemicals fall by about $5.4 billion in a single week, after the company's shares recorded five straight sessions of losses on the Nigerian Exchange (NGX).",
-    "## The numbers",
-    "The refinery's shares closed at N530 on Friday, 11 December 2026, down 11.8 percent from N601 on 4 December. That leaves them trading less than 1 percent above their initial public offering price of N525. The company's market value has fallen to about N66.49 trillion, or $48.5 billion.",
-    "## Investor concern",
-    "The slide has raised concern among investors who took part in what was Africa's largest IPO. The refinery listed on the NGX on 1 December and later listed on the Nairobi Securities Exchange through depositary receipts.",
-    "## Context",
-    "The decline comes during a busy period for the Dangote group, which this week raised its stake in Jaiz Bank and announced plans to invest at least $68 billion by 2030. The wider Nigerian stock market has also seen sell-offs in recent days.",
-    "## Market-wide sell-off",
-    "The wider market also had a difficult week. The NGX All-Share Index fell 5.93 percent and market capitalisation dropped about N13.8 trillion to close at N220.08 trillion, as sellers dominated trading. Jaiz Bank, GTCO and FCMB were the most traded stocks."
-   ],
-   "added": "2026-12-13",
-   "at": "2026-12-13T14:41Z"
-  },
-  {
    "id": "sokoto-lawmaker-habibu-modachi-dies",
    "c": "politics",
    "h": "Sokoto lawmaker Habibu Modachi dies at 62",
@@ -1700,27 +1721,6 @@
    ],
    "added": "2026-12-13",
    "at": "2026-12-13T14:41Z"
-  },
-  {
-   "id": "zubby-michael-loses-father",
-   "c": "celebs",
-   "h": "Zubby Michael mourns as he loses his father",
-   "p": "Nollywood actor and filmmaker Zubby Michael has announced the death of his father in a short post on Instagram. Colleagues and fans have flooded his page with condolences.",
-   "n": 1,
-   "more": [
-    "He shared the news on Sunday, 13 December.",
-    "His brief caption honoured his father.",
-    "Friends and fellow actors urged him to take heart."
-   ],
-   "body": [
-    "Nollywood actor and filmmaker Zubby Michael has reportedly announced the death of his father. He shared the news on Sunday, 13 December 2026, in a short post on his verified Instagram page and other social media accounts.",
-    "## His tribute",
-    "The actor kept the announcement brief, honouring his father in a caption that carried several of his familiar hashtags before closing with a one-word sign-off. He did not give details about the cause of death.",
-    "## Condolences pour in",
-    "Condolence messages began arriving within minutes of the post. Friends, colleagues and fans filled the comments section with tributes to the late man and messages of support for the family, with many urging the actor to take heart."
-   ],
-   "added": "2026-12-13",
-   "at": "2026-12-13T11:41Z"
   }
  ]
 }
