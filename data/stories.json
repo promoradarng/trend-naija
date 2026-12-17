@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Wednesday, 16 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Thursday, 17 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,86 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "tinubu-signs-amended-n66-45tn-budget",
+   "c": "naija",
+   "h": "Tinubu signs amended N66.45 trillion 2026 budget, with more for debt and less for capital projects",
+   "p": "President Tinubu has signed a revised 2026 budget of N66.45 trillion, running to 31 March 2027. Debt service rises to N20.2 trillion while capital spending falls to N25.4 trillion.",
+   "n": 1,
+   "more": [
+    "The original 2026 budget signed in April was N68.32 trillion.",
+    "Recurrent non-debt spending is N15.7 trillion.",
+    "The bill reached the State House on 8 December."
+   ],
+   "body": [
+    "President Bola Tinubu has reportedly signed the Appropriation (Repeal and Enactment) Bill, 2026, approving revised total spending of N66.45 trillion for the fiscal period ending 31 March 2027.",
+    "## The announcement",
+    "The president's spokesman, Bayo Onanuga, confirmed the assent in a statement on Wednesday, 16 December 2026. The bill had been sent to the State House on 8 December after both chambers of the National Assembly passed it, and signed copies have been returned to the legislature.",
+    "## Where the money goes",
+    "Under the revised budget, N25.4 trillion goes to capital spending, N20.2 trillion to debt service, N15.7 trillion to recurrent non-debt spending and N4.9 trillion to statutory transfers.",
+    "## What changed",
+    "The revised budget is lower than the N68.32 trillion 2026 budget the president signed in April. That version had N32.2 trillion for capital projects, N15.8 trillion for debt service, N15.4 trillion for recurrent non-debt spending and about N4.8 trillion for statutory transfers.",
+    "The changes mean debt-service obligations rise by about N4.4 trillion, while the capital budget is cut by about N6.8 trillion."
+   ],
+   "added": "2026-12-17",
+   "hot": 2,
+   "img": "img/tinubu-signs-amended-n66-45tn-budget-tn.jpg",
+   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-17T06:41Z"
+  },
+  {
+   "id": "babangida-aliyu-joins-apc-shettima",
+   "c": "elections",
+   "h": "Former Niger governor Babangida Aliyu joins APC, Shettima announces in Minna",
+   "p": "Vice President Kashim Shettima says former Niger State governor Mu'azu Babangida Aliyu, who was part of Atiku Abubakar's coalition, has joined the APC to back President Tinubu.",
+   "n": 1,
+   "more": [
+    "Shettima spoke at the APC presidential rally in Minna.",
+    "Aliyu governed Niger under the PDP.",
+    "Governor Bago described Niger as an APC base."
+   ],
+   "body": [
+    "Former Niger State governor Dr Mu'azu Babangida Aliyu has reportedly joined the All Progressives Congress (APC), Vice President Kashim Shettima announced on Wednesday, 16 December 2026.",
+    "## The announcement",
+    "Shettima made the disclosure while addressing supporters at the APC presidential campaign rally in Minna, where he led the campaign delegation on behalf of President Bola Tinubu. He said Aliyu, who governed Niger under the Peoples Democratic Party (PDP) and had been part of Atiku Abubakar's opposition coalition, remained a respected leader in the state.",
+    "Shettima urged residents to vote for the APC in the coming elections and prayed for peace and progress in the country.",
+    "## Rally",
+    "Niger State Governor Umaru Bago, who spoke earlier, described the state as an APC stronghold and pledged its support for Tinubu and Shettima, urging residents to back the party's candidates at every level."
+   ],
+   "added": "2026-12-17",
+   "hot": 4,
+   "at": "2026-12-17T06:41Z"
+  },
+  {
+   "id": "fubara-supporters-split-ndc-apc",
+   "c": "elections",
+   "h": "Fubara's Simplified Movement splits as one faction joins NDC in Rivers",
+   "p": "A faction of the Simplified Movement, formed to back Governor Siminalayi Fubara's re-election, has defected from the APC to the NDC, while other members have joined a group backing the APC's governorship candidate.",
+   "n": 1,
+   "more": [
+    "The faction met NDC governorship candidate Dumo Lulu-Briggs.",
+    "Reports say Fubara has decided not to seek re-election.",
+    "Other members joined the Rainbow Coalition backing OK Chinda."
+   ],
+   "body": [
+    "A faction of supporters loyal to Rivers State Governor Siminalayi Fubara has reportedly left the All Progressives Congress (APC) for the Nigeria Democratic Congress (NDC) ahead of the 2027 elections.",
+    "## The defection",
+    "The group, known as the Simplified Movement, formalised the move at a meeting with the NDC's Rivers governorship candidate, Chief Dumo Lulu-Briggs, at his office on Wednesday, 16 December 2026. Members pledged full support for the NDC and its candidates, and Lulu-Briggs welcomed them.",
+    "## Why they moved",
+    "The movement was originally set up to support Fubara's re-election bid in 2027. Reports that the governor has since decided not to run again unsettled parts of the group, leading some members to look for new political homes.",
+    "## A divided movement",
+    "The group has not moved as one. While one faction has aligned with Lulu-Briggs and the NDC, other members have reportedly joined the Rainbow Coalition, a group backing the APC's governorship candidate, OK Chinda.",
+    "## Background",
+    "Rivers politics has been shaped by a long rift between Fubara and his predecessor, FCT Minister Nyesom Wike. The governorship election holds on 6 February 2027."
+   ],
+   "added": "2026-12-17",
+   "hot": 5,
+   "img": "img/fubara-supporters-split-ndc-apc-tn.jpg",
+   "alt": "Governor Siminalayi Fubara in a red cap speaking at a podium",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-17T06:41Z"
+  },
   {
    "id": "national-grid-collapse-dec-16",
    "c": "naija",
@@ -36,15 +116,15 @@
     "Distribution companies said they would give updates as restoration progressed."
    ],
    "added": "2026-12-16",
-   "hot": 1,
-   "at": "2026-12-16T20:41Z"
+   "at": "2026-12-16T20:41Z",
+   "hot": 1
   },
   {
    "id": "nysc-400000-corps-members-2027-elections",
    "c": "elections",
    "h": "NYSC to deploy over 400,000 corps members as election workers in 2027",
    "p": "The NYSC says more than 400,000 corps members will serve as ad hoc staff during the 2027 general elections, about 70,000 more than in 2023.",
-   "n": 1,
+   "n": 2,
    "more": [
     "Training must be completed before 9 January 2027.",
     "Corps members on holiday must return by 4 January.",
@@ -63,8 +143,8 @@
     "The presidential and National Assembly elections hold on 16 January 2027, followed by governorship and state assembly elections on 6 February."
    ],
    "added": "2026-12-16",
-   "hot": 4,
-   "at": "2026-12-16T20:41Z"
+   "at": "2026-12-16T20:41Z",
+   "hot": 6
   },
   {
    "id": "saidah-ekulona-leg-amputated-costa-rica",
@@ -86,8 +166,8 @@
     "Bob Hearts Abishola followed a Nigerian nurse in Detroit and her romance with an American businessman."
    ],
    "added": "2026-12-16",
-   "hot": 6,
-   "at": "2026-12-16T20:41Z"
+   "at": "2026-12-16T20:41Z",
+   "hot": 9
   },
   {
    "id": "gunmen-kill-doctor-benue-hospital",
@@ -168,7 +248,7 @@
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-16T17:42Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "16-killed-kwara-oyo-road-crashes",
@@ -193,7 +273,7 @@
    ],
    "added": "2026-12-16",
    "at": "2026-12-16T17:42Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "nasarawa-priest-five-killed-sule-suspends-rally",
@@ -241,8 +321,7 @@
     "The government has said it is making gains against insecurity, with the National Security Adviser this week pointing to improvements in several regions."
    ],
    "added": "2026-12-16",
-   "at": "2026-12-16T17:42Z",
-   "hot": 7
+   "at": "2026-12-16T17:42Z"
   },
   {
    "id": "accord-denies-adeleke-leaving-for-apc",
@@ -293,7 +372,7 @@
    "alt": "Hope Uzodimma and Rochas Okorocha side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-16T14:42Z",
-   "hot": 3
+   "hot": 7
   },
   {
    "id": "ndc-launches-donation-platforms",
@@ -337,8 +416,7 @@
     "The fare cut comes as many households face high living costs and as road and air fares rise with festive travel demand. Some one-way domestic flights for Christmas now cost more than N400,000 on certain routes."
    ],
    "added": "2026-12-16",
-   "at": "2026-12-16T14:42Z",
-   "hot": 9
+   "at": "2026-12-16T14:42Z"
   },
   {
    "id": "naira-weakest-since-march-1405",
@@ -425,8 +503,7 @@
    "img": "img/anambra-govt-disputes-obi-pension-claim-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-16T11:41Z",
-   "hot": 8
+   "at": "2026-12-16T11:41Z"
   },
   {
    "id": "vdm-ngo-receives-n50m-anonymous-donation",
@@ -1571,64 +1648,6 @@
    "at": "2026-12-14T20:41Z"
   },
   {
-   "id": "adc-suspends-campaigns-two-days-rivers",
-   "c": "elections",
-   "h": "ADC suspends campaigns for two days to mourn supporters killed in Rivers",
-   "p": "The ADC presidential campaign has put all campaign activities on hold for two days in honour of two supporters it says were killed on their way to Atiku Abubakar's Port Harcourt rally. It says it will go to court over the attack.",
-   "n": 1,
-   "more": [
-    "The suspension covers 14 and 15 December.",
-    "The families asked that the victims' names be kept private.",
-    "The police say they received no report of an attack on Atiku."
-   ],
-   "body": [
-    "The African Democratic Congress (ADC) Presidential Campaign Council has reportedly suspended all campaign activities for two days, Monday 14 and Tuesday 15 December 2026, in honour of two supporters it says were killed while travelling to Atiku Abubakar's rally in Port Harcourt, Rivers State, on Saturday.",
-    "## What the campaign said",
-    "In a statement on Monday, the campaign's director of strategic communication, Phrank Shaibu, said the families of the two men had asked that their identities be kept out of the public domain. He said the party would respect that request but would hand over the names and any evidence it holds to the authorities investigating the incident.",
-    "Shaibu said the mourning period would not stop the party from pressing for an inquiry into what it describes as an armed attack on Atiku, and said the party would take the matter to court. He accused the ruling party of trying to discredit the campaign's account by insisting that nobody was killed.",
-    "## The other side",
-    "The Rivers State Police Command has said it received no report of an attack on Atiku and found nothing to support the claim after checking with relevant sources. It said road blockages on the day were caused by a youth protest and a sanitation exercise. The APC campaign has condemned any form of violence against candidates and called for anyone responsible to be prosecuted.",
-    "## What happens next",
-    "The presidential election holds on 16 January 2027."
-   ],
-   "added": "2026-12-14",
-   "at": "2026-12-14T17:42Z"
-  },
-  {
-   "id": "tinubu-g20-miami-not-seeking-aid",
-   "c": "politics",
-   "h": "Tinubu says Nigeria is at G-20 in Miami as a partner, not seeking aid",
-   "p": "President Tinubu says Nigeria is attending the G-20 Summit in Miami as a partner and not to ask for aid. He says he wants agreements that will last beyond the summit.",
-   "n": 1,
-   "more": [
-    "The G-20 Summit runs on 14 and 15 December in Miami.",
-    "Tinubu attended on the invitation of President Trump.",
-    "His trip has drawn mixed reactions at home."
-   ],
-   "body": [
-    "President Bola Tinubu has said Nigeria is attending the G-20 Summit in Miami, United States, as a partner and not as a country seeking aid. He made the remarks in a post on X on Monday, 14 December 2026.",
-    "## What he said",
-    "Tinubu said he was joining other world leaders at the summit at the invitation of US President Donald Trump. He reportedly described the terms on which Nigeria was taking part and distanced the trip from any request for assistance, saying he was working towards agreements that would last beyond the summit.",
-    "## The summit",
-    "The G-20 Summit is being held in Miami on Monday and Tuesday, 14 and 15 December. Tinubu arrived in Florida on 10 December with First Lady Remi Tinubu with his spokesman saying the visit would include high-level bilateral meetings.",
-    "## Context",
-    "His trip has drawn mixed reactions at home. Advertising trucks criticising the President appeared in Miami ahead of the summit, sparking a row between the APC and ADC. US Secretary of State Marco Rubio said last week that Washington was ready to help Nigeria fight extremist groups.",
-    "## Tinubu to Trump",
-    "Speaking to President Trump at the summit on 14 December, Tinubu said Nigeria had borrowed from Trump's \"drain the swamp\" slogan to reform its economy. He listed the complete removal of the fuel subsidy and the floating of the naira as the main changes his government had made.",
-    "## Dinner with Trump",
-    "Photographs released later showed President Tinubu and First Lady Oluremi Tinubu with President Trump at a dinner held on the sidelines of the summit.",
-    "## Call for global reforms",
-    "In his address to the summit, Tinubu called for changes to the international financial system, saying developing countries need lower borrowing costs and lighter debt burdens. \"Reform at home is only half the equation,\" he said. He also thanked the US for its support against terrorism in Africa and called for the removal of trade barriers facing African products.",
-    "## Foreign minister meets Trump",
-    "On the summit's second day, Foreign Affairs Minister Bianca Odumegwu-Ojukwu was photographed with President Trump at the G20 energy session at Trump Doral. Some Nigerians online questioned what the country gained from the summit and why the president did not attend that session himself."
-   ],
-   "added": "2026-12-14",
-   "img": "img/tinubu-g20-miami-not-seeking-aid-tn.jpg",
-   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-14T17:42Z"
-  },
-  {
    "id": "alaafin-endorses-tinubu-2027",
    "c": "elections",
    "h": "Alaafin of Oyo backs Tinubu for 2027 as Makinde runs for president",
@@ -1727,30 +1746,6 @@
    ],
    "added": "2026-12-14",
    "at": "2026-12-14T17:42Z"
-  },
-  {
-   "id": "osun-gunmen-attack-bus-adeleke-orders-rescue",
-   "c": "naija",
-   "h": "Gunmen attack bus in Osun, kill passenger and abduct others",
-   "p": "Gunmen ambushed a commercial bus on the Ife-Ede road in Osun State on Sunday, killing at least one passenger and abducting others. Governor Ademola Adeleke has ordered security agencies to rescue the victims.",
-   "n": 2,
-   "more": [
-    "The attack happened near Agbungbu village.",
-    "Witnesses said the attackers took advantage of the poor road.",
-    "Amotekun and other agencies have been deployed."
-   ],
-   "body": [
-    "Gunmen killed at least one passenger and abducted an unknown number of others after ambushing a commercial bus at Agbungbu village along the Ife-Ede Road in Osun State on Sunday, 13 December 2026.",
-    "## What happened",
-    "According to witnesses, the attackers took advantage of the poor condition of the road to stop the bus. A man speaking in a video from near the scene described the attackers as armed robbers, and others suggested some passengers had been taken away.",
-    "## Government response",
-    "Governor Ademola Adeleke ordered security agencies to begin an immediate operation to find the missing passengers. His spokesman, Olawale Rasheed, said the governor had been briefed by his security team and had directed operatives, including the Amotekun Corps, to search the Sekona-Moro Road corridor.",
-    "Adeleke also commended the Commissioner of Police, Ibrahim Zungura, the Department of State Services and other security chiefs, saying operatives were already pursuing the suspects.",
-    "## Context",
-    "The attack comes as a new report ranks Nigeria as the world's second-deadliest country for armed conflict in 2026, with kidnapping for ransom widespread across many states."
-   ],
-   "added": "2026-12-14",
-   "at": "2026-12-14T14:41Z"
   }
  ]
 }
