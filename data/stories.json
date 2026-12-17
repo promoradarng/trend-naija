@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Thursday, 17 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,86 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "poll-tinubu-obi-atiku-2027-774-elections",
+   "c": "elections",
+   "h": "Poll puts Tinubu ahead of Obi and Atiku, but nearly a third of voters undecided",
+   "p": "A national pre-election poll by 774 Elections estimates Tinubu's support at 40.3 percent, Peter Obi at 32.6 percent and Atiku Abubakar at 23.2 percent after adjusting for undecided voters. Half of respondents rated the government's performance as poor.",
+   "n": 1,
+   "more": [
+    "About 13,000 Nigerians were interviewed by telephone in November.",
+    "Before adjustment, 30.9 percent named no candidate.",
+    "Unadjusted figures were Tinubu 30.8%, Obi 20.7%, Atiku 16.2%."
+   ],
+   "body": [
+    "A national pre-election survey by the polling group 774 Elections has reportedly put President Bola Tinubu ahead in the 2027 presidential race, with Peter Obi second and Atiku Abubakar third.",
+    "## The headline numbers",
+    "After adjusting for undecided voters, the poll estimates Tinubu's support at 40.3 percent, Obi's at 32.6 percent and Atiku's at 23.2 percent. Tinubu is the candidate of the APC, Obi of the NDC and Atiku of the ADC.",
+    "## Before adjustment",
+    "Without adjustment, 30.8 percent of respondents named Tinubu, 20.7 percent Obi and 16.2 percent Atiku. Seyi Makinde of the APM had 1.1 percent. A further 30.9 percent named no candidate: 24 percent said they were undecided and 7 percent said they did not know or preferred not to say. The pollster used a statistical model based on respondents' demographics to estimate how that group might vote.",
+    "## How it was done",
+    "The group said it interviewed nearly 13,000 Nigerians aged 18 and above by telephone in November 2026, across all 36 states and the FCT, in five languages, with between 130 and 1,100 respondents per state. It described it as Nigeria's largest pre-election poll.",
+    "## Views on the government",
+    "Half of those surveyed rated the current administration's performance as poor or very poor.",
+    "## A note of caution",
+    "Opinion polls are estimates, and the large share of undecided voters means the picture could still change before the 16 January 2027 election."
+   ],
+   "added": "2026-12-17",
+   "hot": 2,
+   "img": "img/poll-tinubu-obi-atiku-2027-774-elections-tn.jpg",
+   "alt": "Peter Obi and President Bola Tinubu side by side",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-17T17:41Z"
+  },
+  {
+   "id": "eu-fines-tiktok-record-1-91bn-euros",
+   "c": "world",
+   "h": "EU fines TikTok a record €1.91 billion over addictive design",
+   "p": "The European Commission has fined TikTok €1.91 billion, about $2 billion, saying the app's design encourages addictive use, especially among children, and ordered it to change features such as infinite scrolling.",
+   "n": 1,
+   "more": [
+    "Regulators said some users watch over 500 videos a day.",
+    "About 15 percent of minors reportedly spend over four hours daily on the app.",
+    "TikTok must propose changes to its platform."
+   ],
+   "body": [
+    "The European Union has reportedly fined TikTok a record €1.91 billion (about $2.04 billion) over concerns that the platform's design encourages addictive behaviour, particularly among children and vulnerable users.",
+    "## The decision",
+    "The European Commission announced the fine on Thursday, 17 December 2026, after an investigation found that TikTok had not properly assessed or addressed the risks of features designed to keep users scrolling for long periods.",
+    "The regulator pointed to infinite scrolling, autoplay, short-form videos and highly personalised recommendation feeds. It said the design could harm users' wellbeing, including their ability to control screen time, attention and sleep.",
+    "## Concern over children",
+    "The commission said TikTok had not introduced enough safeguards for younger users. It said some users watch more than 500 videos a day, while about 15 percent of minors spend more than four hours a day on the app. It also found the platform's screen-time tools inadequate.",
+    "## What TikTok must do",
+    "As part of the decision, the EU ordered TikTok to propose changes to its platform, including modifying or disabling features such as infinite scrolling."
+   ],
+   "added": "2026-12-17",
+   "hot": 5,
+   "at": "2026-12-17T17:41Z"
+  },
+  {
+   "id": "uk-royal-navy-commonwealth-recruitment-nigerians",
+   "c": "world",
+   "h": "UK Royal Navy invites applications from Commonwealth citizens, including Nigerians",
+   "p": "Britain's Royal Navy says it is recruiting citizens of Commonwealth countries, including Nigeria, and has set out age limits and steps for applicants.",
+   "n": 1,
+   "more": [
+    "Applicants from outside the UK must be at least 18.",
+    "The general age range is 16 to 39.",
+    "Overseas candidates are told not to travel unless invited."
+   ],
+   "body": [
+    "The United Kingdom's Royal Navy has reportedly opened recruitment to citizens of Commonwealth countries, including Nigerians, and outlined how prospective applicants can apply.",
+    "## The call",
+    "The service shared a recruitment message on Wednesday, 16 December 2026, inviting interested candidates to explore the training and career development it offers.",
+    "## Who can apply",
+    "Commonwealth nationals applying from outside the UK must be at least 18, while those already living in the UK can apply from age 16. The general age range for recruitment is 16 to 39, although some roles have different limits.",
+    "All foreign applicants must hold a valid passport and, where relevant, the right immigration permission to stay in the UK throughout the process. Applicants take an aptitude assessment covering verbal, numerical, spatial and mechanical reasoning.",
+    "## Warning to overseas candidates",
+    "The Royal Navy advised overseas applicants not to travel to the UK for recruitment assessments unless its overseas recruitment team specifically asks them to."
+   ],
+   "added": "2026-12-17",
+   "at": "2026-12-17T17:41Z"
+  },
   {
    "id": "genevieve-nnaji-returns-bbc-wahala",
    "c": "celebs",
@@ -37,8 +117,8 @@
     "Nnaji remained active in film during her break. Through her production company, The Entertainment Network, she co-produced the 2023 adaptation of the novel I Do Not Come to You by Chance."
    ],
    "added": "2026-12-17",
-   "hot": 1,
-   "at": "2026-12-17T14:41Z"
+   "at": "2026-12-17T14:41Z",
+   "hot": 3
   },
   {
    "id": "yobe-mahamid-arabs-now-13000",
@@ -62,8 +142,8 @@
     "The migrants were expelled from Niger last month following allegations that members of the group supported jihadists. One migrant in Geidam said the Nigerien government had given them until 31 December 2026 to leave the country."
    ],
    "added": "2026-12-17",
-   "hot": 4,
-   "at": "2026-12-17T14:41Z"
+   "at": "2026-12-17T14:41Z",
+   "hot": 7
   },
   {
    "id": "remi-tinubu-n200000-grants-elderly",
@@ -86,8 +166,8 @@
     "The First Lady asked APC senators and senatorial candidates to help coordinate the distribution, and directed that no one should be left out or favoured because of party, ethnicity or religion."
    ],
    "added": "2026-12-17",
-   "hot": 7,
-   "at": "2026-12-17T14:41Z"
+   "at": "2026-12-17T14:41Z",
+   "hot": 9
   },
   {
    "id": "soludo-jokes-about-ndc-campaign-song",
@@ -110,7 +190,6 @@
     "His comments added to online conversation about the NDC's identity and how closely it has become associated with Obi and Kwankwaso."
    ],
    "added": "2026-12-17",
-   "hot": 9,
    "img": "img/soludo-jokes-about-ndc-campaign-song-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
@@ -139,7 +218,7 @@
    ],
    "added": "2026-12-17",
    "at": "2026-12-17T11:41Z",
-   "hot": 3
+   "hot": 8
   },
   {
    "id": "enugu-air-resumes-lagos-london-flights",
@@ -236,8 +315,7 @@
     "The removal comes days after Works Minister David Umahi publicly begged the Amasiri community in Ebonyi to forgive Governor Francis Nwifuru over remarks he made about how they would vote in 2027."
    ],
    "added": "2026-12-17",
-   "at": "2026-12-17T11:41Z",
-   "hot": 5
+   "at": "2026-12-17T11:41Z"
   },
   {
    "id": "opposition-coalition-joint-rally-kano",
@@ -262,7 +340,7 @@
    ],
    "added": "2026-12-17",
    "at": "2026-12-17T09:41Z",
-   "hot": 2
+   "hot": 6
   },
   {
    "id": "trump-vetoes-epstein-records-bill",
@@ -286,8 +364,7 @@
     "Epstein, a convicted sex offender, died in a New York jail in 2019 while awaiting trial on federal charges. The release of records about his case has been a long-running political issue in the United States."
    ],
    "added": "2026-12-17",
-   "at": "2026-12-17T09:41Z",
-   "hot": 8
+   "at": "2026-12-17T09:41Z"
   },
   {
    "id": "vdm-renews-feud-zlatan-naira-marley",
@@ -379,13 +456,16 @@
     "## Unclear circumstances",
     "The full circumstances of the encounter remain unclear, including what led to the disagreement and why the man kept blocking the convoy. It is not known where the incident took place or how it ended.",
     "## Reactions",
-    "The video drew mixed reactions online, with some users questioning the man's decision to block the convoy and others debating the singer's response."
+    "The video drew mixed reactions online, with some users questioning the man's decision to block the convoy and others debating the singer's response.",
+    "## Another clip",
+    "Another video that surfaced on 16 December appeared to show the singer, already seated in his car at a night-time venue, getting out and taking a firearm from a bodyguard after one of his security men was reportedly hit with a bottle by street touts. Social media users said his car's windscreen was damaged. It was not clear whether the two clips were from the same incident, and the singer had not commented publicly."
    ],
    "added": "2026-12-17",
    "img": "img/burna-boy-confronts-man-blocking-convoy-tn.jpg",
    "alt": "Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-17T09:41Z"
+   "at": "2026-12-17T09:41Z",
+   "hot": 4
   },
   {
    "id": "tinubu-signs-amended-n66-45tn-budget",
@@ -467,11 +547,11 @@
   {
    "id": "national-grid-collapse-dec-16",
    "c": "naija",
-   "h": "National grid collapses, cutting power across Nigeria a week before Christmas",
+   "h": "National grid collapses twice in two days, a week before Christmas",
    "p": "Nigeria's national electricity grid collapsed on Wednesday afternoon, with generation falling from over 4,000MW to zero after key transmission lines tripped, the system operator said.",
    "n": 2,
    "more": [
-    "All 21 grid-connected plants showed zero output from 2pm.",
+    "It collapsed again on 17 December, the second time in two days.",
     "Lines from the Delta and Okpai power complexes tripped at 1:05pm.",
     "Distribution companies say they are working to restore supply."
    ],
@@ -485,11 +565,13 @@
     "## What happens next",
     "Distribution companies said they would give updates as restoration progressed.",
     "## Allocations fall to 95MW",
-    "Grid data showed allocations to distribution companies fell from 3,014MW early on Wednesday to just 95MW by 2:57 p.m., with only Abuja, Ibadan and Benin DisCos receiving any power. By 5:25 p.m., combined allocations had recovered slightly to about 300MW. Many Nigerians complained online about the outage."
+    "Grid data showed allocations to distribution companies fell from 3,014MW early on Wednesday to just 95MW by 2:57 p.m., with only Abuja, Ibadan and Benin DisCos receiving any power. By 5:25 p.m., combined allocations had recovered slightly to about 300MW. Many Nigerians complained online about the outage.",
+    "## Second collapse",
+    "The grid collapsed again on Thursday, 17 December, with total generation falling to 254.8MW by 2 p.m. as the system operator's website showed a \"collapse in progress\" notice. Allocations to distribution companies dropped from 2,767MW in the morning to 20MW by 2:35 p.m., with only the Benin and Ibadan DisCos receiving any power."
    ],
    "added": "2026-12-16",
    "at": "2026-12-16T20:41Z",
-   "hot": 6
+   "hot": 1
   },
   {
    "id": "nysc-400000-corps-members-2027-elections",
@@ -1645,79 +1727,6 @@
    ],
    "added": "2026-12-15",
    "at": "2026-12-15T11:41Z"
-  },
-  {
-   "id": "court-odukoya-trustees-jointly-manage-church-accounts",
-   "c": "naija",
-   "h": "Court orders Jimmy Odukoya, his sister and another trustee to jointly run Fountain of Life accounts",
-   "p": "A Lagos High Court has ordered Pastor Jimmy Odukoya, Deborah Odukoya and Pastor Rotimi Okpaise to jointly manage the bank accounts and properties of Fountain of Life Church amid its leadership dispute.",
-   "n": 1,
-   "more": [
-    "All cheques and transfers now need the approval of all three.",
-    "The order covers accounts in six named banks.",
-    "It stays in force until set aside by the High Court or an appeal court."
-   ],
-   "body": [
-    "A Lagos State High Court sitting in Ikoyi has reportedly ordered Fountain of Life Church pastor Olujimi \"Jimmy\" Odukoya and two other trustees to jointly manage the church's bank accounts and properties as its leadership dispute continues.",
-    "## The ruling",
-    "Justice Olukayode Ogunjobi delivered the ruling on Monday, 14 December 2026, naming Deborah Oluwatomi Odukoya, Jimmy Odukoya and Pastor Rotimi Okpaise to oversee the church's finances and assets.",
-    "Under the order, every cheque issued for the church must carry the signatures of all three, and electronic transfers from its accounts also need their joint approval. None of them may withdraw, spend or transfer church funds, or deal with its properties, without the consent of the other two.",
-    "The preservation order covers the church's accounts with First Bank, Zenith Bank, Sterling Bank, Guaranty Trust Bank, Stanbic IBTC and UBA, as well as any other account held in the church's name or run for its benefit. The judge said the restrictions would remain until set aside by the High Court or an appeal court.",
-    "## Why the order was sought",
-    "The ruling followed an application by the Incorporated Trustees of Fountain of Life Church, who asked the court to protect the church's funds and properties over concerns about how they were being managed and the risk of them being dissipated.",
-    "## Background",
-    "The church, founded by the late Pastor Taiwo Odukoya, has been in a leadership dispute involving Jimmy Odukoya and other members of the family and board of trustees, with several cases in court.",
-    "## Bench warrant question",
-    "On 16 December, Justice Ogunjobi asked both sides to address whether a bench warrant issued against Jimmy Odukoya on 26 November would still stand if the suit in which it was issued is struck out. The warrant followed contempt proceedings after the trustees said he had not complied with a 18 November order barring him from acting as senior pastor; his lawyers had said an appeal and a stay application were filed. The matter was adjourned to 22 December."
-   ],
-   "added": "2026-12-15",
-   "at": "2026-12-15T09:42Z"
-  },
-  {
-   "id": "dionne-warwick-retires-from-performing",
-   "c": "music",
-   "h": "Dionne Warwick retires from performing after nearly 66 years on stage",
-   "p": "American music legend Dionne Warwick has announced she is retiring from live performances, thanking fans in a post titled \"Over & Out\".",
-   "n": 1,
-   "more": [
-    "Her last show was in Brazil in October on her farewell tour.",
-    "Her expected final album features Cynthia Erivo, Kehlani and John Legend.",
-    "She has won five Grammy Awards."
-   ],
-   "body": [
-    "American singer Dionne Warwick has reportedly announced her retirement from live performances, ending a stage career of nearly 66 years.",
-    "## Her announcement",
-    "In an Instagram post titled \"Over & Out\", the singer said she had been on stage for close to 66 years and that her feet were \"getting a little tired\". She thanked fans for coming to her shows over the decades, described her career as a gift, and said she hoped she had given back the joy and love they had shown her.",
-    "## Farewell tour and final album",
-    "Warwick most recently performed in Brazil in October as part of her farewell tour, also called Over & Out. Earlier this year she announced DWuets, which is expected to be her last album. It features collaborations with Cynthia Erivo, Kehlani, John Legend, Mya and Saweetie.",
-    "## Her career",
-    "Warwick began her career in the early 1960s and became known for hits including Walk on By, I Say a Little Prayer and Do You Know the Way to San Jose. She has won five Grammy Awards from 14 nominations."
-   ],
-   "added": "2026-12-15",
-   "at": "2026-12-15T09:42Z"
-  },
-  {
-   "id": "lagos-airport-congestion-detty-december",
-   "c": "naija",
-   "h": "Lagos airport crowded as Nigerians abroad fly home for Detty December",
-   "p": "The international airport in Lagos is seeing heavy congestion, especially at Terminal 2, as Nigerians abroad and foreign visitors arrive for the Christmas and New Year season.",
-   "n": 1,
-   "more": [
-    "Passengers face long queues at immigration and health screening points.",
-    "FAAN blamed higher traffic and mandatory health checks.",
-    "UK school holidays have added to the rush."
-   ],
-   "body": [
-    "Murtala Muhammed International Airport in Lagos is reportedly experiencing heavy congestion as Nigerians living abroad and other international visitors arrive for the Detty December festivities.",
-    "## What travellers are facing",
-    "The situation has been worst at Terminal 2, where the arrivals hall has been crowded and passengers have been left in long queues at immigration and public health screening points. Videos shared on social media showed large numbers of travellers arriving in Lagos ahead of Christmas and the New Year.",
-    "## Why it is so busy",
-    "The Federal Airports Authority of Nigeria (FAAN) attributed the delays to increased passenger traffic and mandatory public health screening. Reports also said the recent closure of many schools in the United Kingdom for the Christmas holidays had added to the influx, as Nigerian students returned home.",
-    "## The Detty December season",
-    "Detty December has grown into a major entertainment and tourism season, drawing Nigerians in the diaspora and foreign visitors for concerts, parties and other events. The rise in arrivals is expected to boost demand for hotels, airport transport and other hospitality businesses across Lagos."
-   ],
-   "added": "2026-12-15",
-   "at": "2026-12-15T09:42Z"
   },
   {
    "id": "iyabo-ojo-responds-absence-bestie-premiere",

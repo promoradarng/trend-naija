@@ -1,11 +1,11 @@
 {
  "id": "national-grid-collapse-dec-16",
  "c": "naija",
- "h": "National grid collapses, cutting power across Nigeria a week before Christmas",
+ "h": "National grid collapses twice in two days, a week before Christmas",
  "p": "Nigeria's national electricity grid collapsed on Wednesday afternoon, with generation falling from over 4,000MW to zero after key transmission lines tripped, the system operator said.",
  "n": 2,
  "more": [
-  "All 21 grid-connected plants showed zero output from 2pm.",
+  "It collapsed again on 17 December, the second time in two days.",
   "Lines from the Delta and Okpai power complexes tripped at 1:05pm.",
   "Distribution companies say they are working to restore supply."
  ],
@@ -19,7 +19,9 @@
   "## What happens next",
   "Distribution companies said they would give updates as restoration progressed.",
   "## Allocations fall to 95MW",
-  "Grid data showed allocations to distribution companies fell from 3,014MW early on Wednesday to just 95MW by 2:57 p.m., with only Abuja, Ibadan and Benin DisCos receiving any power. By 5:25 p.m., combined allocations had recovered slightly to about 300MW. Many Nigerians complained online about the outage."
+  "Grid data showed allocations to distribution companies fell from 3,014MW early on Wednesday to just 95MW by 2:57 p.m., with only Abuja, Ibadan and Benin DisCos receiving any power. By 5:25 p.m., combined allocations had recovered slightly to about 300MW. Many Nigerians complained online about the outage.",
+  "## Second collapse",
+  "The grid collapsed again on Thursday, 17 December, with total generation falling to 254.8MW by 2 p.m. as the system operator's website showed a \"collapse in progress\" notice. Allocations to distribution companies dropped from 2,767MW in the morning to 20MW by 2:35 p.m., with only the Benin and Ibadan DisCos receiving any power."
  ],
  "added": "2026-12-16",
  "at": "2026-12-16T20:41Z"
