@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Thursday, 17 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Friday, 18 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,59 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "inec-suspends-54-officials-registration-irregularities",
+   "c": "elections",
+   "h": "INEC suspends 54 officials over voter registration irregularities, bars them from 2027 duty",
+   "p": "INEC has suspended 54 permanent and ad hoc staff in 10 states over alleged voter registration irregularities and referred their cases to the police. They will not work in the 2027 elections while investigations continue.",
+   "n": 1,
+   "more": [
+    "National Commissioner Mohammed Haruna disclosed the suspensions.",
+    "The staff were earlier issued queries.",
+    "Cases have been sent to the police for investigation."
+   ],
+   "body": [
+    "The Independent National Electoral Commission (INEC) has reportedly suspended 54 of its personnel accused of taking part in voter registration irregularities across 10 states.",
+    "## The suspensions",
+    "INEC National Commissioner Mohammed Haruna disclosed the move in an interview in Abuja on Thursday, 17 December 2026. He said the suspensions covered both permanent staff and ad hoc workers named in the alleged manipulation, and that the commission had begun steps to determine how much each person was to blame.",
+    "Their cases have been sent to the police for criminal investigation, and they will stay off election duties in 2027 while the investigations and disciplinary proceedings continue.",
+    "## Due process",
+    "The commission had earlier said the staff involved received queries and would be allowed to respond to the allegations before any final decision on punishment.",
+    "## Background",
+    "The move follows INEC's presentation of the final voter register of about 100.6 million voters, after a cleanup that it said removed duplicate registrations, suspected AI-generated photos and other invalid entries. The presidential election holds on 16 January 2027."
+   ],
+   "added": "2026-12-18",
+   "hot": 1,
+   "at": "2026-12-18T06:42Z"
+  },
+  {
+   "id": "davido-explains-failed-hair-transplant",
+   "c": "music",
+   "h": "Davido says his hair transplant failed because he went on tour too soon",
+   "p": "Davido says his hair transplant did not work because he went on tour straight after the procedure instead of resting in a cool environment, and that he plans to try again.",
+   "n": 1,
+   "more": [
+    "He spoke on an Afrobeats podcast.",
+    "He said sweating and heat affected the result.",
+    "He also recently bought a new Lamborghini Urus."
+   ],
+   "body": [
+    "Afrobeats star David Adeleke, known as Davido, has reportedly opened up about his hair transplant, admitting that his busy schedule affected the result.",
+    "## What went wrong",
+    "Speaking on an Afrobeats interview programme, Davido said he made a mistake by going on a music tour immediately after the procedure. He explained that patients are meant to be careful during recovery, especially with sweating and heat, and that he should have stayed in a cool, dry environment instead.",
+    "He admitted that the decision hurt his hair growth and contributed to the poor result.",
+    "## Trying again",
+    "Despite the disappointing outcome, the singer said he plans to undergo the procedure again.",
+    "## Busy month",
+    "The admission comes during a busy December for the singer, who recently bought a new 2026 Lamborghini Urus ahead of his Oriadé residency concerts in Lagos, a purchase that drew mixed reactions online."
+   ],
+   "added": "2026-12-18",
+   "hot": 6,
+   "img": "img/davido-explains-failed-hair-transplant-tn.jpg",
+   "alt": "Davido in a dark beanie and grey jacket",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-18T06:42Z"
+  },
   {
    "id": "vdm-launches-ratel-home-real-estate",
    "c": "creators",
@@ -37,11 +90,11 @@
     "The launch comes during a busy week for the activist, who also said an anonymous donor had sent N50 million to his NGO and declared his support for President Tinubu's re-election."
    ],
    "added": "2026-12-17",
-   "hot": 3,
    "img": "img/vdm-launches-ratel-home-real-estate-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-17T20:41Z"
+   "at": "2026-12-17T20:41Z",
+   "hot": 4
   },
   {
    "id": "obasanjo-89-plays-squash-video",
@@ -65,8 +118,8 @@
     "Born on 5 March 1937, Obasanjo led Nigeria as military head of state from 1976 to 1979 and as civilian president from 1999 to 2007. He remains one of the country's most recognisable public figures."
    ],
    "added": "2026-12-17",
-   "hot": 4,
-   "at": "2026-12-17T20:41Z"
+   "at": "2026-12-17T20:41Z",
+   "hot": 8
   },
   {
    "id": "adunni-ade-wins-defamation-case-aminatu-papapa",
@@ -89,7 +142,6 @@
     "Ade said the most surprising part of the case was her colleague's defence. She claimed that Raji, who had earlier suggested she had strong evidence against her, testified under oath that she had been referring to a different person with the same name."
    ],
    "added": "2026-12-17",
-   "hot": 7,
    "at": "2026-12-17T20:41Z"
   },
   {
@@ -112,7 +164,6 @@
     "The ruling makes Muhammed the ADC's candidate in Zamfara unless it is overturned on appeal. The governorship election holds on 6 February 2027."
    ],
    "added": "2026-12-17",
-   "hot": 9,
    "at": "2026-12-17T20:41Z"
   },
   {
@@ -137,11 +188,11 @@
     "The trip drew questions online, including from activist VeryDarkMan, who asked what Nigeria offered the US, and from users who asked why the president did not attend the energy session himself."
    ],
    "added": "2026-12-17",
-   "hot": 5,
    "img": "img/sanwo-olu-defends-tinubu-g20-trip-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-17T20:41Z"
+   "at": "2026-12-17T20:41Z",
+   "hot": 7
   },
   {
    "id": "poll-tinubu-obi-atiku-2027-774-elections",
@@ -172,7 +223,7 @@
    "alt": "Peter Obi and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-17T17:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "eu-fines-tiktok-record-1-91bn-euros",
@@ -246,7 +297,7 @@
    ],
    "added": "2026-12-17",
    "at": "2026-12-17T14:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "yobe-mahamid-arabs-now-13000",
@@ -469,13 +520,13 @@
   {
    "id": "trump-vetoes-epstein-records-bill",
    "c": "world",
-   "h": "Trump vetoes bill to release more Epstein records as Congress prepares override vote",
+   "h": "Congress overrides Trump's veto on Epstein records bill",
    "p": "President Trump has vetoed a bipartisan bill that would have forced his administration to release more records related to Jeffrey Epstein. The House and Senate are expected to vote to override the veto.",
-   "n": 1,
+   "n": 2,
    "more": [
     "Trump called the matter 'old, yesterday's news'.",
     "He said the Justice Department had already released every permissible document.",
-    "An override would be the first of his second term."
+    "The override passed 415-5 in the House and 98-1 in the Senate."
    ],
    "body": [
     "US President Donald Trump has reportedly vetoed a bipartisan bill that would have required his administration to release additional records related to the late financier Jeffrey Epstein.",
@@ -485,10 +536,13 @@
     "## Override expected",
     "The veto is expected to face a challenge. The House was scheduled to vote on overriding it on Thursday, with the Senate expected to follow quickly. A successful override would be the first reversal of a Trump veto in his second term.",
     "## Background",
-    "Epstein, a convicted sex offender, died in a New York jail in 2019 while awaiting trial on federal charges. The release of records about his case has been a long-running political issue in the United States."
+    "Epstein, a convicted sex offender, died in a New York jail in 2019 while awaiting trial on federal charges. The release of records about his case has been a long-running political issue in the United States.",
+    "## Veto overridden",
+    "On Thursday, 17 December, the House voted 415 to 5 and the Senate 98 to 1 to override the veto, well above the two-thirds needed, so the bill became law without the president's approval. It was the first congressional override of a presidential veto since 2021. Trump had called the bill unconstitutional and said it could expose survivors and innocent witnesses."
    ],
    "added": "2026-12-17",
-   "at": "2026-12-17T09:41Z"
+   "at": "2026-12-17T09:41Z",
+   "hot": 2
   },
   {
    "id": "vdm-renews-feud-zlatan-naira-marley",
@@ -588,8 +642,7 @@
    "img": "img/burna-boy-confronts-man-blocking-convoy-tn.jpg",
    "alt": "Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-17T09:41Z",
-   "hot": 8
+   "at": "2026-12-17T09:41Z"
   },
   {
    "id": "tinubu-signs-amended-n66-45tn-budget",
@@ -695,7 +748,7 @@
    ],
    "added": "2026-12-16",
    "at": "2026-12-16T20:41Z",
-   "hot": 1
+   "hot": 5
   },
   {
    "id": "nysc-400000-corps-members-2027-elections",
@@ -763,7 +816,9 @@
     "## Police response",
     "The Benue State Police Command spokesperson, DSP Orchia Peter Aondongu, confirmed the killing and said officers had been sent to the scene and a full investigation was under way to find the attackers.",
     "## Wider concern",
-    "The attack is the latest in a series of killings in north-central Nigeria in recent days, including attacks in Nasarawa and Plateau states."
+    "The attack is the latest in a series of killings in north-central Nigeria in recent days, including attacks in Nasarawa and Plateau states.",
+    "## Suspect arrested",
+    "Troops of Operation Whirl Stroke, working with the police, later arrested a suspect in connection with the killing after responding to a reported militia attack in the area. The suspect was handed over to the police in Adoka for further investigation."
    ],
    "added": "2026-12-16",
    "at": "2026-12-16T20:41Z"
@@ -1691,7 +1746,7 @@
    "c": "celebs",
    "h": "2Baba and Annie Idibia spark reconciliation talk after dancing together at Lagos wedding",
    "p": "Estranged couple 2Baba and Annie Idibia were seen together at a wedding in Lagos with their daughter Olivia, fuelling online talk that they may be reconciling.",
-   "n": 1,
+   "n": 2,
    "more": [
     "2Baba performed his hit Implication for the newlyweds.",
     "Comedian AY joined them on the dance floor.",
@@ -1704,54 +1759,11 @@
     "## How fans reacted",
     "The clip spread quickly online, with viewers split between excitement and scepticism about what the appearance might mean for the former couple's relationship.",
     "## Background",
-    "The couple announced their separation in January 2025. 2Baba later said he was grateful that Annie had liked his new album."
+    "The couple announced their separation in January 2025. 2Baba later said he was grateful that Annie had liked his new album.",
+    "After the event, Annie shared photos of herself with Olivia, describing her daughter as her date to the wedding, and many fans praised their bond."
    ],
    "added": "2026-12-15",
    "at": "2026-12-15T14:41Z"
-  },
-  {
-   "id": "layal-tinubu-baby-bump-photos",
-   "c": "celebs",
-   "h": "Seyi Tinubu's wife Layal shares baby bump photos",
-   "p": "Layal Tinubu, wife of Seyi Tinubu, has shared photos appearing to show a baby bump, drawing congratulations online. The couple already have two children.",
-   "n": 1,
-   "more": [
-    "She did not announce a pregnancy in her caption.",
-    "The couple married in August 2016.",
-    "They have a daughter, Noella, and a son, Tobias."
-   ],
-   "body": [
-    "Layal Tinubu, the wife of Seyi Tinubu, son of President Bola Tinubu, has sparked excitement online after sharing photographs that appear to show a baby bump, suggesting the couple are reportedly expecting their third child.",
-    "## The photos",
-    "Layal posted the pictures on the evening of Monday, 14 December 2026. In them she is seen resting her hand beneath her stomach. She did not mention a pregnancy in her caption, and neither she nor her husband has made a formal announcement.",
-    "The post drew many congratulatory messages from friends, family members and followers.",
-    "## The couple",
-    "Seyi and Layal married in August 2016 after meeting on Facebook and dating for several years, and celebrated their 10th wedding anniversary in August 2026. They have two children, a daughter, Noella, and a son, Tobias. Last year, while marking her husband's 40th birthday, Layal said she had been drawn to his confidence and personality when they first connected."
-   ],
-   "added": "2026-12-15",
-   "at": "2026-12-15T11:41Z"
-  },
-  {
-   "id": "mahama-praises-nollywood",
-   "c": "celebs",
-   "h": "Ghana's President Mahama says Nollywood leads Africa and Ghana is learning from it",
-   "p": "Ghanaian President John Mahama has praised Nigeria's film industry as unmatched in Africa and said Ghana is working to follow its example.",
-   "n": 1,
-   "more": [
-    "He spoke at the Regal Film Festival and Awards in Accra.",
-    "He praised Nigerian filmmakers' creativity and influence.",
-    "The two countries have a long-running cultural rivalry."
-   ],
-   "body": [
-    "Ghana's President John Dramani Mahama has reportedly acknowledged Nigeria's lead in filmmaking, saying his country's movie industry has a lot to learn from Nollywood.",
-    "## What he said",
-    "Mahama spoke at the 2026 Regal Film Festival and Awards, held in Accra on 12 and 13 December. He described Nigerian filmmakers as unparalleled in Africa and praised their creativity, passion and influence across the continent, adding that Ghana was working to follow Nigeria's example.",
-    "He also acknowledged the contribution of Nigerian creatives to the growth of African storytelling.",
-    "## The rivalry",
-    "The comments drew attention because of the long-standing friendly rivalry between Nigeria and Ghana in entertainment and culture, from music and film to the famous debate over whose jollof rice is better. Nollywood is one of the world's most prolific film industries, with Nigerian films now widely available in cinemas and on streaming platforms."
-   ],
-   "added": "2026-12-15",
-   "at": "2026-12-15T11:41Z"
   }
  ]
 }
