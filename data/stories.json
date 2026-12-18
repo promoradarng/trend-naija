@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:41 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Friday, 18 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,31 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "geometric-power-500mw-plant-south-east",
+   "c": "naija",
+   "h": "Plan for 500MW power plant and transmission network to serve five South-East states",
+   "p": "Geometric Power and the South East Development Commission are exploring a 500MW power plant and a 132kV transmission network linking Abia, Anambra, Ebonyi, Enugu and Imo states.",
+   "n": 1,
+   "more": [
+    "The plan is called the South East Regional Power Corridor.",
+    "It aims to support industry and attract investment.",
+    "SEDC chief Mark Okoye led the delegation."
+   ],
+   "body": [
+    "Geometric Power Group and the South East Development Commission (SEDC) are reportedly exploring plans to build a 500-megawatt power plant and a 132kV transmission network connecting the five South-East states.",
+    "## The plan",
+    "The proposed South East Regional Power Corridor has two main parts: a 500MW electricity generation plant and an independent 132kV transmission network linking Abia, Anambra, Ebonyi, Enugu and Imo states.",
+    "The projects are part of a wider partnership aimed at tackling power shortages, attracting private investment and giving businesses more reliable electricity, which the partners say would support industrial growth across the region.",
+    "## The meeting",
+    "The plans were discussed when an SEDC delegation led by its managing director, Mark Okoye, visited Geometric Power's headquarters. Okoye recalled his involvement in the company's Aba Integrated Power Project from its early planning stages.",
+    "## Context",
+    "The announcement comes in the same week the national grid collapsed twice, leaving much of the country without power, and days after the African Development Bank approved a $400 million loan to expand solar power in Nigeria."
+   ],
+   "added": "2026-12-18",
+   "hot": 8,
+   "at": "2026-12-18T14:41Z"
+  },
   {
    "id": "appeal-court-aiyedatiwa-ineligible-re-election",
    "c": "politics",
@@ -37,15 +62,15 @@
     "The governor can still take the matter to the Supreme Court, which would have the final say."
    ],
    "added": "2026-12-18",
-   "hot": 1,
-   "at": "2026-12-18T11:41Z"
+   "at": "2026-12-18T11:41Z",
+   "hot": 2
   },
   {
    "id": "supreme-court-strikes-out-appeal-ndc-registration",
    "c": "elections",
    "h": "Supreme Court strikes out appeal against NDC's registration",
    "p": "The Supreme Court has struck out an appeal challenging INEC's registration of the Nigeria Democratic Congress, the party of presidential candidate Peter Obi.",
-   "n": 1,
+   "n": 2,
    "more": [
     "The challenge was brought by the Peace Movement Party.",
     "It centred partly on a victory-sign logo.",
@@ -62,8 +87,8 @@
     "With the appeal struck out, the challenge to the NDC's registration ends at the Supreme Court. The party is fielding Peter Obi and Rabiu Kwankwaso in the 16 January 2027 presidential election."
    ],
    "added": "2026-12-18",
-   "hot": 2,
-   "at": "2026-12-18T11:41Z"
+   "at": "2026-12-18T11:41Z",
+   "hot": 3
   },
   {
    "id": "netherlands-flags-22-states-election-violence-risk",
@@ -85,8 +110,8 @@
     "The list covers all six geopolitical zones. It includes Delta, Edo, Rivers and Cross River in the South-South; Lagos, Oyo and Ekiti in the South-West; Enugu and Ebonyi in the South-East; Benue, Plateau and Niger in the North-Central; Kano, Kaduna, Katsina, Zamfara, Sokoto and Kebbi in the North-West; and Borno and others in the North-East."
    ],
    "added": "2026-12-18",
-   "hot": 4,
-   "at": "2026-12-18T11:41Z"
+   "at": "2026-12-18T11:41Z",
+   "hot": 5
   },
   {
    "id": "iran-says-four-tankers-hit-mines-hormuz",
@@ -110,8 +135,8 @@
     "The Strait of Hormuz, a key route for global oil shipments, has been a flashpoint since the United States and Israel launched a war against Iran on 28 February. Disruption there can push up global oil prices, which also affect fuel costs in Nigeria."
    ],
    "added": "2026-12-18",
-   "hot": 6,
-   "at": "2026-12-18T11:41Z"
+   "at": "2026-12-18T11:41Z",
+   "hot": 7
   },
   {
    "id": "ayra-starr-children-of-blood-and-bone-debut",
@@ -134,7 +159,6 @@
     "Ayra Starr also features on the film's official soundtrack, curated by Tems, with a song called Something Good recorded with Obongjayar, which has been released as a single."
    ],
    "added": "2026-12-18",
-   "hot": 9,
    "img": "img/ayra-starr-children-of-blood-and-bone-debut-tn.jpg",
    "alt": "Ayra Starr resting her chin on her hand, wearing a large ring",
    "credit": "Photo: Trend Naija",
@@ -161,8 +185,8 @@
     "The film is an adaptation of Lola Shoneyin's novel The Secret Lives of Baba Segi's Wives."
    ],
    "added": "2026-12-18",
-   "hot": 8,
-   "at": "2026-12-18T11:41Z"
+   "at": "2026-12-18T11:41Z",
+   "hot": 9
   },
   {
    "id": "efcc-arrests-jide-omokore-seven-year-term",
@@ -186,7 +210,7 @@
    ],
    "added": "2026-12-18",
    "at": "2026-12-18T09:41Z",
-   "hot": 5
+   "hot": 6
   },
   {
    "id": "afdb-400m-solar-loan-nigeria",
@@ -305,15 +329,14 @@
     "The move follows INEC's presentation of the final voter register of about 100.6 million voters, after a cleanup that it said removed duplicate registrations, suspected AI-generated photos and other invalid entries. The presidential election holds on 16 January 2027."
    ],
    "added": "2026-12-18",
-   "at": "2026-12-18T06:42Z",
-   "hot": 7
+   "at": "2026-12-18T06:42Z"
   },
   {
    "id": "davido-explains-failed-hair-transplant",
    "c": "music",
    "h": "Davido says his hair transplant failed because he went on tour too soon",
    "p": "Davido says his hair transplant did not work because he went on tour straight after the procedure instead of resting in a cool environment, and that he plans to try again.",
-   "n": 1,
+   "n": 2,
    "more": [
     "He spoke on an Afrobeats podcast.",
     "He said sweating and heat affected the result.",
@@ -567,7 +590,7 @@
    "c": "naija",
    "h": "Number of Mahamid Arabs expelled from Niger now in Yobe rises to about 13,000",
    "p": "The Yobe State Government says 12,998 Mahamid Arabs expelled from Niger Republic are now living in six local government areas, up from 4,784 reported on Monday. The DSS is profiling them.",
-   "n": 1,
+   "n": 2,
    "more": [
     "They make up 1,878 households.",
     "Police say they will be camped in one location.",
@@ -581,10 +604,13 @@
     "## Security response",
     "The state police commissioner, Usman Kamfani, said the Department of State Services was profiling the migrants and that they would be moved to a single camp.",
     "## Why they left Niger",
-    "The migrants were expelled from Niger last month following allegations that members of the group supported jihadists. One migrant in Geidam said the Nigerien government had given them until 31 December 2026 to leave the country."
+    "The migrants were expelled from Niger last month following allegations that members of the group supported jihadists. One migrant in Geidam said the Nigerien government had given them until 31 December 2026 to leave the country.",
+    "## Warnings from security experts",
+    "Retired security chiefs and Amnesty International Nigeria have criticised the Federal Government over the arrivals, warning that letting the migrants settle in an area already hit by insurgency could worsen insecurity, and questioning whether authorities can properly screen and track them. The Nigeria Immigration Service confirmed their presence and said its response was guided by Nigeria's obligations under the 1951 Refugee Convention."
    ],
    "added": "2026-12-17",
-   "at": "2026-12-17T14:41Z"
+   "at": "2026-12-17T14:41Z",
+   "hot": 4
   },
   {
    "id": "remi-tinubu-n200000-grants-elderly",
@@ -881,11 +907,11 @@
   {
    "id": "burna-boy-confronts-man-blocking-convoy",
    "c": "music",
-   "h": "Burna Boy criticised over viral video of him taking gun from guard during convoy row",
+   "h": "Lagos police invite Burna Boy for questioning over viral gun video",
    "p": "A video shows Burna Boy getting out of his vehicle to confront a man who reportedly kept blocking his convoy. What led to the incident is not clear.",
    "n": 2,
    "more": [
-    "The video spread online on 17 December.",
+    "Lagos police have invited him for questioning over the incident.",
     "The man reportedly obstructed the motorcade repeatedly.",
     "Online reactions were mixed."
    ],
@@ -900,14 +926,16 @@
     "## Another clip",
     "Another video that surfaced on 16 December appeared to show the singer, already seated in his car at a night-time venue, getting out and taking a firearm from a bodyguard after one of his security men was reportedly hit with a bottle by street touts. Social media users said his car's windscreen was damaged. It was not clear whether the two clips were from the same incident.",
     "## Cubana Chiefpriest weighs in",
-    "Nightlife businessman Cubana Chiefpriest criticised the singer in an Instagram story, questioning his handling of a firearm and calling on security agencies to act, saying money and fame should not put anyone above the law. Reports said the men involved had damaged the windscreen of Burna Boy's Ferrari, and some accounts claimed a shot was fired, though this has not been confirmed."
+    "Nightlife businessman Cubana Chiefpriest criticised the singer in an Instagram story, questioning his handling of a firearm and calling on security agencies to act, saying money and fame should not put anyone above the law. Reports said the men involved had damaged the windscreen of Burna Boy's Ferrari, and some accounts claimed a shot was fired, though this has not been confirmed.",
+    "## Police step in",
+    "On Friday, 18 December, the Lagos State Police Command said Commissioner of Police Tijani Fatai had directed the State Criminal Investigation Department to open a formal investigation into the incident, and that Burna Boy had been invited to appear before the department the same day."
    ],
    "added": "2026-12-17",
    "img": "img/burna-boy-confronts-man-blocking-convoy-tn.jpg",
    "alt": "Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-17T09:41Z",
-   "hot": 3
+   "hot": 1
   },
   {
    "id": "tinubu-signs-amended-n66-45tn-budget",
@@ -1606,32 +1634,6 @@
    ],
    "added": "2026-12-16",
    "at": "2026-12-16T06:42Z"
-  },
-  {
-   "id": "nnpc-cedes-51-percent-refineries-chinese-consortium",
-   "c": "naija",
-   "h": "NNPC to give Chinese consortium 51% control of Warri and Port Harcourt refineries",
-   "p": "NNPC has agreed to cede a 51 percent stake in the Warri and Port Harcourt refineries to the Chinese-led Sanjiang–New Future Consortium, which will run them on a commercial basis. NNPC keeps 49 percent.",
-   "n": 2,
-   "more": [
-    "The structure is modelled on the NLNG joint venture.",
-    "Site work is due to begin in February 2027.",
-    "Tinubu praised the deal as a step to make the plants viable."
-   ],
-   "body": [
-    "The Nigerian National Petroleum Company Limited (NNPC Ltd) has agreed to hand a controlling 51 percent stake in the Warri and Port Harcourt refineries to the Chinese-led Sanjiang–New Future Consortium, leaving the state oil company with 49 percent.",
-    "## The deal",
-    "NNPC announced the arrangement on Tuesday, 15 December 2026, in a statement by its spokesman, Andy Odeh. Under the Technical Equity Partnership, the consortium will take over operational and technical leadership of the two refineries and provide capital, engineering expertise and financing to complete outstanding rehabilitation work and run the plants commercially. NNPC will contribute the existing plants, land and its knowledge of the local market.",
-    "The ownership structure is modelled on the Nigeria LNG joint venture. The deal follows the signing of a collaboration agreement, term sheet and framework agreements in Jiaxing, China, on 4 December, after 33 consortium engineers carried out a months-long technical audit with NNPC staff. Site mobilisation is scheduled to begin in February 2027.",
-    "## How it moved forward",
-    "The two sides had first signed a non-binding memorandum of understanding on 30 April 2026, before technical assessments of both refineries.",
-    "## Tinubu's reaction",
-    "President Bola Tinubu commended the NNPC board and management for moving the partnership from a memorandum to a collaboration agreement. He described it as an important step towards securing the expertise, investment and operating capacity needed to restore the refineries to sustainable and commercially viable operation.",
-    "## Atiku demands transparency",
-    "ADC presidential candidate Atiku Abubakar called on the Federal Government and NNPC to publish full details of the deal, including bidding records, independent valuation reports and financial agreements, and an audited account of money previously spent on rehabilitating the refineries. In a statement by his media adviser, Paul Ibe, he said he has long backed private participation and proposed a similar NLNG-style 51/49 model in 2021, but that support for private investment does not give any government unchecked authority."
-   ],
-   "added": "2026-12-15",
-   "at": "2026-12-15T20:42Z"
   },
   {
    "id": "fg-grants-citizenship-119-foreigners",
