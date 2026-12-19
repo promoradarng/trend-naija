@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:41 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Saturday, 19 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,83 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "osun-kidnappers-demand-n1-24bn-chiefs-students",
+   "c": "naija",
+   "h": "Kidnappers demand N1.24bn for four chiefs and two students abducted in Osun",
+   "p": "Kidnappers who seized six people on the Ife-Ede road in Osun State, including four chiefs from Ila-Orangun and two university students, are reportedly demanding N1.24 billion in ransom.",
+   "n": 1,
+   "more": [
+    "The victims were abducted on Sunday, 13 December.",
+    "The kidnappers want N300m per chief and N20m per student.",
+    "Families say no state government official has contacted them."
+   ],
+   "body": [
+    "Kidnappers who abducted six people along the Ife-Ede road in Osun State are reportedly demanding N1.24 billion for their release.",
+    "## The abduction",
+    "The victims were seized near Agbungbu village on Sunday, 13 December 2026. They reportedly include four traditional chiefs from Ila-Orangun and two university students.",
+    "## The ransom demand",
+    "The kidnappers are said to be asking for N300 million for each of the four chiefs and N20 million for each of the students, bringing the total to N1.24 billion.",
+    "## Families speak",
+    "Relatives of the victims acknowledged efforts by the Osun State Police Command and the Department of State Services to secure their release, but expressed frustration at what they described as the state government's lack of involvement. A relative who asked not to be named said no government official had contacted the family since the abduction.",
+    "## Rising insecurity in Osun",
+    "The kidnapping adds to concerns about security in Osun, where gunmen this week also killed the chairman of the transport union's Apomu branch."
+   ],
+   "added": "2026-12-19",
+   "hot": 3,
+   "at": "2026-12-19T14:42Z"
+  },
+  {
+   "id": "festac-gas-station-explosion",
+   "c": "naija",
+   "h": "Explosion and fire hit gas station in Festac, Lagos",
+   "p": "A gas explosion reportedly hit a filling station on First Avenue, Festac Town, Lagos, on Saturday morning, setting cars on fire and shattering nearby windows. At least two people were taken to hospital.",
+   "n": 1,
+   "more": [
+    "Residents reported a loud bang at about 8am.",
+    "Videos showed cars burning near the station.",
+    "Firefighters and security personnel responded."
+   ],
+   "body": [
+    "A gas explosion reportedly occurred at a filling station along First Avenue in Festac Town, Amuwo-Odofin Local Government Area of Lagos State, on Saturday morning, 19 December 2026.",
+    "## What happened",
+    "Residents said they heard a loud bang at about 8 a.m. after feeling vibrations in the neighbourhood. Videos from the scene showed a fire burning before an explosion made the blaze worse, and other clips showed cars on fire nearby.",
+    "Reports said the blast shattered windows of nearby buildings, and at least two people were taken to hospital.",
+    "## Emergency response",
+    "Firefighters and security personnel were deployed to the scene to contain the fire. The cause of the explosion had not been officially confirmed at the time of the report."
+   ],
+   "added": "2026-12-19",
+   "hot": 4,
+   "at": "2026-12-19T14:42Z"
+  },
+  {
+   "id": "davido-explains-why-rivalries-resurface",
+   "c": "music",
+   "h": "Davido says his rivalries keep reigniting because of people around the artists",
+   "p": "Davido says he and his rivals have made peace several times, but provocative comments from people around them keep reopening old feuds.",
+   "n": 1,
+   "more": [
+    "He spoke on the Off Air Show.",
+    "He recalled a truce undone by an associate's remark.",
+    "He urged artists to collaborate rather than compete."
+   ],
+   "body": [
+    "Afrobeats star Davido has reportedly opened up on why his long-running rivalries with other artists have been hard to put to rest.",
+    "## What he said",
+    "Speaking on a recent episode of the Off Air Show, Davido said he and his rivals had reconciled several times, only to fall out again after a short while because people around them made provocative comments.",
+    "He recalled one occasion when relations had become cordial after they settled their differences, but a remark by an associate reportedly took things back to square one.",
+    "## A call for unity",
+    "The singer urged Nigerian musicians to be careful about fuelling unnecessary rivalries. He argued that, given the popularity and financial success of the country's leading artists, there is more to gain from working together than competing.",
+    "## Busy December",
+    "His comments come during a busy month in which he is staging his Oriadé residency in Lagos and hosting Tanzanian stars Diamond Platnumz and Zuchu."
+   ],
+   "added": "2026-12-19",
+   "hot": 7,
+   "img": "img/davido-explains-why-rivalries-resurface-tn.jpg",
+   "alt": "Davido in a dark beanie and grey jacket",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-19T14:42Z"
+  },
   {
    "id": "tinubu-cancels-kano-trip-bad-weather",
    "c": "politics",
@@ -34,14 +111,16 @@
     "## Shettima steps in",
     "Vice President Kashim Shettima, who travelled to Kano on Friday night, will represent the president at all the scheduled events.",
     "## Weather disruption",
-    "Several flights, including commercial services from northern Nigeria, have faced severe weather in recent days, leading to cancellations on a number of routes."
+    "Several flights, including commercial services from northern Nigeria, have faced severe weather in recent days, leading to cancellations on a number of routes.",
+    "## ADC questions the reason",
+    "The ADC presidential campaign council accused the president of using the harmattan haze as an excuse to avoid a hostile reception in Kano. In a statement by Phrank Shaibu, the council said weather forecasts were routine and alternatives could have been planned, and pointed to Atiku Abubakar travelling largely by road. It said flight safety should not be traded for politics but called the explanation unconvincing. The Presidency had said the decision followed advice from the Presidential Air Fleet."
    ],
    "added": "2026-12-19",
-   "hot": 2,
    "img": "img/tinubu-cancels-kano-trip-bad-weather-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-19T11:41Z"
+   "at": "2026-12-19T11:41Z",
+   "hot": 1
   },
   {
    "id": "kizz-daniel-december-lyrics-backlash",
@@ -63,8 +142,8 @@
     "Given the financial difficulties many Nigerians are facing, the lyric struck a nerve online, with some users accusing the singer of being dismissive and out of touch."
    ],
    "added": "2026-12-19",
-   "hot": 4,
-   "at": "2026-12-19T11:41Z"
+   "at": "2026-12-19T11:41Z",
+   "hot": 6
   },
   {
    "id": "cash-app-song-cited-us-doj-block-case",
@@ -92,7 +171,7 @@
    "alt": "Zlatan Ibile in a green knitted cardigan and glasses",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-19T09:41Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "wizkid-rewards-fan-portrait-late-mother",
@@ -115,8 +194,7 @@
     "The concert was part of the Lagos Detty December season, during which the singer has been performing for home audiences. He was also seen this week at Olamide's first art exhibition in Ikoyi."
    ],
    "added": "2026-12-19",
-   "at": "2026-12-19T09:41Z",
-   "hot": 7
+   "at": "2026-12-19T09:41Z"
   },
   {
    "id": "kebbi-ndc-chairman-defects-apc",
@@ -141,7 +219,7 @@
    ],
    "added": "2026-12-19",
    "at": "2026-12-19T06:41Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "luigi-mangione-sentenced-35-years",
@@ -165,8 +243,7 @@
     "Thompson was shot dead on a Midtown Manhattan street in December 2024. The killing set off a fierce national debate in the United States about the for-profit healthcare industry and public anger at insurance practices."
    ],
    "added": "2026-12-19",
-   "at": "2026-12-19T06:41Z",
-   "hot": 9
+   "at": "2026-12-19T06:41Z"
   },
   {
    "id": "may-edochie-responds-apc-event-ebonyi",
@@ -190,8 +267,7 @@
     "May Edochie, a businesswoman and influencer, is the first wife of actor Yul Edochie."
    ],
    "added": "2026-12-19",
-   "at": "2026-12-19T06:41Z",
-   "hot": 8
+   "at": "2026-12-19T06:41Z"
   },
   {
    "id": "roberto-martinez-to-coach-usmnt",
@@ -245,7 +321,7 @@
    "alt": "Pastor Enoch Adeboye speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-18T20:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "jade-osiberu-cinemas-compulsory-snacks",
@@ -1290,7 +1366,7 @@
    "alt": "Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-17T09:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "tinubu-signs-amended-n66-45tn-budget",
@@ -1623,55 +1699,6 @@
    "at": "2026-12-16T17:42Z"
   },
   {
-   "id": "imo-apc-expels-okorocha",
-   "c": "elections",
-   "h": "Imo APC expels Rochas Okorocha a day after Appeal Court restores Uzodimma",
-   "p": "The APC in Imo State has expelled former governor Rochas Okorocha and begun disciplinary action against Senator Ifeanyi Ararume and Rep. Miriam Onuoha, accusing them of breaching the party's rules.",
-   "n": 1,
-   "more": [
-    "The party accused Okorocha of anti-party activities and forgery.",
-    "It told him to stop presenting himself as a member.",
-    "Okorocha has said he will appeal to the Supreme Court over Imo West."
-   ],
-   "body": [
-    "The All Progressives Congress (APC) in Imo State has reportedly expelled former governor Rochas Okorocha and opened disciplinary proceedings against two federal lawmakers.",
-    "## The announcement",
-    "The state party chairman, Austin Onyedebelu, announced the decision at a press conference in Owerri on Wednesday, 16 December 2026, less than 24 hours after the Court of Appeal restored Governor Hope Uzodimma as the APC's senatorial candidate for Imo West.",
-    "He said the party's South-East zonal executive committee had ratified Okorocha's expulsion, listing gross misconduct, anti-party activities, indiscipline and alleged forgery of party documents among the grounds. He also issued a disclaimer telling the former governor to stop presenting himself as a party member.",
-    "## Two lawmakers face discipline",
-    "The party said it had begun proceedings against Senator Ifeanyi Ararume and Princess Miriam Onuoha, who represents Okigwe North in the House of Representatives, for alleged breaches of its constitution and indiscipline, including taking the party to court. Onyedebelu said both would get a fair hearing.",
-    "## Background",
-    "Okorocha, who governed Imo from 2011 to 2019, had won a Federal High Court ruling in October recognising him as the Imo West candidate, but the Court of Appeal set it aside on 15 December, ruling that his suit was filed too late. He has said he will take the case to the Supreme Court."
-   ],
-   "added": "2026-12-16",
-   "img": "img/imo-apc-expels-okorocha-tn.jpg",
-   "alt": "Hope Uzodimma and Rochas Okorocha side by side",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-16T14:42Z"
-  },
-  {
-   "id": "ndc-launches-donation-platforms",
-   "c": "elections",
-   "h": "NDC launches online donation platforms and bank accounts for 2027 campaign",
-   "p": "Peter Obi's party, the NDC, has launched two online platforms and dedicated bank accounts for contributions ahead of the 2027 elections, saying it wants to be transparent about how money is used.",
-   "n": 1,
-   "more": [
-    "One portal shows donations in real time.",
-    "The party says it has sent over N1 billion to state structures.",
-    "It says it is funded by donations and levies."
-   ],
-   "body": [
-    "The Nigeria Democratic Congress (NDC), whose presidential candidate is Peter Obi, has reportedly launched two digital fundraising platforms and opened dedicated bank accounts for contributions ahead of the 2027 general elections.",
-    "## The platforms",
-    "Party leaders unveiled the platforms in Abuja. One is a live donations portal that lets donors follow contributions in real time and see the party's bank details. The other is a payment portal for party levies and other dues.",
-    "## Transparency pledge",
-    "The NDC's national chairman, Moses Cleopas, said the move showed the party's commitment to transparency. He said the party, which is less than a year old, had been funded by donations and levies from Nigerians and owed supporters a full account of how the money is spent.",
-    "Cleopas said the national working committee had already presented a financial report at the party's last national executive committee meeting. He added that the NDC had sent more than N1 billion to its state structures and had completed its congresses, national convention and primaries within INEC's timelines."
-   ],
-   "added": "2026-12-16",
-   "at": "2026-12-16T14:42Z"
-  },
-  {
    "id": "fg-cuts-train-fares-50-percent-christmas",
    "c": "naija",
    "h": "Federal Government cuts train fares by half for Christmas and New Year",
@@ -1752,31 +1779,6 @@
    "alt": "Dave Umahi in a red cap and white agbada speaking into a microphone and Governor Francis Nwifuru in a grey suit and red tie in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-16T14:42Z"
-  },
-  {
-   "id": "christmas-airfares-over-n400000",
-   "c": "naija",
-   "h": "Christmas airfares climb above N400,000 on some domestic routes",
-   "p": "Some one-way domestic economy tickets for the Christmas period now cost more than N400,000, with Lagos to Anambra listed at N410,500 for 26 December, a review of airline booking sites shows.",
-   "n": 1,
-   "more": [
-    "Routes to the South-East and South-South are the most expensive.",
-    "Lagos-Enugu fares pass N400,000 from 19 December.",
-    "Some fares drop sharply after 27 December."
-   ],
-   "body": [
-    "Nigerians flying home for Christmas are reportedly paying more than N400,000 for some one-way domestic economy tickets, according to a review of airline booking platforms.",
-    "## The fares",
-    "United Nigeria Airlines listed Lagos to Anambra at N410,500 for 26 December, while Air Peace offered the same route at N335,000. On Lagos to Owerri, Enugu Air quoted N356,301 for 17 December, ValueJet N326,667 for 18 December and United Nigeria N346,000.",
-    "Lagos to Enugu tickets were about N301,301 on Enugu Air for 15 December but went past N400,000 for departures from 19 December, with ValueJet listing N393,000. United Nigeria charged between N200,000 and N261,000 for 18 to 20 December and up to N311,000 for 21 to 24 December.",
-    "On Lagos to Asaba, Air Peace listed N337,500 for 26 and 27 December, falling to N213,600 on 28 December. A Lagos to Benin ticket on United Nigeria cost N146,000 for 24 December, one of the lower fares found.",
-    "## Why it matters",
-    "Routes from Lagos and Abuja to the South-East and South-South are the busiest at Christmas, as many people travel home for the holidays. The higher fares come as Lagos airport also reports heavy congestion from arrivals for the Detty December season.",
-    "## Minister explains",
-    "Aviation Minister Festus Keyamo said in a television interview that the fall in the naira had raised airlines' costs because aircraft leasing, maintenance and spare parts are priced in foreign currency, while only a few costs such as local salaries and catering are paid in naira. He also pointed to a temporary rise in the price of aviation fuel, and said some airlines had relied on costly wet leases because of their poor standing with international lessors."
-   ],
-   "added": "2026-12-16",
-   "at": "2026-12-16T11:41Z"
   }
  ]
 }
