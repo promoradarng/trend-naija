@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:41 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Sunday, 20 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,84 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "bloomberg-three-scenarios-2027-election",
+   "c": "elections",
+   "h": "Bloomberg Economics models three possible outcomes for Nigeria's 2027 election",
+   "p": "A modelling exercise by Bloomberg Economics sets out three scenarios for the 16 January presidential election: an Atiku win, Tinubu's re-election, or a first-ever run-off between Tinubu and Obi.",
+   "n": 1,
+   "more": [
+    "Economic discontent is a key factor, the analysis says.",
+    "Young voters are expected to shape the result.",
+    "A run-off would be the first in Nigeria's history."
+   ],
+   "body": [
+    "A new modelling exercise by Bloomberg Economics has reportedly projected three possible outcomes for Nigeria's presidential election on 16 January 2027.",
+    "## The scenarios",
+    "The scenarios range from an outright victory for the African Democratic Congress candidate, Atiku Abubakar, to President Bola Tinubu's re-election, or an unprecedented run-off between the president and the Nigeria Democratic Congress candidate, Peter Obi.",
+    "## What will decide it",
+    "The analysis points to widespread dissatisfaction with economic conditions, Atiku's return to the ballot and the voting strength of younger Nigerians as factors likely to shape the outcome.",
+    "It notes that the stakes are high for Tinubu, whose government has carried out sweeping economic reforms including the removal of the petrol subsidy and the unification of the foreign exchange market, policies that have also added to cost-of-living pressures on households.",
+    "## Other forecasts",
+    "The projection comes days after a national poll by 774 Elections put Tinubu ahead of Obi and Atiku, with nearly a third of respondents undecided. Campaigners on all sides have also made confident predictions of victory."
+   ],
+   "added": "2026-12-20",
+   "hot": 2,
+   "at": "2026-12-20T14:41Z"
+  },
+  {
+   "id": "inec-asks-ndc-evidence-voter-register-bias",
+   "c": "elections",
+   "h": "INEC asks NDC for evidence after party alleges bias in voter register clean-up",
+   "p": "INEC has challenged the NDC to provide proof for its claim that opposition strongholds were unfairly targeted when duplicate and invalid entries were removed from the voter register.",
+   "n": 1,
+   "more": [
+    "INEC says it only removed duplicate entries, keeping one valid record.",
+    "Commissioner Mohammed Haruna called the complaint contradictory.",
+    "The final register has about 100.6 million voters."
+   ],
+   "body": [
+    "The Independent National Electoral Commission (INEC) has reportedly asked the Nigeria Democratic Congress (NDC) to back up its claim that opposition strongholds were disproportionately affected by the recent clean-up of the voter register.",
+    "## INEC's response",
+    "INEC National Commissioner Mohammed Haruna, who chairs the commission's information and voter education committee, said in a telephone interview on Sunday, 20 December 2026, that the commission was ready to review any evidence the party presented.",
+    "He described the NDC's complaint as contradictory, saying politicians who had earlier criticised irregularities in the register were now objecting to efforts to fix them. He said INEC did not completely remove voters who had registered more than once, but deleted only their duplicate entries, leaving one valid record. He also rejected the suggestion that the exercise was partisan.",
+    "## The NDC's concern",
+    "The party, whose presidential candidate is Peter Obi, has alleged bias in which entries were removed, saying its strongholds were hit hardest.",
+    "The party, whose presidential candidate is Peter Obi, has alleged that its strongholds were hit hardest by the deletions.",
+    "INEC recently presented a final register of 100,679,324 voters, down from about 103.4 million before the clean-up, and has rejected calls for an independent audit."
+   ],
+   "added": "2026-12-20",
+   "hot": 3,
+   "at": "2026-12-20T14:41Z"
+  },
+  {
+   "id": "vdm-confirms-rift-with-kokopee",
+   "c": "creators",
+   "h": "VeryDarkMan confirms falling-out with singer Kokopee",
+   "p": "VeryDarkMan says his friendship with singer Kokopee has broken down, blaming poor communication and saying the singer stopped taking his calls.",
+   "n": 1,
+   "more": [
+    "He spoke at his Ratel Convention.",
+    "He said mutual friends also could not reach the singer.",
+    "He questioned Kokopee's posts about backstabbing."
+   ],
+   "body": [
+    "Social media activist VeryDarkMan (VDM) has reportedly confirmed that his relationship with singer Kokopee has broken down.",
+    "## What he said",
+    "Speaking at his Ratel Convention, VDM said the problem was not a single incident but a breakdown in communication and an unwillingness to accept correction. He claimed the singer stopped answering his calls despite several attempts, and that mutual friends who tried to reach him also got no response, even though he continued to take calls from others.",
+    "VDM said that when several people point out a mistake, the right response is to stay calm and listen. He also questioned Kokopee's decision to share videos referring to backstabbing without explaining who or what he meant.",
+    "## How they met",
+    "VDM recalled that Kokopee was introduced to him by Phyno's manager.",
+    "## Busy week",
+    "The comments come in a busy week for VDM, who launched his real estate company and shared a video call with Burna Boy about their school project."
+   ],
+   "added": "2026-12-20",
+   "hot": 6,
+   "img": "img/vdm-confirms-rift-with-kokopee-tn.jpg",
+   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-20T14:41Z"
+  },
   {
    "id": "jimmy-odukoya-defends-n420m-land-sale",
    "c": "naija",
@@ -36,8 +114,8 @@
     "A Lagos High Court recently ordered Odukoya, his sister Deborah Odukoya and another trustee to jointly manage the church's bank accounts and properties amid its leadership crisis. A separate question on a bench warrant against him was adjourned to 22 December."
    ],
    "added": "2026-12-20",
-   "hot": 3,
-   "at": "2026-12-20T11:41Z"
+   "at": "2026-12-20T11:41Z",
+   "hot": 4
   },
   {
    "id": "plateau-youth-activist-shot-dead-jos",
@@ -60,7 +138,6 @@
     "The killing adds to a string of violent incidents in Plateau State, where recent attacks on rural communities have left many people dead and led to the arrest of suspects by security agencies."
    ],
    "added": "2026-12-20",
-   "hot": 8,
    "at": "2026-12-20T11:41Z"
   },
   {
@@ -121,7 +198,7 @@
    ],
    "added": "2026-12-20",
    "at": "2026-12-20T09:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "ecowas-eco-unit-of-account-2027",
@@ -178,8 +255,7 @@
    ],
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-20T06:41Z",
-   "hot": 4
+   "at": "2026-12-20T06:41Z"
   },
   {
    "id": "e-money-gifts-wife-rolls-royce",
@@ -230,7 +306,7 @@
    "alt": "Peter Obi and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-19T20:41Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "christmas-prices-rice-chicken-surge",
@@ -254,8 +330,7 @@
     "Official data shows food inflation rose to 17.94 percent in November, and onion and pepper prices more than doubled earlier this month, even as headline inflation eased slightly."
    ],
    "added": "2026-12-19",
-   "at": "2026-12-19T20:41Z",
-   "hot": 7
+   "at": "2026-12-19T20:41Z"
   },
   {
    "id": "davido-says-big-3-joint-tour-would-make-history",
@@ -441,8 +516,7 @@
    "img": "img/tinubu-cancels-kano-trip-bad-weather-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-19T11:41Z",
-   "hot": 9
+   "at": "2026-12-19T11:41Z"
   },
   {
    "id": "kizz-daniel-december-lyrics-backlash",
@@ -1355,10 +1429,13 @@
     "## Why they left Niger",
     "The migrants were expelled from Niger last month following allegations that members of the group supported jihadists. One migrant in Geidam said the Nigerien government had given them until 31 December 2026 to leave the country.",
     "## Warnings from security experts",
-    "Retired security chiefs and Amnesty International Nigeria have criticised the Federal Government over the arrivals, warning that letting the migrants settle in an area already hit by insurgency could worsen insecurity, and questioning whether authorities can properly screen and track them. The Nigeria Immigration Service confirmed their presence and said its response was guided by Nigeria's obligations under the 1951 Refugee Convention."
+    "Retired security chiefs and Amnesty International Nigeria have criticised the Federal Government over the arrivals, warning that letting the migrants settle in an area already hit by insurgency could worsen insecurity, and questioning whether authorities can properly screen and track them. The Nigeria Immigration Service confirmed their presence and said its response was guided by Nigeria's obligations under the 1951 Refugee Convention.",
+    "## Possible move to Chad",
+    "Officials of the Immigration Service and the Interior Ministry, speaking anonymously, said the Federal Government is considering transferring the nomads to Chad, which they described as their ancestral homeland. They said returning them to Niger had been ruled out because it would put their lives at risk and breach Nigeria's refugee obligations, and that the ongoing profiling would decide the next step. It was not clear whether talks with Chad had begun."
    ],
    "added": "2026-12-17",
-   "at": "2026-12-17T14:41Z"
+   "at": "2026-12-17T14:41Z",
+   "hot": 7
   },
   {
    "id": "remi-tinubu-n200000-grants-elderly",
@@ -1689,56 +1766,7 @@
    "alt": "Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-17T09:41Z",
-   "hot": 2
-  },
-  {
-   "id": "tinubu-signs-amended-n66-45tn-budget",
-   "c": "naija",
-   "h": "Tinubu signs amended N66.45 trillion 2026 budget, with more for debt and less for capital projects",
-   "p": "President Tinubu has signed a revised 2026 budget of N66.45 trillion, running to 31 March 2027. Debt service rises to N20.2 trillion while capital spending falls to N25.4 trillion.",
-   "n": 1,
-   "more": [
-    "The original 2026 budget signed in April was N68.32 trillion.",
-    "Recurrent non-debt spending is N15.7 trillion.",
-    "The bill reached the State House on 8 December."
-   ],
-   "body": [
-    "President Bola Tinubu has reportedly signed the Appropriation (Repeal and Enactment) Bill, 2026, approving revised total spending of N66.45 trillion for the fiscal period ending 31 March 2027.",
-    "## The announcement",
-    "The president's spokesman, Bayo Onanuga, confirmed the assent in a statement on Wednesday, 16 December 2026. The bill had been sent to the State House on 8 December after both chambers of the National Assembly passed it, and signed copies have been returned to the legislature.",
-    "## Where the money goes",
-    "Under the revised budget, N25.4 trillion goes to capital spending, N20.2 trillion to debt service, N15.7 trillion to recurrent non-debt spending and N4.9 trillion to statutory transfers.",
-    "## What changed",
-    "The revised budget is lower than the N68.32 trillion 2026 budget the president signed in April. That version had N32.2 trillion for capital projects, N15.8 trillion for debt service, N15.4 trillion for recurrent non-debt spending and about N4.8 trillion for statutory transfers.",
-    "The changes mean debt-service obligations rise by about N4.4 trillion, while the capital budget is cut by about N6.8 trillion."
-   ],
-   "added": "2026-12-17",
-   "img": "img/tinubu-signs-amended-n66-45tn-budget-tn.jpg",
-   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-17T06:41Z"
-  },
-  {
-   "id": "babangida-aliyu-joins-apc-shettima",
-   "c": "elections",
-   "h": "Former Niger governor Babangida Aliyu joins APC, Shettima announces in Minna",
-   "p": "Vice President Kashim Shettima says former Niger State governor Mu'azu Babangida Aliyu, who was part of Atiku Abubakar's coalition, has joined the APC to back President Tinubu.",
-   "n": 1,
-   "more": [
-    "Shettima spoke at the APC presidential rally in Minna.",
-    "Aliyu governed Niger under the PDP.",
-    "Governor Bago described Niger as an APC base."
-   ],
-   "body": [
-    "Former Niger State governor Dr Mu'azu Babangida Aliyu has reportedly joined the All Progressives Congress (APC), Vice President Kashim Shettima announced on Wednesday, 16 December 2026.",
-    "## The announcement",
-    "Shettima made the disclosure while addressing supporters at the APC presidential campaign rally in Minna, where he led the campaign delegation on behalf of President Bola Tinubu. He said Aliyu, who governed Niger under the Peoples Democratic Party (PDP) and had been part of Atiku Abubakar's opposition coalition, remained a respected leader in the state.",
-    "Shettima urged residents to vote for the APC in the coming elections and prayed for peace and progress in the country.",
-    "## Rally",
-    "Niger State Governor Umaru Bago, who spoke earlier, described the state as an APC stronghold and pledged its support for Tinubu and Shettima, urging residents to back the party's candidates at every level."
-   ],
-   "added": "2026-12-17",
-   "at": "2026-12-17T06:41Z"
+   "hot": 5
   },
   {
    "id": "fubara-supporters-split-ndc-apc",
@@ -1767,29 +1795,6 @@
    "alt": "Governor Siminalayi Fubara in a red cap speaking at a podium",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-17T06:41Z"
-  },
-  {
-   "id": "psg-beat-sundowns-intercontinental-cup",
-   "c": "sport",
-   "h": "PSG beat Mamelodi Sundowns 2-0 to retain FIFA Intercontinental Cup",
-   "p": "Paris Saint-Germain defeated South Africa's Mamelodi Sundowns 2-0 in Doha to win the FIFA Intercontinental Cup for a second year running, ending the African champions' historic run.",
-   "n": 1,
-   "more": [
-    "Ferran Torres and Quentin Ndjantou scored.",
-    "Sundowns had beaten Al Ahli and Palmeiras on the way.",
-    "Sundowns reportedly earn $4 million as runners-up."
-   ],
-   "body": [
-    "Paris Saint-Germain reportedly beat Mamelodi Sundowns 2-0 in the final of the 2026 FIFA Intercontinental Cup in Doha, Qatar, retaining the title and ending the South African club's remarkable run.",
-    "## The final",
-    "Spanish forward Ferran Torres opened the scoring in the 44th minute. Young midfielder Quentin Ndjantou added a second in the second half to seal the win for Luis Enrique's side.",
-    "## Sundowns' run",
-    "Sundowns, the CAF Champions League winners, knocked out Asian champions Al Ahli in the quarter-final and South American champions Palmeiras in the semi-final, results seen as a sign of African club football's progress. They became the third African team to reach the final, all of which have lost.",
-    "## Prize money",
-    "PSG will reportedly collect $5 million for winning the tournament, while Sundowns receive $4 million as runners-up."
-   ],
-   "added": "2026-12-16",
-   "at": "2026-12-16T20:41Z"
   }
  ]
 }
