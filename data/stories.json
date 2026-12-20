@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Saturday, 19 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Sunday, 20 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,65 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "vdm-asks-burna-boy-extra-n40m-school",
+   "c": "creators",
+   "h": "VeryDarkMan asks Burna Boy for extra N40 million for school project in video call",
+   "p": "VeryDarkMan has shared a video call in which he asks Burna Boy for an extra N40 million to fix problems at a school they worked on together, and jokes about the singer's viral confrontation.",
+   "n": 1,
+   "more": [
+    "The school renovation was reportedly funded by Burna Boy.",
+    "VDM first showed the project in October.",
+    "Police say the object in Burna Boy's viral video was a taser."
+   ],
+   "body": [
+    "Social media activist VeryDarkMan (VDM) has reportedly shared a video call with Burna Boy in which he asks the singer for an additional N40 million for a school project the two worked on.",
+    "## The video call",
+    "In the clip, which spread online on Sunday, 20 December 2026, VDM told the singer that something had gone wrong at the school they built and that he would need about N40 million more to fix it.",
+    "He also joked with Burna Boy about the viral video of the singer's street confrontation in Lagos, repeating online rumours about the incident in a light-hearted way.",
+    "## The school project",
+    "In October, VDM posted a video of a school renovation said to have been paid for by Burna Boy, using it to respond to critics.",
+    "## The confrontation",
+    "The Lagos State Police Command has said the object Burna Boy collected from an aide during the incident was a taser, not a gun. The singer honoured a police invitation, was granted administrative bail, and the police say they are hunting the alleged leader of his attackers."
+   ],
+   "added": "2026-12-20",
+   "hot": 2,
+   "imgs": [
+    "img/vdm-asks-burna-boy-extra-n40m-school-tn.jpg",
+    "img/vdm-asks-burna-boy-extra-n40m-school-tn2.jpg"
+   ],
+   "alts": [
+    "VeryDarkMan with braided hair and a cowrie-shell necklace",
+    "Burna Boy in tinted glasses and a patterned cardigan"
+   ],
+   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and Burna Boy in tinted glasses and a patterned cardigan",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-20T06:41Z"
+  },
+  {
+   "id": "e-money-gifts-wife-rolls-royce",
+   "c": "celebs",
+   "h": "E-Money gifts wife a new Rolls-Royce Cullinan as early Christmas present",
+   "p": "Businessman Emeka Okonkwo, known as E-Money, has given his wife a brand-new 2027 Rolls-Royce Black Badge Cullinan as an early Christmas gift.",
+   "n": 1,
+   "more": [
+    "He shared videos of the car on Instagram.",
+    "He called his wife his 'forever love'.",
+    "E-Money is the elder brother of singer Kcee."
+   ],
+   "body": [
+    "Nigerian businessman Emeka Okonkwo, popularly known as E-Money, has reportedly gifted his wife a brand-new 2027 Rolls-Royce Black Badge Cullinan as an early Christmas present.",
+    "## The gift",
+    "E-Money is the elder brother of singer Kcee and heads the Five Star Group. His posts often draw large reactions online.",
+    "The gift comes as several Nigerian celebrities have shown off expensive purchases this December, including Davido's new Lamborghini Urus.",
+    "E-Money is the founder of the Five Star Group and the elder brother of singer Kcee. He is known for lavish gifts and for his philanthropy, and his posts often draw large reactions online.",
+    "## Festive season gifts",
+    "The gift comes as several Nigerian celebrities have shown off expensive purchases this December, including Davido's new Lamborghini Urus."
+   ],
+   "added": "2026-12-20",
+   "hot": 6,
+   "at": "2026-12-20T06:41Z"
+  },
   {
    "id": "galadima-soludo-rival-2027-predictions",
    "c": "elections",
@@ -36,11 +95,11 @@
     "Neither claim can be tested until voting day. A recent national poll by 774 Elections put Tinubu ahead, with nearly a third of respondents undecided. The presidential and National Assembly elections hold on 16 January 2027."
    ],
    "added": "2026-12-19",
-   "hot": 2,
    "img": "img/galadima-soludo-rival-2027-predictions-tn.jpg",
    "alt": "Peter Obi and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-19T20:41Z"
+   "at": "2026-12-19T20:41Z",
+   "hot": 3
   },
   {
    "id": "christmas-prices-rice-chicken-surge",
@@ -64,8 +123,8 @@
     "Official data shows food inflation rose to 17.94 percent in November, and onion and pepper prices more than doubled earlier this month, even as headline inflation eased slightly."
    ],
    "added": "2026-12-19",
-   "hot": 4,
-   "at": "2026-12-19T20:41Z"
+   "at": "2026-12-19T20:41Z",
+   "hot": 5
   },
   {
    "id": "davido-says-big-3-joint-tour-would-make-history",
@@ -88,7 +147,6 @@
     "The comments come days after Davido spoke about why his rivalries keep resurfacing despite settlements, and urged artists to collaborate rather than compete."
    ],
    "added": "2026-12-19",
-   "hot": 6,
    "imgs": [
     "img/davido-says-big-3-joint-tour-would-make-history-tn.jpg",
     "img/davido-says-big-3-joint-tour-would-make-history-tn2.jpg"
@@ -99,7 +157,8 @@
    ],
    "alt": "Davido in a dark beanie and grey jacket and Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-19T20:41Z"
+   "at": "2026-12-19T20:41Z",
+   "hot": 8
   },
   {
    "id": "adc-condemns-kaduna-police-rally-advisory",
@@ -124,7 +183,7 @@
    ],
    "added": "2026-12-19",
    "at": "2026-12-19T17:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "carter-efe-promises-girlfriends-mother-marriage",
@@ -147,8 +206,7 @@
     "During the livestream, Taylor surprised Carter with a customised doll made to look like him, and the pair listened to Davido's song 'Loyal' together and talked about missing each other when apart."
    ],
    "added": "2026-12-19",
-   "at": "2026-12-19T17:41Z",
-   "hot": 8
+   "at": "2026-12-19T17:41Z"
   },
   {
    "id": "osun-kidnappers-demand-n1-24bn-chiefs-students",
@@ -174,7 +232,7 @@
    ],
    "added": "2026-12-19",
    "at": "2026-12-19T14:42Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "festac-gas-station-explosion",
@@ -256,7 +314,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-19T11:41Z",
-   "hot": 3
+   "hot": 4
   },
   {
    "id": "kizz-daniel-december-lyrics-backlash",
@@ -329,8 +387,7 @@
     "Reports later put the amount he gave the fan at $2,000."
    ],
    "added": "2026-12-19",
-   "at": "2026-12-19T09:41Z",
-   "hot": 9
+   "at": "2026-12-19T09:41Z"
   },
   {
    "id": "kebbi-ndc-chairman-defects-apc",
@@ -462,7 +519,7 @@
    "c": "celebs",
    "h": "Jade Osiberu criticises cinemas over compulsory snack packages",
    "p": "Film producer Jade Osiberu says cinemas are forcing audiences to buy snack combos with tickets, pushing prices to about N14,500 and cutting filmmakers' share.",
-   "n": 2,
+   "n": 3,
    "more": [
     "She says base tickets cost about N6,500.",
     "Snack combos add N6,500 to N8,000, she says.",
@@ -1495,7 +1552,9 @@
     "## Police step in",
     "On Friday, 18 December, the Lagos State Police Command said Commissioner of Police Tijani Fatai had directed the State Criminal Investigation Department to open a formal investigation into the incident, and that Burna Boy had been invited to appear before the department the same day.",
     "## At the police headquarters",
-    "On 19 December, Burna Boy presented himself at the State Criminal Investigation Department in Panti, where his statement was taken, and was also taken to meet the Commissioner of Police in Ikeja. According to police sources, he said the object he was seen holding was a taser, not a gun, and handed it to the police. He also reportedly said the confrontation began when he was attacked by hoodlums, one of whom has been identified. He was granted administrative bail."
+    "On 19 December, Burna Boy presented himself at the State Criminal Investigation Department in Panti, where his statement was taken, and was also taken to meet the Commissioner of Police in Ikeja. According to police sources, he said the object he was seen holding was a taser, not a gun, and handed it to the police. He also reportedly said the confrontation began when he was attacked by hoodlums, one of whom has been identified. He was granted administrative bail.",
+    "## Police confirm taser",
+    "In a statement late on 19 December, the Lagos State Police Command confirmed that preliminary investigations showed the object was a taser, which has been recovered as an exhibit. It said the alleged leader of the attackers had been identified and a manhunt launched, and urged eyewitnesses to come forward."
    ],
    "added": "2026-12-17",
    "img": "img/burna-boy-confronts-man-blocking-convoy-tn.jpg",
@@ -1704,54 +1763,6 @@
    ],
    "added": "2026-12-16",
    "at": "2026-12-16T20:41Z"
-  },
-  {
-   "id": "nasarawa-priest-five-killed-sule-suspends-rally",
-   "c": "naija",
-   "h": "Gunmen kill Anglican priest and five others in Nasarawa; governor suspends APC rally",
-   "p": "Nasarawa Governor Abdullahi Sule has suspended an APC campaign rally in Wamba after gunmen reportedly killed six people, including an Anglican priest, in Mama community.",
-   "n": 1,
-   "more": [
-    "The priest was Venerable Bitrus Anyiza of St John's Anglican Church.",
-    "The attack happened at night on 11 December.",
-    "He was also the local chairman of CAN."
-   ],
-   "body": [
-    "Nasarawa State Governor Abdullahi Sule has suspended an All Progressives Congress (APC) campaign rally in Wamba Local Government Area after gunmen reportedly killed six people, including an Anglican priest, in Mama community.",
-    "## The attack",
-    "The victims included Venerable Bitrus Anyiza of St John's Anglican Church, Mama, who was also the area chairman of the Christian Association of Nigeria (CAN), and five other residents. They were reportedly killed when gunmen attacked the community at night on Friday, 11 December 2026, while residents were asleep.",
-    "## Governor's response",
-    "Sule announced the suspension of the rally during a visit to the palace of the traditional ruler, the Gwom Mama, where he led the APC presidential and governorship campaign council to offer condolences. The party's governorship candidate, Senator Ahmed Wadada, also expressed sympathy.",
-    "## Insecurity in the region",
-    "The killings add to concerns about attacks on rural communities in north-central Nigeria, including recent killings in neighbouring Plateau State."
-   ],
-   "added": "2026-12-16",
-   "at": "2026-12-16T17:42Z"
-  },
-  {
-   "id": "jega-warns-nigeria-heading-state-failure",
-   "c": "politics",
-   "h": "Jega warns Nigeria is heading towards state failure",
-   "p": "Former INEC chairman Attahiru Jega says Nigeria risks state failure because of the growing loss of territory to terrorists and other armed groups, and that force alone cannot solve insecurity.",
-   "n": 1,
-   "more": [
-    "He spoke at a book presentation in Abuja.",
-    "He called for urgent political and institutional reforms.",
-    "He said legitimacy matters more than force."
-   ],
-   "body": [
-    "Former Independent National Electoral Commission (INEC) chairman Professor Attahiru Jega has reportedly warned that Nigeria is heading towards state failure.",
-    "## The warning",
-    "Jega spoke in Abuja on Tuesday, 15 December 2026, while delivering a lecture at the presentation of a book on politics, violence and disorder in Nigeria written by Hussaini Abdu. He cited the growing loss of territorial control to terrorists, militants and other armed groups as the reason for his concern.",
-    "He said urgent political and institutional reforms were needed to stop the country sliding further into instability and possible collapse.",
-    "## Force alone is not enough",
-    "Jega argued that insecurity could not be solved by military force alone, especially when the state was struggling to control parts of its territory. He warned that relying on force without addressing governance failures could make things worse. The future of the Nigerian state, he said, would depend on \"how legitimately it can govern\" rather than how much force it uses.",
-    "He called for stronger public institutions and more inclusive policies.",
-    "## Context",
-    "The government has said it is making gains against insecurity, with the National Security Adviser this week pointing to improvements in several regions."
-   ],
-   "added": "2026-12-16",
-   "at": "2026-12-16T17:42Z"
   },
   {
    "id": "accord-denies-adeleke-leaving-for-apc",
