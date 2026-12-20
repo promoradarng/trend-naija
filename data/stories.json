@@ -1,5 +1,5 @@
 {
- "updated": "Updated 06:41 GMT",
+ "updated": "Updated 09:41 GMT",
  "date": "Sunday, 20 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,90 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "davido-burna-boy-reunite-lagos-club",
+   "c": "music",
+   "h": "Davido and Burna Boy embrace at Lagos club, signalling end to long rivalry",
+   "p": "Afrobeats stars Davido and Burna Boy were seen shaking hands, hugging and enjoying music together at a Lagos nightclub early on Sunday, in clips that delighted fans after years of rivalry.",
+   "n": 2,
+   "more": [
+    "A second clip showed them laughing together in a car.",
+    "Phyno and Diamond Platnumz were also at the club.",
+    "Their relationship reportedly soured around 2020."
+   ],
+   "body": [
+    "Afrobeats giants Davido and Burna Boy appeared to put years of rivalry behind them after they were seen together at a nightclub in Lagos in the early hours of Sunday, 20 December 2026.",
+    "## The reunion",
+    "Video clips shared on social media showed the two stars shaking hands, embracing and enjoying the music played by the club's DJ. Another clip, filmed outside, showed them sitting together in the front of a car, laughing and chatting as fans cheered. Other celebrities at the club included Phyno, Sheyman and Tanzanian singer Diamond Platnumz.",
+    "## A long-running feud",
+    "Davido and Burna Boy, whose real names are David Adeleke and Damini Ogulu, were once close enough to work together. Davido appeared on Burna Boy's track 'Trumpet', and Burna Boy featured in the video for Davido's hit 'Dami Duro'.",
+    "Their relationship reportedly soured around 2020, when social media exchanges and perceived lyrical jabs set their fan bases against each other. In December 2021, Burna Boy said he had no ill feelings towards Davido, but tensions resurfaced in later years.",
+    "## Why it matters",
+    "The meeting comes days after Davido said his rivalries keep reigniting because of people around the artists, and that a joint tour by Afrobeats' 'Big 3' would be unmatched. It also comes a day after Burna Boy appeared before the police over a viral confrontation in Lagos."
+   ],
+   "added": "2026-12-20",
+   "hot": 1,
+   "imgs": [
+    "img/davido-burna-boy-reunite-lagos-club-tn.jpg",
+    "img/davido-burna-boy-reunite-lagos-club-tn2.jpg"
+   ],
+   "alts": [
+    "Davido in a dark beanie and grey jacket",
+    "Burna Boy in tinted glasses and a patterned cardigan"
+   ],
+   "alt": "Davido in a dark beanie and grey jacket and Burna Boy in tinted glasses and a patterned cardigan",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-20T09:41Z"
+  },
+  {
+   "id": "petrol-pump-prices-fall-dangote-n1054",
+   "c": "naija",
+   "h": "Filling stations cut petrol prices again after Dangote lowers gantry price to N1,054",
+   "p": "Several filling stations in Abuja and nearby areas have reduced petrol prices after Dangote Refinery cut its gantry price to N1,054 per litre. Pump prices now range from N1,179 to N1,243.",
+   "n": 1,
+   "more": [
+    "Ranoil now sells at N1,200 and Empire Energy at N1,208.",
+    "MRS is still at N1,243 per litre.",
+    "Attendants say the cuts are meant to attract customers."
+   ],
+   "body": [
+    "Several Nigerian filling stations have reportedly cut their petrol pump prices again after Dangote Refinery lowered its gantry price to N1,054 per litre.",
+    "## The new prices",
+    "A market survey in Abuja and surrounding areas found that Ranoil and Empire Energy now sell petrol at N1,200 and N1,208 per litre respectively, down from as high as N1,246, a cut of between N38 and N46 per litre.",
+    "Petrol now sells for between N1,179 and N1,243 per litre in the area. MRS kept one of the highest pump prices at N1,243, leaving a gap of N189 between the refinery's gantry price and its retail price.",
+    "## Why prices are falling",
+    "Attendants at the stations said the reductions were meant to attract more customers and stay competitive. The cuts follow several rounds of price reductions by Dangote Refinery and falling depot prices, as global crude prices have eased in recent weeks.",
+    "## Mixed picture for households",
+    "While petrol is getting cheaper, food prices have risen sharply ahead of Christmas, with a bag of rice now selling for as much as N85,000."
+   ],
+   "added": "2026-12-20",
+   "hot": 5,
+   "at": "2026-12-20T09:41Z"
+  },
+  {
+   "id": "ecowas-eco-unit-of-account-2027",
+   "c": "world",
+   "h": "ECOWAS plans to start using the ECO as a regional unit of account from 2027",
+   "p": "ECOWAS says it will begin rolling out its proposed single currency, the ECO, in 2027 as a unit of account for pricing and transactions, while national currencies stay in use. Banknotes are not expected before 2030.",
+   "n": 1,
+   "more": [
+    "The plan is called the ECO Agenda 2027–2030.",
+    "It follows a summit of heads of state on 13 December.",
+    "Leaders chose a step-by-step approach."
+   ],
+   "body": [
+    "The Economic Community of West African States (ECOWAS) says it will begin rolling out its proposed single currency, the ECO, in 2027, starting with its use as a regional unit of account rather than as cash.",
+    "## The plan",
+    "The bloc announced the timeline in a communiqué issued in Abuja on 17 December 2026, after the 70th ordinary session of its heads of state, held on 13 December. Leaders restated their support for a common currency but chose a step-by-step approach that leaves time for institutional and technical work still to be done.",
+    "The work falls under a plan called the ECO Agenda 2027–2030.",
+    "## How it would work",
+    "Under the proposal, participating countries would share one monetary reference for stating values and calculating transactions, while their own national currencies, such as the naira, remain in use. ECOWAS said this could support cross-border payments, make it easier to compare economies and reduce the difficulty of converting between West African currencies.",
+    "Physical ECO banknotes are not expected before 2030."
+   ],
+   "added": "2026-12-20",
+   "hot": 9,
+   "at": "2026-12-20T09:41Z"
+  },
   {
    "id": "vdm-asks-burna-boy-extra-n40m-school",
    "c": "creators",
@@ -36,7 +120,6 @@
     "The Lagos State Police Command has said the object Burna Boy collected from an aide during the incident was a taser, not a gun. The singer honoured a police invitation, was granted administrative bail, and the police say they are hunting the alleged leader of his attackers."
    ],
    "added": "2026-12-20",
-   "hot": 2,
    "imgs": [
     "img/vdm-asks-burna-boy-extra-n40m-school-tn.jpg",
     "img/vdm-asks-burna-boy-extra-n40m-school-tn2.jpg"
@@ -47,7 +130,8 @@
    ],
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-20T06:41Z"
+   "at": "2026-12-20T06:41Z",
+   "hot": 3
   },
   {
    "id": "e-money-gifts-wife-rolls-royce",
@@ -70,8 +154,8 @@
     "The gift comes as several Nigerian celebrities have shown off expensive purchases this December, including Davido's new Lamborghini Urus."
    ],
    "added": "2026-12-20",
-   "hot": 6,
-   "at": "2026-12-20T06:41Z"
+   "at": "2026-12-20T06:41Z",
+   "hot": 8
   },
   {
    "id": "galadima-soludo-rival-2027-predictions",
@@ -99,7 +183,7 @@
    "alt": "Peter Obi and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-19T20:41Z",
-   "hot": 3
+   "hot": 4
   },
   {
    "id": "christmas-prices-rice-chicken-surge",
@@ -124,7 +208,7 @@
    ],
    "added": "2026-12-19",
    "at": "2026-12-19T20:41Z",
-   "hot": 5
+   "hot": 6
   },
   {
    "id": "davido-says-big-3-joint-tour-would-make-history",
@@ -157,8 +241,7 @@
    ],
    "alt": "Davido in a dark beanie and grey jacket and Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-19T20:41Z",
-   "hot": 8
+   "at": "2026-12-19T20:41Z"
   },
   {
    "id": "adc-condemns-kaduna-police-rally-advisory",
@@ -182,8 +265,7 @@
     "The First Lady has been touring states with her Renewed Hope Initiative, distributing support to elderly people and persons with disabilities. The ADC has also questioned President Tinubu's cancellation of his Kano trip this week."
    ],
    "added": "2026-12-19",
-   "at": "2026-12-19T17:41Z",
-   "hot": 7
+   "at": "2026-12-19T17:41Z"
   },
   {
    "id": "carter-efe-promises-girlfriends-mother-marriage",
@@ -231,8 +313,7 @@
     "The kidnapping adds to concerns about security in Osun, where gunmen this week also killed the chairman of the transport union's Apomu branch."
    ],
    "added": "2026-12-19",
-   "at": "2026-12-19T14:42Z",
-   "hot": 9
+   "at": "2026-12-19T14:42Z"
   },
   {
    "id": "festac-gas-station-explosion",
@@ -314,7 +395,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-19T11:41Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "kizz-daniel-december-lyrics-backlash",
@@ -1561,7 +1642,7 @@
    "alt": "Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-17T09:41Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "tinubu-signs-amended-n66-45tn-budget",
@@ -1641,60 +1722,6 @@
    "at": "2026-12-17T06:41Z"
   },
   {
-   "id": "national-grid-collapse-dec-16",
-   "c": "naija",
-   "h": "National grid collapses twice in two days, a week before Christmas",
-   "p": "Nigeria's national electricity grid collapsed on Wednesday afternoon, with generation falling from over 4,000MW to zero after key transmission lines tripped, the system operator said.",
-   "n": 2,
-   "more": [
-    "It collapsed again on 17 December, the second time in two days.",
-    "Lines from the Delta and Okpai power complexes tripped at 1:05pm.",
-    "Distribution companies say they are working to restore supply."
-   ],
-   "body": [
-    "Nigeria's national electricity grid collapsed on Wednesday, 16 December 2026, leaving large parts of the country without power just over a week before Christmas.",
-    "## What happened",
-    "The Nigerian Independent System Operator (NISO) said the grid suffered a major disturbance at 1:05 p.m., when the Ughelli-Benin and Ughelli-Sapele 330kV transmission lines tripped at the same time, removing 408.9MW of generation from the Delta power complex. At the same moment, the Okpai-Onitsha lines 1 and 2 tripped, taking out a further 429MW from the Okpai complex.",
-    "The sudden loss of 838.8MW from an available capacity of about 5,000MW set off a chain reaction across other generating units and transmission lines. Grid data showed all 21 grid-connected power plants recording zero output from 2 p.m., after generation had peaked at 4,087MW at 8 a.m.",
-    "## Impact",
-    "The Abuja Electricity Distribution Company said it could not supply electricity across its franchise area, which includes Abuja and Kogi, apologised to customers and said its technical teams were working with other stakeholders to restore supply.",
-    "## What happens next",
-    "Distribution companies said they would give updates as restoration progressed.",
-    "## Allocations fall to 95MW",
-    "Grid data showed allocations to distribution companies fell from 3,014MW early on Wednesday to just 95MW by 2:57 p.m., with only Abuja, Ibadan and Benin DisCos receiving any power. By 5:25 p.m., combined allocations had recovered slightly to about 300MW. Many Nigerians complained online about the outage.",
-    "## Second collapse",
-    "The grid collapsed again on Thursday, 17 December, with total generation falling to 254.8MW by 2 p.m. as the system operator's website showed a \"collapse in progress\" notice. Allocations to distribution companies dropped from 2,767MW in the morning to 20MW by 2:35 p.m., with only the Benin and Ibadan DisCos receiving any power."
-   ],
-   "added": "2026-12-16",
-   "at": "2026-12-16T20:41Z"
-  },
-  {
-   "id": "nysc-400000-corps-members-2027-elections",
-   "c": "elections",
-   "h": "NYSC to deploy over 400,000 corps members as election workers in 2027",
-   "p": "The NYSC says more than 400,000 corps members will serve as ad hoc staff during the 2027 general elections, about 70,000 more than in 2023.",
-   "n": 2,
-   "more": [
-    "Training must be completed before 9 January 2027.",
-    "Corps members on holiday must return by 4 January.",
-    "The DG warned against accepting gifts or inducements."
-   ],
-   "body": [
-    "The National Youth Service Corps (NYSC) has reportedly announced plans to deploy more than 400,000 corps members as ad hoc electoral workers during the 2027 general elections.",
-    "## The announcement",
-    "The NYSC Director-General, Olakunle Nafiu, made the disclosure on Wednesday, 16 December 2026, at a one-day workshop in Abuja for NYSC directors and state coordinators. The figure is about 70,000 more than the number INEC engaged for the 2023 elections.",
-    "Nafiu said the scheme had moved beyond awareness campaigns and was now taking practical steps to support credible and transparent polls.",
-    "## Deadlines",
-    "He directed that training for all corps members be completed before 9 January 2027 and asked state coordinators to send compliance reports to the national headquarters. Corps members travelling for Christmas and the New Year were told to return to their states of deployment by 4 January 2027.",
-    "## Warning",
-    "Nafiu also warned corps members against accepting gifts or financial inducements during the elections.",
-    "## The elections",
-    "The presidential and National Assembly elections hold on 16 January 2027, followed by governorship and state assembly elections on 6 February."
-   ],
-   "added": "2026-12-16",
-   "at": "2026-12-16T20:41Z"
-  },
-  {
    "id": "saidah-ekulona-leg-amputated-costa-rica",
    "c": "world",
    "h": "'Bob Hearts Abishola' actress Saidah Arrika Ekulona loses leg after fall in Costa Rica",
@@ -1763,29 +1790,6 @@
    ],
    "added": "2026-12-16",
    "at": "2026-12-16T20:41Z"
-  },
-  {
-   "id": "accord-denies-adeleke-leaving-for-apc",
-   "c": "elections",
-   "h": "Accord denies Osun Governor Adeleke is planning to defect to APC",
-   "p": "The Accord party says reports that Osun Governor Ademola Adeleke plans to leave for the APC are false, insisting he remains committed to the party.",
-   "n": 1,
-   "more": [
-    "The party's spokesman called the reports imaginary.",
-    "Adeleke won a second term in August by 66,252 votes.",
-    "He was sworn in for his new term on 27 November."
-   ],
-   "body": [
-    "The national leadership of the Accord party has reportedly dismissed claims that Osun State Governor Ademola Adeleke is planning to leave the party for the All Progressives Congress (APC).",
-    "## The party's response",
-    "The party's national publicity secretary, Joseph Omorogbe, said in an interview on Wednesday, 16 December 2026, that nothing in the reports matched the governor's position and that they were the product of the imagination of those spreading them.",
-    "He described Adeleke as a man of principle who believes in the Accord and said the governor had repeatedly said he would not abandon the party. He added that the party would stand behind him and his government, and thanked the people of Osun for their support in the August election.",
-    "## Background",
-    "Adeleke won a second term in the governorship election on 15 August 2026, polling 511,067 votes across the state's 30 local government areas. His closest challenger, the APC's candidate, polled 444,815 votes. He took the oath of office for his new term on 27 November 2026 in Osogbo.",
-    "Omorogbe said the party expected to take more positions as campaigns for next year's elections build up."
-   ],
-   "added": "2026-12-16",
-   "at": "2026-12-16T17:42Z"
   }
  ]
 }
