@@ -1,5 +1,5 @@
 {
- "updated": "Updated 09:41 GMT",
+ "updated": "Updated 11:41 GMT",
  "date": "Tuesday, 22 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,109 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "inec-warns-foreign-interference-cyberattacks",
+   "c": "elections",
+   "n": 2,
+   "h": "INEC warns of foreign interference and daily cyberattacks ahead of 2027 polls",
+   "p": "INEC Chairman Joash Amupitan says foreign actors and local partners are spreading disinformation to undermine the 2027 elections, and that the commission's systems face attempted attacks every day. He asked the Nigerian Communications Commission to help tackle the problem.",
+   "more": [
+    "Amupitan called foreign information manipulation a threat to Nigeria's sovereignty.",
+    "He declined to detail INEC's cybersecurity measures.",
+    "He stressed that accreditation and result transmission rely on telecoms networks."
+   ],
+   "body": [
+    "The Independent National Electoral Commission (INEC) has raised the alarm over what it described as a coordinated effort by foreign elements and their local collaborators to undermine Nigeria's electoral process ahead of the 2027 general elections.",
+    "## What INEC said",
+    "INEC Chairman Professor Joash Amupitan made the disclosure on Monday, 21 December 2026, when officials of the Nigerian Communications Commission (NCC) paid a courtesy visit to the commission's headquarters in Abuja. He said misinformation and disinformation spread by these actors posed a direct threat to the country's sovereignty and could discourage people from voting.",
+    "He called on the NCC to help contain the problem, describing foreign information manipulation as a threat to the Federal Republic of Nigeria.",
+    "## Cyberattacks",
+    "Amupitan also said INEC's systems face daily interference attempts from actors both inside and outside the country. He said the commission was strengthening its cybersecurity but declined to give details, citing security concerns.",
+    "He reminded the NCC that modern elections depend heavily on reliable communications networks, pointing to the commission's voter accreditation system and the electronic transmission of results, both of which rely on telecoms infrastructure.",
+    "## Background",
+    "The warning comes as opposition parties prepare to submit joint demands to INEC on the voter register and result transmission, and as the commission faces pre-election court cases over candidate lists. The presidential and National Assembly elections are on 16 January 2027."
+   ],
+   "added": "2026-12-22",
+   "hot": 2,
+   "at": "2026-12-22T11:41Z"
+  },
+  {
+   "id": "toyin-abraham-bestie-n115m-opening",
+   "c": "celebs",
+   "n": 1,
+   "h": "Toyin Abraham's Bestie takes N115m in opening weekend",
+   "p": "Toyin Abraham's new film Bestie reportedly earned N115 million at the box office in its opening weekend. The actress thanked fans and urged them to push the numbers higher this week.",
+   "more": [
+    "The film is showing in cinemas nationwide.",
+    "Abraham thanked God and her supporters on social media.",
+    "The success follows a recent audio clip that drew criticism online."
+   ],
+   "body": [
+    "Nollywood actress and filmmaker Toyin Abraham is celebrating after her latest film, Bestie, reportedly pulled in N115 million at the box office during its opening weekend.",
+    "## What she said",
+    "Abraham shared the figures on social media, thanking God and her supporters and urging fans to go out again this week to push the numbers even higher. She encouraged people to watch the film, which is showing in cinemas across the country, and spread the word.",
+    "## Background",
+    "The strong opening comes at a turbulent time for the actress. A 12-minute audio recording recently surfaced online in which a fan of Abraham's could be heard repeatedly insulting fellow actress Funke Akindele, while Abraham, who was audible in the recording, was reported not to have stepped in. The clip sparked debate about her conduct towards a colleague.",
+    "Fellow actress Foluke Daramola defended Abraham, describing her as someone who would say to a person's face whatever she might say behind their back.",
+    "Abraham also recently drew attention for a warm congratulatory message to Iyabo Ojo on her new business launch."
+   ],
+   "added": "2026-12-22",
+   "hot": 6,
+   "at": "2026-12-22T11:41Z"
+  },
+  {
+   "id": "lokoja-abuja-road-gridlock-travellers-stranded",
+   "c": "naija",
+   "n": 1,
+   "h": "Travellers reportedly stranded overnight on Lokoja-Abuja highway as festive gridlock returns",
+   "p": "Travellers heading south from Abuja have reportedly spent the night on the Lokoja-Abuja highway as the annual festive gridlock returned. A Kogi activist, Usman Okai Austin, has appealed to President Tinubu to intervene, saying the road contract was first awarded 21 years ago.",
+   "more": [
+    "Okai says some who left Abuja on 21 December were still stranded a day later.",
+    "The trip is normally about two hours, he said.",
+    "He asked why other roads out of Abuja get more attention."
+   ],
+   "body": [
+    "Travellers on the Lokoja-Abuja highway have reportedly been forced to sleep on the road as the yearly festive-season gridlock returned to the busy corridor linking the Federal Capital Territory with the south.",
+    "## What happened",
+    "Kogi-born activist Usman Okai Austin told journalists that people who left Abuja for the south on 21 December were still stranded between Abuja and Lokoja more than 24 hours later, on a journey he said should take about two hours.",
+    "## The appeal",
+    "Okai appealed to President Bola Tinubu to intervene urgently. He said the contract to rehabilitate the highway was first awarded 21 years ago but the road has never received the funding or urgency it needs, and that recent government action on the project had offered false hope.",
+    "He questioned why other federal roads leading out of Abuja, including the Abuja-Lafia, Abuja-Kaduna and Abuja-Minna routes, appeared to receive more attention than the Lokoja-Abuja highway, which he described as the main gateway between the south and the capital.",
+    "## Background",
+    "The Federal Government has declared 25 and 28 December and 1 January public holidays."
+   ],
+   "added": "2026-12-22",
+   "hot": 3,
+   "at": "2026-12-22T11:41Z"
+  },
+  {
+   "id": "obi-tops-online-poll-x",
+   "c": "elections",
+   "n": 1,
+   "h": "Obi tops online X poll with 82%, Tinubu second",
+   "p": "Peter Obi took 82 percent of more than 10,600 votes in an online poll run on X, ahead of President Tinubu on 12 percent, Atiku on 4 percent and Makinde on 2 percent. Online polls are not scientific, and earlier survey-based polls have shown a different picture.",
+   "more": [
+    "The poll recorded 10,634 votes.",
+    "Obi has long enjoyed strong support on social media.",
+    "A recent national survey put Tinubu ahead, with many voters undecided."
+   ],
+   "body": [
+    "Nigeria Democratic Congress (NDC) candidate Peter Obi has topped a fresh online presidential poll conducted on X ahead of the 2027 general election.",
+    "## The results",
+    "According to the results, the poll recorded 10,634 votes. Obi reportedly received 82 percent, President Bola Tinubu of the All Progressives Congress came second with 12.2 percent, the African Democratic Congress candidate Atiku Abubakar had 4.1 percent, and APM candidate and Oyo Governor Seyi Makinde had 1.8 percent.",
+    "## A note of caution",
+    "Polls run on social media are open to anyone on the platform and are not weighted like scientific surveys. Obi, who ran under the Labour Party in 2023, has long had a strong base on social media, where his supporters are especially active; critics have nicknamed him the online president.",
+    "Survey-based polls have painted a different picture. A national poll released earlier this month put Tinubu ahead of Obi and Atiku, with nearly a third of respondents undecided, while a Bloomberg Economics analysis set out three possible outcomes, including an Atiku win and a Tinubu-Obi run-off.",
+    "## What happens next",
+    "The presidential election is scheduled for 16 January 2027."
+   ],
+   "added": "2026-12-22",
+   "hot": 9,
+   "img": "img/obi-tops-online-poll-x-tn.jpg",
+   "alt": "Peter Obi and President Bola Tinubu side by side",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-22T11:41Z"
+  },
   {
    "id": "tinubu-atiku-trade-words-privatisation",
    "c": "elections",
@@ -37,11 +140,11 @@
     "The presidential election is scheduled for 16 January 2027."
    ],
    "added": "2026-12-22",
-   "hot": 1,
    "img": "img/tinubu-atiku-trade-words-privatisation-tn.jpg",
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-22T09:41Z"
+   "at": "2026-12-22T09:41Z",
+   "hot": 1
   },
   {
    "id": "onanuga-ndc-clash-24-hour-power-promise",
@@ -64,7 +167,6 @@
     "At his Abuja rally on Monday, Tinubu said the Ajaokuta-Kaduna-Kano gas pipeline would be extended to Abuja and would drive industrial growth in the north. The presidential election is on 16 January 2027."
    ],
    "added": "2026-12-22",
-   "hot": 7,
    "img": "img/onanuga-ndc-clash-24-hour-power-promise-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
@@ -92,11 +194,11 @@
     "The Abuja-based rapper recently made headlines for warning young artists that Lagos is the worst place for an upcoming musician to grow."
    ],
    "added": "2026-12-22",
-   "hot": 5,
    "img": "img/odumodu-says-n60m-missing-abuja-show-tn.jpg",
    "alt": "Odumodublvck in a red knitted bucket hat, oval sunglasses and a leopard-print fur jacket",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-22T09:41Z"
+   "at": "2026-12-22T09:41Z",
+   "hot": 8
   },
   {
    "id": "davido-tense-exchange-foreigner-eko-hotel",
@@ -120,7 +222,6 @@
     "The Oriadé residency has kept Davido in the headlines all month, from hosting Tanzanian stars Diamond Platnumz and Zuchu to his public reconciliation with Burna Boy."
    ],
    "added": "2026-12-22",
-   "hot": 6,
    "img": "img/davido-tense-exchange-foreigner-eko-hotel-tn.jpg",
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
@@ -159,7 +260,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting and Nyesom Wike in a dark cap, glasses and black outfit speaking at a desk in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-22T06:42Z",
-   "hot": 2
+   "hot": 4
   },
   {
    "id": "obi-dares-tinubu-debate-finances",
@@ -187,7 +288,7 @@
    "alt": "Peter Obi and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-22T06:42Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "court-removes-niger-pdp-sdp-governorship-candidates",
@@ -288,8 +389,7 @@
    ],
    "alt": "Davido in a dark beanie and grey jacket and Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-22T06:42Z",
-   "hot": 9
+   "at": "2026-12-22T06:42Z"
   },
   {
    "id": "fg-closes-selected-niger-border-points",
@@ -312,8 +412,7 @@
     "The arrivals, spread across hundreds of households, are said to face severe shortages of food, water and shelter in a region already under heavy security pressure. Retired security chiefs and rights groups have also raised concerns about the situation, and humanitarian assessments are ongoing."
    ],
    "added": "2026-12-21",
-   "at": "2026-12-21T20:42Z",
-   "hot": 8
+   "at": "2026-12-21T20:42Z"
   },
   {
    "id": "atiku-benue-rally-yelwata-visit-rig-warning",
@@ -437,7 +536,7 @@
    ],
    "added": "2026-12-21",
    "at": "2026-12-21T17:42Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "zulum-sponsors-christmas-trips-1038-non-indigenes",
@@ -1665,102 +1764,6 @@
    ],
    "added": "2026-12-19",
    "at": "2026-12-19T17:41Z"
-  },
-  {
-   "id": "osun-kidnappers-demand-n1-24bn-chiefs-students",
-   "c": "naija",
-   "h": "Kidnappers demand N1.24bn for four chiefs and two students abducted in Osun",
-   "p": "Kidnappers who seized six people on the Ife-Ede road in Osun State, including four chiefs from Ila-Orangun and two university students, are reportedly demanding N1.24 billion in ransom.",
-   "n": 1,
-   "more": [
-    "The victims were abducted on Sunday, 13 December.",
-    "The kidnappers want N300m per chief and N20m per student.",
-    "Families say no state government official has contacted them."
-   ],
-   "body": [
-    "Kidnappers who abducted six people along the Ife-Ede road in Osun State are reportedly demanding N1.24 billion for their release.",
-    "## The abduction",
-    "The victims were seized near Agbungbu village on Sunday, 13 December 2026. They reportedly include four traditional chiefs from Ila-Orangun and two university students.",
-    "## The ransom demand",
-    "The kidnappers are said to be asking for N300 million for each of the four chiefs and N20 million for each of the students, bringing the total to N1.24 billion.",
-    "## Families speak",
-    "Relatives of the victims acknowledged efforts by the Osun State Police Command and the Department of State Services to secure their release, but expressed frustration at what they described as the state government's lack of involvement. A relative who asked not to be named said no government official had contacted the family since the abduction.",
-    "## Rising insecurity in Osun",
-    "The kidnapping adds to concerns about security in Osun, where gunmen this week also killed the chairman of the transport union's Apomu branch."
-   ],
-   "added": "2026-12-19",
-   "at": "2026-12-19T14:42Z"
-  },
-  {
-   "id": "festac-gas-station-explosion",
-   "c": "naija",
-   "h": "Explosion and fire hit gas station in Festac, Lagos",
-   "p": "A gas explosion reportedly hit a filling station on First Avenue, Festac Town, Lagos, on Saturday morning, setting cars on fire and shattering nearby windows. At least two people were taken to hospital.",
-   "n": 1,
-   "more": [
-    "Residents reported a loud bang at about 8am.",
-    "Videos showed cars burning near the station.",
-    "Firefighters and security personnel responded."
-   ],
-   "body": [
-    "A gas explosion reportedly occurred at a filling station along First Avenue in Festac Town, Amuwo-Odofin Local Government Area of Lagos State, on Saturday morning, 19 December 2026.",
-    "## What happened",
-    "Residents said they heard a loud bang at about 8 a.m. after feeling vibrations in the neighbourhood. Videos from the scene showed a fire burning before an explosion made the blaze worse, and other clips showed cars on fire nearby.",
-    "Reports said the blast shattered windows of nearby buildings, and at least two people were taken to hospital.",
-    "## Emergency response",
-    "Firefighters and security personnel were deployed to the scene to contain the fire."
-   ],
-   "added": "2026-12-19",
-   "at": "2026-12-19T14:42Z"
-  },
-  {
-   "id": "davido-explains-why-rivalries-resurface",
-   "c": "music",
-   "h": "Davido says his rivalries keep reigniting because of people around the artists",
-   "p": "Davido says he and his rivals have made peace several times, but provocative comments from people around them keep reopening old feuds.",
-   "n": 1,
-   "more": [
-    "He spoke on the Off Air Show.",
-    "He recalled a truce undone by an associate's remark.",
-    "He urged artists to collaborate rather than compete."
-   ],
-   "body": [
-    "Afrobeats star Davido has reportedly opened up on why his long-running rivalries with other artists have been hard to put to rest.",
-    "## What he said",
-    "Speaking on a recent episode of the Off Air Show, Davido said he and his rivals had reconciled several times, only to fall out again after a short while because people around them made provocative comments.",
-    "He recalled one occasion when relations had become cordial after they settled their differences, but a remark by an associate reportedly took things back to square one.",
-    "## A call for unity",
-    "The singer urged Nigerian musicians to be careful about fuelling unnecessary rivalries. He argued that, given the popularity and financial success of the country's leading artists, there is more to gain from working together than competing.",
-    "## Busy December",
-    "His comments come during a busy month in which he is staging his Oriadé residency in Lagos and hosting Tanzanian stars Diamond Platnumz and Zuchu."
-   ],
-   "added": "2026-12-19",
-   "img": "img/davido-explains-why-rivalries-resurface-tn.jpg",
-   "alt": "Davido in a dark beanie and grey jacket",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-19T14:42Z"
-  },
-  {
-   "id": "kizz-daniel-december-lyrics-backlash",
-   "c": "music",
-   "h": "Kizz Daniel faces backlash over line in new song 'December'",
-   "p": "Kizz Daniel has drawn criticism online over a lyric in his new single 'December' that many listeners took to mean the country's economic hardship does not concern him.",
-   "n": 1,
-   "more": [
-    "The song is a teaser for his album Radio Gidi.",
-    "The album features Seyi Vibez, BNXN, Qing Madi and Shatta Wale.",
-    "Some users called the line out of touch."
-   ],
-   "body": [
-    "Afrobeats singer Kizz Daniel, whose full name is Daniel Oluwatobiloba Anidugbe, is reportedly facing criticism online over a lyric in his new single, 'December'.",
-    "## The song",
-    "The track was released on Friday, 18 December 2026, and shared on his Instagram page as a build-up to his upcoming album, Radio Gidi. The 12-track album, originally scheduled for October, features collaborators including Seyi Vibez, BNXN, FOLA, Qing Madi, Shatta Wale and Tinie Tempah. An earlier single, 'Owo Oluwa', features Young Jonn, Krizbeatz and Wave Choir.",
-    "## The controversial line",
-    "One line in 'December' was widely understood to mean that the singer is unaffected by the country's economic hardship.",
-    "Given the financial difficulties many Nigerians are facing, the lyric struck a nerve online, with some users accusing the singer of being dismissive and out of touch."
-   ],
-   "added": "2026-12-19",
-   "at": "2026-12-19T11:41Z"
   }
  ]
 }
