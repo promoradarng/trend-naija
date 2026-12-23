@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Tuesday, 22 December 2026",
+ "updated": "Updated 06:42 GMT",
+ "date": "Wednesday, 23 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,77 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "gunmen-disrupt-ndc-rally-nsukka-enugu",
+   "c": "elections",
+   "n": 2,
+   "h": "Gunshots disrupt NDC governorship rally in Nsukka",
+   "p": "Gunmen suspected to be political thugs reportedly fired shots at an NDC governorship campaign rally in Nsukka, Enugu State, on Tuesday, sending supporters and journalists running. The party's candidate, Christian Ohaa, stayed on stage and blamed his opponents, a claim that has not been verified.",
+   "more": [
+    "Witnesses said the shooting lasted 15 to 20 minutes.",
+    "Many attendees sheltered in a nearby cathedral compound.",
+    "The Enugu governorship poll holds on 6 February 2027."
+   ],
+   "body": [
+    "Gunmen suspected to be political thugs reportedly disrupted a governorship campaign rally of the Nigeria Democratic Congress (NDC) in Nsukka, Enugu State, on Tuesday, 22 December 2026.",
+    "## What happened",
+    "The incident took place at St Theresa's College shortly after the party's governorship candidate, Christian Ohaa, mounted the stage to address supporters. Witnesses said gunshots rang out for 15 to 20 minutes, causing panic. Many people ran into the nearby St Theresa's Catholic Cathedral compound for safety.",
+    "Ohaa remained on the podium and urged the crowd not to stampede, then continued his speech once the shooting stopped.",
+    "## The candidate's claims",
+    "Ohaa blamed the attack on his political opponents in the state and alleged that the gunmen were linked to the ruling party. He also accused the state government of blocking opposition parties from using public facilities, billboards and posters. These claims have not been independently verified, and a response from the state government or the police had not been reported. He described the attack as unprovoked and a violation of citizens' right to take part in politics.",
+    "## Background",
+    "The incident follows a reported attack on NDC supporters at a rally in Lagos earlier this month. The Enugu governorship election is scheduled for 6 February 2027."
+   ],
+   "added": "2026-12-23",
+   "hot": 1,
+   "at": "2026-12-23T06:42Z"
+  },
+  {
+   "id": "zamfara-bandits-kill-over-30-tsafe",
+   "c": "naija",
+   "n": 2,
+   "h": "Bandits reportedly kill more than 30 villagers in Zamfara over three days",
+   "p": "Bandits are reported to have killed more than 30 people from communities around Kuncin Kalgo in Tsafe Local Government Area of Zamfara State in an ambush that lasted from Saturday to Monday. Residents say many of the victims had gone into the forest to fetch firewood.",
+   "more": [
+    "The attackers are suspected to be loyal to a known bandit leader.",
+    "Victims were buried according to Islamic rites.",
+    "Police had not commented when the report was published."
+   ],
+   "body": [
+    "Bandits have reportedly killed more than 30 people from Kuncin Kalgo and nearby villages in the Tsafe Local Government Area of Zamfara State, in an ambush that residents say lasted three days.",
+    "## What residents said",
+    "A resident told a national newspaper that the attackers set up an ambush in a nearby forest on Saturday and kept it up through Sunday and Monday. He said many of those killed had gone into the forest to fetch firewood and walked into the trap. The victims included a father and two of his children, and the dead were buried according to Islamic rites.",
+    "A resident of a neighbouring village said three of his relatives were among those killed, adding that some of the victims had moved to Kuncin Kalgo in search of safety.",
+    "The attackers are suspected to be loyalists of a known bandit leader operating in the area.",
+    "## Official response",
+    "The Zamfara State Police Command could not be reached for comment at the time the attack was first reported."
+   ],
+   "added": "2026-12-23",
+   "hot": 4,
+   "at": "2026-12-23T06:42Z"
+  },
+  {
+   "id": "us-revokes-400000-visas-record",
+   "c": "world",
+   "n": 1,
+   "h": "US says it has revoked a record 400,000 visas",
+   "p": "The US State Department says it has revoked 400,000 visas under President Trump's tougher immigration policy, the highest number in the country's history. The figure was above 175,000 in August and 300,000 in October.",
+   "more": [
+    "About 40,000 visas were revoked in 2024 under the previous administration.",
+    "The State Department says it is working with Homeland Security on enforcement.",
+    "Visas can be revoked when holders breach their conditions."
+   ],
+   "body": [
+    "The United States has revoked 400,000 visas under President Donald Trump's tougher immigration policy, a State Department spokesperson has reportedly said, describing the figure as the highest in the country's history.",
+    "## What was said",
+    "Spokesperson Tommy Pigott said the administration was ending abuse of the immigration system and that the State Department was working closely with the Department of Homeland Security to enforce immigration laws on an unprecedented scale. The administration has been reviewing previously issued visas and revoking those whose holders are found to have breached their conditions.",
+    "## The numbers",
+    "The number of revoked visas reportedly passed 175,000 in August 2026 and 300,000 in October. By comparison, about 40,000 visas were revoked in 2024 under the previous administration, and around 160,000 between 2001 and 2017."
+   ],
+   "added": "2026-12-23",
+   "hot": 6,
+   "at": "2026-12-23T06:42Z"
+  },
   {
    "id": "christian-group-endorses-atiku-2027",
    "c": "elections",
@@ -36,11 +107,11 @@
     "In recent weeks the Accord Party and a group of Yobe Senate candidates have endorsed President Bola Tinubu, while NDC candidate Peter Obi has received the public backing of former President Olusegun Obasanjo. The presidential election is on 16 January 2027."
    ],
    "added": "2026-12-22",
-   "hot": 3,
    "img": "img/christian-group-endorses-atiku-2027-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-22T20:41Z"
+   "at": "2026-12-22T20:41Z",
+   "hot": 5
   },
   {
    "id": "adc-reps-candidate-godwin-ekpe-dies",
@@ -64,7 +135,6 @@
     "The death comes during a difficult week for campaigns in Cross River, where one person died and eight were injured in a crash involving a vehicle on the APC campaign tour, prompting the ruling party to suspend activities in the state."
    ],
    "added": "2026-12-22",
-   "hot": 8,
    "at": "2026-12-22T20:41Z"
   },
   {
@@ -87,7 +157,6 @@
     "The Federal Government has declared Friday 25 December and Monday 28 December public holidays for Christmas and Boxing Day, and Friday 1 January 2027 a holiday for the New Year."
    ],
    "added": "2026-12-22",
-   "hot": 6,
    "at": "2026-12-22T20:41Z"
   },
   {
@@ -138,7 +207,7 @@
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-22T17:41Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "johannesburg-cuts-services-nigerian-consulate",
@@ -164,7 +233,7 @@
    ],
    "added": "2026-12-22",
    "at": "2026-12-22T17:41Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "yiaga-urges-independent-review-voter-register",
@@ -187,8 +256,7 @@
     "The presidential and National Assembly elections are scheduled for 16 January 2027."
    ],
    "added": "2026-12-22",
-   "at": "2026-12-22T17:41Z",
-   "hot": 9
+   "at": "2026-12-22T17:41Z"
   },
   {
    "id": "maradona-doctors-sentenced-prison",
@@ -236,7 +304,7 @@
    ],
    "added": "2026-12-22",
    "at": "2026-12-22T14:42Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "davido-connects-lil-baby-dangote-call",
@@ -263,8 +331,7 @@
    "img": "img/davido-connects-lil-baby-dangote-call-tn.jpg",
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-22T14:42Z",
-   "hot": 7
+   "at": "2026-12-22T14:42Z"
   },
   {
    "id": "2baba-says-22-pellets-still-in-leg-2007-robbery",
@@ -491,7 +558,7 @@
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-22T09:41Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "onanuga-ndc-clash-24-hour-power-promise",
@@ -753,10 +820,13 @@
     "The Yobe State Government said on 17 December that security profiling and documentation were continuing for 12,998 Mahamid Arab migrants who entered the state from border communities in Niger. It said the arrivals passed through six local government areas before being moved to designated locations, where officials are monitoring them. The governor's security adviser, retired Brigadier General Dahiru Abdulsalam, said the Nigeria Immigration Service had sent officers from Abuja to carry out digital registration.",
     "## Asylum and aid",
     "The immigration service earlier said it had profiled 3,345 migrants in parts of Yobe who reportedly entered after being expelled from Niger. Its spokesperson said early findings showed the group was seeking protection, and that Nigeria has a duty to provide humanitarian help under the 1951 Refugee Convention and national refugee law.",
-    "The arrivals, spread across hundreds of households, are said to face severe shortages of food, water and shelter in a region already under heavy security pressure. Retired security chiefs and rights groups have also raised concerns about the situation, and humanitarian assessments are ongoing."
+    "The arrivals, spread across hundreds of households, are said to face severe shortages of food, water and shelter in a region already under heavy security pressure. Retired security chiefs and rights groups have also raised concerns about the situation, and humanitarian assessments are ongoing.",
+    "## Minister explains",
+    "Interior Minister Olubunmi Tunji-Ojo said on 21 December that more than 20,000 people from Niger had been profiled and documented in Borno and Yobe. He said intelligence showed criminals and terrorists around the Lake Chad axis were trying to exploit the movement, which led President Tinubu to approve immediate security measures, though he did not name the groups. Niger's authorities had ordered the Mahamid Arab community in the Diffa region to leave, accusing it of links to armed groups. A foreign policy commentator, Max Obesi, has called on the minister to resign over the handling of the influx."
    ],
    "added": "2026-12-21",
-   "at": "2026-12-21T20:42Z"
+   "at": "2026-12-21T20:42Z",
+   "hot": 9
   },
   {
    "id": "atiku-benue-rally-yelwata-visit-rig-warning",
@@ -1639,53 +1709,6 @@
    "at": "2026-12-20T20:42Z"
   },
   {
-   "id": "ndc-says-thugs-attacked-lagos-rally",
-   "c": "elections",
-   "h": "NDC says armed thugs attacked its rally in Lagos, leaving six with gunshot wounds",
-   "p": "The Nigeria Democratic Congress says armed thugs attacked its campaign rally in Amuwo-Odofin, Lagos, on Saturday, leaving six people with gunshot wounds. The party blamed suspected loyalists of a rival party.",
-   "n": 1,
-   "more": [
-    "The rally was organised by the NDC's House of Reps candidate for Amuwo-Odofin.",
-    "The party called it an attack on democratic rights.",
-    "The claims have not been independently verified."
-   ],
-   "body": [
-    "The Nigeria Democratic Congress (NDC) has alleged that armed thugs attacked its campaign rally in the Amuwo-Odofin area of Lagos State on Saturday, 19 December 2026, leaving six people with gunshot wounds.",
-    "## The party's account",
-    "In a statement on Sunday, 20 December, the party's assistant publicity secretary in Lagos, Iziegbe Ekpe, said the rally was organised by George Omogeye, the NDC's House of Representatives candidate for Amuwo-Odofin federal constituency.",
-    "According to the party, the procession was moving peacefully when it reached 41 Road, near the council secretariat, where suspected loyalists of the All Progressives Congress (APC) appeared and disrupted it. The APC had not publicly responded to the allegation, and the claims have not been independently verified.",
-    "## Concerns over violence",
-    "The NDC described the incident as a direct threat to democratic rights and an attack on freedom of association and peaceful political participation.",
-    "## Context",
-    "Concerns about election-related violence have grown as campaigns intensify. The Netherlands recently warned its citizens of possible unrest in 22 states, including Lagos, around the 2027 polls."
-   ],
-   "added": "2026-12-20",
-   "at": "2026-12-20T17:41Z"
-  },
-  {
-   "id": "wizkid-artist-of-year-aeausa-2026",
-   "c": "music",
-   "h": "Wizkid named Artist of the Year at African Entertainment Awards USA",
-   "p": "Wizkid has won Artist of the Year, Best Male Artist and Best Collaboration, with Asake for 'Jogodo', at the 2026 African Entertainment Awards USA.",
-   "n": 1,
-   "more": [
-    "It was the 12th edition of the awards.",
-    "The organisers announced the wins on 20 December.",
-    "The awards celebrate African and Caribbean entertainment."
-   ],
-   "body": [
-    "Afrobeats star Wizkid has reportedly been named Artist of the Year at the 2026 African Entertainment Awards USA (AEAUSA).",
-    "## Three wins",
-    "The organisers announced the win in a congratulatory post on Instagram on Sunday, 20 December 2026. Wizkid also took home Best Male Artist at the 12th edition of the ceremony, and Best Collaboration with fellow Nigerian singer Asake for their song 'Jogodo'.",
-    "## About the awards",
-    "The AEAUSA celebrates African and Caribbean entertainers, and Nigerian artists featured prominently at this year's edition.",
-    "## A busy December",
-    "The honours cap a busy month for the singer, who has been performing in Lagos during the Detty December season and was seen at Olamide's first art exhibition. He also drew praise for rewarding a fan who brought a portrait of him and his late mother to one of his shows."
-   ],
-   "added": "2026-12-20",
-   "at": "2026-12-20T17:41Z"
-  },
-  {
    "id": "anambra-deputy-governor-tithes-remark",
    "c": "elections",
    "h": "Anambra deputy governor says he will stop paying tithes to churches that campaign against his party",
@@ -1707,33 +1730,6 @@
    ],
    "added": "2026-12-20",
    "at": "2026-12-20T17:41Z"
-  },
-  {
-   "id": "vdm-confirms-rift-with-kokopee",
-   "c": "creators",
-   "h": "VeryDarkMan confirms falling-out with singer Kokopee",
-   "p": "VeryDarkMan says his friendship with singer Kokopee has broken down, blaming poor communication and saying the singer stopped taking his calls.",
-   "n": 1,
-   "more": [
-    "He spoke at his Ratel Convention.",
-    "He said mutual friends also could not reach the singer.",
-    "He questioned Kokopee's posts about backstabbing."
-   ],
-   "body": [
-    "Social media activist VeryDarkMan (VDM) has reportedly confirmed that his relationship with singer Kokopee has broken down.",
-    "## What he said",
-    "Speaking at his Ratel Convention, VDM said the problem was not a single incident but a breakdown in communication and an unwillingness to accept correction. He claimed the singer stopped answering his calls despite several attempts, and that mutual friends who tried to reach him also got no response, even though he continued to take calls from others.",
-    "VDM said that when several people point out a mistake, the right response is to stay calm and listen. He also questioned Kokopee's decision to share videos referring to backstabbing without explaining who or what he meant.",
-    "## How they met",
-    "VDM recalled that Kokopee was introduced to him by Phyno's manager.",
-    "## Busy week",
-    "The comments come in a busy week for VDM, who launched his real estate company and shared a video call with Burna Boy about their school project."
-   ],
-   "added": "2026-12-20",
-   "img": "img/vdm-confirms-rift-with-kokopee-tn.jpg",
-   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-20T14:41Z"
   }
  ]
 }
