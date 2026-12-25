@@ -1,5 +1,5 @@
 {
- "updated": "Updated 06:41 GMT",
+ "updated": "Updated 09:41 GMT",
  "date": "Friday, 25 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,56 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "remi-tinubu-says-tinubu-more-christian-than-some",
+   "c": "politics",
+   "n": 2,
+   "h": "Remi Tinubu says her husband is 'more Christian than some Christians'",
+   "p": "First Lady Oluremi Tinubu has described President Tinubu, a Muslim, as more Christian than some Christians because of his readiness to forgive. She made the remark at a food distribution event for Christians in Kaduna, and the video began trending on Christmas Eve.",
+   "more": [
+    "She was responding to a cleric who compared her to the biblical Queen Esther.",
+    "She said she wrote about his forgiveness in a book for her 50th birthday.",
+    "The Kaduna event was the fourth annual distribution for northern Christians."
+   ],
+   "body": [
+    "First Lady Senator Oluremi Tinubu has described her husband, President Bola Tinubu, as more Christian than some Christians, pointing to what she called his readiness to forgive people, even though he is a Muslim.",
+    "## What she said",
+    "Mrs Tinubu made the remark on Tuesday, 22 December 2026, at a food distribution programme for Christians in Kaduna State. A video of her comments began trending on social media on Christmas Eve.",
+    "She was responding to a cleric, Reverend John Hayab, who had compared her to Queen Esther and likened the President to King Ahasuerus in the Bible. In the biblical story, Esther used her influence with the Persian king to save her people from a plot against them.",
+    "Explaining her view, the First Lady said her husband's attitude to forgiveness was a quality she had written about in a book published to mark her 50th birthday.",
+    "## The event",
+    "The distribution in Kaduna was the fourth annual exercise organised for members of a northern Christian association.",
+    "## Background",
+    "Religion has become a sensitive theme in the 2027 campaign, with remarks attributed to Kano Governor Abba Yusuf about voting along religious lines drawing criticism this week. The presidential election is on 16 January 2027."
+   ],
+   "added": "2026-12-25",
+   "hot": 2,
+   "at": "2026-12-25T09:41Z"
+  },
+  {
+   "id": "lagos-court-jails-seven-chinese-lithium",
+   "c": "naija",
+   "n": 2,
+   "h": "Court jails seven Chinese nationals over illegal lithium ore and money laundering",
+   "p": "A Federal High Court in Lagos has jailed seven Chinese nationals for one year each after they pleaded guilty to illegal possession of lithium ore and money laundering charges brought by the EFCC. Two linked companies were also convicted.",
+   "more": [
+    "The convicts were arrested in raids on suspected illegal lithium plants in Ogere, Ogun State.",
+    "One firm was accused of holding about 400 tonnes of lithium ore.",
+    "The raids followed a whistle-blower's tip in September."
+   ],
+   "body": [
+    "A Federal High Court in Lagos has sentenced seven Chinese nationals to one year in prison each over illegal possession of lithium ore and money laundering.",
+    "## The case",
+    "The Economic and Financial Crimes Commission (EFCC) said in a statement that Justice Deinde Dipeolu delivered the sentences on Wednesday, 23 December 2026, after the defendants pleaded guilty to charges brought by the commission. Two companies linked to the cases were also convicted.",
+    "The convicts were arrested during EFCC raids on suspected illegal lithium processing plants in Ogere, Ogun State. An investigator told the court that a whistle-blower's tip in September about illegal mining and lithium trading led to surveillance and then raids in October on four plants, where 14 Chinese nationals and a Nigerian were arrested, and lithium rocks, phones, computers and a trailer truck were recovered.",
+    "One company and two of its officials were accused of holding about 400 tonnes of lithium ore at a warehouse on the Lagos-Ibadan Expressway. The investigator said the firm never identified its suppliers, failed to file records required by the anti-money laundering unit, and did not report a N10 million bank transaction.",
+    "## Background",
+    "Lithium is a key mineral used in batteries for phones and electric vehicles."
+   ],
+   "added": "2026-12-25",
+   "hot": 8,
+   "at": "2026-12-25T09:41Z"
+  },
   {
    "id": "kwankwasiyya-supporters-kano-court-judgment-copy",
    "c": "elections",
@@ -36,8 +86,8 @@
     "Kano is the political base of Rabiu Kwankwaso, Peter Obi's running mate, and one of the most important states in the 16 January presidential election. Governorship elections are scheduled for 6 February 2027."
    ],
    "added": "2026-12-25",
-   "hot": 1,
-   "at": "2026-12-25T06:41Z"
+   "at": "2026-12-25T06:41Z",
+   "hot": 1
   },
   {
    "id": "court-dismisses-adc-suit-seven-apc-governors",
@@ -62,7 +112,7 @@
    ],
    "added": "2026-12-24",
    "at": "2026-12-24T20:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "vdm-attacks-tinubu-over-seaports-promise",
@@ -97,7 +147,7 @@
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-24T20:41Z",
-   "hot": 5
+   "hot": 6
   },
   {
    "id": "seyi-tinubu-paul-okoye-apc-cap-elumelu-party",
@@ -121,7 +171,7 @@
    ],
    "added": "2026-12-24",
    "at": "2026-12-24T20:41Z",
-   "hot": 4
+   "hot": 5
   },
   {
    "id": "sunday-igboho-questioned-over-makinde-video",
@@ -144,8 +194,7 @@
     "Makinde is the presidential candidate of the APM in the 2027 election. Igboho is known as a former campaigner for Yoruba self-determination."
    ],
    "added": "2026-12-24",
-   "at": "2026-12-24T17:42Z",
-   "hot": 7
+   "at": "2026-12-24T17:42Z"
   },
   {
    "id": "vdm-ratel-homes-jobs-architects-disabilities",
@@ -219,8 +268,7 @@
    "img": "img/adc-pauses-atiku-campaign-christmas-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-24T17:42Z",
-   "hot": 9
+   "at": "2026-12-24T17:42Z"
   },
   {
    "id": "south-east-business-leaders-back-tinubu",
@@ -276,7 +324,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-24T14:41Z",
-   "hot": 3
+   "hot": 4
   },
   {
    "id": "ojy-okpe-legal-action-asake-concert-video",
@@ -327,7 +375,7 @@
    ],
    "added": "2026-12-24",
    "at": "2026-12-24T11:42Z",
-   "hot": 8
+   "hot": 9
   },
   {
    "id": "civil-war-veterans-start-receiving-pensions",
@@ -704,7 +752,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-23T17:42Z",
-   "hot": 6
+   "hot": 7
   },
   {
    "id": "northern-clerics-academics-reject-tinubu",
@@ -1755,62 +1803,6 @@
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-22T09:41Z"
-  },
-  {
-   "id": "katsina-police-arrest-suspect-party-shirt-attack",
-   "c": "naija",
-   "n": 2,
-   "h": "Katsina police arrest suspect over attack on man wearing rival party shirt",
-   "p": "Police in Katsina have arrested a 25-year-old man over an alleged attempt to set a young man on fire because he wore a shirt with a rival political party's logo. Two other suspects are being sought, and the victim is receiving hospital treatment.",
-   "more": [
-    "The incident was reported to police on 5 December.",
-    "The suspect allegedly said the group wanted to destroy the shirt.",
-    "Police say he will be charged to court after investigation."
-   ],
-   "body": [
-    "The Katsina State Police Command has arrested a 25-year-old man in connection with an alleged attempt to set a 23-year-old man on fire because he was wearing a shirt bearing the logo of a rival political party.",
-    "## What police said",
-    "Police spokesperson DSP Abubakar Sadiq Aliyu said in a statement on Monday, 21 December 2026, that the victim reported the attack at the Dutsen Safe Police Division on 5 December. He told officers that three men poured petrol on him and tried to set him alight over the party logo on his shirt. He suffered burns and was taken to hospital for treatment.",
-    "Detectives investigated the report and arrested one of the three suspects. During questioning, the suspect allegedly told investigators that the group targeted the victim because of the shirt and intended to destroy it. Police said efforts are continuing to arrest the other two, aged 18 and 19, and that the arrested man will be charged to court.",
-    "## Background",
-    "The incident comes as campaigns for the January 2027 elections gather pace. The NDC recently said thugs attacked its supporters at a rally in Lagos."
-   ],
-   "added": "2026-12-22",
-   "at": "2026-12-22T06:42Z"
-  },
-  {
-   "id": "davido-says-never-spoke-ill-of-wizkid-burna",
-   "c": "music",
-   "n": 1,
-   "h": "Davido: 'I've never said anything bad about Burna Boy or Wizkid'",
-   "p": "Davido says he has never spoken badly about Burna Boy or Wizkid and has no interest in fighting them, adding that being a father makes him reject violence. He reportedly admitted he was hurt when the two appeared to join forces.",
-   "more": [
-    "He said the three could achieve bigger things together beyond music.",
-    "The comments follow his public reunion with Burna Boy in Lagos.",
-    "Fans reacted with a mix of praise and jokes."
-   ],
-   "body": [
-    "Afrobeats star Davido has reportedly said he has never spoken negatively about fellow music heavyweights Burna Boy and Wizkid, and has no intention of fighting either of them.",
-    "## What he said",
-    "In a clip circulating on social media, Davido said he was not fighting the two stars, adding that he has children and does not want any association with violence. He suggested there are bigger things the three of them could achieve together beyond music.",
-    "He also admitted that he felt hurt when Burna Boy and Wizkid appeared to come together, suggesting their alliance did not sit well with him at the time.",
-    "## Background",
-    "The comments come days after Davido and Burna Boy were filmed hugging and spending time together at a Lagos nightclub, widely seen as the end of a rivalry that dated back to around 2020. Socialite Cubana Chiefpriest later claimed on stage that he played a part in the reconciliation. Davido had earlier said that comments from people around the artists often reopen old feuds.",
-    "## How people reacted",
-    "Fans praised what they saw as Davido's honesty, while others joked online about what his reconciliation with Burna Boy might mean for his relationship with Wizkid."
-   ],
-   "added": "2026-12-22",
-   "imgs": [
-    "img/davido-says-never-spoke-ill-of-wizkid-burna-tn.jpg",
-    "img/davido-says-never-spoke-ill-of-wizkid-burna-tn2.jpg"
-   ],
-   "alts": [
-    "Davido in a dark beanie and grey jacket",
-    "Burna Boy in tinted glasses and a patterned cardigan"
-   ],
-   "alt": "Davido in a dark beanie and grey jacket and Burna Boy in tinted glasses and a patterned cardigan",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-22T06:42Z"
   }
  ]
 }
