@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:41 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Saturday, 26 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,29 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "annie-idibia-range-rover-fire-wedding",
+   "c": "celebs",
+   "n": 1,
+   "h": "Annie Idibia says her Range Rover burned while she was at a friend's wedding",
+   "p": "Actress Annie Idibia says her Range Rover was destroyed by fire while she attended a friend's wedding in Lagos about a week ago. In a Christmas Day video, she thanked God that no one was inside the vehicle and said her daughter and staff were safe.",
+   "more": [
+    "She had just returned from a filming job in New York.",
+    "She chose to stay at the wedding after hearing the news.",
+    "Her daughter Olivia was with her at the event."
+   ],
+   "body": [
+    "Nollywood actress Annie Idibia has revealed that her Range Rover was destroyed by fire while she was attending a friend's wedding in Lagos.",
+    "## What she said",
+    "In a video posted on Instagram on Christmas Day, 25 December 2026, Idibia wished her fans a merry Christmas and thanked God for life after the incident, which she said happened about a week earlier.",
+    "She explained that she had just returned from a filming job in New York and went straight to the wedding with her daughter Olivia, her assistant and her security team. While there, she received a call telling her that her Range Rover had caught fire, and was later sent a voice note when she asked how bad the damage was.",
+    "## Staying at the wedding",
+    "Rather than leave, Idibia said she looked at her daughter enjoying herself and at the couple celebrating their big day, and decided to stay. She stressed that no one was in the vehicle when it burned and that her daughter, her assistant and the driver were all safe."
+   ],
+   "added": "2026-12-26",
+   "hot": 3,
+   "at": "2026-12-26T14:41Z"
+  },
   {
    "id": "oba-femi-wwe-return-date-confirmed",
    "c": "sport",
@@ -35,7 +58,7 @@
    ],
    "added": "2026-12-26",
    "at": "2026-12-26T09:41Z",
-   "hot": 4
+   "hot": 5
   },
   {
    "id": "galatasaray-president-osimhen-not-for-sale",
@@ -59,7 +82,7 @@
    ],
    "added": "2026-12-26",
    "at": "2026-12-26T09:41Z",
-   "hot": 7
+   "hot": 8
   },
   {
    "id": "defence-minister-musa-asks-us-for-drones",
@@ -111,7 +134,7 @@
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-26T06:41Z",
-   "hot": 5
+   "hot": 6
   },
   {
    "id": "vdm-donates-n100m-barkin-ladi-plateau",
@@ -138,7 +161,7 @@
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-25T20:41Z",
-   "hot": 3
+   "hot": 4
   },
   {
    "id": "jake-paul-knocked-out-by-cedric-doumbe",
@@ -161,7 +184,7 @@
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T20:41Z",
-   "hot": 6
+   "hot": 7
   },
   {
    "id": "kinshasa-floods-115-dead",
@@ -326,8 +349,7 @@
     "The crash happened about two months after emergency workers prevented another possible train accident at the same spot. On 21 October 2026, LASEMA said its team pulled a commercial bus off the railway track at the Ilupeju bypass."
    ],
    "added": "2026-12-25",
-   "at": "2026-12-25T11:41Z",
-   "hot": 9
+   "at": "2026-12-25T11:41Z"
   },
   {
    "id": "edochie-family-first-christmas-without-pete",
@@ -445,7 +467,7 @@
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T06:41Z",
-   "hot": 8
+   "hot": 9
   },
   {
    "id": "court-dismisses-adc-suit-seven-apc-governors",
@@ -1696,33 +1718,6 @@
    ],
    "added": "2026-12-22",
    "at": "2026-12-22T20:41Z"
-  },
-  {
-   "id": "johannesburg-cuts-services-nigerian-consulate",
-   "c": "world",
-   "n": 2,
-   "h": "Johannesburg cuts power and water to Nigerian consulate over R8.1m debt",
-   "p": "Johannesburg Mayor Herman Mashaba personally led a team to disconnect municipal services at the Nigerian consulate over an unpaid bill of R8.1 million. Nigerian commentators accused him of singling out Nigeria.",
-   "more": [
-    "Mashaba says the city is owed R78 billion across all debtors.",
-    "He said infrastructure was removed to prevent illegal reconnections.",
-    "Nigerian commentators accused the mayor of double standards."
-   ],
-   "body": [
-    "The City of Johannesburg has disconnected municipal services, including power and water, at the Nigerian Consulate over an unpaid debt of R8.1 million, according to the city's mayor, Herman Mashaba.",
-    "## What happened",
-    "Mashaba, who also leads the Action4SA party, said he led a team to the consulate to cut off the services and that infrastructure was removed to prevent tampering or illegal reconnection. He confirmed the action in a post on X on Tuesday, 22 December 2026.",
-    "## The mayor's explanation",
-    "Mashaba described the move as part of a wider debt recovery drive, saying the city itself owes creditors R14 billion and is owed R78 billion by debtors across the board, so it cannot afford to absorb losses. He said tough measures were unavoidable.",
-    "## Reaction",
-    "The action drew sharp criticism from Nigerian commentators, who accused the mayor of unfairly targeting Nigeria and applying double standards.",
-    "## Background",
-    "The move comes amid recent friction between Nigeria and South Africa, including a public spat in which South Africa reminded Femi Fani-Kayode of diplomatic rules on using official channels after he claimed his speech was cut from a live broadcast.",
-    "## Nigeria's response",
-    "Nigeria's consul-general in Johannesburg, Ninikanwa Okey-Uche, criticised the mayor for publicising the matter on social media and for arriving without an appointment. She acknowledged that the consulate owes some money but said part of the amount is disputed, including property rates she argued should not apply to diplomatic premises, and that Nigeria had raised the issue with South Africa's foreign ministry through official channels. She said the debts predated her time in office."
-   ],
-   "added": "2026-12-22",
-   "at": "2026-12-22T17:41Z"
   },
   {
    "id": "yiaga-urges-independent-review-voter-register",
