@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Friday, 25 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Saturday, 26 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,58 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "defence-minister-musa-asks-us-for-drones",
+   "c": "naija",
+   "n": 2,
+   "h": "Defence Minister Musa asks US for drones and intelligence, warns against curbs on aid",
+   "p": "Defence Minister Gen. Christopher Musa has asked the United States for more drones, helicopters and satellite intelligence to help protect communities from attacks. He warned that moves by some US lawmakers to restrict assistance to Nigeria could make the violence worse.",
+   "more": [
+    "He spoke in an interview with a US news outlet.",
+    "Attacks in Plateau earlier this month reportedly killed 134 people.",
+    "Authorities have announced seven arrests over the Plateau attacks."
+   ],
+   "body": [
+    "Nigeria has asked the United States for more drones, helicopters and satellite intelligence to help protect vulnerable communities, Defence Minister Gen. Christopher Musa has said.",
+    "## What he said",
+    "In an interview with a US news outlet, Musa also warned that moves by some members of the US Congress to restrict assistance to Nigeria could worsen the violence. He said that if efforts were made to stop President Donald Trump from helping Nigeria, the situation could get worse.",
+    "The request comes nearly a year after Trump ordered strikes on Islamic State targets in Nigeria on Christmas Day 2025.",
+    "## Plateau attacks",
+    "According to a humanitarian assessment cited in the report, attacks in Plateau State earlier this month killed 134 people, injured 155 and displaced more than 2,000. A local official said most of those killed were Christians. The US State Department has urged Nigeria to protect Christian communities and prosecute those responsible, and Nigerian authorities have announced seven arrests and are investigating who financed the attacks.",
+    "## Background",
+    "A US religious freedom commission recently warned of possible Christmas attacks on Christian communities in Plateau and Kogi states. On Christmas Day, activist VeryDarkMan visited Barkin Ladi in Plateau and pledged N100 million to residents affected by the attacks. President Tinubu said in his Christmas message that security forces had renewed the fight against terrorism and banditry."
+   ],
+   "added": "2026-12-26",
+   "hot": 2,
+   "at": "2026-12-26T06:41Z"
+  },
+  {
+   "id": "kwankwaso-son-weds-obi-visits-kano",
+   "c": "elections",
+   "n": 2,
+   "h": "Kwankwaso's son weds in Kano as Peter Obi visits running mate's family",
+   "p": "Mubarak Kwankwaso, son of NDC vice-presidential candidate Rabiu Kwankwaso, married Fiddausi Tanimu at a Kano mosque on Christmas Day. Presidential candidate Peter Obi travelled to Kano to congratulate his running mate.",
+   "more": [
+    "The wedding Fatiha held after Friday prayers at Jami'ur Rahman Mosque, Kundila.",
+    "Businessman Adamu Mai-Kifi stood as the bride's guardian.",
+    "Obi was received by the Kwankwaso family at their residence."
+   ],
+   "body": [
+    "Mubarak Rabiu Musa Kwankwaso, son of the Nigeria Democratic Congress (NDC) vice-presidential candidate Rabiu Kwankwaso, married Fiddausi Tanimu on Friday, 25 December 2026, at Jami'ur Rahman Mosque in Kundila, Kano State.",
+    "## The wedding",
+    "The wedding Fatiha took place at the mosque shortly after Friday prayers, attended by the elder Kwankwaso, family members, prominent figures and invited guests. According to Kwankwaso's media aide, Saifullahi Hassan, Kano-based businessman Adamu Mai-Kifi acted as the bride's guardian.",
+    "## Obi's visit",
+    "NDC presidential candidate Peter Obi travelled to Kano the same day to congratulate his running mate. Hassan shared photos and videos of Obi at Kwankwaso's residence, where he was received by the family and exchanged warm greetings with the couple.",
+    "## Background",
+    "The visit comes during a turbulent week for the NDC in Kano. A Federal High Court on 22 December barred the party from fielding a governorship candidate in the state, and Kwankwasiyya supporters led by another of Kwankwaso's sons, Mustapha, the party's governorship running mate, later gathered at the court to demand a copy of the judgment for an appeal. The presidential election is on 16 January 2027."
+   ],
+   "added": "2026-12-26",
+   "hot": 4,
+   "img": "img/kwankwaso-son-weds-obi-visits-kano-tn.jpg",
+   "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-26T06:41Z"
+  },
   {
    "id": "vdm-donates-n100m-barkin-ladi-plateau",
    "c": "creators",
@@ -35,11 +87,11 @@
     "This week VDM has also been criticising President Tinubu's seaport promises, urging Davido and Burna Boy to push for a transparent election and advertising jobs for architects with disabilities at his real estate firm."
    ],
    "added": "2026-12-25",
-   "hot": 2,
    "img": "img/vdm-donates-n100m-barkin-ladi-plateau-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-25T20:41Z"
+   "at": "2026-12-25T20:41Z",
+   "hot": 3
   },
   {
    "id": "jake-paul-knocked-out-by-cedric-doumbe",
@@ -61,8 +113,8 @@
     "Doumbé's boxing record now stands at two wins and no defeats. The French fighter is better known for his kickboxing career, in which he won 75 fights and became a two-time GLORY welterweight champion."
    ],
    "added": "2026-12-25",
-   "hot": 3,
-   "at": "2026-12-25T20:41Z"
+   "at": "2026-12-25T20:41Z",
+   "hot": 5
   },
   {
    "id": "kinshasa-floods-115-dead",
@@ -83,8 +135,8 @@
     "The floods destroyed or damaged more than 2,800 latrines and contaminated several wells. Health authorities have warned that the contamination of water sources and damage to sanitation could lead to outbreaks of cholera and other waterborne diseases."
    ],
    "added": "2026-12-25",
-   "hot": 7,
-   "at": "2026-12-25T20:41Z"
+   "at": "2026-12-25T20:41Z",
+   "hot": 8
   },
   {
    "id": "ahmed-musa-joins-nepal-club-birgunj",
@@ -106,8 +158,8 @@
     "Musa captained the Super Eagles and most recently played for Kano Pillars in the domestic league."
    ],
    "added": "2026-12-25",
-   "hot": 6,
-   "at": "2026-12-25T20:41Z"
+   "at": "2026-12-25T20:41Z",
+   "hot": 9
   },
   {
    "id": "sone-aluko-ipswich-interim-boss",
@@ -128,7 +180,6 @@
     "Speaking ahead of the game, Aluko said preparations had been focused entirely on Brentford, noting that matches come thick and fast at this time of year. He acknowledged Brentford's attacking threat but said the players had worked hard and were ready, and stressed the importance of the home fans."
    ],
    "added": "2026-12-25",
-   "hot": 9,
    "at": "2026-12-25T20:41Z"
   },
   {
@@ -185,8 +236,7 @@
     "The Okoye brothers fronted P-Square, one of Nigeria's most successful music groups, before a fallout led to the group's second split. Earlier this week, Mr P was visibly moved when old photos of the two brothers appeared on the screens during his performance at a Lagos concert."
    ],
    "added": "2026-12-25",
-   "at": "2026-12-25T14:42Z",
-   "hot": 8
+   "at": "2026-12-25T14:42Z"
   },
   {
    "id": "chioma-responds-pink-outfit-elumelu-party",
@@ -231,7 +281,7 @@
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T11:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "edochie-family-first-christmas-without-pete",
@@ -348,7 +398,7 @@
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T06:41Z",
-   "hot": 4
+   "hot": 6
   },
   {
    "id": "court-dismisses-adc-suit-seven-apc-governors",
@@ -1698,56 +1748,6 @@
    ],
    "added": "2026-12-22",
    "at": "2026-12-22T17:41Z"
-  },
-  {
-   "id": "vdm-faults-sowore-over-elumelu-arrests",
-   "c": "creators",
-   "n": 1,
-   "h": "VDM faults Sowore for condemning arrest of X users over Elumelu posts",
-   "p": "VeryDarkMan has criticised Omoyele Sowore for condemning the arrest of three X users accused of defamatory posts about Tony Elumelu and his family. Sowore had argued that defamation should be a civil matter; VDM says his stance could encourage cyberbullying.",
-   "more": [
-    "Sowore accused Elumelu of using his influence to target ordinary Nigerians.",
-    "VDM says activists defending such posts embolden bloggers.",
-    "Sowore's criticism came on 21 December."
-   ],
-   "body": [
-    "Social media activist VeryDarkMan (VDM), whose real name is Martins Vincent Otse, has publicly disagreed with politician and activist Omoyele Sowore over the arrest of three X users accused of publishing defamatory posts about businessman Tony Elumelu and his family.",
-    "## What Sowore said",
-    "On 21 December, Sowore criticised the arrests, accusing Elumelu of using his wealth and police connections to target ordinary Nigerians over what he described as frivolous matters. He argued that defamation disputes should be handled as civil cases rather than through arrests.",
-    "## VDM's response",
-    "In a video shared on Tuesday, 22 December 2026, VDM reportedly faulted Sowore's position, arguing that his intervention could encourage bloggers to keep spreading damaging claims online. He accused Sowore of enabling cyberbullying instead of urging young content creators to act responsibly, and said bloggers might keep making damaging allegations because they believe influential activists will defend them.",
-    "## Background",
-    "The posts that led to the arrests have not been independently verified.",
-    "## Odumodu weighs in",
-    "Rapper Odumodublvck also disagreed with Sowore in an Instagram story on 22 December, saying people who spread false stories about a man's wife and family should face the law and that Elumelu should not be blamed for seeking legal consequences."
-   ],
-   "added": "2026-12-22",
-   "img": "img/vdm-faults-sowore-over-elumelu-arrests-tn.jpg",
-   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-22T14:42Z"
-  },
-  {
-   "id": "cross-river-apc-campaign-convoy-crash",
-   "c": "politics",
-   "n": 3,
-   "h": "One dead, eight hurt in crash during Cross River APC campaign tour",
-   "p": "One person died and eight were injured when a vehicle carrying youth council members on Governor Bassey Otu's APC campaign tour crashed between Boki and Ikom on Monday. The party has suspended campaign activities in the state.",
-   "more": [
-    "The governor's convoy ambulance helped evacuate the injured.",
-    "Seven of the injured are stable and one is critical.",
-    "The injured are being moved to Calabar for treatment."
-   ],
-   "body": [
-    "One person has died and eight others were injured in a road accident involving a vehicle carrying members of the National Youth Council of Nigeria (NYCN), Cross River chapter, during the All Progressives Congress (APC) campaign tour in the state.",
-    "## What happened",
-    "According to a police statement signed by spokesman ASP Sunday Eitokpah, the crash happened shortly after the campaign convoy left Boki for Ikom on Monday, 21 December 2026. Governor Bassey Otu ordered the ambulance attached to his convoy to assist the victims and take the injured to a nearby hospital.",
-    "Health Commissioner Dr Henry Ayuk confirmed the incident and said seven of the injured were in stable condition while one was critical. He said they received initial treatment in Ikom and were being moved to Calabar for further care.",
-    "## Campaign suspended",
-    "The APC campaign council in the state, led by its Director-General, Professor Stephen Odey, announced the suspension of all campaign activities across Cross River in the wake of the accident and expressed sorrow over the loss."
-   ],
-   "added": "2026-12-22",
-   "at": "2026-12-22T14:42Z"
   },
   {
    "id": "rccg-denies-pastor-endorsed-tinubu-video",
