@@ -1,5 +1,5 @@
 {
- "updated": "Updated 06:41 GMT",
+ "updated": "Updated 09:41 GMT",
  "date": "Saturday, 26 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,53 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "oba-femi-wwe-return-date-confirmed",
+   "c": "sport",
+   "n": 1,
+   "h": "WWE confirms Oba Femi's return date after weeks away",
+   "p": "WWE has reportedly confirmed that Nigerian wrestler Oba Femi will return on the 11 January edition of Monday Night RAW, his first appearance since the death of fellow wrestler Bronson Reed. His girlfriend shared Christmas photos of the couple at their new home on the same day.",
+   "more": [
+    "Reed died weeks after a match against Femi at Crown Jewel in Saudi Arabia.",
+    "Some fans had wondered whether Femi would return at all.",
+    "Femi is known in WWE as The Ruler."
+   ],
+   "body": [
+    "WWE has reportedly confirmed that Lagos-born wrestler Oba Femi will return to television on the 11 January edition of Monday Night RAW, his first appearance since the death of fellow wrestler Bronson Reed.",
+    "## The announcement",
+    "The return date was announced on the same day that Femi's girlfriend, Briell Brielle, posted a Christmas photo of the couple with their dog at their new home. Femi, known in WWE as The Ruler, has rarely been seen in public in recent weeks.",
+    "## Background",
+    "Reed, whose real name was Jermaine Haley, died after suffering serious injuries in a match against Femi at the Crown Jewel event in Saudi Arabia, where the Nigerian was his last opponent. According to reports, Reed was treated in Saudi Arabia before returning to the United States, where he died, as confirmed by WWE.",
+    "Many fans had speculated that the incident might end Femi's WWE career, and his absence from television fuelled questions about his future."
+   ],
+   "added": "2026-12-26",
+   "hot": 4,
+   "at": "2026-12-26T09:41Z"
+  },
+  {
+   "id": "galatasaray-president-osimhen-not-for-sale",
+   "c": "sport",
+   "n": 1,
+   "h": "Galatasaray president says Osimhen will not be sold",
+   "p": "Galatasaray president Dursun Ozbek has said Victor Osimhen is not for sale, pushing back against reports linking the Super Eagles striker with Manchester United and Bayern Munich. Osimhen is recovering from a knee injury.",
+   "more": [
+    "Ozbek said he signed Osimhen so fans could watch a player of his level.",
+    "Osimhen has been out since 3 November after knee surgery.",
+    "The club has given no return date for the striker."
+   ],
+   "body": [
+    "Galatasaray president Dursun Ozbek has insisted that Victor Osimhen will not be sold, dismissing reports linking the Super Eagles striker with a January move to Manchester United or Bayern Munich.",
+    "## What he said",
+    "In a television interview in Turkey, Ozbek reportedly challenged the interviewer over where the transfer claims were coming from. He said he signed Osimhen so that Galatasaray supporters could watch a player of that level, and asked why he would take that away from them. The club has maintained that the forward is not available whatever fee is offered.",
+    "## Osimhen's injury",
+    "Osimhen has not played since 3 November, when he injured his knee in a Champions League match, and he has since undergone arthroscopic surgery. Galatasaray said this week that he is continuing his recovery programme but did not give a return date.",
+    "## Background",
+    "A recent trip to Germany by the striker fuelled speculation about Bayern Munich's interest, but he said he had travelled to see a knee specialist and called the transfer reports a lie. A German reporter also said there were no talks between Bayern and Osimhen's camp."
+   ],
+   "added": "2026-12-26",
+   "hot": 7,
+   "at": "2026-12-26T09:41Z"
+  },
   {
    "id": "defence-minister-musa-asks-us-for-drones",
    "c": "naija",
@@ -36,8 +83,8 @@
     "A US religious freedom commission recently warned of possible Christmas attacks on Christian communities in Plateau and Kogi states. On Christmas Day, activist VeryDarkMan visited Barkin Ladi in Plateau and pledged N100 million to residents affected by the attacks. President Tinubu said in his Christmas message that security forces had renewed the fight against terrorism and banditry."
    ],
    "added": "2026-12-26",
-   "hot": 2,
-   "at": "2026-12-26T06:41Z"
+   "at": "2026-12-26T06:41Z",
+   "hot": 2
   },
   {
    "id": "kwankwaso-son-weds-obi-visits-kano",
@@ -60,11 +107,11 @@
     "The visit comes during a turbulent week for the NDC in Kano. A Federal High Court on 22 December barred the party from fielding a governorship candidate in the state, and Kwankwasiyya supporters led by another of Kwankwaso's sons, Mustapha, the party's governorship running mate, later gathered at the court to demand a copy of the judgment for an appeal. The presidential election is on 16 January 2027."
    ],
    "added": "2026-12-26",
-   "hot": 4,
    "img": "img/kwankwaso-son-weds-obi-visits-kano-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-26T06:41Z"
+   "at": "2026-12-26T06:41Z",
+   "hot": 5
   },
   {
    "id": "vdm-donates-n100m-barkin-ladi-plateau",
@@ -114,7 +161,7 @@
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T20:41Z",
-   "hot": 5
+   "hot": 6
   },
   {
    "id": "kinshasa-floods-115-dead",
@@ -135,8 +182,7 @@
     "The floods destroyed or damaged more than 2,800 latrines and contaminated several wells. Health authorities have warned that the contamination of water sources and damage to sanitation could lead to outbreaks of cholera and other waterborne diseases."
    ],
    "added": "2026-12-25",
-   "at": "2026-12-25T20:41Z",
-   "hot": 8
+   "at": "2026-12-25T20:41Z"
   },
   {
    "id": "ahmed-musa-joins-nepal-club-birgunj",
@@ -158,8 +204,7 @@
     "Musa captained the Super Eagles and most recently played for Kano Pillars in the domestic league."
    ],
    "added": "2026-12-25",
-   "at": "2026-12-25T20:41Z",
-   "hot": 9
+   "at": "2026-12-25T20:41Z"
   },
   {
    "id": "sone-aluko-ipswich-interim-boss",
@@ -281,7 +326,7 @@
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T11:41Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "edochie-family-first-christmas-without-pete",
@@ -394,11 +439,12 @@
     "## Why the judgment matters",
     "On Tuesday, Justice Simon Amobeda ruled that the NDC could not field a governorship candidate in Kano, citing problems with the party's membership register and its submission to INEC under the Electoral Act. The Kwankwasiyya Movement has said it will appeal, and a certified copy of the judgment is needed to file the appeal.",
     "## Background",
-    "Kano is the political base of Rabiu Kwankwaso, Peter Obi's running mate, and one of the most important states in the 16 January presidential election. Governorship elections are scheduled for 6 February 2027."
+    "Kano is the political base of Rabiu Kwankwaso, Peter Obi's running mate, and one of the most important states in the 16 January presidential election. Governorship elections are scheduled for 6 February 2027.",
+    "A group calling itself the Concerned Lawyers and Citizens Network has since called on the DSS and police to arrest and prosecute Mustapha Kwankwaso over the alleged court invasion. He has not been charged, and his camp's response to the call had not been reported."
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T06:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "court-dismisses-adc-suit-seven-apc-governors",
@@ -1651,33 +1697,6 @@
    "at": "2026-12-22T20:41Z"
   },
   {
-   "id": "abba-yusuf-religion-remark-obi-kwankwaso-responds",
-   "c": "elections",
-   "n": 2,
-   "h": "Kwankwaso condemns Governor Abba Yusuf's reported call for Muslims to reject Obi",
-   "p": "Kano Governor Abba Kabir Yusuf has reportedly told a campaign rally that Muslims should back fellow Muslims and reject NDC candidate Peter Obi. Obi's running mate Rabiu Kwankwaso condemned the remarks as damaging to national unity.",
-   "more": [
-    "Kwankwaso said leaders should be judged on competence, not religion.",
-    "He said no Nigerian should feel less entitled to seek the presidency because of faith.",
-    "The presidential election holds on 16 January 2027."
-   ],
-   "body": [
-    "Kano State Governor Abba Kabir Yusuf has come under fire after he reportedly urged Muslims to reject the presidential bid of Peter Obi, the Nigeria Democratic Congress (NDC) candidate, at a campaign rally in the state.",
-    "## What the governor reportedly said",
-    "According to reports, Yusuf told the gathering that a Muslim remains a brother to a fellow Muslim regardless of how bad he may be, and suggested that Kano would not vote for a candidate named Peter. The remarks, reportedly made partly in Hausa, quickly spread online and drew strong reactions.",
-    "## Kwankwaso's response",
-    "Former Kano governor Rabiu Musa Kwankwaso, who is Obi's running mate, said in a statement that he noted the governor's reported comments with deep concern. He said urging Nigerians to vote along religious lines wounds the spirit of national unity and peaceful coexistence.",
-    "Kwankwaso argued that leaders should be judged by competence, character, integrity and the ability to deliver good governance, not by their faith. He said Nigeria's strength lies in its religious diversity and mutual respect, and that no Nigerian should be made to feel less entitled to seek the country's highest office because of their beliefs.",
-    "## Background",
-    "Kano is one of the largest voting blocs in the country and a key battleground in the 16 January 2027 presidential election. The state has also been the focus of legal battles: a Federal High Court this week barred the NDC from fielding a governorship candidate there."
-   ],
-   "added": "2026-12-22",
-   "img": "img/abba-yusuf-religion-remark-obi-kwankwaso-responds-tn.jpg",
-   "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-22T17:41Z"
-  },
-  {
    "id": "johannesburg-cuts-services-nigerian-consulate",
    "c": "world",
    "n": 2,
@@ -1748,31 +1767,6 @@
    ],
    "added": "2026-12-22",
    "at": "2026-12-22T17:41Z"
-  },
-  {
-   "id": "rccg-denies-pastor-endorsed-tinubu-video",
-   "c": "elections",
-   "n": 1,
-   "h": "RCCG says speaker in viral 'vote Tinubu' video is not its pastor",
-   "p": "The Redeemed Christian Church of God says a viral video describing a speaker as an RCCG pastor urging people to vote for a candidate is misleading. The church says the speaker was a former Speaker of the House of Representatives at an event hosted in its Kaduna auditorium.",
-   "more": [
-    "The event was a carol service organised by a northern Christian group.",
-    "RCCG says hosting an outside event does not make it a church programme.",
-    "It says speakers' views at the event were their own."
-   ],
-   "body": [
-    "The Redeemed Christian Church of God (RCCG) has said a video circulating on X does not reflect any official position of the church, and that the speaker shown in it is not one of its pastors.",
-    "## What the church said",
-    "In a statement on its X account on Tuesday, 22 December 2026, the RCCG Office of Strategic Communications said the video described the speaker as an RCCG pastor urging a congregation to vote for a particular candidate. It said the description was wrong: the person was a former Speaker of the House of Representatives and was not speaking on behalf of the church.",
-    "The event was a Christmas carol service of nine lessons organised by the Northern Christian Association on Saturday, 19 December, at an RCCG auditorium in Sabon Tasha, Kaduna. The church said hosting an outside event in one of its buildings does not make it an RCCG programme, and that views expressed by individual speakers belong to them alone.",
-    "## Background",
-    "The clip had been shared online with claims that the church was backing President Bola Tinubu and the APC ahead of the January 2027 election."
-   ],
-   "added": "2026-12-22",
-   "img": "img/rccg-denies-pastor-endorsed-tinubu-video-tn.jpg",
-   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-22T14:42Z"
   }
  ]
 }
