@@ -1,5 +1,5 @@
 {
- "updated": "Updated 06:41 GMT",
+ "updated": "Updated 09:41 GMT",
  "date": "Sunday, 27 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,55 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "ebonyi-stampede-ohaukwu-11-dead",
+   "c": "naija",
+   "n": 1,
+   "h": "Eleven dead, 11 in hospital after stampede in Ebonyi's Ohaukwu area",
+   "p": "Police in Ebonyi State say 11 people died and 11 others were hospitalised after a stampede late on Saturday in Ohaukwu Local Government Area. Unconfirmed reports say residents of Ezzamgbo had gathered in large numbers to welcome a prominent indigene.",
+   "more": [
+    "Police have sent officers to the scene to establish the cause.",
+    "It is the third deadly crowd crush in Nigeria in three days, after Calabar and Bauchi.",
+    "The cause has not been officially confirmed."
+   ],
+   "body": [
+    "Eleven people have died and 11 others are receiving hospital treatment after a stampede in Ohaukwu Local Government Area of Ebonyi State on Saturday evening, 26 December 2026, police have said.",
+    "## What the police said",
+    "The Ebonyi State Police Command spokesperson, SP Joshua Ukandu, said a total of 22 people were affected. Of these, 11 died, while the other 11 are being treated in hospital. He said officers had been deployed to the scene to assess the situation and find out exactly what caused the crush.",
+    "## What is known so far",
+    "Unconfirmed reports suggest the stampede happened when residents of Ezzamgbo community came out in large numbers to welcome a prominent son of the community. The police have not confirmed this account or named the person, and the full circumstances remain unclear.",
+    "## A string of festive tragedies",
+    "The Ebonyi incident is the third deadly crowd crush in Nigeria within three days. On Christmas Day, 19 people died at a relief distribution point in Calabar, Cross River State, and on 26 December, about 20 people died at a Christmas homage at the Bauchi State Government House. President Bola Tinubu had already called for investigations into the Calabar and Bauchi incidents."
+   ],
+   "added": "2026-12-27",
+   "hot": 1,
+   "at": "2026-12-27T09:41Z"
+  },
+  {
+   "id": "tiakola-concert-crush-yaounde-cameroon",
+   "c": "world",
+   "n": 1,
+   "h": "At least nine reportedly dead in crush before French rapper Tiakola's concert in Cameroon",
+   "p": "At least nine people, all said to be women, are feared dead after a crowd crush at the entrance of a Yaoundé stadium where French rapper Tiakola was due to perform on Saturday night. Cameroon's government blamed a crush at the gate but has not confirmed a death toll.",
+   "more": [
+    "A hospital doctor said the bodies of nine women had been received.",
+    "Organisers expected about 15,000 people, but more reportedly turned up.",
+    "A minister chaired a crisis meeting early on Sunday."
+   ],
+   "body": [
+    "At least nine people are feared dead after a crowd crush outside a stadium in Yaoundé, Cameroon, where French rapper Tiakola was due to perform on Saturday night, 26 December 2026. A doctor at the city's Central Hospital reportedly said it had received the bodies of nine women, and there are fears the toll could rise.",
+    "## What happened",
+    "The concert, part of the rapper's tour, was scheduled at the Ngoa-Ekelle military stadium. About 15,000 people were expected, but many more reportedly turned up. Witnesses said people ignored instructions to queue at the entrance at around 7pm and began pushing to get in. One young concertgoer reportedly told a news agency that girls were fainting and struggling to breathe in the crowd. Most of the victims are said to have been young women.",
+    "## Government response",
+    "A crisis meeting chaired by a government minister was held early on Sunday. Cameroon's Minister of Territorial Administration, Paul Atanga Nji, told journalists the incident was caused by a crush at the stadium entrance, but did not confirm the number of casualties.",
+    "Parents reportedly rushed to the stadium and to hospital morgues looking for missing relatives.",
+    "## Background",
+    "The incident came the same weekend as deadly crowd crushes in Nigeria, in Calabar, Bauchi and Ebonyi."
+   ],
+   "added": "2026-12-27",
+   "hot": 5,
+   "at": "2026-12-27T09:41Z"
+  },
   {
    "id": "boko-haram-ambush-kills-56-chadian-soldiers",
    "c": "world",
@@ -35,8 +84,8 @@
     "## Background",
     "The Lake Chad Basin is shared by Nigeria, Chad, Niger and Cameroon, which places the attack close to Nigeria's north-eastern border."
    ],
-   "hot": 3,
-   "at": "2026-12-27T06:41Z"
+   "at": "2026-12-27T06:41Z",
+   "hot": 6
   },
   {
    "id": "funke-akindele-hints-political-comeback",
@@ -59,8 +108,7 @@
     "She has continued her work in Nollywood since then. She did not say in the interview which office she might seek, which party she would run with, or when."
    ],
    "added": "2026-12-26",
-   "at": "2026-12-26T20:41Z",
-   "hot": 6
+   "at": "2026-12-26T20:41Z"
   },
   {
    "id": "fg-pays-n850m-alaramma-almajiri-teachers",
@@ -104,8 +152,7 @@
     "He then changed course and asked Buju to send his account details so he could transfer N2 million to him, money he said came from Asake. The sudden switch from complaining to offering a far larger sum is what pushed the clip into wide circulation, with his comment section filling up with reactions."
    ],
    "added": "2026-12-26",
-   "at": "2026-12-26T20:41Z",
-   "hot": 8
+   "at": "2026-12-26T20:41Z"
   },
   {
    "id": "adanma-luke-buys-mansion-christmas",
@@ -155,7 +202,7 @@
    ],
    "added": "2026-12-26",
    "at": "2026-12-26T17:43Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "kebbi-police-arrest-adc-senatorial-candidate-mera",
@@ -184,7 +231,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-26T17:43Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "truck-knocks-down-tcn-towers-ojo-lagos",
@@ -233,17 +280,16 @@
    "img": "img/davido-gifts-cars-photographer-staff-adeleke-tn.jpg",
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-26T17:43Z",
-   "hot": 9
+   "at": "2026-12-26T17:43Z"
   },
   {
    "id": "former-u23-defender-stephen-bitok-dies-jos",
    "c": "sport",
-   "n": 1,
-   "h": "Former Nigeria U-23 defender Stephen Bitok dies in Jos",
-   "p": "The Nigeria Football Federation has announced the death of former national U-23 left-back Stephen Bitok, who reportedly died in Jos on Saturday. He played for the Olympic team at the 2019 U-23 Africa Cup of Nations and had spells with clubs across Europe and Turkey.",
+   "n": 2,
+   "h": "Former Nigeria U-23 defender Stephen Bitok, 26, slumps and dies during game in Jos",
+   "p": "Former Nigeria U-23 left-back Stephen Bitok has died in Jos aged 26. He reportedly slumped while playing a local match to keep fit during his off-season holiday, days after making his wedding public.",
    "more": [
-    "The NFF has not given the cause of death.",
+    "He reportedly slumped during a local game and died on the way to hospital despite CPR.",
     "He played for Jagiellonia Białystok, Dinamo Tbilisi and Gaziantep, among others.",
     "He made three appearances at the 2019 U-23 AFCON in Egypt."
    ],
@@ -251,12 +297,16 @@
     "The Nigeria Football Federation (NFF) has announced the death of former national U-23 defender Stephen Bitok. He reportedly died in Jos, Plateau State, on Saturday, 26 December 2026.",
     "## What the NFF said",
     "In a post on its official X account, the federation said it was saddened by his death and prayed for the repose of his soul. It did not say what caused his death.",
+    "## How he died",
+    "Bitok, 26, was reportedly spending his off-season holiday in Nigeria and slumped while playing a local game to maintain his fitness. He was given CPR but reportedly died on the way to hospital on the morning of 26 December. He had made his wedding public only days earlier.",
+    "His former clubs in Belarus, where his contract ended on 4 December, and Poland's Jagiellonia Białystok have sent condolences.",
     "## His career",
     "Bitok, whose full name was Godfrey Bitok Stephen, was born in Jos and came through Gee-Lec Academy in Plateau State before moving to Europe in 2019. A left-back, he represented Nigeria at the 2019 U-23 Africa Cup of Nations in Egypt, making three appearances for the Olympic team, Dream Team VII.",
     "He started his European career with Isloch Minsk Raion in Belarus, where he scored and was earned three selections to the league's Team of the Week, before joining Poland's Jagiellonia Białystok in 2021. He later played for Dinamo Tbilisi in Georgia, Volga Ulyanovsk in Russia and Diósgyőri VTK in Hungary, where he played regularly in the 2023/24 season, and then joined Turkish club Gaziantep."
    ],
    "added": "2026-12-26",
-   "at": "2026-12-26T17:43Z"
+   "at": "2026-12-26T17:43Z",
+   "hot": 9
   },
   {
    "id": "charly-boy-seeks-wife-for-son",
@@ -298,8 +348,7 @@
     "Rather than leave, Idibia said she looked at her daughter enjoying herself and at the couple celebrating their big day, and decided to stay. She stressed that no one was in the vehicle when it burned and that her daughter, her assistant and the driver were all safe."
    ],
    "added": "2026-12-26",
-   "at": "2026-12-26T14:41Z",
-   "hot": 7
+   "at": "2026-12-26T14:41Z"
   },
   {
    "id": "oba-femi-wwe-return-date-confirmed",
@@ -539,7 +588,7 @@
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T14:42Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "peter-okoye-song-about-paul-backlash",
@@ -567,7 +616,7 @@
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T14:42Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "chioma-responds-pink-outfit-elumelu-party",
@@ -1359,13 +1408,13 @@
   {
    "id": "appeal-court-voids-atiku-adc-nomination",
    "c": "elections",
-   "n": 2,
-   "h": "Appeal Court rules on ADC leadership case; ADC insists Atiku's nomination still stands",
-   "p": "The Court of Appeal in Abuja has ruled on the dispute over the David Mark-led ADC leadership, with early reports saying it upheld a judgment voiding Atiku Abubakar's nomination. The ADC disputes that reading, saying a 2-1 majority set aside the part of the lower court ruling that nullified its candidates, and is heading to the Supreme Court.",
+   "n": 3,
+   "h": "INEC keeps Atiku on ballot for now, awaits certified Appeal Court judgment in ADC case",
+   "p": "The Court of Appeal in Abuja has ruled on the dispute over the David Mark-led ADC leadership, with early reports saying it upheld a judgment voiding Atiku Abubakar's nomination. The ADC disputes that reading, saying a 2-1 majority set aside the part of the lower court ruling that nullified its candidates, and is heading to the Supreme Court. INEC says it has not yet received the certified copy of the judgment, so it has made no decision, and Atiku and Amaechi remain on its published final list.",
    "more": [
-    "Early reports said the court affirmed an order barring INEC from recognising the Mark leadership's candidates.",
-    "The ADC says the majority upheld its candidates but recognised Gombe's right to sue.",
-    "The party says it will appeal to the Supreme Court and seek a stay."
+    "INEC says it has not received the certified copy of the judgment.",
+    "Atiku and Amaechi remain on INEC's published final list for now.",
+    "The ADC says it will appeal to the Supreme Court."
    ],
    "body": [
     "The Court of Appeal in Abuja on Wednesday, 23 December 2026, ruled on the long-running dispute over the David Mark-led leadership of the African Democratic Congress (ADC). Early reports of the judgment said the court upheld a Federal High Court ruling that declared the caretaker leadership illegal and voided former Vice President Atiku Abubakar's nomination as the party's presidential candidate, but the ADC has strongly disputed that reading.",
@@ -1384,6 +1433,9 @@
     "On 24 December, a factional ADC Board of Trustees extended Nafiu Bala Gombe's tenure as acting national chairman by 12 months, to December 2027, saying the time would be used to rebuild and reconcile the party ahead of a national convention. It also named Gertrude Ehirundu acting national secretary and directed party organs to recognise them. Separately, a Federal High Court dismissed an ADC suit seeking to remove seven APC governors from INEC records.",
     "## What it means",
     "The two sides' accounts of the ruling differ sharply, and the full certified judgment had not been published at the time of writing. The ruling comes less than four weeks before the 16 January presidential election. Earlier this week, the APC campaign said INEC still recognised Atiku as the ADC candidate pending a final ruling.",
+    "## INEC's position",
+    "On 27 December, INEC National Commissioner Mohammed Haruna said the commission had not yet received the certified true copy of the Court of Appeal judgment and had therefore taken no decision on the ADC's presidential candidate. Atiku Abubakar and his running mate, Rotimi Amaechi, remain on the commission's published final list for the 16 January 2027 election.",
+    "INEC had earlier said it would wait for the certified judgment and consult its legal department before taking a position on the leadership dispute and what it means for Atiku's candidacy.",
     "## Background",
     "Atiku has been campaigning across the country on his Affordable Life platform, and on Monday held a rally in Benue. ADC figure Timi Frank this week accused the government of interfering in the party's leadership case."
    ],
@@ -1391,7 +1443,8 @@
    "img": "img/appeal-court-voids-atiku-adc-nomination-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-23T17:42Z"
+   "at": "2026-12-23T17:42Z",
+   "hot": 4
   },
   {
    "id": "northern-clerics-academics-reject-tinubu",
@@ -1689,53 +1742,6 @@
    ],
    "added": "2026-12-23",
    "at": "2026-12-23T11:42Z"
-  },
-  {
-   "id": "inec-approves-downloadable-pvcs-transfers",
-   "c": "elections",
-   "n": 2,
-   "h": "INEC approves downloadable voter cards for people awaiting transfer PVCs",
-   "p": "INEC has approved downloadable Permanent Voter Cards for voters who moved their registration to new polling units but have not yet received their cards. Chairman Joash Amupitan says the step will stop delays in card delivery from shutting out eligible voters.",
-   "more": [
-    "The option was first meant for cards that were stolen or damaged.",
-    "INEC says all cards from the registration exercise have been printed.",
-    "Collection was handed over to wards on 13 December."
-   ],
-   "body": [
-    "The Independent National Electoral Commission (INEC) has approved downloadable Permanent Voter Cards (PVCs) for voters who transferred their registration to new polling units but are still waiting for their physical cards, ahead of the 2027 general elections.",
-    "## What INEC said",
-    "INEC Chairman Professor Joash Amupitan announced the decision on Tuesday, 22 December 2026, in Abuja during a meeting with the European Union Electoral Experts Mission. He said the step would ensure eligible voters are not shut out by delays in card delivery.",
-    "The downloadable option was originally meant for voters whose cards were stolen, defaced or destroyed. Amupitan said the Electoral Act permits downloadable cards in certain circumstances, as long as the election is not too close.",
-    "## Card collection",
-    "He said the commission had printed all cards for people who registered during the three phases of the Continuous Voter Registration exercise, which ended in July. Collection was moved to ward level on 13 December, and INEC expects outstanding transfer cards to be ready within the week.",
-    "## Background",
-    "The voter register has been a source of controversy, with civil society group Yiaga Africa calling for an independent review and INEC's chairman warning of foreign disinformation and daily cyberattacks. The presidential election is on 16 January 2027."
-   ],
-   "added": "2026-12-23",
-   "at": "2026-12-23T09:42Z"
-  },
-  {
-   "id": "sinach-and-husband-welcome-twin-boys",
-   "c": "celebs",
-   "n": 2,
-   "h": "Sinach and husband Joe Egbu welcome twin boys",
-   "p": "Gospel singer Sinach and her husband Joe Egbu have welcomed twin boys, named Zac and Zar, introducing them in a Christmas family video. The couple already have a daughter, Rhoda, born in 2019.",
-   "more": [
-    "The family video shows the parents and their daughter dancing with the twins.",
-    "Sinach and Joe married in June 2014.",
-    "Fans and fellow gospel artists flooded her post with congratulations."
-   ],
-   "body": [
-    "Gospel singer Sinach and her husband, Joe Egbu, have welcomed twin boys, whom they named Zac and Zar. The couple introduced the babies to fans in a Christmas post on Instagram on 23 December 2026.",
-    "## The announcement",
-    "The post featured a family video showing Sinach, her husband and their daughter dancing with the newborn twins. Sinach tied the news to the Christmas season, describing it as a time of gratitude for her family and pointing to the birth of Jesus as the reason for the celebration. She also prayed that the peace and joy of Christ would stay with other families into the new year.",
-    "## Background",
-    "Sinach married Joe Egbu in June 2014. The couple welcomed their daughter, Rhoda, in November 2019, and the arrival of the twins makes them a family of five.",
-    "## How people reacted",
-    "Fans and fellow gospel figures filled the comment section with congratulations, with many delighted that the couple had welcomed two babies at once."
-   ],
-   "added": "2026-12-23",
-   "at": "2026-12-23T09:42Z"
   },
   {
    "id": "ooni-of-ife-weds-seventh-wife-olori-tosin",
