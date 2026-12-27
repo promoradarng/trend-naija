@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Saturday, 26 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Sunday, 27 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,30 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "boko-haram-ambush-kills-56-chadian-soldiers",
+   "c": "world",
+   "n": 1,
+   "added": "2026-12-27",
+   "h": "Boko Haram ambush kills 56 Chadian soldiers in Lake Chad region, army says",
+   "p": "Chad's army says 56 soldiers were killed and 145 wounded when Boko Haram fighters ambushed a patrol in the Lake Chad Basin on Christmas Eve. The army also said around 200 insurgents were killed in the fighting.",
+   "more": [
+    "The attack happened on 24 December near Chad's borders with Nigeria, Niger and Cameroon.",
+    "Three of the wounded are said to be in serious condition.",
+    "The army said the soldiers were on a routine patrol near the border with Niger."
+   ],
+   "body": [
+    "Chad's army says 56 of its soldiers were killed and 145 others wounded when Boko Haram fighters ambushed a military patrol in the Lake Chad region. The attack reportedly happened on Thursday, 24 December 2026, in the Lake Chad Basin, close to where Chad borders Nigeria, Niger and Cameroon.",
+    "## What the army said",
+    "Army spokesperson General Chanane Acheikh announced the toll on state television late on Friday, 25 December. He said three of the wounded soldiers were in serious condition, and described the dead as martyrs who fell in the field of honour.",
+    "He also said around 200 insurgents were killed during the clash. That figure has not been independently confirmed.",
+    "A day earlier, Acheikh had told state television that the soldiers were carrying out a routine patrol along the border with Niger when they came under attack, leading to a firefight with the insurgents.",
+    "## Background",
+    "The Lake Chad Basin is shared by Nigeria, Chad, Niger and Cameroon, which places the attack close to Nigeria's north-eastern border."
+   ],
+   "hot": 3,
+   "at": "2026-12-27T06:41Z"
+  },
   {
    "id": "funke-akindele-hints-political-comeback",
    "c": "elections",
@@ -35,8 +59,8 @@
     "She has continued her work in Nollywood since then. She did not say in the interview which office she might seek, which party she would run with, or when."
    ],
    "added": "2026-12-26",
-   "hot": 4,
-   "at": "2026-12-26T20:41Z"
+   "at": "2026-12-26T20:41Z",
+   "hot": 6
   },
   {
    "id": "fg-pays-n850m-alaramma-almajiri-teachers",
@@ -80,8 +104,8 @@
     "He then changed course and asked Buju to send his account details so he could transfer N2 million to him, money he said came from Asake. The sudden switch from complaining to offering a far larger sum is what pushed the clip into wide circulation, with his comment section filling up with reactions."
    ],
    "added": "2026-12-26",
-   "hot": 6,
-   "at": "2026-12-26T20:41Z"
+   "at": "2026-12-26T20:41Z",
+   "hot": 8
   },
   {
    "id": "adanma-luke-buys-mansion-christmas",
@@ -160,7 +184,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-26T17:43Z",
-   "hot": 3
+   "hot": 4
   },
   {
    "id": "truck-knocks-down-tcn-towers-ojo-lagos",
@@ -183,8 +207,7 @@
     "The outage adds to frustration over power supply in recent weeks. The national grid collapsed twice within 24 hours on 16 and 17 December, and many customers, including some on the premium Band A tariff, have complained that they are receiving fewer hours of electricity than they pay for."
    ],
    "added": "2026-12-26",
-   "at": "2026-12-26T17:43Z",
-   "hot": 9
+   "at": "2026-12-26T17:43Z"
   },
   {
    "id": "davido-gifts-cars-photographer-staff-adeleke",
@@ -211,7 +234,7 @@
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-26T17:43Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "former-u23-defender-stephen-bitok-dies-jos",
@@ -276,7 +299,7 @@
    ],
    "added": "2026-12-26",
    "at": "2026-12-26T14:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "oba-femi-wwe-return-date-confirmed",
@@ -345,8 +368,7 @@
     "A US religious freedom commission recently warned of possible Christmas attacks on Christian communities in Plateau and Kogi states. On Christmas Day, activist VeryDarkMan visited Barkin Ladi in Plateau and pledged N100 million to residents affected by the attacks. President Tinubu said in his Christmas message that security forces had renewed the fight against terrorism and banditry."
    ],
    "added": "2026-12-26",
-   "at": "2026-12-26T06:41Z",
-   "hot": 8
+   "at": "2026-12-26T06:41Z"
   },
   {
    "id": "kwankwaso-son-weds-obi-visits-kano",
@@ -523,8 +545,8 @@
    "id": "peter-okoye-song-about-paul-backlash",
    "c": "music",
    "n": 1,
-   "h": "Peter Okoye faces mixed reactions over song about rift with twin Paul",
-   "p": "Mr P, Peter Okoye, has drawn criticism from some fans after sharing a video of Wish You Well, a song from his new album about his fallout with twin brother Paul. Some listeners say the lyrics blame Paul; others defend his right to express himself in music.",
+   "h": "Mr P calls twin Paul a 'roadside chick' days after song wishing him well",
+   "p": "Mr P, Peter Okoye, has drawn criticism from some fans after sharing a video of Wish You Well, a song from his new album about his fallout with twin brother Paul. Some listeners say the lyrics blame Paul; others defend his right to express himself in music. Days later, Mr P shared a video of Paul appearing to rush to greet Burna Boy and mocked him, reportedly after Paul called him a drama queen.",
    "more": [
     "The song is the sixth track on his album OG Forever.",
     "He posted the video on Christmas Eve.",
@@ -537,11 +559,15 @@
     "In the song, Mr P looks back on a partnership many expected to go far and on two brothers who ended up on separate paths. He acknowledges that things turned out differently from what they once imagined, while saying he still wishes his brother well.",
     "## How people reacted",
     "Not everyone was convinced. Several listeners argued that the lyrics put the blame on Paul despite the title's message of goodwill, and asked why he keeps returning to the dispute in public. Others defended him, saying music is a legitimate outlet for his feelings.",
+    "## The latest swipe",
+    "On Saturday, 26 December, Mr P reportedly shared a video that appears to show Paul rushing to greet Burna Boy, and described his brother as a \"roadside chick\" with no level. The post reportedly followed Paul calling him a drama queen.",
+    "The exchange has raised fresh questions about the brothers' relationship, coming so soon after a song in which Mr P said he wished his brother well.",
     "## Background",
     "The Okoye brothers fronted P-Square, one of Nigeria's most successful music groups, before a fallout led to the group's second split. Earlier this week, Mr P was visibly moved when old photos of the two brothers appeared on the screens during his performance at a Lagos concert."
    ],
    "added": "2026-12-25",
-   "at": "2026-12-25T14:42Z"
+   "at": "2026-12-25T14:42Z",
+   "hot": 5
   },
   {
    "id": "chioma-responds-pink-outfit-elumelu-party",
@@ -1663,33 +1689,6 @@
    ],
    "added": "2026-12-23",
    "at": "2026-12-23T11:42Z"
-  },
-  {
-   "id": "obi-open-letter-tinubu-political-violence",
-   "c": "elections",
-   "n": 2,
-   "h": "Obi writes Tinubu, demands arrest of attackers after violence against NDC supporters",
-   "p": "NDC candidate Peter Obi has written an open letter to President Tinubu urging him to order the arrest and prosecution of armed men who he says attacked opposition campaigners in Lagos. Obi accused the ruling party of shielding the attackers.",
-   "more": [
-    "Obi says supporters were chased and attacked from Amuwo-Odofin to Ibeju-Lekki.",
-    "He alleged that security agencies looked away.",
-    "The letter follows a separate reported attack on an NDC rally in Nsukka."
-   ],
-   "body": [
-    "Peter Obi, the presidential candidate of the Nigeria Democratic Congress (NDC), has written an open letter to President Bola Tinubu calling on him to end what he described as political violence against opposition supporters and to order the arrest and prosecution of those responsible.",
-    "## What Obi said",
-    "In the letter, Obi alleged that men armed with guns and machetes, travelling in vehicles bearing ruling party markings, attacked unarmed NDC campaigners in Ibeju-Lekki, Lagos. He said young supporters had been chased, beaten and shot at in areas stretching from Amuwo-Odofin to Ibeju-Lekki, and claimed that security agencies looked the other way.",
-    "He accused the All Progressives Congress (APC) of shielding the attackers and argued that the violence had grown out of threats against opposition figures that the President had failed to condemn. He urged Tinubu to act before the situation worsened.",
-    "## The other side",
-    "Aviation Minister Festus Keyamo hit back on X, calling Obi the most manipulative politician in the country and accusing him of encouraging the violence. He argued that the opposition's rig-and-die slogan and threats that ruling party members would be stoned if they campaigned in some areas had set the tone, and that Obi stayed quiet while his supporters made such remarks. He said politicians on all sides had a duty to restrain their supporters.",
-    "## Background",
-    "The letter comes after a series of reported incidents during the campaign, including the attack on NDC supporters in Lagos earlier this month and gunshots that disrupted an NDC governorship rally in Nsukka, Enugu State, on 22 December. In Katsina, police recently arrested a man over an alleged attempt to set fire to a young man wearing a rival party's shirt. The presidential election is on 16 January 2027."
-   ],
-   "added": "2026-12-23",
-   "img": "img/obi-open-letter-tinubu-political-violence-tn.jpg",
-   "alt": "Peter Obi and President Bola Tinubu side by side",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-23T09:42Z"
   },
   {
    "id": "inec-approves-downloadable-pvcs-transfers",
