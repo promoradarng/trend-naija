@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:41 GMT",
+ "updated": "Updated 20:41 GMT",
  "date": "Monday, 28 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,83 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "inec-chairman-rules-out-postponing-2027-elections",
+   "c": "elections",
+   "n": 2,
+   "h": "INEC chairman rules out postponing 2027 elections, says 11 of 14 milestones done",
+   "p": "INEC chairman Professor Joash Amupitan has said there will be no postponement of the 2027 general elections. He said the commission has completed 11 of 14 milestones on its timetable and that election materials are largely in place.",
+   "more": [
+    "Remaining steps are the notice of election, the end of campaigns and election day.",
+    "Distribution of materials for National Assembly polls is almost complete.",
+    "He named logistics, materials supply and security as the main risks."
+   ],
+   "body": [
+    "The chairman of the Independent National Electoral Commission (INEC), Professor Joash Amupitan, has ruled out any postponement of the 2027 general elections, saying the commission is ready to hold the polls as scheduled.",
+    "## What he said",
+    "Speaking in a television interview on Monday, 28 December 2026, after opposition parties questioned whether INEC could meet key deadlines, Amupitan answered plainly that there would be no postponement.",
+    "He said INEC's revised timetable has 14 major milestones and that the commission has already crossed 11 of them. The remaining steps are the notice of election, the end of campaigns by political parties, and election day itself.",
+    "## Election materials",
+    "Amupitan said the procurement and movement of sensitive and non-sensitive materials had largely been completed. Distribution for the National Assembly elections was almost finished, while deliveries for the presidential election had reached the third stage. He added that the materials are produced in Nigeria, as INEC stopped sourcing sensitive materials from abroad around 2015.",
+    "## Risks",
+    "The chairman said the commission had assessed threats that could disrupt the polls and was addressing them, naming logistics, the supply of materials and security as the main risks. He said INEC was working with security agencies on election security.",
+    "## What happens next",
+    "The presidential and National Assembly elections are scheduled for 16 January 2027, with governorship and state assembly elections on 6 February."
+   ],
+   "added": "2026-12-28",
+   "hot": 2,
+   "at": "2026-12-28T20:41Z"
+  },
+  {
+   "id": "alaafin-olubadan-endorse-tinubu-over-makinde",
+   "c": "elections",
+   "n": 1,
+   "h": "Alaafin and Olubadan reportedly endorse Tinubu, despite Oyo governor Makinde also running",
+   "p": "The Alaafin of Oyo, Oba Abimbola Owoade, and the Olubadan of Ibadan, Oba Rashidi Ladoja, have reportedly endorsed President Tinubu's re-election bid, even though their state's governor, Seyi Makinde, is also a presidential candidate.",
+   "more": [
+    "Makinde is the APM presidential candidate.",
+    "An analyst said the monarchs were signalling where their loyalty lies.",
+    "Makinde ends his second term as governor in 2027."
+   ],
+   "body": [
+    "Two of Oyo State's most prominent traditional rulers, the Alaafin of Oyo, Oba Abimbola Owoade, and the Olubadan of Ibadan, Oba Rashidi Ladoja, have reportedly endorsed President Bola Tinubu's bid for a second term in the 2027 election.",
+    "## Why it stands out",
+    "The endorsements are notable because the state's governor, Seyi Makinde, is himself a major contender in the presidential race as the candidate of the Allied Peoples' Movement (APM). Makinde is completing his second and final term as governor.",
+    "## An analyst's view",
+    "Political analyst Omotayo Yusuf said the monarchs were using the endorsement to show where their political loyalty lies, even with a son of the soil in the race. He argued that the sitting president offered them more than a governor whose tenure ends next year, describing the choice as one between a certain advantage and an uncertain one.",
+    "## Background",
+    "Makinde this week unveiled an economic plan promising a N200 credit on every litre of petrol and free monthly electricity units for eligible households if elected. The presidential election is scheduled for 16 January 2027."
+   ],
+   "added": "2026-12-28",
+   "hot": 4,
+   "img": "img/alaafin-olubadan-endorse-tinubu-over-makinde-tn.jpg",
+   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-28T20:41Z"
+  },
+  {
+   "id": "fg-seeks-2bn-world-bank-loans",
+   "c": "politics",
+   "n": 1,
+   "h": "Federal Government seeks fresh $2bn in World Bank loans for five projects",
+   "p": "The Federal Government is reportedly seeking $2 billion in new World Bank financing for five projects due for consideration between March and July 2027. The projects cover early childhood development, social protection, infrastructure, higher education and disaster resilience.",
+   "more": [
+    "$1.5bn is expected to come up for approval before 29 May 2027.",
+    "$1.6bn would be concessional IDA credit and $400m from the IBRD.",
+    "None of the five projects has received final approval."
+   ],
+   "body": [
+    "The Federal Government is reportedly seeking $2 billion in fresh World Bank loans for five projects scheduled for consideration between March and July 2027.",
+    "## The projects",
+    "The proposed facilities would support early childhood development, social protection, infrastructure financing, higher education and disaster resilience. All five are in the World Bank's project pipeline and have not yet received final approval. About $1.5 billion is expected to come before the bank's board before President Bola Tinubu's current term ends on 29 May 2027.",
+    "## How it would be financed",
+    "According to financing documents, $1.6 billion would come from the International Development Association, which provides concessional loans to eligible developing countries, and the remaining $400 million from the International Bank for Reconstruction and Development, whose loans carry market-linked rates.",
+    "The earliest scheduled facility is a $500 million credit for the Nigeria Early Childhood Development programme, with an estimated approval date of 30 March 2027. The World Bank says it aims to increase the use of quality early childhood services for children up to five years old and their caregivers."
+   ],
+   "added": "2026-12-28",
+   "hot": 9,
+   "at": "2026-12-28T20:41Z"
+  },
   {
    "id": "funke-akindele-the-four-n1bn-18-days",
    "c": "celebs",
@@ -36,8 +113,8 @@
     "The record comes days after Akindele hinted on a podcast that she would run for public office again, and after fellow actress Iyabo Ojo spoke about the rejection she faced early in her career."
    ],
    "added": "2026-12-28",
-   "hot": 2,
-   "at": "2026-12-28T17:41Z"
+   "at": "2026-12-28T17:41Z",
+   "hot": 3
   },
   {
    "id": "emir-of-ilorin-says-atiku-visit-not-endorsement",
@@ -60,11 +137,11 @@
     "The clarification comes as Atiku's place on the ballot remains in question following the Court of Appeal ruling on the ADC leadership dispute; INEC has said it is awaiting the certified judgment. The presidential election is scheduled for 16 January 2027."
    ],
    "added": "2026-12-28",
-   "hot": 5,
    "img": "img/emir-of-ilorin-says-atiku-visit-not-endorsement-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-28T17:41Z"
+   "at": "2026-12-28T17:41Z",
+   "hot": 7
   },
   {
    "id": "us-east-coast-storm-60-million-flood-alerts",
@@ -86,7 +163,6 @@
     "By midday on Sunday, more than 5,250 flights within, into or out of the United States had been delayed, with over 300 cancelled, according to flight-tracking data. Airlines JetBlue and Delta said they would waive fees for passengers forced to change or cancel their bookings because of the weather."
    ],
    "added": "2026-12-28",
-   "hot": 7,
    "at": "2026-12-28T17:41Z"
   },
   {
@@ -109,7 +185,6 @@
     "Rumours about her relationship with the other queens followed a video from the wedding reception for the Ooni and his seventh wife, in which the monarch was seen asking Tobi to greet his senior wife and the new bride."
    ],
    "added": "2026-12-28",
-   "hot": 9,
    "at": "2026-12-28T17:41Z"
   },
   {
@@ -156,7 +231,7 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T14:42Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "nnpc-petrol-price-falls-n141-in-a-month",
@@ -180,7 +255,7 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T14:42Z",
-   "hot": 4
+   "hot": 6
   },
   {
    "id": "adc-says-no-ban-on-phones-at-polling-units",
@@ -317,7 +392,7 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T11:42Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "sudan-declares-ethiopia-aggressor-state",
@@ -601,8 +676,7 @@
    "img": "img/atiku-questions-tinubu-capacity-minna-ilorin-tn.jpg",
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-27T20:41Z",
-   "hot": 8
+   "at": "2026-12-27T20:41Z"
   },
   {
    "id": "kanayo-o-kanayo-christmas-gifts-elderly-women",
@@ -1600,86 +1674,6 @@
    ],
    "added": "2026-12-24",
    "at": "2026-12-24T20:41Z"
-  },
-  {
-   "id": "vdm-attacks-tinubu-over-seaports-promise",
-   "c": "creators",
-   "n": 1,
-   "h": "VDM attacks Tinubu over promise to build new seaports",
-   "p": "VeryDarkMan has reportedly launched a harsh attack on President Tinubu over his campaign promise to build several new seaports, saying he does not believe any of them will be built. The President made the pledge at his Abuja rally this week.",
-   "more": [
-    "Tinubu promised ports in Akwa Ibom, Calabar, Lagos, Badagry, Warri and Port Harcourt.",
-    "VDM also criticised the ruling APC.",
-    "The comments came in a video reacting to clips of the President's speech."
-   ],
-   "body": [
-    "Social media activist VeryDarkMan (VDM) has reportedly criticised President Bola Tinubu over his campaign promise to establish new seaports across the country if re-elected.",
-    "## What he said",
-    "Reacting to a video of the President speaking about his plans, VDM described Tinubu in harsh terms, calling him a failure and accusing him of being dishonest. He also attacked the ruling All Progressives Congress, and said he was willing to bet that none of the promised ports would ever be built.",
-    "## The promise",
-    "At the APC presidential rally in Abuja on 21 December, Tinubu listed planned port developments in Akwa Ibom, Calabar, Lagos, Badagry, Warri and Port Harcourt, which he said would be linked by an expanded rail network. He also promised to extend the Ajaokuta-Kaduna-Kano gas pipeline to Abuja, revive industries in Kaduna and Ajaokuta, and build light rail in Kano and Sokoto.",
-    "The government says its reforms are producing results, and in his Christmas message the President said the groundwork for a golden era had been laid.",
-    "## Background",
-    "This week he also urged Davido and Burna Boy to use their influence to push for a transparent election and announced job openings for architects with disabilities at his real estate firm."
-   ],
-   "added": "2026-12-24",
-   "imgs": [
-    "img/vdm-attacks-tinubu-over-seaports-promise-tn.jpg",
-    "img/vdm-attacks-tinubu-over-seaports-promise-tn2.jpg"
-   ],
-   "alts": [
-    "VeryDarkMan with braided hair and a cowrie-shell necklace",
-    "President Bola Tinubu in a green cap and glasses at a meeting"
-   ],
-   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and President Bola Tinubu in a green cap and glasses at a meeting",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-24T20:41Z"
-  },
-  {
-   "id": "seyi-tinubu-paul-okoye-apc-cap-elumelu-party",
-   "c": "viral",
-   "n": 1,
-   "h": "Seyi Tinubu points Paul Okoye to APC cap as Elumelu party moments go viral",
-   "p": "A clip of Seyi Tinubu tapping singer Paul Okoye on the dance floor at Tony Elumelu's All-White Party and pointing to the APC logo on his cap has gone viral. Another clip showed Rema prostrating to greet Davido's wife, Chioma.",
-   "more": [
-    "Okoye smiled and gestured towards the camera.",
-    "Fans debated what Davido may have told Rema before the greeting.",
-    "Burna Boy and Davido also performed together at the party."
-   ],
-   "body": [
-    "Several moments from billionaire Tony Elumelu's All-White Christmas Party in Ikoyi, Lagos, on 23 December 2026 have taken over social media.",
-    "## Seyi Tinubu and Paul Okoye",
-    "In one widely shared clip, Seyi Tinubu, the President's son, is seen dancing beside singer Paul Okoye, also known as Rudeboy, when he taps him and points to the APC logo on his cap. Okoye responds with a quick smile and gestures towards whoever was filming. Social media users have since dissected the short exchange.",
-    "## Rema greets Chioma",
-    "Another clip showed singer Rema prostrating to greet Davido's wife, Chioma Adeleke, at the party. Some viewers claimed they could see Davido telling the younger singer to greet his wife, while others saw the gesture as a sign of respect.",
-    "## The party",
-    "Elumelu and his wife, Awele, revived the all-white Christmas party this year, bringing together some of Nigeria's biggest music names. Burna Boy brought Davido on stage for a joint performance, Osun Governor Ademola Adeleke danced on stage with his nephew, and Rema, Tems and Young Jonn also performed."
-   ],
-   "added": "2026-12-24",
-   "at": "2026-12-24T20:41Z"
-  },
-  {
-   "id": "sunday-igboho-questioned-over-makinde-video",
-   "c": "politics",
-   "n": 2,
-   "h": "Police question Sunday Igboho over viral video with alleged threats against Makinde",
-   "p": "Activist Sunday Igboho has been questioned by Oyo State police over a viral video containing statements allegedly threatening Governor Seyi Makinde. His lawyer says he honoured the invitation and gave his account, after the state government petitioned the police.",
-   "more": [
-    "He appeared at the state police headquarters and then the CID in Ibadan.",
-    "The video reportedly referred to Makinde with a mocking nickname.",
-    "Makinde is the APM presidential candidate."
-   ],
-   "body": [
-    "Former Yoruba Nation activist Sunday Adeyemo, popularly known as Sunday Igboho, has been questioned by the Oyo State Police Command over a viral video containing statements allegedly threatening Governor Seyi Makinde.",
-    "## What happened",
-    "Igboho's lawyer, Junaid Sanusi, confirmed on Thursday, 24 December 2026, that the founder of the Iru Ekun Security Network honoured a police invitation, appearing at the state police headquarters in Eleyele, Ibadan, before going on to the Criminal Investigation Department in Iyaganku.",
-    "Sanusi said the invitation followed a petition to the police from the Oyo State Government through the office of the Attorney-General, asking for an investigation into the video. The clip, which circulated widely on social media, contained statements attributed to Igboho, including a mocking nickname for the governor.",
-    "According to the lawyer, police played the video to Igboho and gave him the chance to explain the circumstances and give his own account.",
-    "## Background",
-    "Makinde is the presidential candidate of the APM in the 2027 election. Igboho is known as a former campaigner for Yoruba self-determination."
-   ],
-   "added": "2026-12-24",
-   "at": "2026-12-24T17:42Z"
   }
  ]
 }
