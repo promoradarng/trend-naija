@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:41 GMT",
+ "updated": "Updated 20:41 GMT",
  "date": "Tuesday, 29 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,79 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "port-harcourt-warri-refineries-chinese-consortium-deal",
+   "c": "politics",
+   "n": 1,
+   "h": "Row over NNPC deal giving Chinese consortium 51% of Port Harcourt and Warri refineries",
+   "p": "A deal between NNPC and the Sanjiang-New Future Consortium that would reportedly give the Chinese group 51 per cent of the Port Harcourt and Warri refineries has sparked debate. A senator accused Tinubu of selling the refineries, but Reps deputy spokesperson Philip Agbese said it is an equity partnership in which NNPC keeps 49 per cent.",
+   "more": [
+    "Senator Garba Musa Maidoki claimed the refineries had been sold.",
+    "Agbese said the deal aims to bring in funding and technical expertise.",
+    "An analyst backed privatising the long-troubled plants."
+   ],
+   "body": [
+    "A reported deal under which NNPC Limited would cede a 51 per cent stake in the Port Harcourt and Warri refineries to a Chinese group, the Sanjiang-New Future Consortium, has triggered debate, with critics accusing the government of selling national assets and supporters calling it a necessary partnership.",
+    "## The claim and the response",
+    "Senator Garba Musa Maidoki claimed that President Bola Tinubu had sold Nigeria's refineries, and called for every member of the National Assembly to be voted out in 2027. Responding, the deputy spokesperson of the House of Representatives, Philip Agbese, rejected the claim, saying the arrangement leaves the state with a 49 per cent share.",
+    "Agbese described the deal as an equity partnership rather than a disposal of the plants, aimed at attracting investment, financing and technical expertise after years in which the refineries failed to work properly while consuming public funds. He said it should be judged on transparency, implementation and results.",
+    "## An analyst's view",
+    "Political analyst Omotayo Yusuf backed the move, arguing that the government had no reason to keep funding plants it could not run well and that who manages the refineries matters more than the investor's nationality. He compared it with telecommunications, which he said improved after privatisation.",
+    "## Background",
+    "The Port Harcourt and Warri refineries have struggled to operate for years despite heavy public spending on them."
+   ],
+   "added": "2026-12-29",
+   "hot": 2,
+   "at": "2026-12-29T20:41Z"
+  },
+  {
+   "id": "minna-gas-explosion-welding-workshop-four-dead",
+   "c": "naija",
+   "n": 4,
+   "h": "Four killed as gas cylinder explodes at welding workshop in Minna",
+   "p": "A gas cylinder explosion at a welding workshop at Gurara Junction on the Minna–Bida road in Niger State has killed four people, including the workshop owner, police said. The blast happened while a vehicle was being repaired.",
+   "more": [
+    "The explosion happened on Tuesday, 29 December.",
+    "Police say preliminary findings point to a gas cylinder going off during repairs.",
+    "The workshop owner was among the dead."
+   ],
+   "body": [
+    "A gas cylinder explosion at a welding workshop in Minna, the Niger State capital, has killed four people, police have confirmed.",
+    "## What happened",
+    "The blast happened on Tuesday, 29 December 2026, at Gurara Junction on the busy Minna–Bida road. Those killed included the owner of the welding workshop and three other people who were at the scene, all reportedly artisans working on a vehicle.",
+    "## What the police said",
+    "The Niger State Police Command spokesperson, SP Wasiu Abiodun, confirmed the incident and said preliminary investigations showed that a gas cylinder went off near the workshop while a vehicle was being repaired.",
+    "## A recurring danger",
+    "Gas explosions are reported frequently in Nigeria, at homes, refill stations, workshops and along transport routes. The Minna blast came a day after another gas explosion in Niger State reportedly killed three people."
+   ],
+   "added": "2026-12-29",
+   "at": "2026-12-29T20:41Z"
+  },
+  {
+   "id": "asake-says-he-will-find-a-wife-in-2027",
+   "c": "music",
+   "n": 1,
+   "h": "Asake says he plans to find a wife in 2027",
+   "p": "Afrobeats star Asake has said he intends to find a wife in 2027, in a short post on X followed by a ring emoji and a wilted rose. He said earlier this year that his introverted nature had kept him from marriage.",
+   "more": [
+    "He posted the message on 29 December.",
+    "In a March interview, he said building a family is often on his mind.",
+    "He named his mother as the woman closest to him."
+   ],
+   "body": [
+    "Afrobeats star Asake has set himself a deadline for finding a wife, saying in a post on X on 29 December 2026 that he intends to find one in 2027.",
+    "## The post",
+    "The singer, whose real name is Ahmed Ololade, kept his message to a single line, followed by a ring emoji and a wilted rose.",
+    "## What he said before",
+    "In a March 2026 interview with a YouTuber, Asake said building a family was often on his mind, but that his introverted nature had kept him from marriage. He said he does not socialise much and trusts he will meet his wife when God decides the time has come, arguing there is no need to rush.",
+    "He also named his mother as the woman closest to him and said his focus remained on his music.",
+    "## Background",
+    "Asake rose to fame after signing with Olamide's YBNL Nation, blending street-pop with traditional sounds."
+   ],
+   "added": "2026-12-29",
+   "hot": 5,
+   "at": "2026-12-29T20:41Z"
+  },
   {
    "id": "tinubu-presents-n69trn-2027-budget",
    "c": "politics",
@@ -38,11 +111,11 @@
     "The budget now goes to the National Assembly for debate and approval. It comes weeks before the 16 January 2027 presidential election, in which Tinubu is seeking a second term."
    ],
    "added": "2026-12-29",
-   "hot": 1,
    "img": "img/tinubu-presents-n69trn-2027-budget-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-29T17:41Z"
+   "at": "2026-12-29T17:41Z",
+   "hot": 1
   },
   {
    "id": "adc-appeals-to-supreme-court-warns-inec",
@@ -64,8 +137,8 @@
     "On 23 December, the Court of Appeal upheld a ruling against the David Mark-led ADC leadership, and the two sides have since given sharply different accounts of what that means for Atiku's candidacy. INEC has said it is waiting for the certified copy of the judgment before taking any decision, and Atiku and his running mate, Rotimi Amaechi, remain on its published list. The presidential election is scheduled for 16 January 2027."
    ],
    "added": "2026-12-29",
-   "hot": 3,
-   "at": "2026-12-29T17:41Z"
+   "at": "2026-12-29T17:41Z",
+   "hot": 4
   },
   {
    "id": "omotola-husband-returns-bride-price-keeps-n500",
@@ -86,8 +159,8 @@
     "The traditional ceremony took place in Lekki Phase 1, Lagos. Days earlier, Omotola and Meraiah were seen in an emotional moment ahead of the wedding."
    ],
    "added": "2026-12-29",
-   "hot": 8,
-   "at": "2026-12-29T17:41Z"
+   "at": "2026-12-29T17:41Z",
+   "hot": 9
   },
   {
    "id": "tinubu-swears-in-inec-commissioners-no-postponement",
@@ -115,7 +188,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-29T14:41Z",
-   "hot": 4
+   "hot": 6
   },
   {
    "id": "mozambique-church-attack-34-killed-niassa",
@@ -180,8 +253,7 @@
     "Fans showered the brothers with prayers in the comments after seeing what they planned to give away."
    ],
    "added": "2026-12-29",
-   "at": "2026-12-29T14:41Z",
-   "hot": 9
+   "at": "2026-12-29T14:41Z"
   },
   {
    "id": "mr-macaroni-new-car-mikano-deal",
@@ -224,7 +296,7 @@
    ],
    "added": "2026-12-29",
    "at": "2026-12-29T11:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "veryfairman-resigns-ratel-coordinator",
@@ -259,7 +331,7 @@
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-29T11:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "nerc-n30bn-free-prepaid-meters-2027",
@@ -426,7 +498,7 @@
    ],
    "added": "2026-12-29",
    "at": "2026-12-29T06:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "abuja-suspected-cholera-three-dead-wuse",
@@ -920,8 +992,7 @@
     "Cuba's government had earlier denied posing any threat to the United States and rejected US intelligence reports that it had acquired large numbers of attack drones from Russia and Iran."
    ],
    "added": "2026-12-28",
-   "at": "2026-12-28T09:42Z",
-   "hot": 7
+   "at": "2026-12-28T09:42Z"
   },
   {
    "id": "trump-to-ban-remittances-to-somalia",
@@ -1608,70 +1679,6 @@
    ],
    "added": "2026-12-26",
    "at": "2026-12-26T17:43Z"
-  },
-  {
-   "id": "charly-boy-seeks-wife-for-son",
-   "c": "celebs",
-   "n": 1,
-   "h": "Charly Boy jokingly asks Nigerians to help find a wife for his son, who is nearly 50",
-   "p": "Veteran entertainer Charly Boy has reportedly appealed to his followers to help persuade his son to get married, saying he is close to 50 and has not settled down. In a light-hearted video, he joked that he would keep his son in Nigeria until he finds a wife.",
-   "more": [
-    "He said his son has had several girlfriends but has not chosen any of them.",
-    "He invited women interested in marriage to reach out.",
-    "He said he wants it settled before his son travels back abroad."
-   ],
-   "body": [
-    "Veteran entertainer and activist Charly Boy has turned to his followers for help in getting his son to marry. In a video shared on social media on Saturday, he reportedly introduced his son and joked that he was approaching 50 without settling down.",
-    "## What he said",
-    "Charly Boy said his son had brought home several girlfriends over the years but had not found anyone he wanted to marry. He asked his followers to help him question his son about why he had not settled down.",
-    "He also joked that he had decided to \"kidnap\" his son to stop him from leaving Nigeria until he found a wife, and invited women interested in marriage to get in touch, saying he wanted the matter settled before his son returned abroad."
-   ],
-   "added": "2026-12-26",
-   "at": "2026-12-26T17:43Z"
-  },
-  {
-   "id": "annie-idibia-range-rover-fire-wedding",
-   "c": "celebs",
-   "n": 1,
-   "h": "Annie Idibia says her Range Rover burned while she was at a friend's wedding",
-   "p": "Actress Annie Idibia says her Range Rover was destroyed by fire while she attended a friend's wedding in Lagos about a week ago. In a Christmas Day video, she thanked God that no one was inside the vehicle and said her daughter and staff were safe.",
-   "more": [
-    "She had just returned from a filming job in New York.",
-    "She chose to stay at the wedding after hearing the news.",
-    "Her daughter Olivia was with her at the event."
-   ],
-   "body": [
-    "Nollywood actress Annie Idibia has revealed that her Range Rover was destroyed by fire while she was attending a friend's wedding in Lagos.",
-    "## What she said",
-    "In a video posted on Instagram on Christmas Day, 25 December 2026, Idibia wished her fans a merry Christmas and thanked God for life after the incident, which she said happened about a week earlier.",
-    "She explained that she had just returned from a filming job in New York and went straight to the wedding with her daughter Olivia, her assistant and her security team. While there, she received a call telling her that her Range Rover had caught fire, and was later sent a voice note when she asked how bad the damage was.",
-    "## Staying at the wedding",
-    "Rather than leave, Idibia said she looked at her daughter enjoying herself and at the couple celebrating their big day, and decided to stay. She stressed that no one was in the vehicle when it burned and that her daughter, her assistant and the driver were all safe."
-   ],
-   "added": "2026-12-26",
-   "at": "2026-12-26T14:41Z"
-  },
-  {
-   "id": "oba-femi-wwe-return-date-confirmed",
-   "c": "sport",
-   "n": 1,
-   "h": "WWE confirms Oba Femi's return date after weeks away",
-   "p": "WWE has reportedly confirmed that Nigerian wrestler Oba Femi will return on the 11 January edition of Monday Night RAW, his first appearance since the death of fellow wrestler Bronson Reed. His girlfriend shared Christmas photos of the couple at their new home on the same day.",
-   "more": [
-    "Reed died weeks after a match against Femi at Crown Jewel in Saudi Arabia.",
-    "Some fans had wondered whether Femi would return at all.",
-    "Femi is known in WWE as The Ruler."
-   ],
-   "body": [
-    "WWE has reportedly confirmed that Lagos-born wrestler Oba Femi will return to television on the 11 January edition of Monday Night RAW, his first appearance since the death of fellow wrestler Bronson Reed.",
-    "## The announcement",
-    "The return date was announced on the same day that Femi's girlfriend, Briell Brielle, posted a Christmas photo of the couple with their dog at their new home. Femi, known in WWE as The Ruler, has rarely been seen in public in recent weeks.",
-    "## Background",
-    "Reed, whose real name was Jermaine Haley, died after suffering serious injuries in a match against Femi at the Crown Jewel event in Saudi Arabia, where the Nigerian was his last opponent. According to reports, Reed was treated in Saudi Arabia before returning to the United States, where he died, as confirmed by WWE.",
-    "Many fans had speculated that the incident might end Femi's WWE career, and his absence from television fuelled questions about his future."
-   ],
-   "added": "2026-12-26",
-   "at": "2026-12-26T09:41Z"
   }
  ]
 }
