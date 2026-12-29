@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Monday, 28 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Tuesday, 29 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,56 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "xejet-plane-crash-near-owerri-airport",
+   "c": "naija",
+   "n": 5,
+   "h": "XEJet plane crashes near Owerri airport with five on board; casualty figures conflict",
+   "p": "An XEJet Embraer ERJ-145 flying from Abuja crashed at Afiogu village near Owerri, Imo State, while approaching the runway on Monday night. Aviation Minister Festus Keyamo confirmed one death with three missing, while some later reports put the toll at four dead and one rescued.",
+   "more": [
+    "The plane, registered 5N-BZN, was cleared to land at 9:53pm before contact was lost.",
+    "FAAN search and rescue teams, with Imo State support, were deployed.",
+    "The operator says it is too early to know the cause."
+   ],
+   "body": [
+    "A 50-seater Embraer ERJ-145 aircraft operated by XEJet crashed at Afiogu village near Owerri, Imo State, on Monday night, 28 December 2026, while approaching the runway at Owerri airport. Five people were on board.",
+    "## What happened",
+    "The Minister of Aviation and Aerospace Development, Festus Keyamo, said in a statement on Tuesday that the aircraft, registered 5N-BZN, was flying from Abuja to Owerri and requested landing clearance at 9:53pm. Owerri Air Traffic Control cleared it to land, but received no further communication from the crew. Officials later established that the plane had come down at Afiogu village while on approach.",
+    "## Casualties",
+    "In its first update, the ministry said one person had died and three others were missing, with one survivor taken to hospital. Some later reports put the toll at four dead and one rescued. An official figure from the authorities is awaited, and Keyamo said the names of those on board would be released later.",
+    "## Search and investigation",
+    "The ministry said it had mobilised the search and rescue team of the Federal Airports Authority of Nigeria (FAAN), with support from the Imo State Government, and that operations were ongoing. XEJet's Group Chief Operating Officer said it was too early to establish the cause of the crash.",
+    "## Background",
+    "The same aircraft was reportedly involved in an incident at Akanu Ibiam International Airport in Enugu on 20 November 2025, when its nose landing gear malfunctioned during landing."
+   ],
+   "added": "2026-12-29",
+   "hot": 1,
+   "at": "2026-12-29T06:41Z"
+  },
+  {
+   "id": "abuja-suspected-cholera-three-dead-wuse",
+   "c": "naija",
+   "n": 1,
+   "h": "Three dead as 21 suspected cholera cases recorded in Abuja's Wuse district",
+   "p": "The FCT Administration says three people have died and 21 suspected cholera cases have been recorded in Wuse District, Abuja, mostly in Wuse Zone 6 and the nearby Police Barracks Estate. A rapid response team including WHO staff has been deployed.",
+   "more": [
+    "Officials were notified of the illnesses on 26 December.",
+    "Stool samples have been sent to the national reference laboratory for confirmation.",
+    "Patients are being treated at Wuse District Hospital."
+   ],
+   "body": [
+    "Three people have died and 21 suspected cholera cases have been recorded in Wuse District of the Federal Capital Territory, Abuja, the FCT Administration (FCTA) has said.",
+    "## What officials said",
+    "In a statement on Monday, 28 December 2026, the Mandate Secretary of the FCTA's Health Services and Environment Secretariat, Dr Adedolapo Fasawe, said most of the cases were in Wuse Zone 6 and the neighbouring Police Barracks Estate. Officials were notified of the illnesses on 26 December and immediately deployed a rapid response team made up of staff from the FCTA, the Abuja Municipal Area Council and the World Health Organization.",
+    "## The response",
+    "Health teams are carrying out field investigations, tracing more cases in affected communities and health facilities, educating residents and referring suspected patients for treatment. Medical supplies already positioned at secondary health facilities are being used to manage cases at Wuse District Hospital.",
+    "## Awaiting confirmation",
+    "Five stool samples have been sent to the National Reference Laboratory to confirm whether the illnesses are cholera, and the results are still awaited."
+   ],
+   "added": "2026-12-29",
+   "hot": 4,
+   "at": "2026-12-29T06:41Z"
+  },
   {
    "id": "inec-chairman-rules-out-postponing-2027-elections",
    "c": "elections",
@@ -38,8 +88,8 @@
     "The presidential and National Assembly elections are scheduled for 16 January 2027, with governorship and state assembly elections on 6 February."
    ],
    "added": "2026-12-28",
-   "hot": 2,
-   "at": "2026-12-28T20:41Z"
+   "at": "2026-12-28T20:41Z",
+   "hot": 3
   },
   {
    "id": "alaafin-olubadan-endorse-tinubu-over-makinde",
@@ -62,11 +112,11 @@
     "Makinde this week unveiled an economic plan promising a N200 credit on every litre of petrol and free monthly electricity units for eligible households if elected. The presidential election is scheduled for 16 January 2027."
    ],
    "added": "2026-12-28",
-   "hot": 4,
    "img": "img/alaafin-olubadan-endorse-tinubu-over-makinde-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-28T20:41Z"
+   "at": "2026-12-28T20:41Z",
+   "hot": 6
   },
   {
    "id": "fg-seeks-2bn-world-bank-loans",
@@ -88,7 +138,6 @@
     "The earliest scheduled facility is a $500 million credit for the Nigeria Early Childhood Development programme, with an estimated approval date of 30 March 2027. The World Bank says it aims to increase the use of quality early childhood services for children up to five years old and their caregivers."
    ],
    "added": "2026-12-28",
-   "hot": 9,
    "at": "2026-12-28T20:41Z"
   },
   {
@@ -114,7 +163,7 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T17:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "emir-of-ilorin-says-atiku-visit-not-endorsement",
@@ -141,7 +190,7 @@
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-28T17:41Z",
-   "hot": 7
+   "hot": 9
   },
   {
    "id": "us-east-coast-storm-60-million-flood-alerts",
@@ -231,7 +280,7 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T14:42Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "nnpc-petrol-price-falls-n141-in-a-month",
@@ -255,7 +304,7 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T14:42Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "adc-says-no-ban-on-phones-at-polling-units",
@@ -391,8 +440,7 @@
     "The governor also said his party's JerryCanChallenge campaign had engaged at least 700 small business owners across the country. Makinde is one of the main challengers to President Bola Tinubu (APC) in the 16 January 2027 election, alongside Peter Obi (NDC) and Atiku Abubakar (ADC)."
    ],
    "added": "2026-12-28",
-   "at": "2026-12-28T11:42Z",
-   "hot": 8
+   "at": "2026-12-28T11:42Z"
   },
   {
    "id": "sudan-declares-ethiopia-aggressor-state",
@@ -469,7 +517,7 @@
    "more": [
     "Foreign Minister Rodríguez announced the break at a press conference.",
     "He said Cuba's leaders, including Raúl Castro and President Díaz-Canel, would stay and fight.",
-    "Hegseth warned any retaliation would meet overwhelming force."
+    "Trump has warned Cuba it has only days to negotiate."
    ],
    "body": [
     "The United States has carried out a military strike on Cuba, President Donald Trump announced early on Monday, 28 December 2026, saying the operation was aimed at wiping out the island's drone and missile programme. The strike has since been reported by several major outlets and confirmed by the Pentagon.",
@@ -481,13 +529,15 @@
     "Hegseth posted photos he said showed Cuban drones, but did not say where they were taken. Independent verification of the damage, the drone claims and any casualties was not immediately available.",
     "## Cuba cuts ties",
     "Later on Monday, Cuba's Foreign Minister announced at a press conference that Cuba was severing diplomatic relations with the US government and ordered American diplomats to leave Havana, tying both decisions to the overnight strikes. He said former leader Raúl Castro, President Miguel Díaz-Canel and other senior officials would remain in the country and fight for it.",
+    "## Trump's warning",
+    "Trump later warned Havana that it had only a short window to negotiate, saying the US \"may go all the way\". He said US fighter planes dropped 32 bombs on the shipyard and claimed the facility housed drones and torpedoes meant for use against the United States, though he offered little evidence. Cuban officials said one person was injured in the raid, and the government rallied supporters outside the US embassy in Havana.",
     "## Background",
     "The announcement followed weeks of pressure from the Trump administration, which had signalled it was considering military action against Cuba and its communist government. Democratic and Republican lawmakers had opposed the idea, warning that an attack without the approval of Congress would be illegal and could drag the United States into another costly war. Cuban leaders had previously insisted the island posed no threat to the US.",
     "Cuba's government had earlier denied posing any threat to the United States and rejected US intelligence reports that it had acquired large numbers of attack drones from Russia and Iran."
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T09:42Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "trump-to-ban-remittances-to-somalia",
@@ -1625,55 +1675,6 @@
    ],
    "added": "2026-12-25",
    "at": "2026-12-25T09:41Z"
-  },
-  {
-   "id": "kwankwasiyya-supporters-kano-court-judgment-copy",
-   "c": "elections",
-   "n": 2,
-   "h": "Kwankwasiyya supporters gather at Kano court demanding copy of NDC judgment",
-   "p": "More than 200 Kwankwasiyya supporters, led by NDC governorship running mate Mustapha Kwankwaso, gathered at the Federal High Court in Kano on Thursday demanding the certified copy of the judgment that barred the NDC from the governorship race. A court registrar alleged that Mustapha forced his way into the judge's chamber; security agencies restored calm.",
-   "more": [
-    "The party needs the certified judgment to file its appeal.",
-    "DSS and police operatives were deployed to the court.",
-    "Mustapha is the son of NDC vice-presidential candidate Rabiu Kwankwaso."
-   ],
-   "body": [
-    "More than 200 supporters of the Kwankwasiyya Movement gathered at the Federal High Court in Kano on Thursday, 24 December 2026, demanding the immediate release of the certified true copy of the judgment that barred the Nigeria Democratic Congress (NDC) from fielding a governorship candidate in the state.",
-    "## What happened",
-    "The crowd was led by Mustapha Kwankwaso, the NDC's governorship running mate in Kano and son of the party's vice-presidential candidate, Rabiu Kwankwaso. A senior registrar of the court told journalists that Mustapha allegedly forced his way into the judge's chamber and said he would not leave until the document was handed over. A security officer who spoke anonymously said he led the crowd into the chamber.",
-    "Operatives of the Department of State Services and the police were deployed and restored order at the court premises.",
-    "## Why the judgment matters",
-    "On Tuesday, Justice Simon Amobeda ruled that the NDC could not field a governorship candidate in Kano, citing problems with the party's membership register and its submission to INEC under the Electoral Act. The Kwankwasiyya Movement has said it will appeal, and a certified copy of the judgment is needed to file the appeal.",
-    "## Background",
-    "Kano is the political base of Rabiu Kwankwaso, Peter Obi's running mate, and one of the most important states in the 16 January presidential election. Governorship elections are scheduled for 6 February 2027.",
-    "A group calling itself the Concerned Lawyers and Citizens Network has since called on the DSS and police to arrest and prosecute Mustapha Kwankwaso over the alleged court invasion. He has not been charged."
-   ],
-   "added": "2026-12-25",
-   "at": "2026-12-25T06:41Z"
-  },
-  {
-   "id": "court-dismisses-adc-suit-seven-apc-governors",
-   "c": "elections",
-   "n": 2,
-   "h": "Court throws out ADC suit seeking to remove seven APC governors from INEC records",
-   "p": "A Federal High Court in Abuja has dismissed a suit by the ADC asking that seven APC governors be removed from INEC records over alleged failure to resign from office. The judge ruled the party lacked standing and that the case was filed out of time.",
-   "more": [
-    "Justice Salim Ibrahim delivered the judgment on Christmas Eve.",
-    "He also refused all 11 reliefs on the merits.",
-    "Separately, an ADC faction extended Nafiu Bala Gombe's tenure as acting chairman."
-   ],
-   "body": [
-    "A Federal High Court in Abuja has dismissed a suit by the African Democratic Congress (ADC) that sought to have seven All Progressives Congress (APC) governors removed from the Independent National Electoral Commission's (INEC) records ahead of the 2027 elections.",
-    "## The ruling",
-    "Delivering judgment on Thursday, 24 December 2026, Justice Salim Ibrahim held that the ADC lacked the legal standing and a valid cause of action to bring the case. He said the party could not use the constitution's pre-election provisions to obtain orders excluding a rival party's candidates on the ground that they had allegedly not resigned from executive office.",
-    "The judge said framing the reliefs as orders against INEC did not give the party standing, and held that the suit was statute-barred because it was not filed within the time allowed. He struck it out for lack of jurisdiction, and also refused all 11 reliefs on their merits in case an appeal court later finds that it had jurisdiction.",
-    "## Background",
-    "The ruling comes in a difficult week for the ADC in the courts. On 23 December, the Court of Appeal ruled on the party's leadership dispute. The ADC says a majority of the panel upheld its candidates, including Atiku Abubakar, while early reports said the judgment voided his nomination, and the party is heading to the Supreme Court.",
-    "On Christmas Eve, a factional ADC Board of Trustees also extended the tenure of Nafiu Bala Gombe, who won the leadership case, as acting national chairman for 12 months and named an acting national secretary.",
-    "The presidential election is on 16 January 2027."
-   ],
-   "added": "2026-12-24",
-   "at": "2026-12-24T20:41Z"
   }
  ]
 }
