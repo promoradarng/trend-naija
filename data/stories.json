@@ -1,5 +1,5 @@
 {
- "updated": "Updated 17:41 GMT",
+ "updated": "Updated 20:41 GMT",
  "date": "Wednesday, 30 December 2026",
  "categories": {
   "all": "All gist",
@@ -15,9 +15,84 @@
  },
  "stories": [
   {
-   "id": "inec-extends-pvc-collection-to-january-7",
+   "id": "inec-says-ready-100m-voters-18-parties",
    "c": "elections",
    "n": 1,
+   "h": "INEC says it is ready for 2027 polls, with 100.7m registered voters and 18 presidential candidates",
+   "p": "INEC chairman Joash Amupitan says 99 per cent of non-sensitive election materials have reached the states and distribution of sensitive materials has begun. He said about four million invalid records were removed, leaving 100,679,324 registered voters.",
+   "more": [
+    "Women make up 52.1 million of registered voters, men 48.6 million.",
+    "Eighteen parties will contest the presidential election.",
+    "About 1.4 million ad hoc staff will be engaged."
+   ],
+   "body": [
+    "The Independent National Electoral Commission (INEC) says it is ready for the 2027 general elections, with 99 per cent of non-sensitive materials already delivered to the states and the distribution of sensitive materials under way through the Central Bank of Nigeria.",
+    "## What the chairman said",
+    "INEC chairman Professor Joash Amupitan gave the update on Wednesday, 30 December 2026, while receiving an ECOWAS long-term election observation mission at the commission's headquarters in Abuja. With 17 days to the presidential and National Assembly elections on 16 January, he told the delegation that the commission was \"very much ready\".",
+    "## The numbers",
+    "Amupitan said about four million invalid records had been removed from the voters' register, leaving 100,679,324 registered voters: 52,102,801 women and 48,576,523 men. Eighteen political parties will contest the presidential election, and about 1.4 million ad hoc staff will be engaged, with training of supervisory presiding officers already under way.",
+    "He said 12 activities on INEC's revised timetable had been substantially completed after the publication of the Notice of Poll, leaving only the end of campaigns and election day.",
+    "## Also this week",
+    "INEC has extended the deadline for collecting Permanent Voter Cards to 7 January 2027, and both the commission and President Bola Tinubu have ruled out postponing the polls."
+   ],
+   "added": "2026-12-30",
+   "hot": 2,
+   "at": "2026-12-30T20:41Z"
+  },
+  {
+   "id": "apc-accuses-atiku-of-threats-ahead-of-polls",
+   "c": "elections",
+   "n": 1,
+   "h": "APC campaign accuses Atiku of threatening rhetoric; says no plan to stop anyone contesting",
+   "p": "The APC Presidential Campaign Council has accused ADC candidate Atiku Abubakar of making threatening statements, including warning INEC officials against rigging, and of vowing revenge on opponents. It said Tinubu and the APC have no plan to stop anyone from contesting.",
+   "more": [
+    "The statement was signed by campaign spokesman Dele Alake.",
+    "It cited Atiku's remarks at rallies in Kaduna and Port Harcourt.",
+    "Atiku has accused the government of trying to keep him off the ballot."
+   ],
+   "body": [
+    "The All Progressives Congress (APC) Presidential Campaign Council has accused former Vice President Atiku Abubakar, the African Democratic Congress (ADC) candidate, of using threatening language over his bid to contest the 16 January 2027 presidential election.",
+    "## The APC's claims",
+    "In a statement on Wednesday, 30 December 2026, signed by spokesman Dele Alake, the council claimed Atiku had issued a \"rig and die\" warning to INEC and its officials. It also referred to remarks Atiku reportedly made at an ADC rally in Kaduna, where it said he vowed revenge over legal troubles involving former Kaduna governor Nasir El-Rufai, and to an alleged threat to deal with FCT Minister Nyesom Wike at a rally in Port Harcourt.",
+    "The council described the statements as dangerous political rhetoric. It said President Bola Tinubu and the APC had no plans to stop any Nigerian from contesting under the party of their choice, but that the Constitution and the law must be respected. It also argued that losing elections is common in Nigerian politics, noting that the late President Muhammadu Buhari lost three times before winning.",
+    "## Atiku's position",
+    "Atiku and the ADC have accused the government of using the courts and state power to sideline the opposition, and the party has appealed to the Supreme Court over the Court of Appeal ruling on its leadership. Atiku has also criticised the late appointment of INEC commissioners."
+   ],
+   "added": "2026-12-30",
+   "hot": 3,
+   "img": "img/apc-accuses-atiku-of-threats-ahead-of-polls-tn.jpg",
+   "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-30T20:41Z"
+  },
+  {
+   "id": "kim-jong-un-nuclear-warning-after-cuba-strikes",
+   "c": "world",
+   "n": 1,
+   "h": "Kim Jong Un vows to expand nuclear arsenal after US strikes on Cuba, but calls Trump ties \"excellent\"",
+   "p": "North Korean leader Kim Jong Un has pledged to expand his country's nuclear arsenal and deploy more long-range missiles, accusing the US of \"crossing the red line\" with its strikes on Cuba. He still described his personal relationship with President Trump as excellent.",
+   "more": [
+    "Kim spoke to North Korea's legislature, according to state media.",
+    "He cited US operations in Venezuela, Iran and Cuba.",
+    "He left open the possibility of renewed talks."
+   ],
+   "body": [
+    "North Korean leader Kim Jong Un has pledged to expand his country's nuclear arsenal following the United States' airstrikes on Cuba, while describing his personal relationship with President Donald Trump as excellent.",
+    "## What Kim said",
+    "Speaking to North Korea's legislature, according to a transcript released by state media, Kim accused Washington of crossing a red line, citing US military operations in Venezuela, Iran and Cuba as evidence of what he called its bullying nature. He announced plans to deploy more long-range ballistic missiles in the new year.",
+    "## Trump relationship",
+    "Despite the criticism, Kim said his relationship with Trump remained positive, but stressed that personal rapport would not determine North Korea's foreign policy. The two leaders held summits in 2018 and 2019; their meeting in Vietnam ended without agreement on denuclearisation or sanctions relief. Kim left open the possibility of renewed talks.",
+    "## Background",
+    "The remarks followed the US strike on a naval shipyard in Havana on 28 December, after which Cuba cut diplomatic ties with Washington."
+   ],
+   "added": "2026-12-30",
+   "hot": 5,
+   "at": "2026-12-30T20:41Z"
+  },
+  {
+   "id": "inec-extends-pvc-collection-to-january-7",
+   "c": "elections",
+   "n": 2,
    "h": "INEC extends PVC collection deadline to 7 January",
    "p": "INEC has extended the deadline for collecting Permanent Voter Cards from 31 December 2026 to 7 January 2027, after stakeholders asked for more time. Voters can collect their cards at INEC local government offices nationwide, except on public holidays.",
    "more": [
@@ -36,8 +111,8 @@
     "INEC's notice of poll says only people on the voters' register who have valid voter cards can vote in the presidential and National Assembly elections on 16 January 2027."
    ],
    "added": "2026-12-30",
-   "hot": 2,
-   "at": "2026-12-30T17:41Z"
+   "at": "2026-12-30T17:41Z",
+   "hot": 9
   },
   {
    "id": "verydarkman-says-nobody-has-done-what-he-has-done",
@@ -60,11 +135,11 @@
     "The post comes days after Veryfairman, one of the most visible figures in VDM's Ratel Movement, resigned as a coordinator, and after VDM declared support for President Bola Tinubu's re-election bid."
    ],
    "added": "2026-12-30",
-   "hot": 4,
    "img": "img/verydarkman-says-nobody-has-done-what-he-has-done-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-30T17:41Z"
+   "at": "2026-12-30T17:41Z",
+   "hot": 7
   },
   {
    "id": "enugu-rangers-players-officials-road-crash",
@@ -86,7 +161,6 @@
     "Road travel is a routine part of the Nigerian domestic league, with clubs often covering long distances by bus for away fixtures."
    ],
    "added": "2026-12-30",
-   "hot": 9,
    "at": "2026-12-30T17:41Z"
   },
   {
@@ -112,7 +186,7 @@
    ],
    "added": "2026-12-30",
    "at": "2026-12-30T14:41Z",
-   "hot": 3
+   "hot": 6
   },
   {
    "id": "spyro-responds-to-backlash-over-child",
@@ -201,8 +275,7 @@
     "The presidential and National Assembly elections are scheduled for 16 January 2027."
    ],
    "added": "2026-12-30",
-   "at": "2026-12-30T11:41Z",
-   "hot": 7
+   "at": "2026-12-30T11:41Z"
   },
   {
    "id": "naira-ends-2026-stronger-than-it-began",
@@ -277,13 +350,13 @@
   {
    "id": "seyi-vibez-tbs-concert-chaos",
    "c": "music",
-   "n": 4,
-   "h": "Three dead after Seyi Vibez concert chaos in Lagos; police declare singer wanted, arrest organiser",
-   "p": "Three people died and five were seriously injured when violence broke out at Seyi Vibez's Swaguu concert at Tafawa Balewa Square, Lagos, after fans waited hours for the singer, police say. The organiser has been arrested, and police have declared the singer wanted for questioning.",
+   "n": 5,
+   "h": "Seyi Vibez blames organisers after three die at Lagos concert, says he has reported to police",
+   "p": "Seyi Vibez says he was ready to perform at his Lagos concert, where three people died, but that organisers failed to set up the stage screen and green room. He says he has reported to the police. The organisers, Mainland Blockparty, say they are cooperating with authorities, and the Lagos government has vowed to sanction erring artists and promoters.",
    "more": [
-    "Police say violence broke out at about 3:30am on Wednesday.",
-    "The injured are at Lagos Island General Hospital.",
-    "Police urged the singer to report to the nearest station."
+    "Three people died and five were seriously injured, police say.",
+    "The singer says the setup was still incomplete at 2:30am.",
+    "Lagos says it will sanction artists who miss advertised show times."
    ],
    "body": [
     "Three people have died and five others were seriously injured after violence broke out at singer Seyi Vibez's Swaguu Live in Concert at Tafawa Balewa Square (TBS), Lagos, in the early hours of Wednesday, 30 December 2026, the Lagos State Police Command has said.",
@@ -294,6 +367,10 @@
     "Police said the concert organiser, a 35-year-old man, had been arrested and was in custody. The command declared Seyi Vibez, whose real name is Balogun Afolabi, wanted and urged him to report to the nearest police station or the command headquarters in Ikeja to assist the investigation. He has not been charged with any offence. Commissioner of Police Tijani Fatai sent condolences to the families of the dead and appealed for calm.",
     "## \"Not a stampede\"",
     "Speaking at the venue on 30 December alongside the Lagos Commissioner of Police and the state's tourism commissioner, Assistant Inspector-General of Police Jimoh Moshood said the deaths were not caused by a stampede. He said a disturbance linked to an incident on the stage sent people running in different directions, and that anger over the singer's failure to appear made matters worse. He said officers were in position and the venue had been secured before the gates opened.",
+    "## The singer's account",
+    "In a statement on 30 December, Seyi Vibez sent condolences to the families of the dead, sympathised with the injured and apologised to fans who waited for hours. He said his team arrived at the venue at 11pm but found that the organisers had not put the necessary production in place, with the screen and green room still not properly set up as late as 2:30am. He said he was ready to perform, that he had lodged at a hotel about five minutes from the venue, but that conditions were neither suitable nor safe. He said he had reported himself to the police and would cooperate fully.",
+    "## The organisers and the government",
+    "The organisers, Mainland Blockparty, expressed sadness, acknowledged attendees' frustration and said they were cooperating with the authorities to establish what happened. Lagos Commissioner for Tourism, Arts and Culture Toke Benson-Awoyinka, speaking at the venue, vowed to sanction promoters and artists who break event rules, warning that artists must perform on the dates they advertise and promoters must provide adequate security.",
     "## Reactions",
     "A DJ said the singer should take responsibility for the disorder, adding to a wider online debate about Nigerian artists arriving late to their own concerts. The concert was promoted by Mainland Block Party and Plug Party."
    ],
@@ -514,8 +591,7 @@
    "img": "img/tinubu-presents-n69trn-2027-budget-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-29T17:41Z",
-   "hot": 8
+   "at": "2026-12-29T17:41Z"
   },
   {
    "id": "adc-appeals-to-supreme-court-warns-inec",
@@ -903,7 +979,7 @@
    ],
    "added": "2026-12-29",
    "at": "2026-12-29T06:41Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "abuja-suspected-cholera-three-dead-wuse",
@@ -1402,7 +1478,7 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T09:42Z",
-   "hot": 6
+   "hot": 4
   },
   {
    "id": "trump-to-ban-remittances-to-somalia",
@@ -1431,8 +1507,8 @@
   {
    "id": "bimbo-ademoye-a-child-called-stay-20m-views",
    "c": "celebs",
-   "n": 1,
-   "h": "Bimbo Ademoye's A Child Called Stay passes 20 million YouTube views in two days",
+   "n": 2,
+   "h": "Bimbo Ademoye's A Child Called Stay passes 40 million YouTube views",
    "p": "Bimbo Ademoye's new film, A Child Called Stay, has reportedly crossed 20 million views on YouTube within two days of its Christmas Day release. The actress shared an emotional note thanking God.",
    "more": [
     "The film had 6 million views on the day it premiered.",
@@ -1446,7 +1522,8 @@
     "The actress marked the moment with a short, emotional post thanking God, saying she had waited a long time for a moment like this.",
     "## The film",
     "A Child Called Stay was produced by A3 Studios. Ademoye leads the cast alongside John Ekanem and BamBam, the reality star and singer. The supporting cast includes Ekama Etim-Inyang, Remi Surutu, Lalude and Keji Yusuf.",
-    "The comment section under her post filled with congratulations from fans and fellow entertainers."
+    "The comment section under her post filled with congratulations from fans and fellow entertainers.",
+    "By 30 December, the film had passed 40 million views, and Ademoye again thanked fans for the support."
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T09:42Z"
@@ -1614,77 +1691,6 @@
    ],
    "added": "2026-12-27",
    "at": "2026-12-27T20:41Z"
-  },
-  {
-   "id": "inec-e-school-portal-ad-hoc-staff-2027",
-   "c": "elections",
-   "n": 1,
-   "h": "INEC opens online e-School to train 1.4 million election workers for 2027 polls",
-   "p": "INEC has launched an online training platform, e-School, for people who want to work as ad-hoc officials in the 2027 general elections. The self-paced courses cover polling unit set-up, voter accreditation, counting and results management.",
-   "more": [
-    "INEC plans to engage about 1.4 million ad-hoc staff for more than 176,000 polling units.",
-    "Courses cover presiding officers, supervisory presiding officers and collation officers.",
-    "Most ad-hoc staff come from NYSC members, students and public servants."
-   ],
-   "body": [
-    "The Independent National Electoral Commission (INEC) has launched an online training platform called e-School for people seeking to work as ad-hoc officials during the 2027 general elections. The commission announced the platform on its official X account on Sunday, 27 December 2026.",
-    "## What the platform offers",
-    "According to INEC, the lessons can be taken at each user's own pace on mobile phones and other internet-connected devices. The courses cover the main roles at polling units and collation centres, including Presiding Officers, Assistant Presiding Officers, Supervisory Presiding Officers and Collation Officers.",
-    "The modules reportedly teach how to set up a polling unit, accredit voters, conduct voting, count ballots and manage results.",
-    "## The scale of the job",
-    "INEC plans to engage about 1.4 million ad-hoc staff for more than 176,000 polling units nationwide. The temporary workers are drawn mainly from National Youth Service Corps members, students of tertiary institutions and public servants. Among other duties, they accredit voters using BVAS devices.",
-    "## What happens next",
-    "The presidential and National Assembly elections are scheduled for 16 January 2027, with governorship and state assembly elections on 6 February. INEC asked interested applicants to begin the lessons."
-   ],
-   "added": "2026-12-27",
-   "at": "2026-12-27T17:41Z"
-  },
-  {
-   "id": "tonto-dikeh-celebrates-churchill-birthday",
-   "c": "celebs",
-   "n": 1,
-   "h": "Tonto Dikeh celebrates ex-husband Olakunle Churchill on his birthday",
-   "p": "Actress Tonto Dikeh has reportedly marked her ex-husband Olakunle Churchill's birthday with a warm message online, calling him \"my guy\". The tribute follows their reconciliation earlier this year after a decade of public disputes.",
-   "more": [
-    "The former couple share a son.",
-    "Dikeh said in January that she had offered Churchill an olive branch.",
-    "She credited the reconciliation to God."
-   ],
-   "body": [
-    "Nollywood actress Tonto Dikeh has reportedly celebrated her ex-husband, businessman Olakunle Churchill, on his birthday, sharing a photo of him with a short goodwill message.",
-    "## The tribute",
-    "In the post, Dikeh is said to have called Churchill \"my guy\", asked God to bless him and told him he is loved. The former couple share a son.",
-    "## Background",
-    "The warm message comes months after Dikeh surprised followers by revealing in January that she had offered Churchill an olive branch, ending a feud that had lasted about a decade. She said years of public fighting had left wounds, silence, bitterness and pain, and that God had stepped in to change the situation rather than any negotiation between them.",
-    "The former couple's disagreements had played out publicly for years, making the friendly tone of the birthday message a notable change. Churchill has also spoken publicly about the reconciliation.",
-    "Hours after the tribute, Churchill's wife, actress Rosy Meurer, with whom he has two children, shared a collage wishing her followers a happy Sunday. Some fans asked in her comments why she had not posted a birthday message for her husband."
-   ],
-   "added": "2026-12-27",
-   "at": "2026-12-27T17:41Z"
-  },
-  {
-   "id": "joao-pedro-hat-trick-chelsea-beat-coventry",
-   "c": "sport",
-   "n": 1,
-   "h": "João Pedro hits hat-trick on first start back from injury as Chelsea beat Coventry",
-   "p": "João Pedro scored three times in his first start since returning from injury as Chelsea won at Coventry City. Coach Xabi Alonso called the Brazilian one of the best strikers in the world, but the forward went off injured minutes after completing his hat-trick.",
-   "more": [
-    "He scored after seven minutes from a Malo Gusto cross.",
-    "Cole Palmer and Morgan Rogers set up his other two goals.",
-    "The win lifted Chelsea to eighth with 26 points."
-   ],
-   "body": [
-    "João Pedro scored a hat-trick in his first start since returning from injury as Chelsea beat Coventry City away from home. The win lifted Chelsea to eighth in the table with 26 points.",
-    "## How it happened",
-    "The Brazilian, who had been out since October, needed only seven minutes to open the scoring, tapping in a cross from right-back Malo Gusto. He added a second in the second half after Cole Palmer set him up, and completed his hat-trick minutes later from a well-weighted pass by Morgan Rogers. Ephron Mason-Clark pulled a goal back for Coventry, but Chelsea saw the game out.",
-    "He had returned from injury in the previous game against Aston Villa, where he scored a goal that was ruled out for offside.",
-    "## What Alonso said",
-    "Head coach Xabi Alonso described João Pedro as one of the best strikers in the world and singled out Palmer's skill in the build-up to the second goal.",
-    "## Injury worry",
-    "The striker reportedly went down minutes after completing his hat-trick and was immediately taken off."
-   ],
-   "added": "2026-12-27",
-   "at": "2026-12-27T17:41Z"
   }
  ]
 }
