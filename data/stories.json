@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Wednesday, 30 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,81 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "inec-extends-pvc-collection-to-january-7",
+   "c": "elections",
+   "n": 1,
+   "h": "INEC extends PVC collection deadline to 7 January",
+   "p": "INEC has extended the deadline for collecting Permanent Voter Cards from 31 December 2026 to 7 January 2027, after stakeholders asked for more time. Voters can collect their cards at INEC local government offices nationwide, except on public holidays.",
+   "more": [
+    "The announcement came from INEC commissioner Mohammed Kudu Haruna.",
+    "Uncollected cards include those of new registrants and people who transferred registration.",
+    "Only voters with valid cards can vote on 16 January."
+   ],
+   "body": [
+    "The Independent National Electoral Commission (INEC) has extended the deadline for the collection of Permanent Voter Cards (PVCs) nationwide from Thursday, 31 December 2026, to Thursday, 7 January 2027.",
+    "## The extension",
+    "Mohammed Kudu Haruna, chairman of INEC's Information and Voter Education Committee, announced the change in a statement on Wednesday, 30 December. He said the commission acted after stakeholders asked for more time so that every eligible voter could collect a card before the election.",
+    "During the extra week, voters can collect their cards at INEC's local government offices across the country and at area council offices in the Federal Capital Territory, except on public holidays.",
+    "## Whose cards are waiting",
+    "The uncollected cards belong to newly registered voters, people who transferred their registration, applicants who requested replacements for lost or damaged cards, and others yet to pick up their cards.",
+    "## Why it matters",
+    "INEC's notice of poll says only people on the voters' register who have valid voter cards can vote in the presidential and National Assembly elections on 16 January 2027."
+   ],
+   "added": "2026-12-30",
+   "hot": 2,
+   "at": "2026-12-30T17:41Z"
+  },
+  {
+   "id": "verydarkman-says-nobody-has-done-what-he-has-done",
+   "c": "creators",
+   "n": 1,
+   "h": "VeryDarkMan says no one his age has done as much for Nigerians as he has",
+   "p": "Activist VeryDarkMan has said no one his age in Nigeria's history has done as much as he has in standing up for people and using his own money to pursue cases and recover funds for them. The claim drew mixed reactions online.",
+   "more": [
+    "He made the claim in a statement shared online on 30 December.",
+    "Some users pointed to activists who campaigned at a young age.",
+    "His supporters defended him."
+   ],
+   "body": [
+    "Social media activist VeryDarkMan (VDM) has praised himself for his work standing up for Nigerians, claiming that no one his age in the country's history has matched what he has done.",
+    "## What he said",
+    "In a statement shared online on Wednesday, 30 December 2026, the activist said he had used his own money to pursue legal cases on behalf of people and to recover money for those who had been wronged, and that no one had come close to his contributions.",
+    "## Reactions",
+    "The claim drew mixed reactions. Some users pushed back, pointing to other activists who led national campaigns at a young age, while his supporters defended him and accused critics of bias.",
+    "## Background",
+    "The post comes days after Veryfairman, one of the most visible figures in VDM's Ratel Movement, resigned as a coordinator, and after VDM declared support for President Bola Tinubu's re-election bid."
+   ],
+   "added": "2026-12-30",
+   "hot": 4,
+   "img": "img/verydarkman-says-nobody-has-done-what-he-has-done-tn.jpg",
+   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-30T17:41Z"
+  },
+  {
+   "id": "enugu-rangers-players-officials-road-crash",
+   "c": "sport",
+   "n": 2,
+   "h": "Enugu Rangers players and officials injured in road crash in Imo",
+   "p": "Players and officials of Enugu Rangers were involved in a road accident at Isuoji, Imo State, on Wednesday while returning from Owerri. Some were reportedly injured, but no deaths were reported.",
+   "more": [
+    "The crash happened on the journey back from Owerri.",
+    "The cause had not been established.",
+    "The number of people injured was not stated."
+   ],
+   "body": [
+    "Players and officials of NPFL side Rangers International were involved in a road accident at Isuoji, Imo State, on Wednesday, 30 December 2026, while travelling back from Owerri.",
+    "## What is known",
+    "Initial reports said some members of the travelling party were injured, but no one died. The Enugu-based club had been in Owerri before the crash happened on the return journey.",
+    "The cause of the accident had not been established, and the number of people hurt had not been stated. The club released a statement on the incident.",
+    "## Background",
+    "Road travel is a routine part of the Nigerian domestic league, with clubs often covering long distances by bus for away fixtures."
+   ],
+   "added": "2026-12-30",
+   "hot": 9,
+   "at": "2026-12-30T17:41Z"
+  },
   {
    "id": "asake-declares-himself-africas-biggest-artist",
    "c": "music",
@@ -32,11 +107,12 @@
     "## A strong year",
     "The boast came at the end of a big year for the singer. Apple Music named him its most-streamed African artist of 2026, and he finished at number one on Spotify Nigeria's year-end list of most-streamed artists. His fourth studio album, M$NEY, topped charts in Nigeria and several other countries.",
     "## Also this week",
-    "A day earlier, Asake said in another post that he intends to find a wife in 2027."
+    "A day earlier, Asake said in another post that he intends to find a wife in 2027.",
+    "Separately, a ranking of Afrobeats artists by Spotify monthly listeners put Burna Boy, Tems and Rema in the top three, adding fuel to the debate about who leads the genre globally."
    ],
    "added": "2026-12-30",
-   "hot": 2,
-   "at": "2026-12-30T14:41Z"
+   "at": "2026-12-30T14:41Z",
+   "hot": 3
   },
   {
    "id": "spyro-responds-to-backlash-over-child",
@@ -57,7 +133,6 @@
     "Spyro replied by sharing a family video, with a caption sarcastically addressing the \"online warriors\" who, he suggested, imagined he was of an immaculate conception, pushing back against the idea that he presents himself as perfect."
    ],
    "added": "2026-12-30",
-   "hot": 9,
    "at": "2026-12-30T14:41Z"
   },
   {
@@ -101,7 +176,6 @@
     "The City Boy Movement is one of the most visible pro-Tinubu groups in the campaign. The presidential election is scheduled for 16 January 2027."
    ],
    "added": "2026-12-30",
-   "hot": 7,
    "at": "2026-12-30T14:41Z"
   },
   {
@@ -128,7 +202,7 @@
    ],
    "added": "2026-12-30",
    "at": "2026-12-30T11:41Z",
-   "hot": 4
+   "hot": 7
   },
   {
    "id": "naira-ends-2026-stronger-than-it-began",
@@ -270,8 +344,7 @@
     "Fire and rescue services later recovered the goalkeeper's body, bringing the death toll to four. Local officials said the vessel did not sink but tilted in strong winds and waves, throwing people into the sea."
    ],
    "added": "2026-12-30",
-   "at": "2026-12-30T09:41Z",
-   "hot": 6
+   "at": "2026-12-30T09:41Z"
   },
   {
    "id": "tinubu-must-go-atiku-supporters-attacked-kano",
@@ -296,8 +369,7 @@
    "img": "img/tinubu-must-go-atiku-supporters-attacked-kano-tn.jpg",
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-30T06:41Z",
-   "hot": 8
+   "at": "2026-12-30T06:41Z"
   },
   {
    "id": "inec-publishes-notice-of-poll-january-16",
@@ -443,7 +515,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-29T17:41Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "adc-appeals-to-supreme-court-warns-inec",
@@ -831,7 +903,7 @@
    ],
    "added": "2026-12-29",
    "at": "2026-12-29T06:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "abuja-suspected-cholera-three-dead-wuse",
@@ -1306,7 +1378,7 @@
    "more": [
     "Foreign Minister Rodríguez announced the break at a press conference.",
     "He said Cuba's leaders, including Raúl Castro and President Díaz-Canel, would stay and fight.",
-    "Trump has warned Cuba it has only days to negotiate."
+    "Trump says Rubio is holding daily talks with Cuban officials."
    ],
    "body": [
     "The United States has carried out a military strike on Cuba, President Donald Trump announced early on Monday, 28 December 2026, saying the operation was aimed at wiping out the island's drone and missile programme. The strike has since been reported by several major outlets and confirmed by the Pentagon.",
@@ -1323,12 +1395,14 @@
     "## UN condemnation",
     "At an emergency Security Council session on 29 December, UN Secretary-General António Guterres condemned the strikes as a violation of international law, urging all sides to step back, exercise maximum restraint and use diplomatic channels. His remarks drew a sharp rebuttal from the US ambassador to the UN, Mike Waltz, who defended the operation.",
     "A British newspaper, citing a source close to Cuba's foreign ministry, reported that 95-year-old former leader Raúl Castro had told his family he would rather die than be captured by US forces. That report has not been independently confirmed.",
+    "Two days after the strike, Trump said Secretary of State Marco Rubio was holding talks with Cuban figures on a daily, even hourly, basis and would set out the terms Washington wants met, without saying what they were. He said the outcome would happen, \"hopefully quickly\".",
     "## Background",
     "The announcement followed weeks of pressure from the Trump administration, which had signalled it was considering military action against Cuba and its communist government. Democratic and Republican lawmakers had opposed the idea, warning that an attack without the approval of Congress would be illegal and could drag the United States into another costly war. Cuban leaders had previously insisted the island posed no threat to the US.",
     "Cuba's government had earlier denied posing any threat to the United States and rejected US intelligence reports that it had acquired large numbers of attack drones from Russia and Iran."
    ],
    "added": "2026-12-28",
-   "at": "2026-12-28T09:42Z"
+   "at": "2026-12-28T09:42Z",
+   "hot": 6
   },
   {
    "id": "trump-to-ban-remittances-to-somalia",
@@ -1611,76 +1685,6 @@
    ],
    "added": "2026-12-27",
    "at": "2026-12-27T17:41Z"
-  },
-  {
-   "id": "wumi-toriola-acquires-another-house",
-   "c": "celebs",
-   "n": 2,
-   "h": "Wumi Toriola celebrates buying another house, says it is not her first",
-   "p": "Nollywood actress Wumi Toriola has reportedly acquired another house, sharing a photo of her new keys and calling it one of her many blessings of 2026. She said the property is not her first, second or third.",
-   "more": [
-    "She shared a picture of her new set of keys on Instagram.",
-    "She thanked God and said He would perfect all that concerns her.",
-    "It follows Adanma Luke's new mansion reveal a day earlier."
-   ],
-   "body": [
-    "Nollywood actress Wumi Toriola has reportedly bought another house, announcing the news on Instagram with a picture of her new set of keys.",
-    "## What she said",
-    "Toriola is said to have described the property as one of her many blessings of 2026, adding that it was not her first, second or third home, which suggests she already owns several properties.",
-    "She also thanked God and said she believed He would perfect everything that concerns her.",
-    "In a follow-up video, she gave fans a tour of the interior of the new home. Her property purchases have made news before: in 2023 she acquired a mansion in Lekki, Lagos.",
-    "## Festive property reveals",
-    "The announcement comes during a festive season in which several Nollywood actresses have shared property news with fans. A day earlier, actress Adanma Luke posted a video tour of a new mansion she described as a Christmas gift to herself."
-   ],
-   "added": "2026-12-27",
-   "at": "2026-12-27T17:41Z"
-  },
-  {
-   "id": "court-voids-apc-taraba-north-senate-ticket-lau",
-   "c": "elections",
-   "n": 3,
-   "h": "Court voids Senator Shua'ibu Lau's APC ticket for Taraba North, orders INEC to recognise rival",
-   "p": "A Federal High Court in Abuja has nullified Senator Shua'ibu Lau's nomination as the APC candidate for Taraba North in the 2027 Senate election. The judge declared Mohammed Kabir Bello the rightful winner of the party primary and ordered the APC and INEC to recognise him.",
-   "more": [
-    "The court found Bello won the 18 May primary with the most votes.",
-    "The APC's 29 June letter submitting Lau's name was nullified.",
-    "Lau is barred from presenting himself as the party's candidate."
-   ],
-   "body": [
-    "A Federal High Court in Abuja has nullified the nomination of Senator Shua'ibu Lau as the All Progressives Congress (APC) candidate for the Taraba North Senatorial District in the 2027 election, and declared Mohammed Kabir Bello the rightful candidate.",
-    "## The ruling",
-    "Justice Inyang Ekwo held that Bello won the party's primary, held on 18 May, after polling the highest number of votes. He ruled that the APC acted unlawfully when it ignored that result and sent Lau's name to the Independent National Electoral Commission (INEC) instead.",
-    "The judge nullified the party's 29 June letter that submitted Lau's name, restrained Lau from presenting himself as the APC candidate, and barred both the party and INEC from recognising him for the election.",
-    "## What INEC must do",
-    "The court directed INEC to immediately put Bello's name in its records, nomination documents, published list of candidates and other election materials for the Taraba North contest.",
-    "## Background",
-    "Bello filed the pre-election suit against Lau, who currently represents the senatorial district. National Assembly elections are due on 16 January 2027, alongside the presidential poll."
-   ],
-   "added": "2026-12-27",
-   "at": "2026-12-27T14:41Z"
-  },
-  {
-   "id": "troops-rescue-80-kidnap-victims-kill-19",
-   "c": "naija",
-   "n": 2,
-   "h": "Troops rescue 80 kidnap victims and kill 19 terrorists in operations across several states, military says",
-   "p": "Nigeria's Defence Headquarters says joint operations by the Army, Navy and Air Force freed 80 kidnapped civilians, killed 19 terrorists and led to 12 arrests. The largest rescue was in Biu, Borno State, where 69 people were found in abandoned vehicles.",
-   "more": [
-    "The 69 rescued in Biu included 19 children.",
-    "Seven people were freed in Chikun, Kaduna State.",
-    "Camps were destroyed and IED sites dismantled, the military said."
-   ],
-   "body": [
-    "Nigerian troops have rescued 80 kidnapped civilians, killed 19 terrorists and arrested 12 suspected collaborators, gun-runners and illegal tax collectors in joint operations across the country, the Defence Headquarters said on Sunday, 27 December 2026.",
-    "## The biggest rescue",
-    "The Director of Defence Media Operations, Major General Michael Onoja, said the largest rescue happened on 22 December in Biu Local Government Area of Borno State. Troops responding to a blockade on the Kwanar Tsamiya Junction–Bam Buratai–Kamuya road found 69 people in 11 abandoned vehicles: 28 men, 32 women and 19 children.",
-    "## Other operations",
-    "On the same day, troops backed by the air force repelled an attack at Zangula Kilba Junction in Gombi, Adamawa State, killing 10 terrorists, the military said. In Kaduna State, seven people, four women and three children, were freed at Gonan Lema in Chikun on 23 December.",
-    "Troops of Operation Whirl Stroke also raided a bandit leader's camp at Oworo in Lokoja, Kogi State, on 22 December, and operations in Katsina and Zamfara states freed five abducted residents. The military said terrorist camps were destroyed, IED traps cleared and sites used to build the devices dismantled.",
-    "The figures were given by the military and have not been independently verified."
-   ],
-   "added": "2026-12-27",
-   "at": "2026-12-27T14:41Z"
   }
  ]
 }
