@@ -1,5 +1,5 @@
 {
- "updated": "Updated 09:41 GMT",
+ "updated": "Updated 11:41 GMT",
  "date": "Wednesday, 30 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,55 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "peace-committee-258-violations-23-dead-tinubu",
+   "c": "elections",
+   "n": 1,
+   "h": "Peace committee says 258 breaches of election accord recorded, 23 killed in political violence",
+   "p": "The National Peace Committee, chaired by former Head of State Abdulsalami Abubakar, has told President Tinubu that it recorded 258 violations of the 2027 election peace accord, with political violence linked to the breaches leaving 23 people dead. It said parties across the spectrum were responsible.",
+   "more": [
+    "The first peace accord was signed on 18 August 2026.",
+    "The committee cited denial of venues, seizure of party offices and removal of billboards.",
+    "Tinubu pledged support for political tolerance and voter education."
+   ],
+   "body": [
+    "The National Peace Committee (NPC) has documented 258 violations of the peace accord signed ahead of the 2027 general elections, and political violence and intimidation linked to those breaches have left 23 people dead.",
+    "## The briefing",
+    "The committee's chairman, former Head of State General Abdulsalami Abubakar (retd), gave the figures while briefing President Bola Tinubu on Tuesday, 29 December 2026, according to a State House statement issued on 30 December by presidential adviser Bayo Onanuga.",
+    "The first accord, signed on 18 August 2026, committed parties and candidates to issue-based campaigns and peaceful conduct. Abubakar said breaches had been committed by parties across the political spectrum, so no single party could be singled out. He also raised concerns about the denial of campaign venues, the seizure and disruption of party offices and the removal of billboards.",
+    "## Tinubu's response",
+    "Tinubu pledged that his administration would support efforts to promote political tolerance. He blamed political violence on greed for power, selfishness and a lack of understanding, said the ballot box belongs to the people and must be protected, and urged parties and supporters to see themselves as one national family.",
+    "He also expressed concern about the gap between voter registration and turnout on election day, and pledged to work with the committee and the National Orientation Agency on public enlightenment.",
+    "## What happens next",
+    "The presidential and National Assembly elections are scheduled for 16 January 2027."
+   ],
+   "added": "2026-12-30",
+   "hot": 4,
+   "at": "2026-12-30T11:41Z"
+  },
+  {
+   "id": "naira-ends-2026-stronger-than-it-began",
+   "c": "naija",
+   "n": 1,
+   "h": "Naira ends 2026 at N1,390 per dollar, stronger than its January opening",
+   "p": "The naira closed 2026 at N1,390 per dollar in the official market, stronger than the N1,431 it opened the year with. Parallel market dealers quoted the dollar at N1,495 to N1,510.",
+   "more": [
+    "The naira traded between N1,395.50 and N1,401.70 after the Christmas break.",
+    "It softened in December but finished ahead of its December 2025 level.",
+    "Easing inflation and tighter monetary conditions supported the currency."
+   ],
+   "body": [
+    "The naira ended 2026 at N1,390 per dollar at the official foreign exchange market benchmark on Tuesday, 29 December, stronger than the N1,431 it opened the year with on 2 January.",
+    "## The numbers",
+    "Trading resumed after the Christmas break with the naira moving within a narrow band of N1,395.50 to N1,401.70. Official market turnover fell by almost half to $2.60 billion in the week to 24 December, meaning modest import orders could move the rate. Bureau de change operators and street dealers quoted the dollar at N1,495 to N1,510, a premium of about 7 per cent.",
+    "The naira softened during December from N1,382 at the start of the month, but still finished ahead of its December 2025 level of N1,451.",
+    "## Why",
+    "Analysts credited tighter monetary conditions and easing inflation, which fell to 14.06 per cent in October, for supporting the currency, while thin holiday liquidity and year-end import demand pushed up dollar demand in late December."
+   ],
+   "added": "2026-12-30",
+   "hot": 9,
+   "at": "2026-12-30T11:41Z"
+  },
   {
    "id": "court-of-appeal-voids-suswam-apc-ticket-benue",
    "c": "elections",
@@ -34,8 +83,8 @@
     "Udende now holds the APC ticket for the senatorial election on 16 January 2027. It is the latest in a series of pre-election court rulings changing candidates across parties, including in Taraba North and Oshodi-Isolo."
    ],
    "added": "2026-12-30",
-   "hot": 7,
-   "at": "2026-12-30T09:41Z"
+   "at": "2026-12-30T09:41Z",
+   "hot": 8
   },
   {
    "id": "peter-obi-dont-vote-for-me-because-im-igbo",
@@ -58,35 +107,36 @@
     "Obi is one of the main challengers to President Bola Tinubu (APC) in the 16 January 2027 election, alongside Atiku Abubakar (ADC) and Seyi Makinde (APM). He is running with former Kano governor Rabiu Kwankwaso."
    ],
    "added": "2026-12-30",
-   "hot": 6,
    "img": "img/peter-obi-dont-vote-for-me-because-im-igbo-tn.jpg",
    "alt": "Peter Obi in glasses and a black top in front of the Nigerian flag",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-30T09:41Z"
+   "at": "2026-12-30T09:41Z",
+   "hot": 7
   },
   {
    "id": "seyi-vibez-tbs-concert-chaos",
    "c": "music",
-   "n": 1,
-   "h": "Seyi Vibez's Lagos concert ends in chaos as fans storm stage after long wait",
-   "p": "Seyi Vibez's Swaguu Live in Concert at Tafawa Balewa Square, Lagos, reportedly descended into chaos in the early hours of Wednesday, with fans storming the stage after waiting hours for the singer. Some attendees alleged injuries and poor security.",
+   "n": 3,
+   "h": "Three dead after Seyi Vibez concert chaos in Lagos; police declare singer wanted, arrest organiser",
+   "p": "Three people died and five were seriously injured when violence broke out at Seyi Vibez's Swaguu concert at Tafawa Balewa Square, Lagos, after fans waited hours for the singer, police say. The organiser has been arrested, and police have declared the singer wanted for questioning.",
    "more": [
-    "Fans reportedly stormed the stage between 3:30am and 4am.",
-    "Videos showed fireworks and objects thrown around the venue.",
-    "Claims of a stampede and injuries have not been officially confirmed."
+    "Police say violence broke out at about 3:30am on Wednesday.",
+    "The injured are at Lagos Island General Hospital.",
+    "Police urged the singer to report to the nearest station."
    ],
    "body": [
-    "Singer Seyi Vibez is facing criticism after his Swaguu Live in Concert at Tafawa Balewa Square (TBS), Lagos, reportedly descended into chaos in the early hours of Wednesday, 30 December 2026.",
+    "Three people have died and five others were seriously injured after violence broke out at singer Seyi Vibez's Swaguu Live in Concert at Tafawa Balewa Square (TBS), Lagos, in the early hours of Wednesday, 30 December 2026, the Lagos State Police Command has said.",
     "## What happened",
     "The concert was scheduled for Tuesday night. According to accounts shared with viral videos, frustrated fans who said they had waited for hours without seeing the singer stormed the stage between 3:30am and 4am. Clips showed people moving onto the stage, fireworks and other objects being thrown, and debris scattered across the venue.",
-    "## Allegations",
-    "Some attendees raised concerns online about alleged injuries, a possible stampede and poor security at the venue. These claims have not been officially confirmed, and the number of people hurt, if any, has not been established.",
+    "## What the police said",
+    "Police spokesperson SP Abimbola Adebisi said the violence escalated at about 3:30am after attendees reacted to the singer's failure to perform, despite the deployment of police and other security personnel. The dead, two men and a woman, have been taken to the Lagos Island Mortuary for autopsies, and the five injured are being treated at Lagos Island General Hospital.",
+    "Police said the concert organiser, a 35-year-old man, had been arrested and was in custody. The command declared Seyi Vibez, whose real name is Balogun Afolabi, wanted and urged him to report to the nearest police station or the command headquarters in Ikeja to assist the investigation. He has not been charged with any offence. Commissioner of Police Tijani Fatai sent condolences to the families of the dead and appealed for calm.",
     "## Reactions",
     "A DJ said the singer should take responsibility for the disorder, adding to a wider online debate about Nigerian artists arriving late to their own concerts. The concert was promoted by Mainland Block Party and Plug Party."
    ],
    "added": "2026-12-30",
-   "hot": 3,
-   "at": "2026-12-30T09:41Z"
+   "at": "2026-12-30T09:41Z",
+   "hot": 1
   },
   {
    "id": "apm-sweeps-oyo-local-government-election",
@@ -108,7 +158,6 @@
     "The APM is the party of Governor Seyi Makinde, who is its presidential candidate in the 16 January 2027 election."
    ],
    "added": "2026-12-30",
-   "hot": 9,
    "at": "2026-12-30T09:41Z"
   },
   {
@@ -157,7 +206,7 @@
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-30T06:41Z",
-   "hot": 4
+   "hot": 5
   },
   {
    "id": "inec-publishes-notice-of-poll-january-16",
@@ -226,8 +275,7 @@
     "The Port Harcourt and Warri refineries have struggled to operate for years despite heavy public spending on them."
    ],
    "added": "2026-12-29",
-   "at": "2026-12-29T20:41Z",
-   "hot": 8
+   "at": "2026-12-29T20:41Z"
   },
   {
    "id": "minna-gas-explosion-welding-workshop-four-dead",
@@ -304,7 +352,7 @@
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-29T17:41Z",
-   "hot": 2
+   "hot": 3
   },
   {
    "id": "adc-appeals-to-supreme-court-warns-inec",
@@ -682,12 +730,16 @@
     "## Tinubu orders probe",
     "President Bola Tinubu has ordered a thorough investigation into the crash, sent condolences to the bereaved families, XEJet staff and the government and people of Ukraine, and directed that First Officer Ndoms receive the highest standard of medical care. The National Emergency Management Agency said rescue operations at the site had been completed, with several agencies including the Air Force, Army, police and fire service taking part.",
     "Keyamo later said investigators had recovered the aircraft's black box and were taking it to Abuja for analysis, and that First Officer Ndoms remained in the intensive care unit of the Federal Medical Centre, Owerri.",
+    "## The minister's account",
+    "In a television interview on 30 December, Keyamo said the aircraft had been chartered by a group of friends who travelled to Owerri for a wedding. Before leaving Abuja to collect them, he said, the captain returned to the apron because of a technical fault; engineers inspected and cleared the plane, and a female engineer was on board, most likely because of that check. The jet left Abuja at about 10:27pm.",
+    "Keyamo said the weather worsened as it approached Owerri, with visibility dropping sharply, and that the tower cleared it to land two nautical miles from the runway. Controllers then lost contact and activated emergency procedures about six minutes after its expected arrival.",
+    "NDC presidential candidate Peter Obi also sent condolences, praised the crew's professionalism and called for the investigation to be carried out openly, warning against speculation about the cause.",
     "## Background",
     "The same aircraft was reportedly involved in an incident at Akanu Ibiam International Airport in Enugu on 20 November 2025, when its nose landing gear malfunctioned during landing."
    ],
    "added": "2026-12-29",
    "at": "2026-12-29T06:41Z",
-   "hot": 1
+   "hot": 2
   },
   {
    "id": "abuja-suspected-cholera-three-dead-wuse",
@@ -1185,7 +1237,7 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T09:42Z",
-   "hot": 5
+   "hot": 6
   },
   {
    "id": "trump-to-ban-remittances-to-somalia",
@@ -1631,52 +1683,6 @@
    ],
    "added": "2026-12-27",
    "at": "2026-12-27T09:41Z"
-  },
-  {
-   "id": "boko-haram-ambush-kills-56-chadian-soldiers",
-   "c": "world",
-   "n": 1,
-   "added": "2026-12-27",
-   "h": "Boko Haram ambush kills 56 Chadian soldiers in Lake Chad region, army says",
-   "p": "Chad's army says 56 soldiers were killed and 145 wounded when Boko Haram fighters ambushed a patrol in the Lake Chad Basin on Christmas Eve. The army also said around 200 insurgents were killed in the fighting.",
-   "more": [
-    "The attack happened on 24 December near Chad's borders with Nigeria, Niger and Cameroon.",
-    "Three of the wounded are said to be in serious condition.",
-    "The army said the soldiers were on a routine patrol near the border with Niger."
-   ],
-   "body": [
-    "Chad's army says 56 of its soldiers were killed and 145 others wounded when Boko Haram fighters ambushed a military patrol in the Lake Chad region. The attack reportedly happened on Thursday, 24 December 2026, in the Lake Chad Basin, close to where Chad borders Nigeria, Niger and Cameroon.",
-    "## What the army said",
-    "Army spokesperson General Chanane Acheikh announced the toll on state television late on Friday, 25 December. He said three of the wounded soldiers were in serious condition, and described the dead as martyrs who fell in the field of honour.",
-    "He also said around 200 insurgents were killed during the clash. That figure has not been independently confirmed.",
-    "A day earlier, Acheikh had told state television that the soldiers were carrying out a routine patrol along the border with Niger when they came under attack, leading to a firefight with the insurgents.",
-    "## Background",
-    "The Lake Chad Basin is shared by Nigeria, Chad, Niger and Cameroon, which places the attack close to Nigeria's north-eastern border."
-   ],
-   "at": "2026-12-27T06:41Z"
-  },
-  {
-   "id": "funke-akindele-hints-political-comeback",
-   "c": "elections",
-   "n": 1,
-   "h": "Funke Akindele hints she will run for office again, says she is better prepared than in 2023",
-   "p": "Nollywood star Funke Akindele has reportedly said she would contest for office again, telling a podcast that she is better prepared than when she ran as the PDP deputy governorship candidate in Lagos in 2023. She said she has been working, learning and building a community since then.",
-   "more": [
-    "She ran alongside Olajide Adediran (Jandor) on the PDP ticket in 2023.",
-    "She said the campaign gave her more confidence to address large crowds.",
-    "She did not say which office or party she would run for."
-   ],
-   "body": [
-    "Nollywood actress and filmmaker Funke Akindele has reportedly signalled a return to politics, saying she would contest again and that she is more prepared than she was during her first attempt in 2023.",
-    "## What she said",
-    "Speaking on a podcast hosted by DJ Big N and Do2dtun, Akindele was asked directly whether she would ever run for office again, and she is said to have answered yes. She linked her readiness to what she has been doing since her first campaign: working more, gathering knowledge, building a community of her own and giving back to society.",
-    "She reportedly described these efforts as the groundwork expected of anyone seeking office, rather than a side project. She also said her time on the campaign trail gave her more confidence to speak to large crowds.",
-    "## Background",
-    "Akindele entered Lagos politics in 2023 as the Peoples Democratic Party (PDP) deputy governorship candidate, running alongside Olajide Adediran, popularly known as Jandor.",
-    "She has continued her work in Nollywood since then. She did not say in the interview which office she might seek, which party she would run with, or when."
-   ],
-   "added": "2026-12-26",
-   "at": "2026-12-26T20:41Z"
   }
  ]
 }
