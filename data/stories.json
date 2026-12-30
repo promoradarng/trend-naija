@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Tuesday, 29 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Wednesday, 30 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,78 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "tinubu-must-go-atiku-supporters-attacked-kano",
+   "c": "elections",
+   "n": 3,
+   "h": "Atiku supporters from \"Tinubu Must Go\" group reportedly attacked in Kano; three stabbed",
+   "p": "At least three people were reportedly stabbed and several vehicles vandalised when suspected thugs attacked supporters of ADC candidate Atiku Abubakar from the \"Tinubu Must Go\" movement at Dangi Roundabout, Kano, on Tuesday. The movement says five people needed treatment.",
+   "more": [
+    "The attack happened during Atiku's visit to Kano.",
+    "The movement's coordinator raised the alarm on Facebook.",
+    "Supporters blamed thugs they alleged were APC loyalists; this has not been verified."
+   ],
+   "body": [
+    "At least three people were reportedly stabbed and several vehicles vandalised after suspected thugs attacked supporters of former Vice President Atiku Abubakar who are affiliated with the \"Tinubu Must Go\" movement in Kano State.",
+    "## What happened",
+    "The attack happened on Tuesday, 29 December 2026, at Dangi Roundabout in Tarauni Local Government Area, while Atiku, the African Democratic Congress (ADC) presidential candidate, was visiting Kano as part of his campaign. The movement's national coordinator, Abba Hikima, raised the alarm in a Facebook post, and members said five people received medical treatment.",
+    "Supporters of the movement blamed thugs they alleged were loyal to the ruling APC. That claim has not been verified, and the identity of the attackers has not been officially established.",
+    "## Background",
+    "Atiku, the ADC presidential candidate, has been campaigning across the north this week. The presidential election is scheduled for 16 January 2027."
+   ],
+   "added": "2026-12-30",
+   "hot": 2,
+   "img": "img/tinubu-must-go-atiku-supporters-attacked-kano-tn.jpg",
+   "alt": "Atiku Abubakar and President Bola Tinubu side by side",
+   "credit": "Photo: Trend Naija",
+   "at": "2026-12-30T06:41Z"
+  },
+  {
+   "id": "inec-publishes-notice-of-poll-january-16",
+   "c": "elections",
+   "n": 1,
+   "h": "INEC publishes notice of poll, confirms presidential election for 16 January",
+   "p": "INEC has formally published the Notice of Poll for the 2027 presidential election, confirming that voting will hold on Saturday, 16 January 2027, from 8:30am. Only registered voters with valid voter cards can vote, at the polling units where they registered.",
+   "more": [
+    "The notice is dated 29 December and issued under Section 44 of the Electoral Act 2026.",
+    "Campaigns for presidential and National Assembly polls end on 14 January.",
+    "Governorship and state assembly polls follow on 6 February."
+   ],
+   "body": [
+    "The Independent National Electoral Commission (INEC) has formally published the Notice of Poll for the 2027 presidential election, confirming Saturday, 16 January 2027, as election day.",
+    "## What the notice says",
+    "The notice, dated 29 December 2026 and issued under Section 44 of the Electoral Act 2026, states that polling will begin at 8:30am. Voters must cast their ballots at the polling units where they are registered, and only people whose names are on the voters' register and who have valid voter cards are eligible to vote.",
+    "## Final steps",
+    "The notice is one of the last major legal steps before the election. Under INEC's revised timetable, campaigns for the presidential and National Assembly elections end on 14 January 2027, while governorship and state assembly elections are scheduled for 6 February.",
+    "The publication follows assurances from both the INEC chairman and President Bola Tinubu this week that the elections will not be postponed."
+   ],
+   "added": "2026-12-30",
+   "hot": 6,
+   "at": "2026-12-30T06:41Z"
+  },
+  {
+   "id": "court-voids-ndc-candidate-oshodi-isolo",
+   "c": "elections",
+   "n": 2,
+   "h": "Court sets aside NDC candidate's nomination for Oshodi-Isolo I Reps seat",
+   "p": "A Federal High Court in Lagos has set aside the nomination of Ibrahim Luhman as the NDC candidate for Oshodi-Isolo Federal Constituency I, ruling that Olumuyiwa Owadara won a valid primary and that INEC breached the Electoral Act by uploading Luhman's name.",
+   "more": [
+    "Justice Akintayo Aluko delivered the ruling on 23 December.",
+    "The primary was held on 29 May.",
+    "The National Assembly election is on 16 January."
+   ],
+   "body": [
+    "A Federal High Court in Lagos has set aside the nomination of Ibrahim Luhman as the Nigeria Democratic Congress (NDC) candidate for Oshodi-Isolo Federal Constituency I in the 2027 House of Representatives election.",
+    "## The ruling",
+    "According to the certified true copy of the judgment, Justice Akintayo Aluko ruled on 23 December that the NDC held a valid primary on 29 May, which was won by Olumuyiwa Owadara, and that INEC breached the Electoral Act 2026 by later uploading Luhman's name as the candidate.",
+    "## The case",
+    "The suit was filed by Mustapha Okandeji, an NDC member cleared to contest the primary, who claimed that violence had disrupted the exercise. He argued that Luhman did not take part in the vote and that the cleared aspirants never agreed to adopt him as a consensus candidate.",
+    "## Background",
+    "Pre-election court cases have reshaped candidate lists across several parties in recent days, including a ruling that voided an APC Senate ticket in Taraba North. The National Assembly election is scheduled for 16 January 2027."
+   ],
+   "added": "2026-12-30",
+   "at": "2026-12-30T06:41Z"
+  },
   {
    "id": "port-harcourt-warri-refineries-chinese-consortium-deal",
    "c": "politics",
@@ -36,8 +108,8 @@
     "The Port Harcourt and Warri refineries have struggled to operate for years despite heavy public spending on them."
    ],
    "added": "2026-12-29",
-   "hot": 2,
-   "at": "2026-12-29T20:41Z"
+   "at": "2026-12-29T20:41Z",
+   "hot": 4
   },
   {
    "id": "minna-gas-explosion-welding-workshop-four-dead",
@@ -84,13 +156,12 @@
     "Asake rose to fame after signing with Olamide's YBNL Nation, blending street-pop with traditional sounds."
    ],
    "added": "2026-12-29",
-   "hot": 5,
    "at": "2026-12-29T20:41Z"
   },
   {
    "id": "tinubu-presents-n69trn-2027-budget",
    "c": "politics",
-   "n": 2,
+   "n": 3,
    "h": "Tinubu presents N69.38trn 2027 budget, proposes tax relief for low earners",
    "p": "President Tinubu has presented a N69.38 trillion budget for 2027 to the National Assembly, with N19.5 trillion set aside for debt servicing and a deficit of N28.35 trillion. He also proposed raising the personal income tax threshold so that people earning up to N100,000 a month pay no income tax.",
    "more": [
@@ -138,7 +209,7 @@
    ],
    "added": "2026-12-29",
    "at": "2026-12-29T17:41Z",
-   "hot": 4
+   "hot": 8
   },
   {
    "id": "omotola-husband-returns-bride-price-keeps-n500",
@@ -159,15 +230,14 @@
     "The traditional ceremony took place in Lekki Phase 1, Lagos. Days earlier, Omotola and Meraiah were seen in an emotional moment ahead of the wedding."
    ],
    "added": "2026-12-29",
-   "at": "2026-12-29T17:41Z",
-   "hot": 9
+   "at": "2026-12-29T17:41Z"
   },
   {
    "id": "tinubu-swears-in-inec-commissioners-no-postponement",
    "c": "elections",
-   "n": 2,
+   "n": 3,
    "h": "Tinubu swears in four INEC commissioners, says 2027 elections will hold as scheduled",
-   "p": "President Tinubu has sworn in four new INEC national commissioners and said the 2027 general elections will hold on the dates already announced. He told the commissioners their loyalty is to the Constitution and voters, not to any party or candidate, including himself.",
+   "p": "President Tinubu has sworn in four new INEC national commissioners and said the 2027 general elections will hold on the dates already announced. He told the commissioners their loyalty is to the Constitution and voters, not to any party or candidate, including himself. Atiku Abubakar has criticised the timing of the appointments.",
    "more": [
     "The swearing-in took place at a brief Federal Executive Council meeting on 29 December.",
     "It came a day after INEC's chairman ruled out any postponement.",
@@ -181,14 +251,16 @@
     "## The new commissioners",
     "They are Dr Bala Bila, reappointed for the North-East; Professor Mustapha Aliu, who replaces Professor Abdullahi Zuru for the North-West; Bashir Muhammed Umar, who succeeds Professor Muhammad Adamu for the North-Central; and Oluwatoyin Babalola, previously the Resident Electoral Commissioner in Osun State, who replaces Professor Cornelius Ajayi for the South-West.",
     "## No postponement",
-    "According to his media adviser, Sunday Dare, the President said the elections would hold as scheduled, referring to the position taken a day earlier by INEC chairman Professor Joash Amupitan, who said the commission had faced pressure to move the polls but would keep to its published timetable. The presidential and National Assembly elections are set for 16 January 2027."
+    "According to his media adviser, Sunday Dare, the President said the elections would hold as scheduled, referring to the position taken a day earlier by INEC chairman Professor Joash Amupitan, who said the commission had faced pressure to move the polls but would keep to its published timetable. The presidential and National Assembly elections are set for 16 January 2027.",
+    "## Atiku's criticism",
+    "ADC presidential candidate Atiku Abubakar criticised the timing of the appointments, about 18 days before the election, saying in a statement through his media adviser Paul Ibe that it \"smells of a 2027 rigging strategy\". He questioned why the administration had waited until the eve of the polls, noting that the President is both the appointing authority and a candidate, and warned that the late changes could disrupt arrangements already made by the commission."
    ],
    "added": "2026-12-29",
    "img": "img/tinubu-swears-in-inec-commissioners-no-postponement-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-29T14:41Z",
-   "hot": 6
+   "hot": 5
   },
   {
    "id": "mozambique-church-attack-34-killed-niassa",
@@ -278,7 +350,7 @@
   {
    "id": "niger-trailer-crash-lapai-lambata-41-dead",
    "c": "naija",
-   "n": 2,
+   "n": 3,
    "h": "41 killed, 71 injured as overloaded trailer carrying passengers crashes in Niger State",
    "p": "Forty-one people died and 71 were injured when a trailer carrying 112 passengers lost control on the Lapai–Lambata road in Niger State on Monday morning, the FRSC has said. The bodies were taken to Suleja General Hospital.",
    "more": [
@@ -296,7 +368,7 @@
    ],
    "added": "2026-12-29",
    "at": "2026-12-29T11:41Z",
-   "hot": 8
+   "hot": 9
   },
   {
    "id": "veryfairman-resigns-ratel-coordinator",
@@ -330,8 +402,7 @@
    ],
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace and President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-29T11:41Z",
-   "hot": 7
+   "at": "2026-12-29T11:41Z"
   },
   {
    "id": "nerc-n30bn-free-prepaid-meters-2027",
@@ -477,7 +548,7 @@
    "more": [
     "The dead are the Ukrainian captain, two cabin crew and an engineer.",
     "First Officer Benita Ndoms is receiving treatment in hospital.",
-    "The Nigerian Safety Investigation Bureau has begun an investigation."
+    "The black box has been recovered; the survivor is in intensive care."
    ],
    "body": [
     "Four crew members were killed and one survived when an Embraer ERJ-145 aircraft operated by XEJet crashed near Owerri, Imo State, on Monday night, 28 December 2026, while approaching to land. The aircraft is reported to have been flying in without passengers to collect a group for a return trip to Lagos.",
@@ -493,12 +564,13 @@
     "The Nigerian Safety Investigation Bureau (NSIB) has opened an investigation. Citing preliminary information from the airspace agency, it said Port Harcourt control handed the flight to Owerri Tower at about 10:53pm, later than the time first given by the ministry, and that the aircraft was cleared to land shortly before it went down outside the airport.",
     "## Tinubu orders probe",
     "President Bola Tinubu has ordered a thorough investigation into the crash, sent condolences to the bereaved families, XEJet staff and the government and people of Ukraine, and directed that First Officer Ndoms receive the highest standard of medical care. The National Emergency Management Agency said rescue operations at the site had been completed, with several agencies including the Air Force, Army, police and fire service taking part.",
+    "Keyamo later said investigators had recovered the aircraft's black box and were taking it to Abuja for analysis, and that First Officer Ndoms remained in the intensive care unit of the Federal Medical Centre, Owerri.",
     "## Background",
     "The same aircraft was reportedly involved in an incident at Akanu Ibiam International Airport in Enugu on 20 November 2025, when its nose landing gear malfunctioned during landing."
    ],
    "added": "2026-12-29",
    "at": "2026-12-29T06:41Z",
-   "hot": 3
+   "hot": 7
   },
   {
    "id": "abuja-suspected-cholera-three-dead-wuse",
@@ -967,7 +1039,7 @@
   {
    "id": "trump-announces-us-strike-on-cuba",
    "c": "world",
-   "n": 6,
+   "n": 7,
    "h": "Cuba cuts diplomatic ties with US and expels American diplomats after Havana strike",
    "p": "Cuba has severed diplomatic relations with the United States and ordered American diplomats to leave Havana, after US F-35 jets struck a military facility and naval shipyard there. Trump and Defense Secretary Hegseth say the strike destroyed attack drones.",
    "more": [
@@ -987,12 +1059,16 @@
     "Later on Monday, Cuba's Foreign Minister announced at a press conference that Cuba was severing diplomatic relations with the US government and ordered American diplomats to leave Havana, tying both decisions to the overnight strikes. He said former leader Raúl Castro, President Miguel Díaz-Canel and other senior officials would remain in the country and fight for it.",
     "## Trump's warning",
     "Trump later warned Havana that it had only a short window to negotiate, saying the US \"may go all the way\". He said US fighter planes dropped 32 bombs on the shipyard and claimed the facility housed drones and torpedoes meant for use against the United States, though he offered little evidence. Cuban officials said one person was injured in the raid, and the government rallied supporters outside the US embassy in Havana.",
+    "## UN condemnation",
+    "At an emergency Security Council session on 29 December, UN Secretary-General António Guterres condemned the strikes as a violation of international law, urging all sides to step back, exercise maximum restraint and use diplomatic channels. His remarks drew a sharp rebuttal from the US ambassador to the UN, Mike Waltz, who defended the operation.",
+    "A British newspaper, citing a source close to Cuba's foreign ministry, reported that 95-year-old former leader Raúl Castro had told his family he would rather die than be captured by US forces. That report has not been independently confirmed.",
     "## Background",
     "The announcement followed weeks of pressure from the Trump administration, which had signalled it was considering military action against Cuba and its communist government. Democratic and Republican lawmakers had opposed the idea, warning that an attack without the approval of Congress would be illegal and could drag the United States into another costly war. Cuban leaders had previously insisted the island posed no threat to the US.",
     "Cuba's government had earlier denied posing any threat to the United States and rejected US intelligence reports that it had acquired large numbers of attack drones from Russia and Iran."
    ],
    "added": "2026-12-28",
-   "at": "2026-12-28T09:42Z"
+   "at": "2026-12-28T09:42Z",
+   "hot": 3
   },
   {
    "id": "trump-to-ban-remittances-to-somalia",
@@ -1604,80 +1680,6 @@
    "img": "img/kebbi-police-arrest-adc-senatorial-candidate-mera-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-26T17:43Z"
-  },
-  {
-   "id": "truck-knocks-down-tcn-towers-ojo-lagos",
-   "c": "naija",
-   "n": 1,
-   "h": "Truck crash brings down two power towers in Lagos, cutting supply to Ojo, Amuwo and Apapa Road",
-   "p": "The Transmission Company of Nigeria says two of its towers on the Agbara–Ojo 132kV line collapsed after a truck hit one of them on the Badagry Expressway on Christmas morning. Parts of Ojo, Amuwo and Apapa Road are without bulk power while engineers carry out repairs.",
-   "more": [
-    "The crash happened at about 4:16am on 25 December in front of the LASU gate.",
-    "Two other towers had their conductors detached.",
-    "Customers served by Eko and Ikeja DisCos in the area are affected."
-   ],
-   "body": [
-    "Two electricity transmission towers in Lagos have collapsed after a truck crashed into one of them on Christmas morning, the Transmission Company of Nigeria (TCN) said on Saturday, 26 December 2026.",
-    "## What happened",
-    "According to TCN, the incident happened at about 4:16am on Friday, 25 December, on the Badagry Expressway in front of the Lagos State University gate. The truck reportedly struck Tower T58 on the Agbara–Ojo 132kV double-circuit line, bringing it down along with the neighbouring Tower T57. The impact also pulled conductors off Towers T56 and T55.",
-    "## Who is affected",
-    "TCN said both Agbara–Ojo transmission lines were taken out of service, cutting electricity to parts of Ojo, Amuwo and Apapa Road. These communities are served by the Eko and Ikeja electricity distribution companies. The company said its engineers were working to restore bulk supply as quickly as possible, but gave no timeline.",
-    "## Background",
-    "The outage adds to frustration over power supply in recent weeks. The national grid collapsed twice within 24 hours on 16 and 17 December, and many customers, including some on the premium Band A tariff, have complained that they are receiving fewer hours of electricity than they pay for."
-   ],
-   "added": "2026-12-26",
-   "at": "2026-12-26T17:43Z"
-  },
-  {
-   "id": "davido-gifts-cars-photographer-staff-adeleke",
-   "c": "music",
-   "n": 1,
-   "h": "Davido gifts cars to his photographer and staff, with Governor Adeleke handing over the keys",
-   "p": "Davido has reportedly rewarded members of his team, including his photographer Ola Daniel, with new cars in a video shared online. His uncle, Osun State Governor Ademola Adeleke, stood beside him and helped hand over the keys.",
-   "more": [
-    "The singer said the gifts were for staff who had stayed loyal to him.",
-    "He started with his security men before calling up the rest of the crew.",
-    "The governor was seen praying for the beneficiaries."
-   ],
-   "body": [
-    "Afrobeats star Davido has reportedly surprised members of his team with car gifts, in a video that has been widely shared online since Friday. His uncle, Osun State Governor Ademola Adeleke, was by his side and helped hand the keys to the beneficiaries.",
-    "## What happened",
-    "In the clip, the singer, whose real name is David Adeleke, is said to explain that he wanted to reward the people who had stayed loyal to him. He reportedly began with his security escorts before calling out his photographer, Ola Daniel, and other members of staff, handing them gifts and praying for them as they stepped forward.",
-    "One of the names called was a staff member identified as Okonji, who had reportedly not worked with the singer for long. Davido is said to have explained how much he trusted him by describing a test involving money.",
-    "## The moment",
-    "The video showed the beneficiaries' surprise and excitement as they collected their keys, while Governor Adeleke offered blessings. The gesture put the singer's backroom team, rather than the star himself, in the spotlight.",
-    "Davido has built a reputation for generous gestures, and the singer said the gifts were his way of thanking the people who had remained dependable and supportive."
-   ],
-   "added": "2026-12-26",
-   "img": "img/davido-gifts-cars-photographer-staff-adeleke-tn.jpg",
-   "alt": "Davido in a dark beanie and grey jacket",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-26T17:43Z"
-  },
-  {
-   "id": "former-u23-defender-stephen-bitok-dies-jos",
-   "c": "sport",
-   "n": 2,
-   "h": "Former Nigeria U-23 defender Stephen Bitok, 26, slumps and dies during game in Jos",
-   "p": "Former Nigeria U-23 left-back Stephen Bitok has died in Jos aged 26. He reportedly slumped while playing a local match to keep fit during his off-season holiday, days after making his wedding public.",
-   "more": [
-    "He reportedly slumped during a local game and died on the way to hospital despite CPR.",
-    "He played for Jagiellonia Białystok, Dinamo Tbilisi and Gaziantep, among others.",
-    "He made three appearances at the 2019 U-23 AFCON in Egypt."
-   ],
-   "body": [
-    "The Nigeria Football Federation (NFF) has announced the death of former national U-23 defender Stephen Bitok. He reportedly died in Jos, Plateau State, on Saturday, 26 December 2026.",
-    "## What the NFF said",
-    "In a post on its official X account, the federation said it was saddened by his death and prayed for the repose of his soul. It did not say what caused his death.",
-    "## How he died",
-    "Bitok, 26, was reportedly spending his off-season holiday in Nigeria and slumped while playing a local game to maintain his fitness. He was given CPR but reportedly died on the way to hospital on the morning of 26 December. He had made his wedding public only days earlier.",
-    "His former clubs in Belarus, where his contract ended on 4 December, and Poland's Jagiellonia Białystok have sent condolences.",
-    "## His career",
-    "Bitok, whose full name was Godfrey Bitok Stephen, was born in Jos and came through Gee-Lec Academy in Plateau State before moving to Europe in 2019. A left-back, he represented Nigeria at the 2019 U-23 Africa Cup of Nations in Egypt, making three appearances for the Olympic team, Dream Team VII.",
-    "He started his European career with Isloch Minsk Raion in Belarus, where he scored and was earned three selections to the league's Team of the Week, before joining Poland's Jagiellonia Białystok in 2021. He later played for Dinamo Tbilisi in Georgia, Volga Ulyanovsk in Russia and Diósgyőri VTK in Hungary, where he played regularly in the 2023/24 season, and then joined Turkish club Gaziantep."
-   ],
-   "added": "2026-12-26",
    "at": "2026-12-26T17:43Z"
   }
  ]
