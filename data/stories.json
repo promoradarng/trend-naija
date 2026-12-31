@@ -1,5 +1,5 @@
 {
- "updated": "Updated 11:41 GMT",
+ "updated": "Updated 14:41 GMT",
  "date": "Thursday, 31 December 2026",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,75 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "kfc-owner-yum-to-take-control-chicken-republic",
+   "c": "naija",
+   "n": 2,
+   "h": "KFC owner Yum! Brands agrees deal to take control of Chicken Republic's parent company",
+   "p": "Yum! Brands, the US group behind KFC and Taco Bell, has agreed to acquire an indirect controlling interest in Food Concepts Plc, the Nigerian company that owns Chicken Republic and PieXpress. The value of the deal was not disclosed.",
+   "more": [
+    "Investors DPI and African Capital Alliance will exit completely.",
+    "The deal still needs regulatory approval.",
+    "Food Concepts says business will continue as normal until completion."
+   ],
+   "body": [
+    "Yum! Brands, the American restaurant group that owns KFC and Taco Bell, has agreed to acquire an indirect controlling interest in Food Concepts Plc, the Nigerian company behind the Chicken Republic and PieXpress brands.",
+    "## The deal",
+    "Food Concepts announced the proposed transaction in a statement on Wednesday, 30 December 2026. The deal will see private equity investors Development Partners International (DPI) and African Capital Alliance (ACA) exit the company completely.",
+    "Neither side disclosed the value of the deal or the exact size of the stake Yum! Brands will hold. The purchase still requires regulatory approvals and other usual closing conditions.",
+    "## What changes for customers",
+    "Food Concepts said its business would continue as normal in the meantime, with both companies remaining separate and independent until the deal is completed. Chicken Republic is one of Nigeria's best-known quick-service restaurant chains, and the move would bring it under the same global group as one of its main rivals, KFC."
+   ],
+   "added": "2026-12-31",
+   "hot": 2,
+   "at": "2026-12-31T14:41Z"
+  },
+  {
+   "id": "ndc-demands-inec-name-bvas-reconfiguration-states",
+   "c": "elections",
+   "n": 1,
+   "h": "NDC demands INEC name 11 states where BVAS devices are reportedly being reconfigured",
+   "p": "Peter Obi's party, the NDC, has asked INEC to name 11 states where it reportedly plans to reconfigure BVAS voter accreditation devices and to publish the directive authorising the exercise. The party questioned why another reconfiguration was needed.",
+   "more": [
+    "The statement was signed by NDC spokesman Osa Director.",
+    "The party asked what had failed and who approved and supervised the exercise.",
+    "The presidential election is on 16 January 2027."
+   ],
+   "body": [
+    "The Nigeria Democratic Congress (NDC) has called on the Independent National Electoral Commission (INEC) to disclose the 11 states where it reportedly plans to reconfigure its Bimodal Voter Accreditation System (BVAS) devices ahead of the 2027 elections.",
+    "## The demands",
+    "In a statement dated Tuesday, 30 December 2026, signed by its National Publicity Secretary, Osa Director, the party asked INEC to publish the written directive authorising the exercise. It questioned why another reconfiguration was necessary after a nationwide configuration had already been carried out, and asked what had failed, what was being reset, who approved the exercise and who was supervising it.",
+    "The NDC said Nigerians should not have to rely on media reports for information about such an important part of the electoral process.",
+    "## Background",
+    "BVAS devices are used to accredit voters at polling units. INEC chairman Professor Joash Amupitan said this week that the commission is ready for the polls, with 99 per cent of non-sensitive materials already in the states. The presidential election, in which Peter Obi is the NDC candidate, is on 16 January 2027."
+   ],
+   "added": "2026-12-31",
+   "hot": 5,
+   "at": "2026-12-31T14:41Z"
+  },
+  {
+   "id": "jerry-eze-nathaniel-bassey-top-youtube-live-streamers",
+   "c": "creators",
+   "n": 1,
+   "h": "Pastor Jerry Eze beats IShowSpeed in global YouTube live-stream ranking; Nathaniel Bassey also in top 10",
+   "p": "Pastor Jerry Eze ranked fourth among the world's most-watched YouTube live streamers of 2026, ahead of IShowSpeed, according to a Streams Charts ranking. Gospel minister Nathaniel Bassey came seventh.",
+   "more": [
+    "Eze logged 125.83 million hours watched; IShowSpeed 75.86 million.",
+    "Brazil's Frei Gilson topped the list.",
+    "The ranking used data up to 24 December."
+   ],
+   "body": [
+    "Two Nigerian ministers, Pastor Jerry Eze and gospel singer Nathaniel Bassey, have been ranked among the ten most-watched YouTube live streamers in the world in 2026, according to a Streams Charts ranking shared online on 31 December.",
+    "## The ranking",
+    "Eze placed fourth with 125.83 million hours watched, ahead of American streaming star IShowSpeed, who was fifth with 75.86 million hours. Bassey came seventh with 42.72 million hours.",
+    "Brazilian creator Frei Gilson topped the list with 201.38 million hours watched, followed by Indonesia's yb and American streamer TheBurntPeanut. Vietnam's MixiGaming was sixth and American streamer Jynxzi eighth.",
+    "## Why it stands out",
+    "The chart, based on data up to 24 December 2026, ranked creators by hours watched and placed religious broadcasts alongside gaming and entertainment channels."
+   ],
+   "added": "2026-12-31",
+   "hot": 7,
+   "at": "2026-12-31T14:41Z"
+  },
   {
    "id": "davido-cnn-new-years-eve-live-2027",
    "c": "music",
@@ -33,11 +102,11 @@
     "He will appear alongside a range of international acts, including Tate McRae, Stray Kids, 5 Seconds of Summer, aespa, Steve Aoki and GloRilla."
    ],
    "added": "2026-12-31",
-   "hot": 2,
    "img": "img/davido-cnn-new-years-eve-live-2027-tn.jpg",
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-31T11:41Z"
+   "at": "2026-12-31T11:41Z",
+   "hot": 3
   },
   {
    "id": "john-legend-father-dies-77",
@@ -81,7 +150,6 @@
     "South Africa has benefited more than any other country on the continent, shipping about $1.7 billion worth of goods to the US under AGOA in 2025, mostly car parts, citrus fruit and wine."
    ],
    "added": "2026-12-31",
-   "hot": 7,
    "at": "2026-12-31T11:41Z"
   },
   {
@@ -104,7 +172,7 @@
    ],
    "added": "2026-12-31",
    "at": "2026-12-31T09:41Z",
-   "hot": 3
+   "hot": 6
   },
   {
    "id": "reps-minority-whip-soro-defects-to-apc",
@@ -126,8 +194,7 @@
     "Soro represents Darazo/Ganjuwa Federal Constituency in Bauchi State. The APM is the party of Oyo State Governor Seyi Makinde, its presidential candidate in the 16 January 2027 election. Defections between parties have been common in the run-up to the polls."
    ],
    "added": "2026-12-31",
-   "at": "2026-12-31T09:41Z",
-   "hot": 9
+   "at": "2026-12-31T09:41Z"
   },
   {
    "id": "greater-lagos-countdown-burna-olamide-2baba",
@@ -177,7 +244,7 @@
    ],
    "added": "2026-12-31",
    "at": "2026-12-31T09:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "femi-adebayo-50-five-children",
@@ -289,7 +356,7 @@
    ],
    "added": "2026-12-30",
    "at": "2026-12-30T20:41Z",
-   "hot": 5
+   "hot": 8
   },
   {
    "id": "apc-accuses-atiku-of-threats-ahead-of-polls",
@@ -314,8 +381,7 @@
    "img": "img/apc-accuses-atiku-of-threats-ahead-of-polls-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-30T20:41Z",
-   "hot": 8
+   "at": "2026-12-30T20:41Z"
   },
   {
    "id": "kim-jong-un-nuclear-warning-after-cuba-strikes",
@@ -620,6 +686,7 @@
     "## The organisers and the government",
     "The organisers, Mainland Blockparty, expressed sadness, acknowledged attendees' frustration and said they were cooperating with the authorities to establish what happened. Lagos Commissioner for Tourism, Arts and Culture Toke Benson-Awoyinka, speaking at the venue, vowed to sanction promoters and artists who break event rules, warning that artists must perform on the dates they advertise and promoters must provide adequate security.",
     "The singer reported to the police command headquarters in Ikeja at about 7:20pm on Wednesday, 30 December, and was then held in custody. Police spokesperson SP Abimbola Adebisi said he was being kept to allow a thorough investigation into the circumstances of the deaths and injuries. He has not been charged with any offence.",
+    "The Federal Competition and Consumer Protection Commission (FCCPC) has also invited the managing director of the concert's organising company for questioning over possible breaches of consumer protection law, after fans who paid for tickets did not see the headline act. The commission separately invited the organisers of a 20 December Lagos show headlined by Asake over a long delay that reportedly led fans to riot.",
     "## Reactions",
     "A DJ said the singer should take responsibility for the disorder, adding to a wider online debate about Nigerian artists arriving late to their own concerts. The concert was promoted by Mainland Block Party and Plug Party."
    ],
@@ -1603,75 +1670,6 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T14:42Z"
-  },
-  {
-   "id": "makinde-n200-petrol-credit-free-electricity-plan",
-   "c": "elections",
-   "n": 2,
-   "h": "Makinde promises N200 petrol credit per litre and free monthly electricity if elected president",
-   "p": "APM presidential candidate Seyi Makinde has proposed a N200 credit on every qualifying litre of petrol and 50 free units of electricity a month for eligible households. He also promised at least eight hours of daily power for underserved communities.",
-   "more": [
-    "He unveiled the plan in his biweekly newsletter as part of his Economic Reset Agenda.",
-    "He said subsidy removal should have come with targeted protection for Nigerians.",
-    "He cited about N680bn in electricity subsidy obligations in the first half of 2026."
-   ],
-   "body": [
-    "Oyo State Governor Seyi Makinde, the presidential candidate of the Allied Peoples' Movement (APM), has proposed a N200 credit on every qualifying litre of petrol and 50 units of free electricity every month for eligible households if he wins the 2027 presidential election.",
-    "## The plan",
-    "Makinde announced the three-part plan on Sunday, 27 December 2026, in the latest edition of his biweekly newsletter, as part of what he calls his Economic Reset Agenda. He argued that the removal of the petrol subsidy should have been accompanied by targeted measures to protect Nigerians.",
-    "Alongside the petrol credit and free electricity units, the third part of the plan promises at least eight hours of daily power supply for communities that are currently unserved or underserved, as well as faster state-level electricity regulation.",
-    "## How he says it would be paid for",
-    "Makinde said the Federal Government took on about N680 billion in electricity subsidy obligations in the first six months of 2026, money he argued could be better directed to households. He estimated that about 90 per cent of Nigeria's 7.7 million metered electricity customers are residential.",
-    "## Campaign context",
-    "The governor also said his party's JerryCanChallenge campaign had engaged at least 700 small business owners across the country. Makinde is one of the main challengers to President Bola Tinubu (APC) in the 16 January 2027 election, alongside Peter Obi (NDC) and Atiku Abubakar (ADC)."
-   ],
-   "added": "2026-12-28",
-   "at": "2026-12-28T11:42Z"
-  },
-  {
-   "id": "sudan-declares-ethiopia-aggressor-state",
-   "c": "world",
-   "n": 2,
-   "h": "Sudan declares Ethiopia an \"aggressor state\" over cross-border attack",
-   "p": "Sudan's Security and Defence Council has declared Ethiopia an aggressor state, accusing it of supporting a Christmas Day attack launched from its territory by the paramilitary Rapid Support Forces. The move has raised fears of a wider regional conflict.",
-   "more": [
-    "The declaration followed an emergency meeting chaired by army chief Abdel Fattah al-Burhan.",
-    "Fighting was reported near Gallabat in eastern Gedaref State.",
-    "Sudan accuses Ethiopia of giving the RSF training camps, equipment and airport access."
-   ],
-   "body": [
-    "Sudan has declared neighbouring Ethiopia an \"aggressor state\", accusing Ethiopian forces of supporting a cross-border attack on Sudanese territory. The declaration has raised fears of a wider conflict in the region.",
-    "## What Sudan said",
-    "The announcement was made on Sunday, 27 December 2026, by Sudan's Security and Defence Council after an emergency meeting chaired by army chief and Transitional Sovereignty Council Chairman, General Abdel Fattah al-Burhan. Defence Minister Hassan Daoud Kabroun said the council had enough evidence to establish that an attack launched on 25 December came from Ethiopian territory, and that Sudan would take all necessary measures to protect its sovereignty and citizens.",
-    "## The fighting",
-    "The declaration followed clashes near the border town of Gallabat in Sudan's eastern Gedaref State, where the Sudanese Armed Forces said they repelled attacks by fighters of the paramilitary Rapid Support Forces (RSF).",
-    "Sudanese authorities accuse Ethiopia of allowing the RSF to use its territory as a launchpad and of providing military and logistical support. Kabroun alleged that thousands of fighters moved towards the border from training camps in Ethiopia, backed by military equipment and aircraft."
-   ],
-   "added": "2026-12-28",
-   "at": "2026-12-28T11:42Z"
-  },
-  {
-   "id": "musiliu-dasofunjo-prostate-cancer-appeal",
-   "c": "celebs",
-   "n": 2,
-   "h": "Veteran actor Musiliu Dasofunjo appeals for help with prostate cancer surgery bills",
-   "p": "Yoruba film actor Musiliu Dasofunjo has reportedly appealed to Nigerians for financial help as he undergoes treatment for prostate cancer in an Ibadan hospital. He said one of two required operations was done on credit and the second cannot go ahead until the first is paid for.",
-   "more": [
-    "He said he has already spent about N7 million on treatment.",
-    "His plea was shared by comedian Daddy Mariam, who visited him in hospital.",
-    "He promised the doctor the first bill would be paid by Monday."
-   ],
-   "body": [
-    "Veteran Nollywood actor Musiliu Dasofunjo has reportedly appealed to Nigerians for financial assistance as he receives treatment for prostate cancer at a hospital in Ibadan, Oyo State.",
-    "## His appeal",
-    "The Yoruba film actor made the plea in an Instagram video shared on Sunday, 27 December, by comedian Daddy Mariam, who visited him at the hospital. Dasofunjo said he had been unwell for some time and had already spent about N7 million on treatment without improvement.",
-    "He reportedly said doctors carried out two tests before telling him he would need two operations. One of the surgeries was performed on credit after he promised the doctor that the bill would be paid by Monday, 28 December, but he said he did not have the money to meet that deadline.",
-    "## What happens next",
-    "The second operation, he explained, can only go ahead once the bill for the first has been settled, leaving his treatment on hold until the debt is cleared. Reports say he is seeking around N10 million in total, and his account details were shared alongside the video.",
-    "On 30 December, actor Kunle Afod visited Dasofunjo, popularly known as Baba Jogunomi, in hospital and shared a video appealing to friends, colleagues and fans to help fund his treatment, saying his condition was distressing to see and that no contribution was too small."
-   ],
-   "added": "2026-12-28",
-   "at": "2026-12-28T11:42Z"
   }
  ]
 }
