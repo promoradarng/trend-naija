@@ -1,0 +1,22 @@
+{
+ "id": "google-says-hacker-stole-gemini-4-code",
+ "c": "world",
+ "n": 2,
+ "h": "Google says hacker stole Gemini 4 AI code in Christmas breach",
+ "p": "Google says a hacker stole code from its Gemini 4 artificial intelligence models in an intrusion on Christmas Eve and Christmas Day, exploiting a weakness linked to an employee credential. The company says it found no sign that customer or user data was accessed.",
+ "more": [
+  "Google's security chiefs disclosed the breach in a blog post.",
+  "The attacker took copies of code from models still being tested.",
+  "Gemini has at least one billion users, according to Google."
+ ],
+ "body": [
+  "Google has said a hacker stole code belonging to its Gemini 4 artificial intelligence models in a cyber intrusion that took place on Christmas Eve and Christmas Day.",
+  "## What happened",
+  "In a blog post on Tuesday, 29 December 2026, Heather Adkins and Chris Betz, the executives in charge of Google's information security, said the attacker exploited a weakness linked to an employee credential and took copies of code from AI models still being tested. Google's security teams cut off the hacker's access to the testing environment, they said.",
+  "The company said it found no sign that the intruder reached customer or user data. The blog post named two models, Gemini 4 Hydrogen and Gemini 4 Carbon, that are already available to the public.",
+  "## Should users worry?",
+  "Gemini, Google's AI assistant, has at least one billion users, according to figures previously released by the company. A cybersecurity expert at the University of Maryland, Baltimore County, said users probably had no immediate reason to worry."
+ ],
+ "added": "2026-12-31",
+ "at": "2026-12-31T06:42Z"
+}

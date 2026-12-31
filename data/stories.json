@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Wednesday, 30 December 2026",
+ "updated": "Updated 06:42 GMT",
+ "date": "Thursday, 31 December 2026",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -14,6 +14,51 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "google-says-hacker-stole-gemini-4-code",
+   "c": "world",
+   "n": 2,
+   "h": "Google says hacker stole Gemini 4 AI code in Christmas breach",
+   "p": "Google says a hacker stole code from its Gemini 4 artificial intelligence models in an intrusion on Christmas Eve and Christmas Day, exploiting a weakness linked to an employee credential. The company says it found no sign that customer or user data was accessed.",
+   "more": [
+    "Google's security chiefs disclosed the breach in a blog post.",
+    "The attacker took copies of code from models still being tested.",
+    "Gemini has at least one billion users, according to Google."
+   ],
+   "body": [
+    "Google has said a hacker stole code belonging to its Gemini 4 artificial intelligence models in a cyber intrusion that took place on Christmas Eve and Christmas Day.",
+    "## What happened",
+    "In a blog post on Tuesday, 29 December 2026, Heather Adkins and Chris Betz, the executives in charge of Google's information security, said the attacker exploited a weakness linked to an employee credential and took copies of code from AI models still being tested. Google's security teams cut off the hacker's access to the testing environment, they said.",
+    "The company said it found no sign that the intruder reached customer or user data. The blog post named two models, Gemini 4 Hydrogen and Gemini 4 Carbon, that are already available to the public.",
+    "## Should users worry?",
+    "Gemini, Google's AI assistant, has at least one billion users, according to figures previously released by the company. A cybersecurity expert at the University of Maryland, Baltimore County, said users probably had no immediate reason to worry."
+   ],
+   "added": "2026-12-31",
+   "hot": 5,
+   "at": "2026-12-31T06:42Z"
+  },
+  {
+   "id": "trump-tulsa-greenwood-national-monument",
+   "c": "world",
+   "n": 2,
+   "h": "Trump makes Tulsa massacre site a national monument",
+   "p": "President Trump has signed a law designating the site of the 1921 Tulsa Race Massacre, the Greenwood district once known as Black Wall Street, as a national monument under National Park Service protection.",
+   "more": [
+    "White mobs destroyed the thriving Black neighbourhood in May and June 1921.",
+    "More than 35 city blocks were burned.",
+    "Historians estimate 75 to 300 people died."
+   ],
+   "body": [
+    "US President Donald Trump has designated the site of the 1921 Tulsa Race Massacre in Oklahoma as a national monument, placing the area under the protection of the National Park Service.",
+    "## The law",
+    "Trump signed the Historic Greenwood District-Black Wall Street National Monument Establishment Act into law this week, authorising the park service to preserve and protect the district.",
+    "## The history",
+    "Greenwood, founded in 1906, grew into a thriving Black neighbourhood known as Black Wall Street, with Black-owned shops, cafes, barbershops, a cinema, music venues and homes. Over two days, 31 May and 1 June 1921, white mobs looted and burned the district, overpowering Black residents who tried to defend it.",
+    "Fire destroyed more than 35 city blocks and about 191 businesses. Oklahoma's official death toll is 36, but historians estimate that between 75 and 300 people were killed."
+   ],
+   "added": "2026-12-31",
+   "at": "2026-12-31T06:42Z"
+  },
   {
    "id": "inec-says-ready-100m-voters-18-parties",
    "c": "elections",
@@ -36,8 +81,8 @@
     "INEC has extended the deadline for collecting Permanent Voter Cards to 7 January 2027, and both the commission and President Bola Tinubu have ruled out postponing the polls."
    ],
    "added": "2026-12-30",
-   "hot": 2,
-   "at": "2026-12-30T20:41Z"
+   "at": "2026-12-30T20:41Z",
+   "hot": 2
   },
   {
    "id": "apc-accuses-atiku-of-threats-ahead-of-polls",
@@ -59,11 +104,11 @@
     "Atiku and the ADC have accused the government of using the courts and state power to sideline the opposition, and the party has appealed to the Supreme Court over the Court of Appeal ruling on its leadership. Atiku has also criticised the late appointment of INEC commissioners."
    ],
    "added": "2026-12-30",
-   "hot": 3,
    "img": "img/apc-accuses-atiku-of-threats-ahead-of-polls-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-30T20:41Z"
+   "at": "2026-12-30T20:41Z",
+   "hot": 3
   },
   {
    "id": "kim-jong-un-nuclear-warning-after-cuba-strikes",
@@ -86,8 +131,8 @@
     "The remarks followed the US strike on a naval shipyard in Havana on 28 December, after which Cuba cut diplomatic ties with Washington."
    ],
    "added": "2026-12-30",
-   "hot": 5,
-   "at": "2026-12-30T20:41Z"
+   "at": "2026-12-30T20:41Z",
+   "hot": 6
   },
   {
    "id": "inec-extends-pvc-collection-to-january-7",
@@ -111,8 +156,7 @@
     "INEC's notice of poll says only people on the voters' register who have valid voter cards can vote in the presidential and National Assembly elections on 16 January 2027."
    ],
    "added": "2026-12-30",
-   "at": "2026-12-30T17:41Z",
-   "hot": 9
+   "at": "2026-12-30T17:41Z"
   },
   {
    "id": "verydarkman-says-nobody-has-done-what-he-has-done",
@@ -138,8 +182,7 @@
    "img": "img/verydarkman-says-nobody-has-done-what-he-has-done-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-30T17:41Z",
-   "hot": 7
+   "at": "2026-12-30T17:41Z"
   },
   {
    "id": "enugu-rangers-players-officials-road-crash",
@@ -186,7 +229,7 @@
    ],
    "added": "2026-12-30",
    "at": "2026-12-30T14:41Z",
-   "hot": 6
+   "hot": 8
   },
   {
    "id": "spyro-responds-to-backlash-over-child",
@@ -855,7 +898,7 @@
   {
    "id": "olamide-gifts-tinubu-medical-outreach",
    "c": "music",
-   "n": 2,
+   "n": 3,
    "h": "Olamide hands out gifts at pro-Tinubu medical outreach, dividing fans",
    "p": "Rapper Olamide was reportedly filmed handing out gift cartons bearing President Tinubu's picture at a medical outreach organised by Young Professionals for Tinubu. The video split his fans online.",
    "more": [
@@ -869,10 +912,12 @@
     "The clip, shared on Instagram on Monday, 28 December 2026, shows the music star being escorted to the venue. Participants were seen leaving with cartons bearing President Bola Tinubu's picture, which reportedly contained food items.",
     "## Fans divided",
     "The video split his fanbase. Some supporters in the comments said Olamide has backed Tinubu for a long time and defended his right to support his preferred candidate, while others criticised his appearance at a campaign-linked event.",
-    "Actor and content creator Lege Miami has defended Olamide, saying in an Instagram video on 29 December that the rapper has a right to support the president and challenging people threatening to stop supporting his music."
+    "Actor and content creator Lege Miami has defended Olamide, saying in an Instagram video on 29 December that the rapper has a right to support the president and challenging people threatening to stop supporting his music.",
+    "Veteran entertainer and activist Charly Boy also weighed in on 30 December, sharing a critic's video contrasting Olamide's stance with his campaign against former President Goodluck Jonathan in 2015, and questioning whether the rapper's political alignment explained why a Lagos bus stop once named after Charly Boy now bears Olamide's name."
    ],
    "added": "2026-12-29",
-   "at": "2026-12-29T09:41Z"
+   "at": "2026-12-29T09:41Z",
+   "hot": 7
   },
   {
    "id": "toyin-abraham-bestie-n328m-pete-edochie",
@@ -978,8 +1023,7 @@
     "The same aircraft was reportedly involved in an incident at Akanu Ibiam International Airport in Enugu on 20 November 2025, when its nose landing gear malfunctioned during landing."
    ],
    "added": "2026-12-29",
-   "at": "2026-12-29T06:41Z",
-   "hot": 8
+   "at": "2026-12-29T06:41Z"
   },
   {
    "id": "abuja-suspected-cholera-three-dead-wuse",
@@ -1523,10 +1567,12 @@
     "## The film",
     "A Child Called Stay was produced by A3 Studios. Ademoye leads the cast alongside John Ekanem and BamBam, the reality star and singer. The supporting cast includes Ekama Etim-Inyang, Remi Surutu, Lalude and Keji Yusuf.",
     "The comment section under her post filled with congratulations from fans and fellow entertainers.",
-    "By 30 December, the film had passed 40 million views, and Ademoye again thanked fans for the support."
+    "By 30 December, the film had passed 40 million views, and Ademoye again thanked fans for the support.",
+    "Cleric Apostle Johnson Suleman also praised the film in a sermon clip shared on 30 December, saying it ended his habit of skipping Nigerian movies because, unlike predictable plots, it kept him guessing until the end."
    ],
    "added": "2026-12-28",
-   "at": "2026-12-28T09:42Z"
+   "at": "2026-12-28T09:42Z",
+   "hot": 9
   },
   {
    "id": "osimhen-ferrari-296-lagos-nightclub",
@@ -1640,57 +1686,6 @@
    ],
    "added": "2026-12-28",
    "at": "2026-12-28T06:42Z"
-  },
-  {
-   "id": "atiku-questions-tinubu-capacity-minna-ilorin",
-   "c": "elections",
-   "n": 2,
-   "h": "Atiku questions Tinubu's capacity to govern at campaign stops in Minna and Ilorin",
-   "p": "ADC presidential candidate Atiku Abubakar has questioned President Tinubu's capacity to lead, pointing to missed rallies, his absence from presidential debates and what he called visible tiredness at public events. Atiku said his concern was leadership and accountability, not the president's age or health. APC senator Adams Oshiomhole has hit back, saying Nigeria will prosper whether or not Atiku is on the ballot.",
-   "more": [
-    "He spoke during Affordable Life campaign stops in the Niger and Kwara state capitals.",
-    "He criticised the campaign roles of the president's wife and son.",
-    "The statement was issued by his campaign's communications director."
-   ],
-   "body": [
-    "Former Vice President Atiku Abubakar, the African Democratic Congress (ADC) presidential candidate, has reportedly questioned President Bola Tinubu's capacity to govern, saying the demands of campaigning already appear too much for him.",
-    "## What Atiku said",
-    "Atiku spoke during his Affordable Life campaign stops in Minna and Ilorin, the capitals of Niger and Kwara states. His remarks were circulated in a statement on Sunday, 27 December 2026, by Phrank Shaibu, the director of strategic communication of the ADC Presidential Campaign Council.",
-    "He said the president's missed rallies, his refusal to take part in presidential debates and what he described as visible tiredness at public events were fair grounds for public scrutiny. Atiku insisted his concern was about leadership and accountability, not the president's age or health, and argued that a country facing poverty, insecurity and economic hardship needs a leader who is personally and constantly involved.",
-    "He also pointed to the busy campaign schedule of the president's wife, Remi Tinubu, and son, Seyi Tinubu, while the president himself stayed away from rallies, and warned against what he called governance by proxy.",
-    "## APC response",
-    "Speaking on a television politics programme on 27 December, Edo North Senator Adams Oshiomhole, a former APC national chairman, dismissed warnings from Atiku and the ADC that the country's stability would be threatened if Atiku were kept off the ballot. He said nobody could hold Nigeria's existence hostage, and that if \"heaven will fall\", it would fall on Atiku, not Nigeria.",
-    "Oshiomhole also rejected claims that the ruling party was using the courts to sideline opponents, saying he would rather see Atiku contest and lose again, and that voters rather than judges should decide his political fate.",
-    "## Background",
-    "The remarks come as Atiku continues campaigning while his party's leadership dispute plays out in court. INEC has said it is awaiting the certified Court of Appeal judgment and has kept Atiku on its published list for now. The presidential election is scheduled for 16 January 2027."
-   ],
-   "added": "2026-12-27",
-   "img": "img/atiku-questions-tinubu-capacity-minna-ilorin-tn.jpg",
-   "alt": "Atiku Abubakar and President Bola Tinubu side by side",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-27T20:41Z"
-  },
-  {
-   "id": "kanayo-o-kanayo-christmas-gifts-elderly-women",
-   "c": "celebs",
-   "n": 1,
-   "h": "Kanayo O. Kanayo shares food, clothes and cash with elderly women in his hometown",
-   "p": "Veteran actor Kanayo O. Kanayo reportedly marked Christmas by giving food, clothes and money to elderly women in his hometown. He also urged followers to be self-reliant and to remember to say thank you.",
-   "more": [
-    "He said he sets aside time every Christmas to show love.",
-    "He compared depending on others to a shadow that leaves when darkness falls.",
-    "He questioned why many people no longer show gratitude."
-   ],
-   "body": [
-    "Nollywood veteran Kanayo O. Kanayo reportedly spent Christmas Day distributing food items, clothes and money to elderly women in his hometown, sharing a video of the giveaway online.",
-    "## What he said",
-    "The actor said the gesture was his own way of marking the season, however the year had treated anyone. He reportedly explained that he sets aside time every Christmas to show love, adding that the year had been kind to some people and not bad for him either. He gave thanks to God and passed on Christmas wishes on behalf of his family.",
-    "## A message to followers",
-    "Beyond the gifts, Kanayo used the moment to urge his followers to be self-reliant and not to build their lives around other people, illustrating the point by noting that even a person's shadow leaves them when darkness falls.",
-    "He also questioned why many people who receive help treat it as a right and no longer bother to say thank you."
-   ],
-   "added": "2026-12-27",
-   "at": "2026-12-27T20:41Z"
   }
  ]
 }
