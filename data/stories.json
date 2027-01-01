@@ -1,6 +1,6 @@
 {
- "updated": "Updated 20:41 GMT",
- "date": "Thursday, 31 December 2026",
+ "updated": "Updated 06:41 GMT",
+ "date": "Friday, 1 January 2027",
  "categories": {
   "all": "All gist",
   "elections": "2027 elections",
@@ -15,9 +15,37 @@
  },
  "stories": [
   {
+   "id": "cellhub-poll-tinubu-economic-reforms",
+   "c": "elections",
+   "n": 1,
+   "h": "Poll says 57.8% of respondents accept Tinubu's economic reforms",
+   "p": "A survey by CellHub reports that 57.8 per cent of respondents accept President Tinubu's economic reforms, 34.5 per cent oppose them and 7.7 per cent are neutral. Support was highest among higher earners and lowest among lower-income respondents.",
+   "more": [
+    "CellHub says it recorded 1,718,000 completed interviews.",
+    "Support was 67.3% among high earners and 51.3% among low earners.",
+    "The report links the findings to revenue freed up by subsidy removal and FX unification."
+   ],
+   "body": [
+    "More than half of the people who took part in a survey by CellHub say they accept President Bola Tinubu's economic reforms, according to the group's report released on Thursday, 31 December 2026.",
+    "## The findings",
+    "CellHub said 57.8 per cent of respondents supported the reforms, 34.5 per cent opposed them and 7.7 per cent were neutral. It said it recorded 1,718,000 completed interviews across three income groups.",
+    "Support was strongest among the highest earners, at 67.3 per cent, falling to 58.2 per cent among middle-income respondents and 51.3 per cent among lower-income respondents.",
+    "## Context",
+    "The report linked the findings to money freed up by the removal of petrol subsidies and the unification of exchange rates, citing Finance Ministry figures of N15.8 trillion for the federation between June 2023 and December 2025, of which state and local governments received N10.4 trillion.",
+    "## Other views",
+    "The findings differ from criticism by opposition campaigns, including Atiku Abubakar's, which say the reforms have worsened hardship through higher food, fuel and transport costs. The poll's methodology has not been independently assessed. The presidential election is on 16 January 2027."
+   ],
+   "added": "2027-01-01",
+   "hot": 4,
+   "img": "img/cellhub-poll-tinubu-economic-reforms-tn.jpg",
+   "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
+   "credit": "Photo: Trend Naija",
+   "at": "2027-01-01T06:41Z"
+  },
+  {
    "id": "tinubu-recalls-un-envoy-jimoh-ibrahim-cuba-remarks",
    "c": "politics",
-   "n": 1,
+   "n": 2,
    "h": "Tinubu recalls UN envoy Jimoh Ibrahim over unauthorised remarks on US strikes on Cuba",
    "p": "President Tinubu has ordered Nigeria's Permanent Representative to the UN, Senator Jimoh Ibrahim, to return to Abuja immediately after he criticised the US military action against Cuba. The government said his comments were not cleared and do not represent Nigeria's position.",
    "more": [
@@ -36,11 +64,11 @@
     "The US struck a naval shipyard in Havana on 28 December, saying it destroyed attack drones. UN Secretary-General António Guterres condemned the strike as a violation of international law, and Cuba cut diplomatic ties with Washington."
    ],
    "added": "2026-12-31",
-   "hot": 1,
    "img": "img/tinubu-recalls-un-envoy-jimoh-ibrahim-cuba-remarks-tn.jpg",
    "alt": "President Bola Tinubu in a green cap and glasses at a meeting",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-31T20:41Z"
+   "at": "2026-12-31T20:41Z",
+   "hot": 2
   },
   {
    "id": "inec-says-it-never-recognised-nafiu-bala-adc",
@@ -62,8 +90,8 @@
     "INEC has said it is awaiting the certified copy of the Appeal Court judgment and has kept Atiku and his running mate on its published list. The presidential election is on 16 January 2027."
    ],
    "added": "2026-12-31",
-   "hot": 4,
-   "at": "2026-12-31T20:41Z"
+   "at": "2026-12-31T20:41Z",
+   "hot": 5
   },
   {
    "id": "campaign-roundup-islamic-teachers-lamido-atiku-camp",
@@ -86,11 +114,11 @@
     "On the other side, Gambo Jagindi, national coordinator of the Countdown to Atiku Presidency group, urged Nigerians to back ADC candidate Atiku Abubakar, accusing the Tinubu administration of worsening hardship through rising food prices, high fuel and transport costs, unemployment and insecurity, and saying Nigerians had been promised renewed hope but got more difficulty."
    ],
    "added": "2026-12-31",
-   "hot": 6,
    "img": "img/campaign-roundup-islamic-teachers-lamido-atiku-camp-tn.jpg",
    "alt": "Atiku Abubakar and President Bola Tinubu side by side",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-31T20:41Z"
+   "at": "2026-12-31T20:41Z",
+   "hot": 6
   },
   {
    "id": "rachael-okonkwo-replies-trolls-before-wedding",
@@ -110,7 +138,6 @@
     "One commenter questioned her partner's age, which she dismissed. Another asked whether reports that he already has five children were true; she confirmed it and praised the man she is about to marry. A third asked why she did not kneel to receive car keys presented to her at the engagement."
    ],
    "added": "2026-12-31",
-   "hot": 9,
    "at": "2026-12-31T20:41Z"
   },
   {
@@ -134,7 +161,7 @@
    ],
    "added": "2026-12-31",
    "at": "2026-12-31T17:41Z",
-   "hot": 7
+   "hot": 8
   },
   {
    "id": "apm-denies-makinde-told-candidates-back-atiku",
@@ -202,7 +229,7 @@
    ],
    "added": "2026-12-31",
    "at": "2026-12-31T17:41Z",
-   "hot": 5
+   "hot": 7
   },
   {
    "id": "uk-new-year-honours-eight-nigerians",
@@ -315,7 +342,7 @@
    "alt": "Davido in a dark beanie and grey jacket",
    "credit": "Photo: Trend Naija",
    "at": "2026-12-31T11:41Z",
-   "hot": 8
+   "hot": 9
   },
   {
    "id": "john-legend-father-dies-77",
@@ -427,8 +454,7 @@
    "img": "img/greater-lagos-countdown-burna-olamide-2baba-tn.jpg",
    "alt": "Burna Boy in tinted glasses and a patterned cardigan",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-31T09:41Z",
-   "hot": 3
+   "at": "2026-12-31T09:41Z"
   },
   {
    "id": "osimhen-diamond-chain-daughters-turkish-pundit",
@@ -871,12 +897,12 @@
    "id": "seyi-vibez-tbs-concert-chaos",
    "c": "music",
    "n": 6,
-   "h": "Seyi Vibez in police custody after three die at his Lagos concert",
-   "p": "Seyi Vibez is in police custody after reporting himself over the deaths of three people at his Lagos concert, police say. The singer blames the organisers for failing to set up the stage in time; the organisers say they are cooperating with investigators.",
+   "h": "Seyi Vibez reportedly freed on bail after three die at his Lagos concert",
+   "p": "Seyi Vibez has reportedly regained his freedom on bail after being held by police over the deaths of three people at his Lagos concert, with Burna Boy reportedly standing as surety. The singer blames the organisers for failing to set up the stage in time.",
    "more": [
     "Three people died and five were seriously injured, police say.",
     "The singer says the setup was still incomplete at 2:30am.",
-    "The singer reported to police in Ikeja on Wednesday evening and was kept in custody."
+    "Burna Boy led a moment of silence for the victims at his New Year show."
    ],
    "body": [
     "Three people have died and five others were seriously injured after violence broke out at singer Seyi Vibez's Swaguu Live in Concert at Tafawa Balewa Square (TBS), Lagos, in the early hours of Wednesday, 30 December 2026, the Lagos State Police Command has said.",
@@ -893,12 +919,13 @@
     "The organisers, Mainland Blockparty, expressed sadness, acknowledged attendees' frustration and said they were cooperating with the authorities to establish what happened. Lagos Commissioner for Tourism, Arts and Culture Toke Benson-Awoyinka, speaking at the venue, vowed to sanction promoters and artists who break event rules, warning that artists must perform on the dates they advertise and promoters must provide adequate security.",
     "The singer reported to the police command headquarters in Ikeja at about 7:20pm on Wednesday, 30 December, and was then held in custody. Police spokesperson SP Abimbola Adebisi said he was being kept to allow a thorough investigation into the circumstances of the deaths and injuries. He has not been charged with any offence.",
     "The Federal Competition and Consumer Protection Commission (FCCPC) has also invited the managing director of the concert's organising company for questioning over possible breaches of consumer protection law, after fans who paid for tickets did not see the headline act. The commission separately invited the organisers of a 20 December Lagos show headlined by Asake over a long delay that reportedly led fans to riot.",
+    "Seyi Vibez has since reportedly been released on bail, with Burna Boy reportedly standing as his surety. Speaking at a New Year performance, Burna Boy asked the crowd to observe a moment of silence for the victims, described Seyi Vibez as being in a difficult state, and said artists are sometimes blamed for incidents at shows even when many other factors are involved.",
     "## Reactions",
     "A DJ said the singer should take responsibility for the disorder, adding to a wider online debate about Nigerian artists arriving late to their own concerts. The concert was promoted by Mainland Block Party and Plug Party."
    ],
    "added": "2026-12-30",
    "at": "2026-12-30T09:41Z",
-   "hot": 2
+   "hot": 1
   },
   {
    "id": "apm-sweeps-oyo-local-government-election",
@@ -1393,10 +1420,12 @@
     "The video split his fanbase. Some supporters in the comments said Olamide has backed Tinubu for a long time and defended his right to support his preferred candidate, while others criticised his appearance at a campaign-linked event.",
     "Actor and content creator Lege Miami has defended Olamide, saying in an Instagram video on 29 December that the rapper has a right to support the president and challenging people threatening to stop supporting his music.",
     "Veteran entertainer and activist Charly Boy also weighed in on 30 December, sharing a critic's video contrasting Olamide's stance with his campaign against former President Goodluck Jonathan in 2015, and questioning whether the rapper's political alignment explained why a Lagos bus stop once named after Charly Boy now bears Olamide's name.",
-    "Influencer GehGeh also defended the rapper, arguing that following an artist's music does not give fans the right to decide which candidate he backs, and pointing to Olamide's past lyrics referencing former Lagos governor Akinwunmi Ambode as evidence that he has acknowledged politicians before."
+    "Influencer GehGeh also defended the rapper, arguing that following an artist's music does not give fans the right to decide which candidate he backs, and pointing to Olamide's past lyrics referencing former Lagos governor Akinwunmi Ambode as evidence that he has acknowledged politicians before.",
+    "Performing at the Greater Lagos Countdown on New Year's Eve, Olamide appeared to respond directly to the critics calling for his cancellation, questioning the idea that they could undo his success and recalling the circumstances of his birth."
    ],
    "added": "2026-12-29",
-   "at": "2026-12-29T09:41Z"
+   "at": "2026-12-29T09:41Z",
+   "hot": 3
   },
   {
    "id": "toyin-abraham-bestie-n328m-pete-edochie",
@@ -1650,28 +1679,6 @@
    "img": "img/emir-of-ilorin-says-atiku-visit-not-endorsement-tn.jpg",
    "alt": "Atiku Abubakar in a blue cap and agbada speaking into a microphone",
    "credit": "Photo: Trend Naija",
-   "at": "2026-12-28T17:41Z"
-  },
-  {
-   "id": "us-east-coast-storm-60-million-flood-alerts",
-   "c": "world",
-   "n": 2,
-   "h": "More than 60 million under flood alerts as powerful storm hits US East Coast",
-   "p": "A nor'easter bringing snow, rain and winds of up to 60mph has put more than 60 million people in the north-eastern US under flood alerts during the holiday travel rush. More than 5,250 flights were delayed and over 300 cancelled.",
-   "more": [
-    "Forecasters warned it could intensify rapidly into a \"bomb cyclone\".",
-    "The storm is expected to stretch from North Carolina to Maine.",
-    "JetBlue and Delta waived change fees for affected travellers."
-   ],
-   "body": [
-    "More than 60 million people in the north-eastern United States were placed under flood alerts on Sunday, 27 December 2026, as a powerful nor'easter carrying snow, rain and winds of up to 60mph approached the Atlantic coast during the busy holiday travel period.",
-    "## The warnings",
-    "The National Weather Service issued alerts for the region's biggest cities, including New York and Washington DC, warning that conditions near the mid-Atlantic coast would deteriorate very rapidly in the evening. The agency said the system could intensify explosively into a \"bomb cyclone\", the term for a storm that strengthens unusually fast.",
-    "The storm was forecast to stretch from North Carolina to Maine and keep moving north through New England into Monday and Tuesday. About a million more people in parts of the interior Northeast and Virginia were under winter storm watches or warnings, and up to three inches of rain was expected in cities including Washington and Philadelphia.",
-    "## Travel disruption",
-    "By midday on Sunday, more than 5,250 flights within, into or out of the United States had been delayed, with over 300 cancelled, according to flight-tracking data. Airlines JetBlue and Delta said they would waive fees for passengers forced to change or cancel their bookings because of the weather."
-   ],
-   "added": "2026-12-28",
    "at": "2026-12-28T17:41Z"
   }
  ]
