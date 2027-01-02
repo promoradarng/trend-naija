@@ -1,5 +1,5 @@
 {
- "updated": "Updated 14:41 GMT",
+ "updated": "Updated 17:41 GMT",
  "date": "Saturday, 2 January 2027",
  "categories": {
   "all": "All gist",
@@ -14,6 +14,81 @@
   "sport": "Sport"
  },
  "stories": [
+  {
+   "id": "dataphyte-model-tinubu-most-votes-obi-atiku-more-states",
+   "c": "elections",
+   "h": "Data firm's model puts Tinubu ahead on national vote, with Obi and Atiku leading in more states",
+   "n": 2,
+   "p": "A baseline election model by research group Dataphyte suggests President Tinubu would win the most votes nationally, while Peter Obi and Atiku Abubakar would each lead in more states than him. A second scenario testing discontent with economic policy changes the picture.",
+   "more": [
+    "A recalculation of the state projections put Tinubu near 35%, Atiku near 30% and Obi near 28%.",
+    "The model uses religion, ethnic and regional ties, and party strength.",
+    "The presidential election holds on 16 January."
+   ],
+   "body": [
+    "A data research organisation, Dataphyte, has released an election model suggesting President Bola Tinubu would poll the highest number of votes nationally in the 16 January presidential election, even though Peter Obi and Atiku Abubakar would each lead in more states than him.",
+    "## What the model says",
+    "The model is built on three predictors: religion, ethnic and regional affiliation, and the strength of each party across states. Under its baseline scenario, Obi (NDC) leads in 14 states, Atiku (ADC) in 13, and Tinubu (APC) in nine states plus the Federal Capital Territory.",
+    "An arithmetic review of the state-level figures by a national newspaper put Tinubu's national vote share at about 35.4%, against 29.7% for Atiku and 27.8% for Obi. Tinubu's larger total comes from the spread of his support across the country rather than the number of states he carries.",
+    "The researchers said Obi draws strength from religious affiliation, Atiku from his ethnic base and the northern zone, and Tinubu from his party's presence across religious, ethnic and regional lines.",
+    "## A second scenario",
+    "Dataphyte also tested how dissatisfaction with the government's economic policies could affect the race, by cutting the APC's party-strength score by a third in every state while leaving everything else unchanged.",
+    "## Important caveats",
+    "Models of this kind are projections, not polls of voters, and depend heavily on their assumptions. The result will be decided at the ballot box. Seyi Makinde of the APM and other candidates are also on the ballot."
+   ],
+   "added": "2027-01-02",
+   "hot": 2,
+   "img": "img/dataphyte-model-tinubu-most-votes-obi-atiku-more-states-tn.jpg",
+   "alt": "Peter Obi and President Bola Tinubu side by side",
+   "credit": "Photo: Trend Naija",
+   "at": "2027-01-02T17:41Z"
+  },
+  {
+   "id": "united-nigeria-airlines-grounds-three-aircraft",
+   "c": "naija",
+   "h": "United Nigeria Airlines grounds three planes after separate incidents, warns of delays",
+   "n": 1,
+   "p": "United Nigeria Airlines says it has temporarily grounded three aircraft after a bird strike, engine damage from debris and a ground accident at three airports within three days. It has apologised to passengers for expected disruptions.",
+   "more": [
+    "A bird struck one plane in Kano on 29 December.",
+    "Debris damaged an engine at Anambra's airport on 31 December.",
+    "A wing hit another plane's staircase in Benin on 1 January."
+   ],
+   "body": [
+    "United Nigeria Airlines has temporarily grounded three of its aircraft after separate incidents at different airports within three days, and has warned passengers to expect disruptions on some routes. The airline shared the update in a travel advisory on its X account on 2 January 2027, apologising to customers.",
+    "## The three incidents",
+    "According to the airline, the first incident happened on 29 December 2026, when a bird struck one of its planes in Kano. The aircraft was taken out of service for repairs.",
+    "On 31 December, foreign object debris reportedly damaged the engine fan blades and an acoustic panel of an Airbus operating a flight at Chinua Achebe International Airport in Anambra State.",
+    "The third incident occurred on 1 January 2027 at Benin Airport. The airline said a marshaller on the apron misdirected the aircraft, causing its left wing flap to strike another plane's staircase and a walkway pole near the VIP lounge."
+   ],
+   "added": "2027-01-02",
+   "hot": 8,
+   "at": "2027-01-02T17:41Z"
+  },
+  {
+   "id": "alaafin-sango-electricity-clip-trends",
+   "c": "viral",
+   "h": "Alaafin's answer on harnessing Sango's power for electricity goes viral",
+   "n": 1,
+   "p": "An interview clip of the Alaafin of Oyo, Oba Abimbola Owoade I, responding to a suggestion that the thunder power linked to Sango could supply electricity has gone viral. The engineer-turned-king reportedly said he had never tried it but was open to looking into it.",
+   "more": [
+    "The Alaafin has degrees in mechanical engineering.",
+    "He once worked for a Canadian electricity utility.",
+    "The interview was recorded at the palace in December."
+   ],
+   "body": [
+    "The Alaafin of Oyo, Oba Abimbola Akeem Owoade I, has been trending online after a clip from a December 2026 interview showed him responding to a question about harnessing the power of Sango, the Yoruba deity of thunder, to produce electricity. The video spread widely on 2 January 2027.",
+    "## What was said",
+    "In the interview, recorded at the palace, the host asked whether the king's spiritual authority could be used to channel Sango's power into steady electricity for Oyo State. The Alaafin reportedly replied that he had never tried it but was willing to look into it, pointing to his engineering training and his role as a traditional ruler as two things he could bring together.",
+    "He did not give any technical plan or timeline.",
+    "## Background",
+    "Oba Owoade became the 46th Alaafin in 2025. He holds bachelor's and master's degrees in mechanical engineering and previously worked for a Canadian electricity utility.",
+    "Sango holds a central place in Yoruba tradition, remembered both as an early Alaafin of Oyo and as the deity of thunder, lightning, fire and justice. The clip has set off a lively conversation online about tradition, modern engineering and Nigeria's long-running power supply problems."
+   ],
+   "added": "2027-01-02",
+   "hot": 4,
+   "at": "2027-01-02T17:41Z"
+  },
   {
    "id": "carter-efe-elma-kissing-videos-trend",
    "c": "creators",
@@ -37,8 +112,8 @@
     "The clips come a day after Carter Efe told fans that 2027 would be a year of maturity for him."
    ],
    "added": "2027-01-02",
-   "hot": 2,
-   "at": "2027-01-02T14:41Z"
+   "at": "2027-01-02T14:41Z",
+   "hot": 3
   },
   {
    "id": "mercy-aigbe-49th-birthday-yinka-alaseyori-surprise",
@@ -60,8 +135,8 @@
     "Born on 1 January 1978, Aigbe shares her birthday with New Year's Day. She rose from television productions to become one of the best-known faces in Yoruba-language films, and has also built a profile as a filmmaker and businesswoman."
    ],
    "added": "2027-01-02",
-   "hot": 5,
-   "at": "2027-01-02T14:41Z"
+   "at": "2027-01-02T14:41Z",
+   "hot": 7
   },
   {
    "id": "chiney-ogwumike-opens-girls-basketball-court-owerri",
@@ -108,7 +183,7 @@
    ],
    "added": "2027-01-02",
    "at": "2027-01-02T11:41Z",
-   "hot": 3
+   "hot": 5
   },
   {
    "id": "ibiyeomie-defends-cursing-critics-damina-buchi",
@@ -134,7 +209,7 @@
    "alt": "Pastor David Ibiyeomie smiling in a dark suit",
    "credit": "Photo: Trend Naija",
    "at": "2027-01-02T11:41Z",
-   "hot": 6
+   "hot": 9
   },
   {
    "id": "atiku-group-accuses-apc-paying-rally-crowds",
@@ -276,8 +351,7 @@
    "img": "img/verydarkman-defends-olamide-tinubu-rally-critics-tn.jpg",
    "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
    "credit": "Photo: Trend Naija",
-   "at": "2027-01-02T09:41Z",
-   "hot": 7
+   "at": "2027-01-02T09:41Z"
   },
   {
    "id": "doris-ogala-abia-campaign-n300m-her-excellency",
@@ -299,8 +373,7 @@
     "Ogala is one of a number of entertainers seeking elective office in 2027. Abia's governorship election is scheduled for 6 February, three weeks after the presidential and National Assembly polls on 16 January."
    ],
    "added": "2027-01-02",
-   "at": "2027-01-02T09:41Z",
-   "hot": 8
+   "at": "2027-01-02T09:41Z"
   },
   {
    "id": "naira-closes-2026-at-n1374-second-annual-gain",
@@ -374,11 +447,11 @@
    "id": "us-israel-launch-major-new-strikes-iran",
    "c": "world",
    "h": "US-Israel strikes kill Iran's Saeed Jalili; Trump says supreme leader may be dead",
-   "n": 8,
+   "n": 9,
    "p": "Iranian state media say former nuclear negotiator Saeed Jalili, a senior adviser to the supreme leader, was killed with his family in the US-Israeli strikes on Friday night. President Trump says there is a 50-50 or better chance that Supreme Leader Mojtaba Khamenei and the IRGC chief were also killed, but that has not been confirmed. Iran has fired back at US and Israeli targets across the region.",
    "more": [
     "Saeed Jalili is the first senior official confirmed dead in the new strikes.",
-    "The US says it dropped its largest non-nuclear bomb on an Iranian island.",
+    "Iran's foreign minister says Supreme Leader Mojtaba Khamenei is alive.",
     "Iran hit targets in Israel and several Gulf states."
    ],
    "body": [
@@ -396,7 +469,9 @@
     "Iranian state broadcaster reports on Saturday said Saeed Jalili, Iran's former chief nuclear negotiator and a senior adviser to the supreme leader, was killed in the strikes along with his wife and son. He is the first senior official confirmed dead in the new wave. Jalili led Iran's nuclear talks from 2007 to 2013 and lost the 2024 presidential run-off to Masoud Pezeshkian.",
     "President Trump told a US newspaper there was a '50-50, maybe 70-30' chance that Mojtaba Khamenei and the head of the Revolutionary Guards were killed in a strike on a meeting they were believed to be attending. He said it could take 24 to 48 hours to know and that he had no interest in returning to talks. Their fate has not been confirmed.",
     "The US military said it dropped a GBU-43 bomb, its most powerful non-nuclear weapon, on an unnamed Iranian island it said was used to threaten shipping in the Strait of Hormuz. Iran retaliated against US and Israeli targets in Israel, Saudi Arabia, the UAE, Qatar, Kuwait and Jordan, and President Pezeshkian condemned the attacks.",
-    "In Nigeria, the phrase 'World War III' trended on X as users reacted to the escalation. Part of the buzz came from a post by an account calling itself the Iranian army, but the account's link to Iran's armed forces has not been established and the post does not reflect any official Iranian statement."
+    "In Nigeria, the phrase 'World War III' trended on X as users reacted to the escalation. Part of the buzz came from a post by an account calling itself the Iranian army, but the account's link to Iran's armed forces has not been established and the post does not reflect any official Iranian statement.",
+    "On Saturday, Iran's Foreign Minister Abbas Araghchi told a US broadcaster he was confident Mojtaba Khamenei was alive and had not been eliminated, although he said he had not spoken to him since the attacks. He added that Iran is run by institutions and does not depend on any one individual.",
+    "The fighting has also disrupted air travel. Emirates cancelled flights between Dubai and several African cities, including Nairobi, Johannesburg, Accra, Luanda and Cairo, for 2 and 3 January, and asked passengers to check their flight status before travelling."
    ],
    "added": "2027-01-02",
    "at": "2027-01-02T06:42Z",
@@ -495,8 +570,7 @@
     "In her message, the bride's cousin described the couple as distinguished personalities and wished them well as they begin a new chapter."
    ],
    "added": "2027-01-02",
-   "at": "2027-01-02T06:42Z",
-   "hot": 9
+   "at": "2027-01-02T06:42Z"
   },
   {
    "id": "ukraine-says-russian-attacks-kill-six-during-new-year-truce",
@@ -1572,79 +1646,6 @@
    "at": "2026-12-30T20:41Z"
   },
   {
-   "id": "kim-jong-un-nuclear-warning-after-cuba-strikes",
-   "c": "world",
-   "n": 1,
-   "h": "Kim Jong Un vows to expand nuclear arsenal after US strikes on Cuba, but calls Trump ties \"excellent\"",
-   "p": "North Korean leader Kim Jong Un has pledged to expand his country's nuclear arsenal and deploy more long-range missiles, accusing the US of \"crossing the red line\" with its strikes on Cuba. He still described his personal relationship with President Trump as excellent.",
-   "more": [
-    "Kim spoke to North Korea's legislature, according to state media.",
-    "He cited US operations in Venezuela, Iran and Cuba.",
-    "He left open the possibility of renewed talks."
-   ],
-   "body": [
-    "North Korean leader Kim Jong Un has pledged to expand his country's nuclear arsenal following the United States' airstrikes on Cuba, while describing his personal relationship with President Donald Trump as excellent.",
-    "## What Kim said",
-    "Speaking to North Korea's legislature, according to a transcript released by state media, Kim accused Washington of crossing a red line, citing US military operations in Venezuela, Iran and Cuba as evidence of what he called its bullying nature. He announced plans to deploy more long-range ballistic missiles in the new year.",
-    "## Trump relationship",
-    "Despite the criticism, Kim said his relationship with Trump remained positive, but stressed that personal rapport would not determine North Korea's foreign policy. The two leaders held summits in 2018 and 2019; their meeting in Vietnam ended without agreement on denuclearisation or sanctions relief. Kim left open the possibility of renewed talks.",
-    "## Background",
-    "The remarks followed the US strike on a naval shipyard in Havana on 28 December, after which Cuba cut diplomatic ties with Washington."
-   ],
-   "added": "2026-12-30",
-   "at": "2026-12-30T20:41Z"
-  },
-  {
-   "id": "inec-extends-pvc-collection-to-january-7",
-   "c": "elections",
-   "n": 2,
-   "h": "INEC extends PVC collection deadline to 7 January",
-   "p": "INEC has extended the deadline for collecting Permanent Voter Cards from 31 December 2026 to 7 January 2027, after stakeholders asked for more time. Voters can collect their cards at INEC local government offices nationwide, except on public holidays.",
-   "more": [
-    "The announcement came from INEC commissioner Mohammed Kudu Haruna.",
-    "Uncollected cards include those of new registrants and people who transferred registration.",
-    "Only voters with valid cards can vote on 16 January."
-   ],
-   "body": [
-    "The Independent National Electoral Commission (INEC) has extended the deadline for the collection of Permanent Voter Cards (PVCs) nationwide from Thursday, 31 December 2026, to Thursday, 7 January 2027.",
-    "## The extension",
-    "Mohammed Kudu Haruna, chairman of INEC's Information and Voter Education Committee, announced the change in a statement on Wednesday, 30 December. He said the commission acted after stakeholders asked for more time so that every eligible voter could collect a card before the election.",
-    "During the extra week, voters can collect their cards at INEC's local government offices across the country and at area council offices in the Federal Capital Territory, except on public holidays.",
-    "## Whose cards are waiting",
-    "The uncollected cards belong to newly registered voters, people who transferred their registration, applicants who requested replacements for lost or damaged cards, and others yet to pick up their cards.",
-    "## Why it matters",
-    "INEC's notice of poll says only people on the voters' register who have valid voter cards can vote in the presidential and National Assembly elections on 16 January 2027."
-   ],
-   "added": "2026-12-30",
-   "at": "2026-12-30T17:41Z"
-  },
-  {
-   "id": "verydarkman-says-nobody-has-done-what-he-has-done",
-   "c": "creators",
-   "n": 1,
-   "h": "VeryDarkMan says no one his age has done as much for Nigerians as he has",
-   "p": "Activist VeryDarkMan has said no one his age in Nigeria's history has done as much as he has in standing up for people and using his own money to pursue cases and recover funds for them. The claim drew mixed reactions online.",
-   "more": [
-    "He made the claim in a statement shared online on 30 December.",
-    "Some users pointed to activists who campaigned at a young age.",
-    "His supporters defended him."
-   ],
-   "body": [
-    "Social media activist VeryDarkMan (VDM) has praised himself for his work standing up for Nigerians, claiming that no one his age in the country's history has matched what he has done.",
-    "## What he said",
-    "In a statement shared online on Wednesday, 30 December 2026, the activist said he had used his own money to pursue legal cases on behalf of people and to recover money for those who had been wronged, and that no one had come close to his contributions.",
-    "## Reactions",
-    "The claim drew mixed reactions. Some users pushed back, pointing to other activists who led national campaigns at a young age, while his supporters defended him and accused critics of bias.",
-    "## Background",
-    "The post comes days after Veryfairman, one of the most visible figures in VDM's Ratel Movement, resigned as a coordinator, and after VDM declared support for President Bola Tinubu's re-election bid."
-   ],
-   "added": "2026-12-30",
-   "img": "img/verydarkman-says-nobody-has-done-what-he-has-done-tn.jpg",
-   "alt": "VeryDarkMan with braided hair and a cowrie-shell necklace",
-   "credit": "Photo: Trend Naija",
-   "at": "2026-12-30T17:41Z"
-  },
-  {
    "id": "seyi-vibez-tbs-concert-chaos",
    "c": "music",
    "n": 9,
@@ -1679,7 +1680,7 @@
    ],
    "added": "2026-12-30",
    "at": "2026-12-30T09:41Z",
-   "hot": 4
+   "hot": 6
   }
  ]
 }
